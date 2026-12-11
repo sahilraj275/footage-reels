@@ -1,0 +1,19 @@
+{
+  "compared": "Actual5full-source samples from all3new+3libraryclips,6ordered first-second frames eachnew source; rawmetrics recordedseparately.",
+  "selected": "new_02.mp4",
+  "source_in": 0.1,
+  "reason": "Hanging wicker lanterns, warmgold and green canopy form the clearest/deepest balanced image, retain lyricspace and show immediatehandheld/leafmotion. Newstringlights darkerwithstorefrontsign; flowers softerandmoreblacksky; oldgardenwarmfitsascloser; oldmoons lesscolour/contrast. Actualsourceopeningstatscontrast32.76colour44.49motion3.39beforegrade/encode; not finalQA verdict.",
+  "order": [
+    "new_02.mp4",
+    "new_01.mp4",
+    "new_03.mp4",
+    "reuse_04.mp4"
+  ],
+  "cuts": [
+    0,
+    5.0,
+    8.0,
+    13.56,
+    19.854467
+  ]
+}

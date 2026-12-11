@@ -1,0 +1,51 @@
+{
+  "evidence_id": "00849060ca9e1869b00f4a7f12b1d5b7d583f33bf8089192bb4373c0964e3dd2",
+  "clip_sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+  "shot_fingerprint": "0d3c67ff03fd870de85117463eb3bad5f36538cb218f28f2d931f361f610087d",
+  "reviewer": "Codex actual5context/crop pairs+18ordered temporal frames per shot, all12composedphone frames andnativepinksourcebottomdetail",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Real canopy supports and wicker lamps, coherent leafy branches and genuine handheld drift. Warm source exposure retains detail, firstsecondmovement visible. Strongest openingactualcomparison.",
+    "reference_similarity": "Personal upwardnightview, natural lamps/foliage, quiet atmosphere. User selected exactPinterestfiles; nocapturedevice/location claim.",
+    "emotional_relevance": "Matches the suppliedsongtheme of a fleeting meeting and sharedrememberednight.",
+    "composition": "Exactintervalcroppreserves sourcecontext, lamps/branches andphysicalsign. Phone typographyplaced per scene inclearsky; watermarkfixed.",
+    "framing_motion": "Native720x1280belowusualminimum, honestlyrecorded; exactuser-selectedfileupscale authorization only. Temporalburstsconfirmgentlecontinuousmovement, no synthetic shake or source loops."
+  },
+  "notes": "Sparseframescannotproveprovenance or allbriefdefects. Country/creator/pin/licenceunverified. Sourceaudio muted. Naturewide-landscape search rules not used toreplaceuserchosen nightblossoms."
+}

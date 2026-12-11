@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "date": "2026-12-11",
-  "clips": 3,
+  "clips": 6,
   "md5_sha256_verified": true,
   "existing_approved_entries_preserved": true,
   "original_source_ids_and_paths_preserved": true,
@@ -17,5 +17,7 @@
     "status": "PASSED"
   },
   "project_validation": "PASSED zeroerrors",
-  "legacy_test_maintenance": "Optional reference aliases and current two-pass upload contract validated alongside preserved historical CRF renderers; no production settings changed."
+  "legacy_test_maintenance": "Optional reference aliases and current two-pass upload contract validated alongside preserved historical CRF renderers; no production settings changed.",
+  "latest_registration_project": "MulaqaatHoNaHo_DfMNd",
+  "latest_three_delivery_status": "LocalvideoQAcomplete;currenthookdecisionpending,noactualdeliveryuserecorded"
 }

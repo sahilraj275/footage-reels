@@ -1,0 +1,59 @@
+{
+  "audio": {
+    "original": "C:\\Users\\shahi\\Downloads\\mulaqaat-ho-na-ho-fyp-songlyrics-trending-travel-DfMNd_IN0ib.mp3",
+    "sha256": "2008aedc3ac89166bceb6c8f4488998d22f42d0b10ae8d0aa1cf7ab554cc757a",
+    "duration": 19.854467
+  },
+  "new_videos": [
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\eae797397fa38ee0f87f323b6e344a2b.mp4",
+      "path": "input\\MulaqaatHoNaHo_DfMNd\\picks\\new_01.mp4",
+      "sha256": "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9",
+      "md5": "440cc59361bf77f7a499987c134e6f35",
+      "width": 720,
+      "height": 1280,
+      "duration": 4.133333,
+      "duplicate_downloads": [],
+      "source_platform": "Pinterest",
+      "platform_evidence": "User confirmed three new Pinterest downloads",
+      "source_url": null,
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED"
+    },
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\Tabinda_Tasaduq_pindown.io_1796979831.mp4",
+      "path": "input\\MulaqaatHoNaHo_DfMNd\\picks\\new_02.mp4",
+      "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+      "md5": "66b2618d2d2616f383caa8b4e80ef1d5",
+      "width": 720,
+      "height": 1280,
+      "duration": 9.166667,
+      "duplicate_downloads": [
+        "C:\\Users\\shahi\\Downloads\\ef83a416f1ee4ab5620e9ccb99a132d6_720w.mp4"
+      ],
+      "source_platform": "Pinterest",
+      "platform_evidence": "User confirmed three new Pinterest downloads",
+      "source_url": null,
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED"
+    },
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\rojhatdundar1_pindown.io_1796979747.mp4",
+      "path": "input\\MulaqaatHoNaHo_DfMNd\\picks\\new_03.mp4",
+      "sha256": "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070",
+      "md5": "59d99b446837c17fc7796b2b553936bd",
+      "width": 720,
+      "height": 1280,
+      "duration": 17.866488,
+      "duplicate_downloads": [],
+      "source_platform": "Pinterest",
+      "platform_evidence": "User confirmed three new Pinterest downloads",
+      "source_url": null,
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "candidate": "NEW1",
+    "source_in": 0.1,
+    "brightness": 19.04080445119599,
+    "contrast": 27.537785981358546,
+    "colour": 23.48387049795949,
+    "motion": 1.1968542028356481
+  },
+  {
+    "candidate": "NEW2",
+    "source_in": 0.1,
+    "brightness": 56.10885599199461,
+    "contrast": 32.76491632631915,
+    "colour": 44.4933131719346,
+    "motion": 3.393215603298611
+  },
+  {
+    "candidate": "NEW2",
+    "source_in": 2,
+    "brightness": 56.37286472077546,
+    "contrast": 32.92607951302771,
+    "colour": 45.35361659498402,
+    "motion": 1.1896580825617282
+  },
+  {
+    "candidate": "NEW2",
+    "source_in": 5,
+    "brightness": 57.72172911120756,
+    "contrast": 33.44784071872143,
+    "colour": 46.0463671907574,
+    "motion": 15.47471034673997
+  },
+  {
+    "candidate": "NEW3",
+    "source_in": 0.1,
+    "brightness": 14.694012555459102,
+    "contrast": 28.523592045105346,
+    "colour": 21.012180771525635,
+    "motion": 6.341590410397377
+  }
+]

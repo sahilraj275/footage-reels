@@ -1,7 +1,8 @@
 # Pinterest footage collection
 
-These three downloaded videos were confirmed by the user as Pinterest-sourced on
-2026-12-11. They remain available for fitting future reels. Their original Pinterest
+This collection began with three user-confirmed Pinterest downloads on2026-12-11;
+new archived Pinterest clips are added through the same workflow. They remain
+available for fitting future reels. Their original Pinterest
 pin URLs, original creators, locations and licences have not been supplied.
 
 Open `contact_sheet.jpg` for a quick visual index, `clips/` for the videos, or

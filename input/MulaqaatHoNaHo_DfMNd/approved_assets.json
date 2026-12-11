@@ -1,0 +1,16 @@
+{
+  "files": {
+    "song.mp3": "2008aedc3ac89166bceb6c8f4488998d22f42d0b10ae8d0aa1cf7ab554cc757a",
+    "lyrics_layout.json": "f249b411f76ce525f45b06ba8c5d8e64edb444b170878aff0d00590d1cb319c7",
+    "typography_override.json": "d1160770f74dc7155cef4ef110535bf0754b1d38f1605930168582b1100c9bdb",
+    "source_authorization.json": "e1e2e7af1ba56a530fd0c96bac95043cd8930c0764c7fad53175ca19444e19ad",
+    "verified_lyrics.txt": "045e4c295688a113ac331c349f16279b66112348afa1440acdd4e0860beee818",
+    "fonts/ArchivoBlack-Regular.ttf": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "fonts/Allison-Regular.ttf": "990750bc970472808cef2fceaed3424c922e781aee99e57907a68a9932d3a066",
+    "picks/new_02.mp4": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+    "picks/new_01.mp4": "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9",
+    "picks/new_03.mp4": "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070",
+    "picks/reuse_04.mp4": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d"
+  },
+  "visual_qa": "PASSED actual4sourcecontext/motion and12phoneframes"
+}

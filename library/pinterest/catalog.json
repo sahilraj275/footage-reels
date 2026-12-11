@@ -133,6 +133,117 @@
         }
       ],
       "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+    },
+    "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614": {
+      "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+      "md5": "66b2618d2d2616f383caa8b4e80ef1d5",
+      "title": "Canopy lanterns beside green trees",
+      "file": "clips/canopy_lanterns_beside_green_trees_84fcf4ba0c.mp4",
+      "archived_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_84fcf4ba0c8a2703b8be_84fcf4ba0c.mp4",
+      "source_id": "user_supplied:84fcf4ba0c8a2703b8be",
+      "native_size": "720x1280",
+      "duration": 9.166667,
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download; pin URL unverified unless supplied",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "night",
+        "hanging lanterns",
+        "canopy",
+        "green trees",
+        "warm light",
+        "romantic",
+        "nostalgic",
+        "quiet",
+        "lyric space"
+      ],
+      "approved_in": [
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "shot_id": "S01",
+          "shot_fingerprint": "0d3c67ff03fd870de85117463eb3bad5f36538cb218f28f2d931f361f610087d",
+          "score": 91
+        }
+      ],
+      "usage_history": [],
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+    },
+    "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9": {
+      "sha256": "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9",
+      "md5": "440cc59361bf77f7a499987c134e6f35",
+      "title": "Rooftop string lights at night",
+      "file": "clips/rooftop_string_lights_at_night_0e70a02f48.mp4",
+      "archived_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_0e70a02f48342e2d08e1_0e70a02f48.mp4",
+      "source_id": "user_supplied:0e70a02f48342e2d08e1",
+      "native_size": "720x1280",
+      "duration": 4.133333,
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download; pin URL unverified unless supplied",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "night",
+        "roof",
+        "string lights",
+        "warm light",
+        "street viewpoint",
+        "restaurant sign",
+        "romantic",
+        "handheld"
+      ],
+      "approved_in": [
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "shot_id": "S02",
+          "shot_fingerprint": "695a38816865c7f35de2023f9c4c80ddf44c638f84cdbbf3779722f2da97fe77",
+          "score": 88
+        }
+      ],
+      "usage_history": [],
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+    },
+    "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070": {
+      "sha256": "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070",
+      "md5": "59d99b446837c17fc7796b2b553936bd",
+      "title": "Pink flowers against night sky",
+      "file": "clips/pink_flowers_against_night_sky_3f4a04d4bf.mp4",
+      "archived_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_3f4a04d4bf282e52d891_3f4a04d4bf.mp4",
+      "source_id": "user_supplied:3f4a04d4bf282e52d891",
+      "native_size": "720x1280",
+      "duration": 17.866488,
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download; pin URL unverified unless supplied",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "night",
+        "pink flowers",
+        "building",
+        "dark sky",
+        "romantic",
+        "nostalgic",
+        "lyric space"
+      ],
+      "approved_in": [
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "shot_id": "S03",
+          "shot_fingerprint": "6ccc32aef56605d354b0828b59d0b956174134f68efe95184424e3f6fdf36002",
+          "score": 88
+        }
+      ],
+      "usage_history": [],
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
     }
   }
 }

@@ -1,0 +1,6 @@
+0.00 Phir aapke naseeb mein
+5.00 Yeh baat ho na ho
+10.84 Shayad phir is janam mein
+15.64 Mulaqaat ho na ho
+
+Dualmediumhi/urASR, standardcompositionorthography reconciled; aapke andmulaqaat recognition corrected. Janam/mein to mulaqaat boundary approximate15.64s; sourceaudio untouched. Original Lag Ja Gale, exactdownloaded performer/version unverified. Originalcredits: https://madanmohan.in/html/Revisiting-Lag-Ja-Gale.html

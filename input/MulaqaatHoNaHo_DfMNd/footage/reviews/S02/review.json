@@ -1,0 +1,51 @@
+{
+  "evidence_id": "b293ac0e0ad434163e486be8497e87469ca5d2f21aea7cc376fe31a3cb6eba4d",
+  "clip_sha256": "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9",
+  "shot_fingerprint": "695a38816865c7f35de2023f9c4c80ddf44c638f84cdbbf3779722f2da97fe77",
+  "reviewer": "Codex actual5context/crop pairs+18ordered temporal frames per shot, all12composedphone frames andnativepinksourcebottomdetail",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Real diagonal string lights, roof masonry and restaurant sign; lettering is a physical storefront object, not an added video overlay. Gentle continuous handheld repositioning.",
+    "reference_similarity": "Personal upwardnightview, natural lamps/foliage, quiet atmosphere. User selected exactPinterestfiles; nocapturedevice/location claim.",
+    "emotional_relevance": "Matches the suppliedsongtheme of a fleeting meeting and sharedrememberednight.",
+    "composition": "Exactintervalcroppreserves sourcecontext, lamps/branches andphysicalsign. Phone typographyplaced per scene inclearsky; watermarkfixed.",
+    "framing_motion": "Native720x1280belowusualminimum, honestlyrecorded; exactuser-selectedfileupscale authorization only. Temporalburstsconfirmgentlecontinuousmovement, no synthetic shake or source loops."
+  },
+  "notes": "Sparseframescannotproveprovenance or allbriefdefects. Country/creator/pin/licenceunverified. Sourceaudio muted. Naturewide-landscape search rules not used toreplaceuserchosen nightblossoms."
+}

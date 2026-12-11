@@ -1,0 +1,50 @@
+{
+  "video": "C:\\footage-reels\\output\\MulaqaatHoNaHo_DfMNd\\MulaqaatHoNaHo_DfMNd_UPLOAD.mp4",
+  "sha256": "00274a26476013487194efa0d96d625d13975be102c98446c73b4359c1a2b9fc",
+  "bytes": 22846005,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "no_black_cut_or_loop_samples": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 953015,
+    "output_samples_48k": 953015,
+    "delay_samples": 0,
+    "correlation": 0.9999965861652065,
+    "gain_db": -0.0036023986380024032
+  },
+  "frame_count": 596,
+  "first_frame_mean_rgb_difference": 2.098770736882716,
+  "ending_background_mean_rgb_difference": 2.409163139329806,
+  "loop_note": "Intentional garden-to-lantern-canopy hard cut; opening words return during final.20s, full source audio uninterrupted.",
+  "hook_exit_code": 1,
+  "hook_output": "MulaqaatHoNaHo_DfMNd_UPLOAD\n  frame0: brightness 51, contrast 31, colourfulness 38\n  motion: first 1 s 2.8%  |  first 3 s 2.5%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: almost nothing moves in the first second (2.8% of pixels/frame)\n  sheet: C:\\footage-reels\\output\\MulaqaatHoNaHo_DfMNd\\qa_upload\\MulaqaatHoNaHo_DfMNd_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_review": {
+    "reviewer": "Codex",
+    "inspected": [
+      "encoded_phone_sheet_1.jpg",
+      "encoded_phone_sheet_2.jpg",
+      "encoded_phone_sheet_3.jpg",
+      "encoded_phone_sheet_4.jpg",
+      "encoded_motion_sheet.jpg",
+      "MulaqaatHoNaHo_DfMNd_UPLOAD_hook.jpg"
+    ],
+    "findings": "All19encodedphoneframesincludingcuts,lyricchanges,loop,and24temporalsamplesactuallyinspected. Cleartypographicreadability, strongestcanopyfirst, correct4sourceorder,preservedphysicalrestaurant sign, naturalflower/gardencontinuity,fixedwatermark. First-secondmotion2.8<3retainedasactualfailure; no inheritedhookwaiver.",
+    "delivery_status": "PENDING currentuserkeep-versus-revisechoice"
+  }
+}

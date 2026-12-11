@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\picks\\reuse_04.mp4",
+  "clip_sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+  "shot_id": "S04",
+  "shot_fingerprint": "49ba93f90e1739ffcaa6ad3599f3fb7a382e141035466f2ea847989cc7823158",
+  "source_info": {
+    "width": 720,
+    "height": 1280,
+    "duration": 24.101607,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.4,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 6.294467,
+  "native_crop_width": 720.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\00_context.jpg",
+      "sha256": "0900ae39015ea4611f76b322d390aabc74a8d814aa4b3c2cf40f718b3e7426d8",
+      "time": 0.44
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\00_crop.jpg",
+      "sha256": "0900ae39015ea4611f76b322d390aabc74a8d814aa4b3c2cf40f718b3e7426d8",
+      "time": 0.44
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\01_context.jpg",
+      "sha256": "ee880b7199436de946d9eef60cd7d69e0f46d1cea71861b3767ce98df8b3e6e2",
+      "time": 1.991117
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\01_crop.jpg",
+      "sha256": "ee880b7199436de946d9eef60cd7d69e0f46d1cea71861b3767ce98df8b3e6e2",
+      "time": 1.991117
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\02_context.jpg",
+      "sha256": "d6c058018217af52368708455b4b804c72cdd1a281701a3a1d183c11fcee67a1",
+      "time": 3.542234
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\02_crop.jpg",
+      "sha256": "d6c058018217af52368708455b4b804c72cdd1a281701a3a1d183c11fcee67a1",
+      "time": 3.542234
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\03_context.jpg",
+      "sha256": "e5d45b15493364fc9355ba593d5a21c065059652b1fd70f85585ee895f0b1b25",
+      "time": 5.09335
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\03_crop.jpg",
+      "sha256": "e5d45b15493364fc9355ba593d5a21c065059652b1fd70f85585ee895f0b1b25",
+      "time": 5.09335
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\04_context.jpg",
+      "sha256": "c1b57e7d5a5f6f2bda035a2f550a65bb3447986c0774f11ad520cc6939e0cd09",
+      "time": 6.644467
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\04_crop.jpg",
+      "sha256": "c1b57e7d5a5f6f2bda035a2f550a65bb3447986c0774f11ad520cc6939e0cd09",
+      "time": 6.644467
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\motion.jpg",
+    "sha256": "795bd3e98989e2978686f57ecf23f258823dfa43476b362ee05c7ee33bff45da",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S04\\frames.jpg",
+    "sha256": "eb96dd6f21214bfaa402058bedf7f80b7ba8f4658fd167e7c75348b4fe2408ce"
+  },
+  "statistics": {
+    "luminance": 0.051,
+    "temperature": 0.0211,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.078,
+    "lyric_edge_density": 0.1192,
+    "sampled_motion_difference": 0.0114
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "a03e7e465c63c857110f5d69dbf0a0bbb37a26c4fea6a2d1241f8d6eda9e345c"
+}

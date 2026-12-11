@@ -1,0 +1,51 @@
+{
+  "evidence_id": "a882a334ce826853142600ea2ee6c22b984b751aae6f7403205706a6d16e7d32",
+  "clip_sha256": "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070",
+  "shot_fingerprint": "6ccc32aef56605d354b0828b59d0b956174134f68efe95184424e3f6fdf36002",
+  "reviewer": "Codex actual5context/crop pairs+18ordered temporal frames per shot, all12composedphone frames andnativepinksourcebottomdetail",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 5
+  },
+  "observations": {
+    "authenticity": "Real hanging pink branches beside a building against night sky. Coherent leaves and slow handheld movement. Tiny soft light patch at farbottomright remains unidentifiable at native720p, no legible added branding observed; native detail reviewed separately.",
+    "reference_similarity": "Personal upwardnightview, natural lamps/foliage, quiet atmosphere. User selected exactPinterestfiles; nocapturedevice/location claim.",
+    "emotional_relevance": "Matches the suppliedsongtheme of a fleeting meeting and sharedrememberednight.",
+    "composition": "Exactintervalcroppreserves sourcecontext, lamps/branches andphysicalsign. Phone typographyplaced per scene inclearsky; watermarkfixed.",
+    "framing_motion": "Native720x1280belowusualminimum, honestlyrecorded; exactuser-selectedfileupscale authorization only. Temporalburstsconfirmgentlecontinuousmovement, no synthetic shake or source loops."
+  },
+  "notes": "Sparseframescannotproveprovenance or allbriefdefects. Country/creator/pin/licenceunverified. Sourceaudio muted. Naturewide-landscape search rules not used toreplaceuserchosen nightblossoms."
+}

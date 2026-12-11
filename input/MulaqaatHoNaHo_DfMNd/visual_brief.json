@@ -1,0 +1,112 @@
+{
+  "title": "Lag Ja Gale - Mulaqaat Ho Na Ho",
+  "duration": 19.854467,
+  "previous_reel": "NewSong_ThreeClips_DfHl9",
+  "analysis": {
+    "meaning": "Another chance to share this night or meet again may never come.",
+    "lyrical_context": "Dual mediumHindi/Urdu sung-word timing plus originalLagJaGale lyric cross-check. ASR aapke/mulaqaat errors corrected; downloaded performer/version unverified.",
+    "emotional_progression": "Glowing canopy as the strongest entrance, a lit street memory, pink blossoms and a familiar warm garden.",
+    "musical_intensity": "Full19.854467s downloaded recording retained; timings from dualASR. No claim of independent auditory performance review.",
+    "nostalgia": "Four personally observed night scenes evoke a meeting remembered with tenderness.",
+    "romantic_melancholic_atmosphere": "Gentle romantic longing and awareness of a fleeting meeting.",
+    "story": "One warm night becomes a memory one hopes to return to."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 5.0,
+      "lyrics": "Phir aapke naseeb mein",
+      "emotional_intent": "A tender remembered night and uncertainty of meeting again",
+      "scene": "Warm hanging lanterns beneath a canopy beside green trees",
+      "lighting": "Warm real night lamps against dark sky",
+      "palette": "Warm amber lights, green foliage and pink flowers",
+      "perspective": "Personal upward garden or street viewpoint",
+      "movement": "Natural handheld movement, plants and lamp perspective",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.92,
+        0.64
+      ],
+      "search_queries": [
+        "night hanging lights trees",
+        "garden lanterns night",
+        "pink flowers building night"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S02",
+      "start": 5.0,
+      "end": 8.0,
+      "lyrics": "Yeh baat ho na",
+      "emotional_intent": "A tender remembered night and uncertainty of meeting again",
+      "scene": "Warm diagonal string lights above a real building and restaurant sign",
+      "lighting": "Warm real night lamps against dark sky",
+      "palette": "Warm amber lights, green foliage and pink flowers",
+      "perspective": "Personal upward garden or street viewpoint",
+      "movement": "Natural handheld movement, plants and lamp perspective",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.92,
+        0.64
+      ],
+      "search_queries": [
+        "night hanging lights trees",
+        "garden lanterns night",
+        "pink flowers building night"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S03",
+      "start": 8.0,
+      "end": 13.56,
+      "lyrics": "Ho; shayad phir is",
+      "emotional_intent": "A tender remembered night and uncertainty of meeting again",
+      "scene": "Pink flowering branches above a building at night",
+      "lighting": "Warm real night lamps against dark sky",
+      "palette": "Warm amber lights, green foliage and pink flowers",
+      "perspective": "Personal upward garden or street viewpoint",
+      "movement": "Natural handheld movement, plants and lamp perspective",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.92,
+        0.64
+      ],
+      "search_queries": [
+        "night hanging lights trees",
+        "garden lanterns night",
+        "pink flowers building night"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S04",
+      "start": 13.56,
+      "end": 19.854467,
+      "lyrics": "Janam mein mulaqaat ho na ho",
+      "emotional_intent": "A tender remembered night and uncertainty of meeting again",
+      "scene": "Warm hanging garden lights and flowering tree",
+      "lighting": "Warm real night lamps against dark sky",
+      "palette": "Warm amber lights, green foliage and pink flowers",
+      "perspective": "Personal upward garden or street viewpoint",
+      "movement": "Natural handheld movement, plants and lamp perspective",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.92,
+        0.64
+      ],
+      "search_queries": [
+        "night hanging lights trees",
+        "garden lanterns night",
+        "pink flowers building night"
+      ],
+      "source_preference": "library"
+    }
+  ]
+}

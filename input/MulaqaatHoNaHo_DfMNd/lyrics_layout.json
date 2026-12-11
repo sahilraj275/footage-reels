@@ -1,0 +1,136 @@
+[
+  [
+    0,
+    5.0,
+    [
+      {
+        "kind": "en",
+        "text": "NASEEB",
+        "cx": 0.5,
+        "cy": 0.49,
+        "size": 78,
+        "on": 0,
+        "end": null,
+        "force": "dark"
+      },
+      {
+        "kind": "script",
+        "text": "Phir aapke",
+        "cx": 0.245,
+        "cy": 0.467,
+        "size": 72,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "script",
+        "text": "Mein",
+        "cx": 0.765,
+        "cy": 0.514,
+        "size": 72,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      }
+    ]
+  ],
+  [
+    5.0,
+    10.84,
+    [
+      {
+        "kind": "en",
+        "text": "BAAT",
+        "cx": 0.5,
+        "cy": 0.49,
+        "size": 78,
+        "on": 5.0,
+        "end": null,
+        "force": "dark"
+      },
+      {
+        "kind": "script",
+        "text": "Yeh",
+        "cx": 0.245,
+        "cy": 0.467,
+        "size": 72,
+        "on": 5.0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "script",
+        "text": "Ho na ho",
+        "cx": 0.765,
+        "cy": 0.514,
+        "size": 72,
+        "on": 5.0,
+        "end": null,
+        "force": "white"
+      }
+    ]
+  ],
+  [
+    10.84,
+    15.64,
+    [
+      {
+        "kind": "en",
+        "text": "JANAM",
+        "cx": 0.5,
+        "cy": 0.49,
+        "size": 78,
+        "on": 10.84,
+        "end": null,
+        "force": "dark"
+      },
+      {
+        "kind": "script",
+        "text": "Shayad phir is",
+        "cx": 0.245,
+        "cy": 0.467,
+        "size": 72,
+        "on": 10.84,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "script",
+        "text": "Mein",
+        "cx": 0.765,
+        "cy": 0.514,
+        "size": 72,
+        "on": 10.84,
+        "end": null,
+        "force": "white"
+      }
+    ]
+  ],
+  [
+    15.64,
+    null,
+    [
+      {
+        "kind": "en",
+        "text": "MULAQAAT",
+        "cx": 0.5,
+        "cy": 0.49,
+        "size": 78,
+        "on": 15.64,
+        "end": null,
+        "force": "dark"
+      },
+      {
+        "kind": "script",
+        "text": "Ho na ho",
+        "cx": 0.765,
+        "cy": 0.514,
+        "size": 72,
+        "on": 15.64,
+        "end": null,
+        "force": "white"
+      }
+    ]
+  ]
+]

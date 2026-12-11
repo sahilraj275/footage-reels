@@ -1,0 +1,51 @@
+{
+  "evidence_id": "a03e7e465c63c857110f5d69dbf0a0bbb37a26c4fea6a2d1241f8d6eda9e345c",
+  "clip_sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+  "shot_fingerprint": "49ba93f90e1739ffcaa6ad3599f3fb7a382e141035466f2ea847989cc7823158",
+  "reviewer": "Codex actual5context/crop pairs+18ordered temporal frames per shot, all12composedphone frames andnativepinksourcebottomdetail",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Existing user-selected garden lights and flowering tree: exactoriginalbytes retained, freshinterval.4-6.694467s avoids later unusedexposureflare. Gentle handheld pan and foliage. Explicitone-reuseinstruction governs consecutive-project exception.",
+    "reference_similarity": "Personal upwardnightview, natural lamps/foliage, quiet atmosphere. User selected exactPinterestfiles; nocapturedevice/location claim.",
+    "emotional_relevance": "Matches the suppliedsongtheme of a fleeting meeting and sharedrememberednight.",
+    "composition": "Exactintervalcroppreserves sourcecontext, lamps/branches andphysicalsign. Phone typographyplaced per scene inclearsky; watermarkfixed.",
+    "framing_motion": "Native720x1280belowusualminimum, honestlyrecorded; exactuser-selectedfileupscale authorization only. Temporalburstsconfirmgentlecontinuousmovement, no synthetic shake or source loops."
+  },
+  "notes": "Sparseframescannotproveprovenance or allbriefdefects. Country/creator/pin/licenceunverified. Sourceaudio muted. Naturewide-landscape search rules not used toreplaceuserchosen nightblossoms."
+}

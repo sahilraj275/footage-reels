@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\picks\\new_02.mp4",
+  "clip_sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+  "shot_id": "S01",
+  "shot_fingerprint": "0d3c67ff03fd870de85117463eb3bad5f36538cb218f28f2d931f361f610087d",
+  "source_info": {
+    "width": 720,
+    "height": 1280,
+    "duration": 9.166667,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.1,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 5.0,
+  "native_crop_width": 720.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\00_context.jpg",
+      "sha256": "e0a02d83ee8c272b7ce1024ecc6f14b7fdebd8cde39d34a743f85b47d4afce88",
+      "time": 0.14
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\00_crop.jpg",
+      "sha256": "e0a02d83ee8c272b7ce1024ecc6f14b7fdebd8cde39d34a743f85b47d4afce88",
+      "time": 0.14
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\01_context.jpg",
+      "sha256": "cd823f0482d8a343e066f4144731c55be5f0a61392033865ef8aaf2ff0d25685",
+      "time": 1.3675
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\01_crop.jpg",
+      "sha256": "cd823f0482d8a343e066f4144731c55be5f0a61392033865ef8aaf2ff0d25685",
+      "time": 1.3675
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\02_context.jpg",
+      "sha256": "3e4a181b2c6c297e3c483849bb6802251781fa1e9210ff6bae114ff0f6fd05ec",
+      "time": 2.595
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\02_crop.jpg",
+      "sha256": "3e4a181b2c6c297e3c483849bb6802251781fa1e9210ff6bae114ff0f6fd05ec",
+      "time": 2.595
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\03_context.jpg",
+      "sha256": "fd6757c8db8d50078f2c0918fec8ff5984403d7dbf9eeb85700b688f563e6c2f",
+      "time": 3.8225
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\03_crop.jpg",
+      "sha256": "fd6757c8db8d50078f2c0918fec8ff5984403d7dbf9eeb85700b688f563e6c2f",
+      "time": 3.8225
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\04_context.jpg",
+      "sha256": "b86df7a122d6000e396f9ee66cf092bf286fe08c2636632bd33fe6ea651385ef",
+      "time": 5.05
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\04_crop.jpg",
+      "sha256": "b86df7a122d6000e396f9ee66cf092bf286fe08c2636632bd33fe6ea651385ef",
+      "time": 5.05
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\motion.jpg",
+    "sha256": "a07500c775844f6055430221eded997c92fcd036d483a9dd4a88e341f1f27bd8",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\footage\\reviews\\S01\\frames.jpg",
+    "sha256": "eb917c883f785f5f5b3674528128dfced53508a8e51d509d9d1a0b489fd482d4"
+  },
+  "statistics": {
+    "luminance": 0.2206,
+    "temperature": 0.1165,
+    "clipped_white_fraction": 0.0001,
+    "lyric_region_contrast": 0.1301,
+    "lyric_edge_density": 0.2054,
+    "sampled_motion_difference": 0.0144
+  },
+  "warnings": [
+    "Busy proposed lyric region; inspect readability"
+  ],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "00849060ca9e1869b00f4a7f12b1d5b7d583f33bf8089192bb4373c0964e3dd2"
+}

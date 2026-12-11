@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "approved": true,
+  "date": "2026-12-11",
+  "user_answer": "downloaded3newPinterestvideosusethemandtakeonefromPinterestlibrary;4shotsonlybestfirst",
+  "scope": {
+    "S01": {
+      "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+      "native_width": 720,
+      "native_height": 1280,
+      "shot_fingerprint": "0d3c67ff03fd870de85117463eb3bad5f36538cb218f28f2d931f361f610087d",
+      "allow_previous_reel_reuse": false
+    },
+    "S02": {
+      "sha256": "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9",
+      "native_width": 720,
+      "native_height": 1280,
+      "shot_fingerprint": "695a38816865c7f35de2023f9c4c80ddf44c638f84cdbbf3779722f2da97fe77",
+      "allow_previous_reel_reuse": false
+    },
+    "S03": {
+      "sha256": "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070",
+      "native_width": 720,
+      "native_height": 1280,
+      "shot_fingerprint": "6ccc32aef56605d354b0828b59d0b956174134f68efe95184424e3f6fdf36002",
+      "allow_previous_reel_reuse": false
+    },
+    "S04": {
+      "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+      "native_width": 720,
+      "native_height": 1280,
+      "shot_fingerprint": "49ba93f90e1739ffcaa6ad3599f3fb7a382e141035466f2ea847989cc7823158",
+      "allow_previous_reel_reuse": true
+    }
+  },
+  "resolution_disclosure": "Three newclips andselectedlibraryclipare720x1280; assistant disclosed source-preserving1080pupscale aspriorworkflow. User explicitlyselectednewPinterestfilesandoneknownlibrarysource.",
+  "reuse_authorization": "CurrentuserexplicitlyrequestedonefromthePinterestlibrary; allavailablecollectionclipswereusedinimmediatelypreviousreel. Waive consecutive-reel restriction only for exactselectedS04.",
+  "global_rules_unchanged": true
+}
