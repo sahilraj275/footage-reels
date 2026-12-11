@@ -1,0 +1,35 @@
+{
+  "old_catalog_paths_sizes_mtimes_md5_preserved": 263,
+  "catalog_entries": 266,
+  "selected_sources_md5_sha256_verified": [
+    {
+      "shot_id": "S01",
+      "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_84fcf4ba0c8a2703b8be_84fcf4ba0c.mp4",
+      "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+      "md5": "66b2618d2d2616f383caa8b4e80ef1d5",
+      "new_source": true
+    },
+    {
+      "shot_id": "S02",
+      "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_0e70a02f48342e2d08e1_0e70a02f48.mp4",
+      "sha256": "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9",
+      "md5": "440cc59361bf77f7a499987c134e6f35",
+      "new_source": true
+    },
+    {
+      "shot_id": "S03",
+      "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_3f4a04d4bf282e52d891_3f4a04d4bf.mp4",
+      "sha256": "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070",
+      "md5": "59d99b446837c17fc7796b2b553936bd",
+      "new_source": true
+    },
+    {
+      "shot_id": "S04",
+      "library_path": "C:\\footage-reels\\library\\approved\\rooftops\\user_supplied_d288fc59ac35c2718199_d288fc59ac.mp4",
+      "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+      "md5": "432ca6247389d8be2ad614df6de4df81",
+      "new_source": false
+    }
+  ],
+  "delivery_files_verified": 5
+}

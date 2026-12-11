@@ -1,12 +1,12 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "date": "2026-12-11",
   "clips": 6,
   "md5_sha256_verified": true,
   "existing_approved_entries_preserved": true,
   "original_source_ids_and_paths_preserved": true,
   "approval_and_usage_history_preserved": true,
-  "main_catalog_entries_unchanged": 263,
+  "main_catalog_entries_unchanged": 266,
   "discoverable_in_existing_library_search": true,
   "source_confirmation": "User: these3videosdownloadedfrominternetPinterest",
   "original_pin_creator_country_licence": "UNVERIFIED",
@@ -19,5 +19,7 @@
   "project_validation": "PASSED zeroerrors",
   "legacy_test_maintenance": "Optional reference aliases and current two-pass upload contract validated alongside preserved historical CRF renderers; no production settings changed.",
   "latest_registration_project": "MulaqaatHoNaHo_DfMNd",
-  "latest_three_delivery_status": "LocalvideoQAcomplete;currenthookdecisionpending,noactualdeliveryuserecorded"
+  "latest_three_delivery_status": "DesktopandDrivefolder5filesSHAverified;actualdeliveryuserecorded;cloudcompletionunconfirmed",
+  "old_catalog_paths_sizes_mtimes_md5_preserved": 263,
+  "full_engine_tests": 88
 }

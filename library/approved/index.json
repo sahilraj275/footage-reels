@@ -3166,6 +3166,10 @@
         {
           "project": "NewSong_ThreeClips_DfHl9",
           "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
+        },
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
         }
       ],
       "source_collection": "pinterest"
@@ -3278,7 +3282,12 @@
           "score": 91
         }
       ],
-      "usage_history": [],
+      "usage_history": [
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
+        }
+      ],
       "source_collection": "pinterest"
     },
     "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9": {
@@ -3331,7 +3340,12 @@
           "score": 88
         }
       ],
-      "usage_history": [],
+      "usage_history": [
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
+        }
+      ],
       "source_collection": "pinterest"
     },
     "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070": {
@@ -3384,7 +3398,12 @@
           "score": 88
         }
       ],
-      "usage_history": [],
+      "usage_history": [
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
+        }
+      ],
       "source_collection": "pinterest"
     }
   }

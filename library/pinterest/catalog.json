@@ -81,12 +81,22 @@
           "shot_id": "S02",
           "shot_fingerprint": "afdc74502c96abeba1c8e41f4f0f15cbcb476b5f9d48e361048456e7d185f5bb",
           "score": 89
+        },
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "shot_id": "S04",
+          "shot_fingerprint": "49ba93f90e1739ffcaa6ad3599f3fb7a382e141035466f2ea847989cc7823158",
+          "score": 89
         }
       ],
       "usage_history": [
         {
           "project": "NewSong_ThreeClips_DfHl9",
           "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
+        },
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
         }
       ],
       "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
@@ -169,7 +179,12 @@
           "score": 91
         }
       ],
-      "usage_history": [],
+      "usage_history": [
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
+        }
+      ],
       "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
     },
     "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9": {
@@ -206,7 +221,12 @@
           "score": 88
         }
       ],
-      "usage_history": [],
+      "usage_history": [
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
+        }
+      ],
       "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
     },
     "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070": {
@@ -242,7 +262,12 @@
           "score": 88
         }
       ],
-      "usage_history": [],
+      "usage_history": [
+        {
+          "project": "MulaqaatHoNaHo_DfMNd",
+          "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
+        }
+      ],
       "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
     }
   }

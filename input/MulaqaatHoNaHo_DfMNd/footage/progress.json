@@ -1815,10 +1815,12 @@
     }
   },
   "render": {
-    "status": "FINISHED_LOCAL_HOOK_CHOICE_PENDING",
+    "status": "DELIVERED",
     "output": "C:\\footage-reels\\output\\MulaqaatHoNaHo_DfMNd\\MulaqaatHoNaHo_DfMNd_UPLOAD.mp4",
     "technical_qa": "PASSED",
     "manual_visual_qa": "PASSED",
-    "hook_exit_code": 1
+    "hook_exit_code": 1,
+    "delivery_manifest": "output\\MulaqaatHoNaHo_DfMNd\\delivery_manifest.json",
+    "hook_authorization": "hook_delivery_authorization.json"
   }
 }

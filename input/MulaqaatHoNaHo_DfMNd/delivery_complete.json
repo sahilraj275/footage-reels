@@ -1,0 +1,139 @@
+{
+  "status": "DELIVERED_AND_SCOPED_CLEANUP_COMPLETE",
+  "date": "2026-12-11",
+  "video_sha256": "00274a26476013487194efa0d96d625d13975be102c98446c73b4359c1a2b9fc",
+  "video_bytes": 22846005,
+  "frame_count": 596,
+  "audio_duration": 19.854467,
+  "delivery": {
+    "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+    "date": "2026-12-11",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MulaqaatHoNaHo_NightMemories",
+    "drive": "H:\\My Drive\\Footage Reels\\MulaqaatHoNaHo_NightMemories",
+    "files": [
+      {
+        "file": "MulaqaatHoNaHo_UPLOAD.mp4",
+        "bytes": 22846005,
+        "sha256": "00274a26476013487194efa0d96d625d13975be102c98446c73b4359c1a2b9fc"
+      },
+      {
+        "file": "MulaqaatHoNaHo_cover1_lanterns.jpg",
+        "bytes": 348165,
+        "sha256": "ea4e10553f539a8625a1d0c7335e378f07fab856a80060dad74a1db3d92f4a6f"
+      },
+      {
+        "file": "MulaqaatHoNaHo_cover2_garden.jpg",
+        "bytes": 170016,
+        "sha256": "1bc27272eb12a3cc98289640f18f589a224cfe2f3fbbb0854305cc383cc8c941"
+      },
+      {
+        "file": "Captions/Instagram_Reels.txt",
+        "bytes": 1138,
+        "sha256": "8705f8ab3d6f790b3369eb8b715b0eee46efa0d1ae83a659261f9b55af7725d5"
+      },
+      {
+        "file": "Captions/YouTube_Shorts.txt",
+        "bytes": 1169,
+        "sha256": "0bece95197fa2d2db70982e5aecd0c5ff011251407f1a12e7eea9ea14116edf4"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "cloud_upload_confirmed": false,
+    "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+    "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+  },
+  "source_library_verification": {
+    "old_catalog_paths_sizes_mtimes_md5_preserved": 263,
+    "catalog_entries": 266,
+    "selected_sources_md5_sha256_verified": [
+      {
+        "shot_id": "S01",
+        "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_84fcf4ba0c8a2703b8be_84fcf4ba0c.mp4",
+        "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+        "md5": "66b2618d2d2616f383caa8b4e80ef1d5",
+        "new_source": true
+      },
+      {
+        "shot_id": "S02",
+        "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_0e70a02f48342e2d08e1_0e70a02f48.mp4",
+        "sha256": "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9",
+        "md5": "440cc59361bf77f7a499987c134e6f35",
+        "new_source": true
+      },
+      {
+        "shot_id": "S03",
+        "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_3f4a04d4bf282e52d891_3f4a04d4bf.mp4",
+        "sha256": "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070",
+        "md5": "59d99b446837c17fc7796b2b553936bd",
+        "new_source": true
+      },
+      {
+        "shot_id": "S04",
+        "library_path": "C:\\footage-reels\\library\\approved\\rooftops\\user_supplied_d288fc59ac35c2718199_d288fc59ac.mp4",
+        "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+        "md5": "432ca6247389d8be2ad614df6de4df81",
+        "new_source": false
+      }
+    ],
+    "delivery_files_verified": 5
+  },
+  "cleanup": {
+    "method": "SendToRecycleBin",
+    "files": [
+      {
+        "archive": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_0e70a02f48342e2d08e1_0e70a02f48.mp4",
+        "path": "C:\\Users\\shahi\\Downloads\\eae797397fa38ee0f87f323b6e344a2b.mp4",
+        "sha256": "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_84fcf4ba0c8a2703b8be_84fcf4ba0c.mp4",
+        "path": "C:\\Users\\shahi\\Downloads\\Tabinda_Tasaduq_pindown.io_1796979831.mp4",
+        "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_84fcf4ba0c8a2703b8be_84fcf4ba0c.mp4",
+        "path": "C:\\Users\\shahi\\Downloads\\ef83a416f1ee4ab5620e9ccb99a132d6_720w.mp4",
+        "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_3f4a04d4bf282e52d891_3f4a04d4bf.mp4",
+        "path": "C:\\Users\\shahi\\Downloads\\rojhatdundar1_pindown.io_1796979747.mp4",
+        "sha256": "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": "C:\\footage-reels\\input\\MulaqaatHoNaHo_DfMNd\\song.mp3",
+        "path": "C:\\Users\\shahi\\Downloads\\mulaqaat-ho-na-ho-fyp-songlyrics-trending-travel-DfMNd_IN0ib.mp3",
+        "sha256": "2008aedc3ac89166bceb6c8f4488998d22f42d0b10ae8d0aa1cf7ab554cc757a",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\MulaqaatHoNaHo_DfMNd\\upload_2pass-0.log",
+        "sha256": "83363c1f97a396b66ef9bd03f0dc9d4d38f1289a15e879e299d7563df46ea150",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\MulaqaatHoNaHo_DfMNd\\upload_2pass-0.log.mbtree",
+        "sha256": "318647007e16bb7cfd44823f8dbc7a651edbd89f2c0188ddc6fc0820bd609c5b",
+        "status": "RECYCLED"
+      }
+    ],
+    "bin_emptied": false
+  },
+  "user_hook_acceptance": {
+    "version": "1.0.0",
+    "approved": true,
+    "date": "2026-12-11",
+    "user_answer": "Keep this opening and sync",
+    "video_sha256": "00274a26476013487194efa0d96d625d13975be102c98446c73b4359c1a2b9fc",
+    "hook_output": "MulaqaatHoNaHo_DfMNd_UPLOAD\n  frame0: brightness 51, contrast 31, colourfulness 38\n  motion: first 1 s 2.8%  |  first 3 s 2.5%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: almost nothing moves in the first second (2.8% of pixels/frame)\n  sheet: C:\\footage-reels\\output\\MulaqaatHoNaHo_DfMNd\\qa_upload\\MulaqaatHoNaHo_DfMNd_UPLOAD_hook.jpg\n",
+    "scope": "Onlycurrentexactvideo firstsecondmotion2.8<3warning;nootherfailedchecksorotherreelwaivers. Sharedtargetsunchanged."
+  },
+  "cloud_upload_confirmed": false,
+  "social_publication": false
+}
