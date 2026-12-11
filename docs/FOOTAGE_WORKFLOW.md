@@ -76,6 +76,18 @@ creator/country/licence evidence are supplied, those details remain unverified.
 Do not infer India, a recording device, ownership or a Pexels licence from Pinterest.
 Collection metadata belongs in Git; video bytes and preview images remain local.
 
+Archive-only imports are separate from shot approval. Use
+`python engine/pinterest_library.py archive --source <download.mp4> --title "Scene" --tags "night,moon"`
+for user-requested storage. These entries are `ARCHIVED_UNREVIEWED`, with no score,
+approval or usage claim, and are discoverable as main-library candidates. Existing
+approved entries/history remain untouched. Refresh verifies both reviewed and
+unreviewed archives; later main-library rebuilds retain the candidate paths.
+Native resolution, possible-composite/exposure cautions and unknown provenance stay
+in the catalog. Production still requires all normal source/sequence gates.
+Paged `contact_sheet_01.jpg`, `contact_sheet_02.jpg`, etc. cover the collection;
+`contact_sheet.jpg` remains the first-page shortcut. Archive-only copying retains
+Downloads originals unless cleanup for that batch is separately authorized.
+
 ## Plan before searching
 
 Read/listen and record the actual song analysis: meaning, lyrical context, emotional

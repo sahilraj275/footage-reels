@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "source_platform": "Pinterest",
   "entries": {
     "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed": {
@@ -45,7 +45,8 @@
           "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
         }
       ],
-      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific.",
+      "review_status": "REVIEWED_FOR_RECORDED_SHOT"
     },
     "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d": {
       "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
@@ -99,7 +100,8 @@
           "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
         }
       ],
-      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific.",
+      "review_status": "REVIEWED_FOR_RECORDED_SHOT"
     },
     "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281": {
       "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
@@ -142,7 +144,8 @@
           "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
         }
       ],
-      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific.",
+      "review_status": "REVIEWED_FOR_RECORDED_SHOT"
     },
     "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614": {
       "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
@@ -185,7 +188,8 @@
           "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
         }
       ],
-      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific.",
+      "review_status": "REVIEWED_FOR_RECORDED_SHOT"
     },
     "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9": {
       "sha256": "0e70a02f48342e2d08e154581f606bb0b83b4a53f9a23ead26a4f8dad61c93b9",
@@ -227,7 +231,8 @@
           "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
         }
       ],
-      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific.",
+      "review_status": "REVIEWED_FOR_RECORDED_SHOT"
     },
     "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070": {
       "sha256": "3f4a04d4bf282e52d8918e4e2e226034cddc28504e6c07d9329b1d4f58018070",
@@ -268,7 +273,756 @@
           "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
         }
       ],
-      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific.",
+      "review_status": "REVIEWED_FOR_RECORDED_SHOT"
+    },
+    "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158": {
+      "sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+      "md5": "1524d0d690d1c7619e1fee971b32bd9a",
+      "title": "Birds on a roof beneath hazy hills",
+      "file": "clips/birds_on_a_roof_beneath_hazy_hills_7ad48a2307.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\birds_on_a_roof_beneath_hazy_hills_7ad48a2307.mp4",
+      "source_id": "md5:1524d0d690d1c7619e1fee971b32bd9a",
+      "native_size": "720x1280",
+      "duration": 8.395833,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "rooftop",
+        "birds",
+        "hills",
+        "golden hour",
+        "warm",
+        "nostalgic"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\14b3b73b1483df50a06827f32b2df151_720w.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f": {
+      "sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+      "md5": "141948ce92966e6bb3116544634ad0ff",
+      "title": "Birds over gold clouds and a hillside",
+      "file": "clips/birds_over_gold_clouds_and_a_hillside_516a31a633.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\birds_over_gold_clouds_and_a_hillside_516a31a633.mp4",
+      "source_id": "md5:141948ce92966e6bb3116544634ad0ff",
+      "native_size": "720x1280",
+      "duration": 6.033333,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "birds",
+        "clouds",
+        "sunset",
+        "hills",
+        "open sky",
+        "peaceful"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\0a182aa41eb56d6b3c213db7fb47fc65_720w.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "ca750399825d04c232acad4b3a7aebb3338a959cfb69fcd8db2f59297b002f08": {
+      "sha256": "ca750399825d04c232acad4b3a7aebb3338a959cfb69fcd8db2f59297b002f08",
+      "md5": "74dff6c433633c0bc10e8876209a51a3",
+      "title": "Magenta flowers framing bright sky",
+      "file": "clips/magenta_flowers_framing_bright_sky_ca75039982.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\magenta_flowers_framing_bright_sky_ca75039982.mp4",
+      "source_id": "md5:74dff6c433633c0bc10e8876209a51a3",
+      "native_size": "720x1280",
+      "duration": 19.966667,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "flowers",
+        "bright sky",
+        "clouds",
+        "sunlight",
+        "romantic",
+        "foreground foliage"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\651029ef06066af505e77f7414944e07.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5": {
+      "sha256": "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5",
+      "md5": "193d6b1dbb5986beba1c34a82ba3d4aa",
+      "title": "Birds and crimson sunset over water",
+      "file": "clips/birds_and_crimson_sunset_over_water_55affdb3a3.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\birds_and_crimson_sunset_over_water_55affdb3a3.mp4",
+      "source_id": "md5:193d6b1dbb5986beba1c34a82ba3d4aa",
+      "native_size": "720x1280",
+      "duration": 23.066667,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "birds",
+        "sunset",
+        "red clouds",
+        "water",
+        "romantic",
+        "open sky"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\df5a8b931f544eb9c99591fc0d6d6410_720w.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted",
+        "Changing sky/exposure across samples; inspect actual motion and time compression"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "a34abbb58b264ee29ffbf3026d81c1cf1eba72d98f81634ac66249390d56dae0": {
+      "sha256": "a34abbb58b264ee29ffbf3026d81c1cf1eba72d98f81634ac66249390d56dae0",
+      "md5": "3f9ef47fdea0d7c98071def4e395e616",
+      "title": "Palm silhouettes beneath orange clouds",
+      "file": "clips/palm_silhouettes_beneath_orange_clouds_a34abbb58b.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\palm_silhouettes_beneath_orange_clouds_a34abbb58b.mp4",
+      "source_id": "md5:3f9ef47fdea0d7c98071def4e395e616",
+      "native_size": "576x1024",
+      "duration": 16.333333,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "palms",
+        "orange clouds",
+        "sunset",
+        "warm",
+        "quiet"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\f46632c4ea198e74a4766c56806dc806_720w.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "999451b7851725c125113b8da1068c04181b7884d11d1c5212cb38ebe5358b29": {
+      "sha256": "999451b7851725c125113b8da1068c04181b7884d11d1c5212cb38ebe5358b29",
+      "md5": "39a77404e83655927de911443f427620",
+      "title": "Large moon beside a palm at dusk",
+      "file": "clips/large_moon_beside_a_palm_at_dusk_999451b785.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\large_moon_beside_a_palm_at_dusk_999451b785.mp4",
+      "source_id": "md5:39a77404e83655927de911443f427620",
+      "native_size": "720x1280",
+      "duration": 8.866667,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "moon",
+        "palm",
+        "dusk",
+        "birds",
+        "possible_composite"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\af48ebcc9a5d89ba12380547c082ebcd_720w.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted",
+        "Possible compositing/scale inconsistency in sampled frames; authenticity unverified"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce": {
+      "sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+      "md5": "00d10a397907404fb90e6ba8796f27f0",
+      "title": "Bonfire beside a lake at blue hour",
+      "file": "clips/bonfire_beside_a_lake_at_blue_hour_499a7d6886.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\bonfire_beside_a_lake_at_blue_hour_499a7d6886.mp4",
+      "source_id": "md5:00d10a397907404fb90e6ba8796f27f0",
+      "native_size": "720x1280",
+      "duration": 15.015,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "bonfire",
+        "lake",
+        "chairs",
+        "mountains",
+        "blue hour",
+        "warm light",
+        "quiet"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\8441d71d40d1d6cadb2fd872504cbf8e.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871": {
+      "sha256": "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871",
+      "md5": "80f675d95c323c5dde8b43643d1a1a02",
+      "title": "Crescent above palms and an amber horizon",
+      "file": "clips/crescent_above_palms_and_an_amber_horizon_b8badd4c4e.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\crescent_above_palms_and_an_amber_horizon_b8badd4c4e.mp4",
+      "source_id": "md5:80f675d95c323c5dde8b43643d1a1a02",
+      "native_size": "720x1280",
+      "duration": 7.033333,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "crescent",
+        "palms",
+        "dusk",
+        "amber horizon",
+        "night",
+        "romantic"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\87e0f887ba83ade7f5ebfa84d7464e0e.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "6600fabb61ed0bf52eb05853a60a93d617aefaf8450c034541358a81f0f8838d": {
+      "sha256": "6600fabb61ed0bf52eb05853a60a93d617aefaf8450c034541358a81f0f8838d",
+      "md5": "f3a04cfc4336533e455ad390c6503f51",
+      "title": "Moon and birds above a cafe courtyard",
+      "file": "clips/moon_and_birds_above_a_cafe_courtyard_6600fabb61.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\moon_and_birds_above_a_cafe_courtyard_6600fabb61.mp4",
+      "source_id": "md5:f3a04cfc4336533e455ad390c6503f51",
+      "native_size": "720x1280",
+      "duration": 12.933333,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "moon",
+        "birds",
+        "courtyard",
+        "trees",
+        "building",
+        "cafe lights",
+        "dusk"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\6a2ca880f7b27492cbd055363d8333fc_720w.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted",
+        "Changing sky/exposure across samples; inspect actual motion and time compression"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065": {
+      "sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+      "md5": "a2dae3538211004f448a4af71b52e02d",
+      "title": "Warm street lamps and string lights at night",
+      "file": "clips/warm_street_lamps_and_string_lights_at_night_4e6c8e0d72.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\warm_street_lamps_and_string_lights_at_night_4e6c8e0d72.mp4",
+      "source_id": "md5:a2dae3538211004f448a4af71b52e02d",
+      "native_size": "720x1280",
+      "duration": 10.033333,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "street lamps",
+        "string lights",
+        "night",
+        "bunting",
+        "trees",
+        "warm light"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\9d67ffe4e1f0eea20adecfbbf7b14768_720w.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "a938a93909b9469f6087d1afcd6ee424348eef33dd2efed40c3b85ab2a700233": {
+      "sha256": "a938a93909b9469f6087d1afcd6ee424348eef33dd2efed40c3b85ab2a700233",
+      "md5": "6e467b8108d81b7c82709e1ada86e5cd",
+      "title": "Lit Ferris wheel against a night sky",
+      "file": "clips/lit_ferris_wheel_against_a_night_sky_a938a93909.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\lit_ferris_wheel_against_a_night_sky_a938a93909.mp4",
+      "source_id": "md5:6e467b8108d81b7c82709e1ada86e5cd",
+      "native_size": "720x1280",
+      "duration": 17.133333,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "Ferris wheel",
+        "night",
+        "blue lights",
+        "green lights",
+        "city",
+        "nostalgic"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\71c8a06573805697ebd8327b94a18299.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222": {
+      "sha256": "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222",
+      "md5": "a91f97c518ec001d5eff8d7090260363",
+      "title": "Rainy street under dark storm clouds",
+      "file": "clips/rainy_street_under_dark_storm_clouds_34a8ad9170.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\rainy_street_under_dark_storm_clouds_34a8ad9170.mp4",
+      "source_id": "md5:a91f97c518ec001d5eff8d7090260363",
+      "native_size": "720x1280",
+      "duration": 7.8,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "rain",
+        "street",
+        "storm clouds",
+        "reflections",
+        "cars",
+        "warm lights",
+        "melancholic"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\73954a3f8a48390b7b608c89336d5d61.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "38fb9a3e2f182e81a7ddf0d1c1eee92b2eb9fa9a0282616469c635ff8e45dd8c": {
+      "sha256": "38fb9a3e2f182e81a7ddf0d1c1eee92b2eb9fa9a0282616469c635ff8e45dd8c",
+      "md5": "6a71de6d093780e6a980a3707da74c22",
+      "title": "Storm clouds behind a roadside tree",
+      "file": "clips/storm_clouds_behind_a_roadside_tree_38fb9a3e2f.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\storm_clouds_behind_a_roadside_tree_38fb9a3e2f.mp4",
+      "source_id": "md5:6a71de6d093780e6a980a3707da74c22",
+      "native_size": "576x1024",
+      "duration": 33.740992,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "storm clouds",
+        "tree",
+        "wires",
+        "overcast",
+        "dark sky",
+        "melancholic"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\1a45058885106cbd2fcae9e9c9537e66_720w.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted",
+        "Changing sky/exposure across samples; inspect actual motion and time compression"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "8709bb5de90f16d8c42638fc4467800a5c41ded532fdb42019f3c088c9ff913f": {
+      "sha256": "8709bb5de90f16d8c42638fc4467800a5c41ded532fdb42019f3c088c9ff913f",
+      "md5": "024b175cfbc9c852d458cb9ea272c3cb",
+      "title": "Windy palms beneath storm clouds",
+      "file": "clips/windy_palms_beneath_storm_clouds_8709bb5de9.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\windy_palms_beneath_storm_clouds_8709bb5de9.mp4",
+      "source_id": "md5:024b175cfbc9c852d458cb9ea272c3cb",
+      "native_size": "720x1280",
+      "duration": 18.566667,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "palms",
+        "wind",
+        "storm clouds",
+        "overcast",
+        "nature",
+        "melancholic"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\1a0c32550f8b2050792c3ab61b808a0e.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9": {
+      "sha256": "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9",
+      "md5": "8266c17221c42e598285ae8be279b144",
+      "title": "Birds and palms in an overcast sky",
+      "file": "clips/birds_and_palms_in_an_overcast_sky_d8607f032f.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\birds_and_palms_in_an_overcast_sky_d8607f032f.mp4",
+      "source_id": "md5:8266c17221c42e598285ae8be279b144",
+      "native_size": "720x1280",
+      "duration": 13.6,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "birds",
+        "palms",
+        "clouds",
+        "wires",
+        "overcast",
+        "nature"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\a5165aa66917938d18545e54b725617e.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8": {
+      "sha256": "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8",
+      "md5": "f1c825cc85e4bd3a2c18b00539212f5d",
+      "title": "Moon above rooftops and street lights",
+      "file": "clips/moon_above_rooftops_and_street_lights_4a69821aea.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\moon_above_rooftops_and_street_lights_4a69821aea.mp4",
+      "source_id": "md5:f1c825cc85e4bd3a2c18b00539212f5d",
+      "native_size": "720x1280",
+      "duration": 8.366667,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "moon",
+        "birds",
+        "rooftops",
+        "street lights",
+        "clouds",
+        "dusk",
+        "phone feel"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\5b8b1c54594bdcfae62cca168af3d2e0.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "1e3d71e454e9f43f1a302b4fe02337fdefd2856c5163ac482f16542ca3388104": {
+      "sha256": "1e3d71e454e9f43f1a302b4fe02337fdefd2856c5163ac482f16542ca3388104",
+      "md5": "9d36974e12b7967ab07ba0f8444da5bb",
+      "title": "Birds around a bright moon beside a roof",
+      "file": "clips/birds_around_a_bright_moon_beside_a_roof_1e3d71e454.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\birds_around_a_bright_moon_beside_a_roof_1e3d71e454.mp4",
+      "source_id": "md5:9d36974e12b7967ab07ba0f8444da5bb",
+      "native_size": "720x1280",
+      "duration": 10.3,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "moon",
+        "birds",
+        "roof",
+        "pink sky",
+        "possible_composite"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\c9ce805724a4d8f1843a271ec0d50400.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted",
+        "Possible compositing/scale inconsistency in sampled frames; authenticity unverified"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "189c8e88de109ecb364bca403b73f3fa4f1aebb8c533905c7d580f976a9a633f": {
+      "sha256": "189c8e88de109ecb364bca403b73f3fa4f1aebb8c533905c7d580f976a9a633f",
+      "md5": "5203f40a958a6411fbb2a3a1e0da9bf5",
+      "title": "Crescent and birds in pink clouds",
+      "file": "clips/crescent_and_birds_in_pink_clouds_189c8e88de.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\crescent_and_birds_in_pink_clouds_189c8e88de.mp4",
+      "source_id": "md5:5203f40a958a6411fbb2a3a1e0da9bf5",
+      "native_size": "720x1280",
+      "duration": 9.133333,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "crescent",
+        "birds",
+        "pink clouds",
+        "dusk",
+        "romantic",
+        "open sky"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\73ab4a8ae7db8858443090fe347c806f.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "6266adaaa10670a01465cd22d587183b543bc83822bf8e97850c8221601343dc": {
+      "sha256": "6266adaaa10670a01465cd22d587183b543bc83822bf8e97850c8221601343dc",
+      "md5": "e60501720e0c9ebee5a3e4f86fddb038",
+      "title": "Crescent moon and a flying silhouette",
+      "file": "clips/crescent_moon_and_a_flying_silhouette_6266adaaa1.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\crescent_moon_and_a_flying_silhouette_6266adaaa1.mp4",
+      "source_id": "md5:e60501720e0c9ebee5a3e4f86fddb038",
+      "native_size": "720x1280",
+      "duration": 9.666667,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "crescent",
+        "flying silhouette",
+        "foliage",
+        "pink sky",
+        "possible_composite"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\75f3002fa8f0f3baeb509b073bcb2d78.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted",
+        "Possible compositing/scale inconsistency in sampled frames; authenticity unverified"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
+    },
+    "9e7251e33f926b618d6529270c018641a93e482b74d674c55ba4324a1157cdff": {
+      "sha256": "9e7251e33f926b618d6529270c018641a93e482b74d674c55ba4324a1157cdff",
+      "md5": "2ac05046ecbadbdd85b5dfb61c201e01",
+      "title": "Window grid framing a crescent moon",
+      "file": "clips/window_grid_framing_a_crescent_moon_9e7251e33f.mp4",
+      "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\window_grid_framing_a_crescent_moon_9e7251e33f.mp4",
+      "source_id": "md5:2ac05046ecbadbdd85b5dfb61c201e01",
+      "native_size": "234x416",
+      "duration": 8.8,
+      "orientation": "portrait",
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "window",
+        "grid",
+        "crescent",
+        "tree",
+        "flowers",
+        "blue hour",
+        "very_low_resolution"
+      ],
+      "download_origins": [
+        "C:\\Users\\shahi\\Downloads\\45e8b359a7492afe7efa84c6a9c91dca.mp4"
+      ],
+      "selection_cautions": [
+        "Full motion/authenticity, lyric-space and interval review pending",
+        "Native resolution below usual1080pminimum; no production exception granted",
+        "Very low native234x416detail; archive only, no quality approval"
+      ],
+      "review_status": "ARCHIVED_UNREVIEWED",
+      "approved_in": [],
+      "usage_history": [],
+      "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted."
     }
   }
 }

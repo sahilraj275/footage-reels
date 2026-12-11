@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
+  "version": "1.1.0",
   "date": "2026-12-11",
-  "clips": 6,
+  "clips": 26,
   "md5_sha256_verified": true,
   "existing_approved_entries_preserved": true,
   "original_source_ids_and_paths_preserved": true,
@@ -12,8 +12,8 @@
   "original_pin_creator_country_licence": "UNVERIFIED",
   "media_ignored_by_git": true,
   "tests": {
-    "collection_regressions": 4,
-    "full_engine_suite": 88,
+    "collection_regressions": 7,
+    "full_engine_suite": 91,
     "status": "PASSED"
   },
   "project_validation": "PASSED zeroerrors",
@@ -21,5 +21,12 @@
   "latest_registration_project": "MulaqaatHoNaHo_DfMNd",
   "latest_three_delivery_status": "DesktopandDrivefolder5filesSHAverified;actualdeliveryuserecorded;cloudcompletionunconfirmed",
   "old_catalog_paths_sizes_mtimes_md5_preserved": 263,
-  "full_engine_tests": 88
+  "full_engine_tests": 88,
+  "main_catalog_total": 286,
+  "new_unreviewed_archives": 20,
+  "approved_index_unchanged_by_archive_import": true,
+  "old_catalog_paths_preserved": 266,
+  "original_downloads_retained": true,
+  "intake_receipt": "reports/pinterest_intake_20261211/receipt.json",
+  "contact_sheet_pages": 3
 }
