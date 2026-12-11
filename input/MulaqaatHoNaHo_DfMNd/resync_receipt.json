@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "user_request": "sync it",
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "files": [
+    {
+      "file": "MulaqaatHoNaHo_UPLOAD.mp4",
+      "bytes": 22846005,
+      "sha256": "00274a26476013487194efa0d96d625d13975be102c98446c73b4359c1a2b9fc"
+    },
+    {
+      "file": "MulaqaatHoNaHo_cover1_lanterns.jpg",
+      "bytes": 348165,
+      "sha256": "ea4e10553f539a8625a1d0c7335e378f07fab856a80060dad74a1db3d92f4a6f"
+    },
+    {
+      "file": "MulaqaatHoNaHo_cover2_garden.jpg",
+      "bytes": 170016,
+      "sha256": "1bc27272eb12a3cc98289640f18f589a224cfe2f3fbbb0854305cc383cc8c941"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1138,
+      "sha256": "8705f8ab3d6f790b3369eb8b715b0eee46efa0d1ae83a659261f9b55af7725d5"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1169,
+      "sha256": "0bece95197fa2d2db70982e5aecd0c5ff011251407f1a12e7eea9ea14116edf4"
+    }
+  ],
+  "drive": "H:\\My Drive\\Footage Reels\\MulaqaatHoNaHo_NightMemories",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MulaqaatHoNaHo_NightMemories",
+  "cloud_upload_confirmed": false,
+  "rerendered": false,
+  "cleanup_performed": false
+}

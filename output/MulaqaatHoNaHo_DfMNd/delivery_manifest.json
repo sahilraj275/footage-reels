@@ -30,7 +30,7 @@
       "sha256": "0bece95197fa2d2db70982e5aecd0c5ff011251407f1a12e7eea9ea14116edf4"
     }
   ],
-  "robocopy_exit_code": 1,
+  "robocopy_exit_code": 0,
   "cloud_upload_confirmed": false,
   "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
   "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
