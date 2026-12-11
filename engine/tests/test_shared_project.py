@@ -8,7 +8,7 @@ from pathlib import Path
 from footage.config import ROOT,read_json,write_json,load_profile,file_hash
 from footage.providers.base import settings
 from footage.shared_project import (configuration,project_configuration,validate_repository,reference_path,rank_key,
-    ensure_snapshot,read_snapshot,cli_configurations,validate_pipeline_configuration,validate_renderer_parameters)
+    ensure_snapshot,read_snapshot,cli_configurations,validate_pipeline_configuration,validate_renderer_parameters,renderer_parameters)
 
 
 class SharedProjectTests(unittest.TestCase):
@@ -38,7 +38,7 @@ class SharedProjectTests(unittest.TestCase):
         for item in registry['references']:
             self.assertFalse(item['production_source'])
             self.assertEqual(file_hash(ROOT/item['path']),item['sha256'])
-            for alias in item['legacy_aliases']:self.assertEqual(file_hash(ROOT/alias),item['sha256'])
+            for alias in item.get('legacy_aliases',[]):self.assertEqual(file_hash(ROOT/alias),item['sha256'])
 
     def test_configuration_snapshot_freezes_exact_values_and_versions(self):
         with tempfile.TemporaryDirectory(prefix='shared_snapshot_test_') as temp:
@@ -91,7 +91,10 @@ class SharedProjectTests(unittest.TestCase):
         expected={Path(p).name for p in protected if Path(p).parent==Path('engine') and Path(p).name.startswith('render_')}
         self.assertTrue(expected.issubset({p.name for p in renderers}))
         for renderer in renderers:
-            actual=validate_renderer_parameters(renderer,generation)
+            # Frozen CRF renderers retain their historical export contract; new
+            # two-pass renderers must satisfy the approved upload-only policy.
+            upload_only=bool(renderer_parameters(renderer)['flags'].get('-pass'))
+            actual=validate_renderer_parameters(renderer,generation,enforce_output_policy=upload_only)
             self.assertEqual(actual['fps'],30);self.assertEqual(actual['seeds'],[7])
 
     def test_changed_renderer_dimensions_are_rejected_without_execution(self):

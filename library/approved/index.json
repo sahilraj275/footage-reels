@@ -3056,7 +3056,7 @@
         "footage_id": "b6f35692242c091f8276",
         "title": "Moon framed by leafy branches beside a glass balcony",
         "description": "Moon framed by leafy branches beside a glass balcony",
-        "tags": "",
+        "tags": "Pinterest; moon; balcony; glass; leaf silhouettes; blue hour; night; romantic; nostalgic; quiet; upper sky lyric space",
         "source_url": "",
         "duration": 7.533008,
         "width": 720,
@@ -3077,14 +3077,17 @@
         "path": "C:\\footage-reels\\input\\NewSong_ThreeClips_DfHl9\\picks\\shot_03.mp4",
         "md5": "7a2595c8f532a327edcf41aafd34e35e",
         "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
-        "country": "UNVERIFIED"
+        "country": "UNVERIFIED",
+        "source_platform": "pinterest",
+        "source_provider": "pinterest",
+        "source_platform_evidence": "User confirmed Pinterest download"
       },
       "path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_b6f35692242c091f8276_b6f3569224.mp4",
       "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
       "md5": "7a2595c8f532a327edcf41aafd34e35e",
       "category": "moon_sky",
       "mood": "Tender devotion and finding oneself in a loved one",
-      "tags": "",
+      "tags": "Pinterest; moon; balcony; glass; leaf silhouettes; blue hour; night; romantic; nostalgic; quiet; upper sky lyric space",
       "quality_score": 89,
       "visual_verification_status": "verified_for_recorded_shot",
       "approved_in": [
@@ -3100,7 +3103,8 @@
           "project": "NewSong_ThreeClips_DfHl9",
           "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
         }
-      ]
+      ],
+      "source_collection": "pinterest"
     },
     "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d": {
       "candidate": {
@@ -3110,7 +3114,7 @@
         "footage_id": "d288fc59ac35c2718199",
         "title": "Warm hanging lights and flowering tree in a quiet garden",
         "description": "Warm hanging lights and flowering tree in a quiet garden",
-        "tags": "",
+        "tags": "Pinterest; garden; hanging lights; flowers; tree; warm light; night; romantic; intimate; quiet; handheld",
         "source_url": "",
         "duration": 24.101607,
         "width": 720,
@@ -3131,14 +3135,17 @@
         "path": "C:\\footage-reels\\input\\NewSong_ThreeClips_DfHl9\\picks\\shot_01.mp4",
         "md5": "432ca6247389d8be2ad614df6de4df81",
         "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
-        "country": "UNVERIFIED"
+        "country": "UNVERIFIED",
+        "source_platform": "pinterest",
+        "source_provider": "pinterest",
+        "source_platform_evidence": "User confirmed Pinterest download"
       },
       "path": "C:\\footage-reels\\library\\approved\\rooftops\\user_supplied_d288fc59ac35c2718199_d288fc59ac.mp4",
       "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
       "md5": "432ca6247389d8be2ad614df6de4df81",
       "category": "rooftops",
       "mood": "Tender devotion and finding oneself in a loved one",
-      "tags": "",
+      "tags": "Pinterest; garden; hanging lights; flowers; tree; warm light; night; romantic; intimate; quiet; handheld",
       "quality_score": 89,
       "visual_verification_status": "verified_for_recorded_shot",
       "approved_in": [
@@ -3154,7 +3161,8 @@
           "project": "NewSong_ThreeClips_DfHl9",
           "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
         }
-      ]
+      ],
+      "source_collection": "pinterest"
     },
     "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281": {
       "candidate": {
@@ -3164,7 +3172,7 @@
         "footage_id": "a4a42ae5e8d9dd7039d1",
         "title": "Small moon behind clouds above green neighbourhood trees",
         "description": "Small moon behind clouds above green neighbourhood trees",
-        "tags": "",
+        "tags": "Pinterest; moon; clouds; green trees; night; quiet; melancholic; nostalgic; romantic; open sky lyric space",
         "source_url": "",
         "duration": 22.8,
         "width": 576,
@@ -3185,14 +3193,17 @@
         "path": "C:\\footage-reels\\input\\NewSong_ThreeClips_DfHl9\\picks\\shot_02.mp4",
         "md5": "3420b59a1901a2bd7e348937cd6db747",
         "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
-        "country": "UNVERIFIED"
+        "country": "UNVERIFIED",
+        "source_platform": "pinterest",
+        "source_provider": "pinterest",
+        "source_platform_evidence": "User confirmed Pinterest download"
       },
       "path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_a4a42ae5e8d9dd7039d1_a4a42ae5e8.mp4",
       "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
       "md5": "3420b59a1901a2bd7e348937cd6db747",
       "category": "moon_sky",
       "mood": "Tender devotion and finding oneself in a loved one",
-      "tags": "",
+      "tags": "Pinterest; moon; clouds; green trees; night; quiet; melancholic; nostalgic; romantic; open sky lyric space",
       "quality_score": 88,
       "visual_verification_status": "verified_for_recorded_shot",
       "approved_in": [
@@ -3208,7 +3219,8 @@
           "project": "NewSong_ThreeClips_DfHl9",
           "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
         }
-      ]
+      ],
+      "source_collection": "pinterest"
     }
   }
 }

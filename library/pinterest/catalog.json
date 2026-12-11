@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "source_platform": "Pinterest",
+  "entries": {
+    "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed": {
+      "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+      "md5": "7a2595c8f532a327edcf41aafd34e35e",
+      "title": "Moon beside glass balcony",
+      "file": "clips/moon_beside_glass_balcony_b6f3569224.mp4",
+      "archived_path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_b6f35692242c091f8276_b6f3569224.mp4",
+      "source_id": "user_supplied:b6f35692242c091f8276",
+      "native_size": "720x1280",
+      "duration": 7.533008,
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download; pin URL unverified unless supplied",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "moon",
+        "balcony",
+        "glass",
+        "leaf silhouettes",
+        "blue hour",
+        "night",
+        "romantic",
+        "nostalgic",
+        "quiet",
+        "upper sky lyric space"
+      ],
+      "approved_in": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "shot_id": "S01",
+          "shot_fingerprint": "60284719125907636e64f82283d114edc9a050b00f21c82fc7e2a735e2bb6e63",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
+        }
+      ],
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+    },
+    "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d": {
+      "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+      "md5": "432ca6247389d8be2ad614df6de4df81",
+      "title": "Warm garden lights and flowers",
+      "file": "clips/warm_garden_lights_and_flowers_d288fc59ac.mp4",
+      "archived_path": "C:\\footage-reels\\library\\approved\\rooftops\\user_supplied_d288fc59ac35c2718199_d288fc59ac.mp4",
+      "source_id": "user_supplied:d288fc59ac35c2718199",
+      "native_size": "720x1280",
+      "duration": 24.101607,
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download; pin URL unverified unless supplied",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "garden",
+        "hanging lights",
+        "flowers",
+        "tree",
+        "warm light",
+        "night",
+        "romantic",
+        "intimate",
+        "quiet",
+        "handheld"
+      ],
+      "approved_in": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "shot_id": "S02",
+          "shot_fingerprint": "afdc74502c96abeba1c8e41f4f0f15cbcb476b5f9d48e361048456e7d185f5bb",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
+        }
+      ],
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+    },
+    "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281": {
+      "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+      "md5": "3420b59a1901a2bd7e348937cd6db747",
+      "title": "Moon through clouds above trees",
+      "file": "clips/moon_through_clouds_above_trees_a4a42ae5e8.mp4",
+      "archived_path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_a4a42ae5e8d9dd7039d1_a4a42ae5e8.mp4",
+      "source_id": "user_supplied:a4a42ae5e8d9dd7039d1",
+      "native_size": "576x1024",
+      "duration": 22.8,
+      "source_platform": "Pinterest",
+      "platform_evidence": "User-confirmed Pinterest download; pin URL unverified unless supplied",
+      "pin_url": null,
+      "creator": "UNVERIFIED",
+      "country": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "capture_device": "UNVERIFIED",
+      "tags": [
+        "moon",
+        "clouds",
+        "green trees",
+        "night",
+        "quiet",
+        "melancholic",
+        "nostalgic",
+        "romantic",
+        "open sky lyric space"
+      ],
+      "approved_in": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "shot_id": "S03",
+          "shot_fingerprint": "f867bc4de739565f81777dc78d8a9678e0d992498e585a656fa8cf16825d2cc1",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
+        }
+      ],
+      "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific."
+    }
+  }
+}

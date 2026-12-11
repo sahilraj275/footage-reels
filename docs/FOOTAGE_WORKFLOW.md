@@ -56,6 +56,26 @@ Projects already saved under earlier rules retain their frozen selections. The d
 Baarish Mein Phir reel keeps its six library sources; do not reopen/re-render it merely
 to apply the new rule. Both agents must use the saved source_mix/configuration on resume.
 
+## User-downloaded Pinterest collection (2026-12-11)
+
+The user confirmed the three Dil Ibaadat clips came from Pinterest and requested
+an ongoing reusable collection. `library/pinterest/` contains clear-named clip links,
+`catalog.json`, `catalog.csv` and a local visual contact sheet. The collection records
+native sizes, full durations, SHA256/MD5, descriptive scene/mood tags, approval and
+delivery usage history. Original approved-library paths and source IDs stay intact.
+
+`engine/pinterest_library.py` registers already archived clips and refreshes the
+collection; `engine/build_library.py` retains these tags and delivery uses during
+normal rebuilds. The existing library candidate search also sees the Pinterest
+metadata. Inspect these clips when they fit a future lyric/mood; do not force reuse.
+Existing source-mix, consecutive-reel, actual review and quality gates still apply.
+The earlier reel's native-resolution and quiet-hook exceptions remain scoped to it.
+
+Record Pinterest as user-confirmed source platform. Until actual pin URLs or original
+creator/country/licence evidence are supplied, those details remain unverified.
+Do not infer India, a recording device, ownership or a Pexels licence from Pinterest.
+Collection metadata belongs in Git; video bytes and preview images remain local.
+
 ## Plan before searching
 
 Read/listen and record the actual song analysis: meaning, lyrical context, emotional

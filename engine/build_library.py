@@ -190,6 +190,11 @@ def main():
             rows.append(old)
             by_theme[old["theme"]].append(old)
             present.add(old["md5"])
+    # Keep user-confirmed Pinterest discovery metadata through every library rebuild.
+    pinterest_catalog = os.path.join(LIB, "pinterest", "catalog.json")
+    if os.path.exists(pinterest_catalog):
+        from pinterest_library import apply_collection_metadata, refresh
+        apply_collection_metadata(rows, refresh(LIB))
     rows.sort(key=lambda r: (r["theme"], r["status"] != "USED", r["what"]))
     with open(os.path.join(LIB, "catalog.csv"), "w", newline="", encoding="utf-8-sig") as f:
         wr = csv.DictWriter(f, fieldnames=list(rows[0]))
