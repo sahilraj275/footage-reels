@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-07",
+  "status": "REJECTED_BY_USER",
+  "source_id": "pixabay:134383",
+  "source_url": "https://pixabay.com/videos/id-134383/",
+  "creator": "OneGod_TheFather",
+  "source": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned\\footage\\pixabay\\pixabay_134383.mp4",
+  "source_sha256": "4000e6b92d9bbbf3475cae1784abaf336b0b4ffe3533383df437c05e6edfa37b",
+  "audio_duration": 21.108345,
+  "audio_identity": "unverified; quote supplied by user is the only display text",
+  "quote": "Your path is already planned\nStop stressing",
+  "font": "Same Freehand Signature, thin compressed right-slanted treatment from approved previous reel",
+  "gold_rgb": [
+    229,
+    185,
+    97
+  ],
+  "line_widths": [
+    660,
+    369
+  ],
+  "line_top_y": [
+    235,
+    303
+  ],
+  "source_in": 0.0,
+  "speed": 1.0,
+  "crop_command": "crop=1215:2160:1312:0,scale=1080:1920:flags=lanczos",
+  "visual_review": "Actually inspected five source/crop pairs and all18 ordered motion tiles. Coherent real grass/seed heads, gradual breeze, static camera, no visible text/watermark or artificial scene signs. Proposed source only; not final-approved.",
+  "video_rendered": false,
+  "background_only": true,
+  "next": "Wait for user shot/image approval before any final render.",
+  "feedback": "different one dark shot",
+  "replacement_review": "../YourPath_AlreadyPlanned_DarkReview"
+}

@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+  "source_id": "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+  "provider": "manual",
+  "footage_id": "5c3f78c356b5c06dfea7b7cb301f5f20",
+  "title": "Empty garden swing beneath a tree",
+  "description": "Empty garden swing beneath a tree",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/tranquil-autumn-swing-in-park-setting-34748154/",
+  "duration": 13.383333,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_03.mp4",
+  "md5": "5c3f78c356b5c06dfea7b7cb301f5f20",
+  "sha256": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

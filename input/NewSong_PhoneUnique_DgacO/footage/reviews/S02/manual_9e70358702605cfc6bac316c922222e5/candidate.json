@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:9e70358702605cfc6bac316c922222e5",
+  "source_id": "manual:9e70358702605cfc6bac316c922222e5",
+  "provider": "manual",
+  "footage_id": "9e70358702605cfc6bac316c922222e5",
+  "title": "Two pigeons walking together on pavement",
+  "description": "Two pigeons walking together on pavement",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/urban-pigeons-walking-on-sunlit-pavement-40715869/",
+  "duration": 24.48,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_02.mp4",
+  "md5": "9e70358702605cfc6bac316c922222e5",
+  "sha256": "b70e45525fe9996b66ef3ca9efd16ce92fb440b3420f2d5ec28aa65f0bc96c4f",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

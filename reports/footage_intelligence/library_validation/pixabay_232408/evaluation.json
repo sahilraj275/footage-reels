@@ -1,0 +1,49 @@
+{
+  "candidate_id": "pixabay:232408",
+  "source_id": "pixabay:232408",
+  "shot_id": "R01",
+  "shot_fingerprint": "5385112dcb15d7fa30cbe2f8c763dc12204c3b9788542264db399042a9626b0a",
+  "candidate": {
+    "candidate_id": "pixabay:232408",
+    "source_id": "pixabay:232408",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\moon_stars\\moon_stars_milky-way_pixabay232408.mp4",
+    "md5": "bf04b6ed01d70d31c8d27dd8b9ebb7f2",
+    "width": 3840,
+    "height": 2160,
+    "duration": 13.2,
+    "tags": "mountains, sea of clouds, hotakadake, japan, northern alps, milky way, starry sky, night sky",
+    "description": "milky way",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://pixabay.com/videos/id-232408/",
+    "author": "Kanenori",
+    "licence": "Pixabay Content License",
+    "prior_reels": [],
+    "catalog_status": "shortlisted",
+    "legacy_search": "starry sky night"
+  },
+  "metadata": {
+    "status": "rejected",
+    "reasons": [
+      "prohibited_metadata:space_fantasy"
+    ],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1215.0,
+    "query_matches": [
+      "night"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 5.125,
+    "visual_score": null
+  },
+  "score": null,
+  "status": "rejected",
+  "reasons": [
+    "prohibited_metadata:space_fantasy"
+  ],
+  "profile_fingerprint": "01c5d011a1b582f5ea0842266d6081ca2262d19d26a8981427c7bebd73babea9",
+  "threshold": 80
+}

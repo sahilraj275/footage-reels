@@ -1,0 +1,59 @@
+{
+  "project": "NewSong_Relaxed_Dgt5o",
+  "status": "ORIGINAL_DELIVERED_RED_SMALL_URDU_PREVIEW_READY",
+  "audio": "song.mp3 full29.653288s",
+  "sources": "selected_sources.json is current ordered source/hash authority; picks original names unchanged, manual canonical names aligned with revised order",
+  "order": "18294277rail first;34765509birds second;35462024shore third;20700988sea fourth",
+  "timing": "cuts0/7.5/15.08/22.64; in.2/4.6/.2/.2 speed1",
+  "style": "Established Roman210red180/8/8@.90, whiteUrdu92; gamma1.7,moody_cinema,push.07",
+  "renderer": "engine/render_kya_yeh_mumkin.py; direct2pass soleUPLOAD",
+  "next": "Present preview/review. Await user instruction for final upload rebuild; no wine render or footage reselection.",
+  "cleanup": "28 verified redundant files recycled, 1308227071 logical bytes; all targets absent, Recycle Bin not emptied. Final package, library and active source links retained. See cleanup_receipt.json.",
+  "drive": "Desktop + mounted Drive-folder5files SHA256 verified. Independent cloud upload completion unconfirmed.",
+  "render_pid": null,
+  "render_inputs_id": "1d63066125488883668f7bedf18196fb903f6139f15e511043aefbabf1ae7266",
+  "opening": "All8birds composed alternatives contrast22-27<30; chose railing with contrast57.65,color51.28,motion16.61percent. No rulewaiver/gradechange.",
+  "process_note": "Render, QA, delivery, library and cleanup jobs finished. Historical PIDs must not be treated as active.",
+  "library_job": "Completed260catalog clips; all4exact source MD5/SHA256 verified before and after cleanup; actual folder-delivery use recorded.",
+  "qa": "All15technical checks, actual5encodedphone sheets+motion+hook,2covers PASSED. 890frames; full1423358audio samples,lag0,corr.99997079,gain-.00466dB.",
+  "output": "output/NewSong_Relaxed_Dgt5o/NewSong_Relaxed_Dgt5o_UPLOAD.mp4;34716983bytes;SHA256 e9a9710b7605da98a4e65075f36d77a2b447913e3cbdfecebaa9c9c9fa651315",
+  "delivery_complete": "delivery_complete.json",
+  "active_typography_preview": {
+    "date": "2026-12-10",
+    "version": "4.0.0-preview",
+    "user_choice": "Reject wine; return to original red and retain smaller thinner Urdu",
+    "scope": "Preview image and visual review only",
+    "roman": {
+      "rgb": [
+        180,
+        8,
+        8
+      ],
+      "hex": "#B40808",
+      "opacity": 0.9,
+      "size": 210
+    },
+    "urdu": {
+      "size": 64,
+      "thinning_base": 0.35,
+      "thinning_eroded": 0.65,
+      "colour": "warm white"
+    },
+    "inspected": [
+      "9actualcomposedstills covering all8Urdu phrases",
+      "OriginalRed_SmallUrdu_Preview.jpg",
+      "All_Phrases_Review.jpg"
+    ],
+    "observations": [
+      "Original red restores a clear dominant Roman word across the sampled sunset/river/water shots.",
+      "64px fine white Urdu remains a quieter secondary line with visible joins/dots at phone preview size.",
+      "Longer Urdu phrases fit without competing with the Roman word; inspected sun/reflection remains separated from type.",
+      "At this size do not thin/reduce further without checking phone readability.",
+      "The PAAOGE sample at its exact onset shows existing brief pop opacity; animation is unchanged."
+    ],
+    "limits": "Still composition review only; no new encoded video or motion QA claim.",
+    "preview": "output\\NewSong_Relaxed_Dgt5o\\typography_red_small_urdu_preview\\OriginalRed_SmallUrdu_Preview.jpg",
+    "preview_sha256": "ba308c9abe4b49f25c0b47459d49d2d47ec3fa6b67568ae1f33a97600d709a7f",
+    "next": "Present preview/review. Await user instruction for final upload rebuild; no wine render or footage reselection."
+  }
+}

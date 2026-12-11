@@ -1,0 +1,42 @@
+{
+    "method":  "SendToRecycleBin",
+    "files":  [
+                  {
+                      "archive":  "C:\\footage-reels\\library\\approved\\rooftops\\user_supplied_d288fc59ac35c2718199_d288fc59ac.mp4",
+                      "path":  "C:\\Users\\shahi\\Downloads\\73c5a521494eb8f9150b4d529ff657e4.mp4",
+                      "sha256":  "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_a4a42ae5e8d9dd7039d1_a4a42ae5e8.mp4",
+                      "path":  "C:\\Users\\shahi\\Downloads\\99aba749375c4d9719be880601671f85.mp4",
+                      "sha256":  "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_b6f35692242c091f8276_b6f3569224.mp4",
+                      "path":  "C:\\Users\\shahi\\Downloads\\46b73718caff2eb346791778fae56aa9_720w.mp4",
+                      "sha256":  "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  "C:\\footage-reels\\input\\NewSong_ThreeClips_DfHl9\\song.mp3",
+                      "path":  "C:\\Users\\shahi\\Downloads\\thank-you-so-much-for-35-million-nnkk-and-sunset-DfHl9xvSciJ.mp3",
+                      "sha256":  "ce47ce91b08421c9853dfd273784fd9c97025a15390cdd4adecf5d18d7003149",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  null,
+                      "path":  "C:\\footage-reels\\output\\NewSong_ThreeClips_DfHl9\\upload_2pass-0.log",
+                      "sha256":  "206e48d69ab79ba7ff46107724f05d7b97d82e36f23d0aab0b4da785cf0fdc39",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  null,
+                      "path":  "C:\\footage-reels\\output\\NewSong_ThreeClips_DfHl9\\upload_2pass-0.log.mbtree",
+                      "sha256":  "0e3aa7c9a6d91bdf8037b0528f04f9848fdddc7070f0901f9a79183a9be9de63",
+                      "status":  "RECYCLED"
+                  }
+              ],
+    "bin_emptied":  false
+}

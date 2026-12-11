@@ -1,0 +1,23 @@
+{
+  "sequence_id": "308aea6c3099fc945f12471761a3d1539fc19379b147609461c2d5e1bdf5e7f9",
+  "reviewer": "Codex actual complete four-source/13lyric-still sequence review",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Four exact user-previewed wide travel views retained: mountains/clouds, passenger cable-car valley, boat view, ridge/sky close. No rejected close-up scenes.",
+    "colour_temperature": "Same moody_cinema grade and seed7. Natural daylight-to-warm-sky progression assessed across actual phone stills; retains approved source differences.",
+    "emotional_progression": "Warm recognition and connectedness in green mountains, devotional middle over boat travel, enduring closing phrases in open sky.",
+    "scene_connections": "Three hard cuts on measured vocal rises4.85,9.40,18.58. Boat and ridge scenes each carry two sung lines continuously without resetting source motion.",
+    "quality": "All four actual full-interval context/crop/motion reviews above80; native crop detail retained. Correct shaped Urdu and readable text actually checked on13phone stills.",
+    "repetition": "Four unique sources, no source loop or repeated montage shots. Wide framing unchanged, no added zoom.",
+    "lyric_framing": "Roman Bebas ghost plus Urdu word pairs in sky; later fixed shaped Urdu phrases above open clouds. First full Urdu hook visible atframe0; watermark reserved. Mohabbat offset refined after phone check."
+  },
+  "warning_resolutions": {}
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "files": [
+    {
+      "candidate_id": "pexels:35625491",
+      "source_download": "C:\\Users\\shahi\\Downloads\\15097174_1080_1920_60fps.mp4",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\downloads\\first_beach.mp4",
+      "sha256": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 11.728383,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "technical_eligible": true,
+      "identity_status": "user says first and second; compare content with shortlisted source-page still",
+      "provenance_note": "Download filename asset15097174differs from page35625491; compare actual content."
+    },
+    {
+      "candidate_id": "pexels:4603941",
+      "source_download": "C:\\Users\\shahi\\Downloads\\4603941-hd_1080_1920_30fps.mp4",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\downloads\\second_couple.mp4",
+      "sha256": "0ceb6130ee8ded7a10095d0a67be993dea1041ce24bc9d6491507ff144e11b25",
+      "probe": {
+        "width": 720,
+        "height": 1280,
+        "duration": 11.933333,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "technical_eligible": false,
+      "identity_status": "user says first and second; compare content with shortlisted source-page still",
+      "provenance_note": "Page4603941matches the selected source; actual bytes need resolution checking."
+    },
+    {
+      "candidate_id": "pixabay:227567",
+      "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_door-light_pixabay227567.mp4",
+      "probe": {
+        "width": 2160,
+        "height": 3840,
+        "duration": 18.733333,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "technical_eligible": true,
+      "sha256": "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac",
+      "source_url": "https://pixabay.com/videos/id-227567/"
+    },
+    {
+      "candidate_id": "pixabay:216199",
+      "path": "C:\\footage-reels\\library\\rain_water\\rain_water_sunset-sea_pixabay216199.mp4",
+      "probe": {
+        "width": 2160,
+        "height": 3840,
+        "duration": 7.333333,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "technical_eligible": true,
+      "sha256": "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c",
+      "source_url": "https://pixabay.com/videos/id-216199/"
+    }
+  ],
+  "render_requested": false,
+  "source_review_pending": true
+}

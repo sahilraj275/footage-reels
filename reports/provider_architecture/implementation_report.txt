@@ -1,0 +1,207 @@
+FOOTAGE PROVIDER ARCHITECTURE AND MANUAL FALLBACK
+Completed 2026-12-06
+
+RESULT
+Library-first reuse now leads into a persistent per-shot pipeline:
+Pixabay API -> Coverr API -> manual Pexels downloads.
+REAL_WORLD_CINEMATIC weights, threshold, rejection rules, reference calibration,
+visual evidence requirements and sequence checks are preserved. Only the profile's
+source_order changed to insert Coverr. No paid AI service or new dependency was added.
+
+IMPLEMENTATION
+- PixabayProvider, CoverrProvider and local-only ManualFootageProvider normalize
+  provider/ID, title, description, tags, preview/download/source URLs, duration,
+  dimensions/orientation, available creator data, licence/attribution, visual status,
+  quality score and decision reasons into a common candidate structure.
+- Provider-specific filtering/credentials/media handling are separate from the
+  central state machine. The adapter registry and configurable provider list allow
+  future adapters without changing the per-shot engine. The current required order
+  remains Pixabay then Coverr, followed by the manual stage.
+- Per-shot attempts, shortlisted/rejected candidates, actual reviews, selected clips,
+  failure reasons and render handoff persist in input/<Song>/footage/progress.json.
+  Atomic writes and OS locks support restart. Successful work is retained; no
+  regenerated lyrics/shot plan or repeated successful search/download is needed.
+- Search attempts, results, shortlist size, timeout/retry/backoff, maximum download
+  size and provider budgets are configurable in engine/footage/provider_settings.json.
+- Private SQLite response cache and quota/cooldown ledger are shared across agents.
+  Identical in-flight queries are locked to avoid duplicate API requests. Busy queries
+  remain searching rather than being falsely declared quality failures.
+- Pixabay uses film-only queries and 24-hour caching. Coverr uses x-api-key, free and
+  non-AI filters, portrait preference, official returned URLs, expiring URL refresh
+  and mp4_download tracking. Premium/AI/watermarked content is excluded at any score.
+- HTTP/auth/rate/network failures are distinguished from successful empty/unsuitable
+  searches. 429 cooldowns honor Retry-After/rate-reset headers without long sleeps;
+  transient API errors receive bounded retries. Technical failures can fall back.
+- Source downloads stream to .part and are probed, never trusted by filename/API byte
+  estimates. The first video stream and actual native 9:16 crop are checked. Source
+  IDs and file hashes avoid duplicate approved-library downloads.
+- Metadata never establishes a visual pass. Multiple context/crop frames and motion
+  samples require actual human/vision-agent inspection. The best verified qualifying
+  candidate can fulfill a shot; unreviewed candidates remain awaiting verification.
+  Changed or revoked review files are reread, so stale approval cannot survive resume.
+- A failed provider budget moves to Coverr/manual for that shot without restarting
+  other shots. No threshold lowering, irrelevant placeholders or artificial footage.
+- One consolidated HTML/TXT/JSON report gives missing shot numbers/timeline/lyrics,
+  duration, emotion, exact scene, light, palette, perspective/motion, resolution,
+  three concrete Pexels queries, clickable SEARCH links, expected filenames and
+  explicit automated rejection/technical failure reasons. No invented Pexels video
+  URLs and no Pexels API or scraping.
+- Manual files go to input/<Song>/footage/manual/shot_XX.mp4, with original source URL
+  and optional creator in sources.csv. Resume detects them, probes actual streams,
+  generates evidence, applies the same quality gates and updates status. Replacement
+  files need new review; missing provenance and unsuitable footage are rejected.
+- A categorized library/approved/index.json retains provenance, available creator
+  information, licence/attribution, mood/tags, format, historic score/verification,
+  approval records and actual publication usage. New-shot review is still required.
+  Manual approvals get independent copies so source replacement cannot alter them.
+  Published reuse is tracked; previous-reel reuse remains excluded and frequent reuse
+  lowers retrieval priority. Publication is recorded separately from approval.
+- The existing build_library.py now also scans footage/pixabay, footage/coverr and
+  footage/manual. Provider metadata matches by MD5, Coverr IDs survive, and rejected/
+  unused downloaded candidates are preserved as required by the existing library
+  rules. This was tested with an isolated catalog and existing protected source.
+- The report includes an official clickable Coverr logo for API attribution. Provider
+  logos are not added to reel frames. Signed URL fields are redacted in public logs;
+  keys come from environment or existing project .env, never from logged CLI args.
+- A pinned existing-renderer handoff checks every shot APPROVED, current full-sequence
+  review, source/evidence hashes, renderer/audio/plan, timeline, in-point/speed/crop
+  and the static renderer contract. It stages only reviewed bytes, verifies backups
+  before replacing differing draft picks, preserves output files, checks for another
+  heavy render and launches once in the background. No new render/lyrics/style logic.
+  Finished outputs retain the existing encoded QA/user-viewing workflow. Delivery,
+  publication and cleanup are not triggered by this software upgrade.
+
+REQUIRED CONFIGURATION / USE
+Existing project credentials authenticated successfully; do not paste their values.
+- PIXABAY_KEY (existing) or PIXABAY_API_KEY: environment preferred, project .env fallback.
+- COVERR_API_KEY: environment preferred, project .env fallback.
+- Provider defaults: 3 attempts/provider, 30 results/search, 2 shortlisted downloads,
+  30s API timeout, 120s media timeout, up to 2 API retries, Coverr <=50 requests/hour.
+- Existing validated input/<Song>/shot_plan.json with correct previous_reel.
+- Actual library gap audits, candidate visual review.json files and sequence review.
+- Already-authored per-song renderer plus unchanged song.mp3 for automatic handoff.
+
+Commands from C:/footage-reels:
+  python engine/footage_fetch.py init Song --plan input/Song/shot_plan.json
+  python engine/footage_fetch.py resume Song
+  python engine/footage_fetch.py status Song
+  python engine/footage_fetch.py bind-renderer Song --renderer engine/render_song.py
+
+The old positional-query fetch CLI is replaced; instructions and workflow docs now
+route future reels through the persistent runner. The user only needs to download
+named missing files, provide their actual source URLs, and tell the agent they are
+ready (or run resume). No Pexels API registration or technical metadata entry needed.
+
+TEST RESULTS
+- 56 regression tests passed, including the previous 29 visual quality regressions.
+- Syntax checks passed. Five CLI smoke checks passed: init, resume blocked by actual
+  missing library reviews, status after restart, unchanged shot plan and persisted
+  state/manual manifest.
+- Requested scenarios covered:
+  1. Pixabay verified success, Coverr never called.
+  2. Pixabay failure, verified Coverr fulfillment.
+  3. Both providers fail one specific shot.
+  4. Consolidated clickable Pexels missing-footage report.
+  5. Manual file detection, metadata/probe and visual validation.
+  6. Restart retains approvals, searches/downloads and original plan.
+  7. Unsuitable manual resolution rejects; replacement requires fresh review.
+  8. Rendering is called only after shot + sequence gates, once per selection.
+  9. API errors/rate limits, retry/cooldown, secret-safe errors and shared quotas.
+ 10. Approved-library reuse without downloading again.
+  Additional tests cover partial success, revoked reviews, concurrent identical
+  queries, new folder preservation by the library builder and custom crop blocking.
+- Real ffmpeg dual-stream MP4 fixture confirmed ffprobe reads the first stream even
+  when a higher-resolution second stream exists. Filenames were not trusted.
+- Live API contract checks: Pixabay search returned 30 results. Coverr narrow portrait
+  search returned zero (success, not error), broad search returned 30 and video detail
+  normalized correctly. Four API requests total; repeated checks used cache.
+- Two 1024-byte ranged GET media probes returned HTTP 206 video/mp4 with MP4 signatures.
+  HEAD behaved differently on the CDN and is not used to validate downloads. No full
+  production stock clip was downloaded for these software tests.
+- Render launch/idempotency tests used controlled test launchers, not a production
+  reel. Fake vision records are explicitly marked UNIT TEST and never claimed as real
+  footage approval. No current reel picks, master video or delivery was replaced.
+
+PRESERVATION
+- 27 existing engine Python files outside the related fetcher/library-updater changes are SHA256-identical.
+  All lyric/audio/synchronization, typography/animation, grading/composition, render,
+  watermark, export and existing encoded QA code remains unchanged.
+- The visual profile is byte-equivalent as parsed JSON after excluding source_order;
+  every weight, threshold and rejection rule is unchanged.
+- All 200 library paths, byte sizes and nanosecond mtimes are unchanged. This is a
+  preservation/stat check rather than a full rehash of every video.
+- AGENTS.md and CLAUDE.md are identical UTF-8 files without BOM. Both now retain the
+  provider/manual/resume workflow, latest automatic-render authorization and safe
+  candidate archival instructions for future agents.
+
+MODIFIED EXISTING FILES
+- .gitignore
+- AGENTS.md
+- CLAUDE.md
+- engine/FOOTAGE_INTELLIGENCE.md
+- engine/build_library.py
+- engine/footage/metadata.py
+- engine/footage/profiles/REAL_WORLD_CINEMATIC.json
+- engine/footage/sourcing.py
+- engine/footage_fetch.py
+
+ADDED FILES
+- engine/FOOTAGE_PROVIDERS.md
+- engine/footage/approved_library.py
+- engine/footage/assets/coverr-logo-white.svg
+- engine/footage/locking.py
+- engine/footage/manual_reports.py
+- engine/footage/provider_settings.json
+- engine/footage/providers/__init__.py
+- engine/footage/providers/base.py
+- engine/footage/providers/coverr.py
+- engine/footage/providers/manual.py
+- engine/footage/providers/media.py
+- engine/footage/providers/pixabay.py
+- engine/footage/providers/transport.py
+- engine/footage/render_handoff.py
+- engine/footage/workflow.py
+- engine/tests/test_provider_workflow.py
+
+REMAINING LIMITATIONS
+- Actual visual and emotional judgment requires a human or available vision-capable
+  agent. No paid external vision service or automatic authenticity classifier was
+  introduced. Metadata, frame metrics and non-AI labels cannot approve footage.
+- Sparse frame/motion sampling cannot certify provenance or catch every transient
+  defect. Preview the full intended interval when uncertain. Review records are
+  local attestations with hash integrity, not authenticated signatures.
+- Some provider responses omit creator names. Available contributor IDs are retained;
+  unknown names stay unknown. Licences should be rechecked when sourcing/publishing.
+- Local quotas cover both agents only when both use this adapter/ledger. External
+  clients still share server-side account quotas and may trigger rate limits.
+- Automatic rendering needs the existing matching standard static P/six-field SHOTS
+  renderer and an actual sequence review. Missing renderer configuration pauses at
+  AWAITING_EXISTING_RENDERER_CONFIGURATION. Declared custom crop maps/dynamic SHOTS
+  stop for an explicit adapter; arbitrary custom Python decoder logic is not proven
+  correct by AST checks. No existing renderer was rewritten or auto-invented.
+- FINISHED_QA_REQUIRED is not a publishable/QA-passed claim. Existing frame/audio/hook/
+  loop QA and user viewing remain necessary. No incomplete preview is produced unless
+  explicitly requested. Render crashes are preserved and can be retried deliberately.
+- Full production render and full stock downloads were intentionally not run during
+  the architecture task. Live metadata and small MP4 range probes verify the provider
+  contracts; regression tests verify orchestration and quality gates.
+
+DOCUMENTATION / RECEIPTS
+- engine/FOOTAGE_PROVIDERS.md: configuration and operational workflow
+- reports/provider_architecture/verification.json: machine-readable checks/file lists
+- reports/provider_architecture/test_output.txt: complete 56-test results
+- reports/provider_architecture/cli_smoke_checks.json
+- reports/provider_architecture/live_provider_smoke.json
+- reports/provider_architecture/coverr_media_probe.json
+- reports/provider_architecture/protected_engine_hashes.json
+- reports/provider_architecture/example_manual_fallback/missing_footage.html:
+  clearly labelled format example, not a request to download current reel footage
+- reports/provider_architecture/originals/: original modified code/instructions backups
+
+Official sources reviewed before implementation:
+- https://api.coverr.co/docs/videos (filters, media URLs, expiry and download flow)
+- https://api.coverr.co/docs/auth/ (header authentication)
+- https://api.coverr.co/docs/start/ (Demo quota)
+- https://api.coverr.co/docs/ (attribution)
+- https://coverr.co/license (current stock/API licence)
+- https://pixabay.com/api/docs/ (film filter, caching and rate limits)

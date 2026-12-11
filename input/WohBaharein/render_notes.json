@@ -1,0 +1,203 @@
+{
+  "title": "Woh Baharein, Woh Chandni Raatein",
+  "stage": "delivered and SHA256 verified on 2026-12-06; library update complete",
+  "approved": "2026-12-06: make the final video",
+  "audio": {
+    "file": "C:\\footage-reels\\input\\WohBaharein\\song.mp3",
+    "sha256": "8abf7f68d7fb99e18e6b666e7cb12d78740f8c543c0ffdf4f361f184809f4442",
+    "probe_seconds": 30.535646,
+    "policy": "complete source recording; no trimming, fades, normalization or level adjustment; encoded AAC 256 kbps"
+  },
+  "video": {
+    "file": "C:\\footage-reels\\output\\WohBaharein\\WohBaharein_render.mp4",
+    "frames": 917,
+    "fps": 30,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "look": "moody_cinema",
+    "encoder": "libx264 CRF15 slow, 2 threads, yuv420p bt709, faststart",
+    "push": 0.045
+  },
+  "shots": [
+    {
+      "slot": 1,
+      "start": 0.0,
+      "file": "1_baharein_lamp leaves.mp4",
+      "in": 3.5,
+      "speed": 0.9,
+      "crop_center_x": 0.5,
+      "gamma": 0.62,
+      "sat_after_grade": 1.8
+    },
+    {
+      "slot": 2,
+      "start": 2.93,
+      "file": "2_chandni_moon tree.mp4",
+      "in": 0.6,
+      "speed": 0.9,
+      "crop_center_x": 0.5,
+      "gamma": 1.08,
+      "sat_after_grade": 1.6
+    },
+    {
+      "slot": 3,
+      "start": 7.83,
+      "file": "3_baatein_hanging bulbs.mp4",
+      "in": 2.0,
+      "speed": 0.9,
+      "crop_center_x": 0.5,
+      "gamma": 1.0,
+      "sat_after_grade": 1.0
+    },
+    {
+      "slot": 4,
+      "start": 14.77,
+      "file": "4_nazaaron_night clouds.mp4",
+      "in": 3.0,
+      "speed": 0.9,
+      "crop_center_x": 0.5,
+      "gamma": 1.12,
+      "sat_after_grade": 0.9
+    },
+    {
+      "slot": 5,
+      "start": 17.87,
+      "file": "5_yaad_empty lane.mp4",
+      "in": 1.0,
+      "speed": 0.9,
+      "crop_center_x": 0.5,
+      "gamma": 1.0,
+      "sat_after_grade": 1.0
+    },
+    {
+      "slot": 6,
+      "start": 23.03,
+      "file": "6_khayalon_moon branches.mp4",
+      "in": 0.5,
+      "speed": 0.9,
+      "crop_center_x": 0.5,
+      "gamma": 0.8,
+      "sat_after_grade": 1.0
+    }
+  ],
+  "text": {
+    "word_pairs_until": 14.77,
+    "phrase_mode_from": 14.77,
+    "opening_full_urdu_line": true,
+    "closing_opening_words_return_seconds": 0.36,
+    "watermark": null,
+    "final_sung_word": "PAAOGE; both transcription passes agree"
+  },
+  "preflight": {
+    "layout_sheets": [
+      "output/WohBaharein/layout_review_1.jpg",
+      "output/WohBaharein/layout_review_2.jpg"
+    ],
+    "look_sheet": "output/WohBaharein/looks_sheet.jpg",
+    "visual_review": "all six layouts checked; moon and lamps stay clear; shaped Urdu readable",
+    "opening_adjustment": "source in 3.5 s, gamma .62, saturation 1.8 to retain moving foliage and brighter night hook"
+  },
+  "qa": {
+    "video": "C:\\footage-reels\\output\\WohBaharein\\WohBaharein_render.mp4",
+    "frames": 917,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "video_decode": "passed",
+    "audio": {
+      "source_seconds": 30.5356875,
+      "rendered_seconds": 30.5356875,
+      "delay_seconds": 0.0,
+      "correlation": 0.9999929457909278,
+      "gain_db": -0.003666725996525582,
+      "first_half_second_gain_db": -0.0011916172380268494,
+      "last_half_second_gain_db": -0.002334400282206095
+    },
+    "hook_exit_code": 0,
+    "cut_and_loop_sheets": [
+      "C:\\footage-reels\\output\\WohBaharein\\qa\\cuts_loop_1.jpg",
+      "C:\\footage-reels\\output\\WohBaharein\\qa\\cuts_loop_2.jpg"
+    ],
+    "visual_review": "passed: encoded opening, five cuts at adjacent frames, and closing loop samples inspected; readable Urdu, clear subjects, correct clip changes and opening words return",
+    "sha256": "698dffcfd04dc6e03ef316555300c053fffcbaafa5b9e4a46b79fafc37f4a5a5",
+    "bytes": 133644431,
+    "source_audio_sha256": "8abf7f68d7fb99e18e6b666e7cb12d78740f8c543c0ffdf4f361f184809f4442"
+  },
+  "delivery": {
+    "date": "2026-12-06",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\WohBaharein_NightsWeShared",
+    "drive": "H:\\My Drive\\Footage Reels\\WohBaharein_NightsWeShared",
+    "files": [
+      {
+        "file": "WohBaharein_cover1_lamplight.jpg",
+        "bytes": 246165,
+        "sha256": "3876afa19cbe4d39536d0642c7a9dabee3a483c9bb496c1f36efd92675a857a1"
+      },
+      {
+        "file": "WohBaharein_cover2_moon_raatein.jpg",
+        "bytes": 227159,
+        "sha256": "b6169246f04948b328b71fa5b6981b6aed19110c42755d9b07e9b07442ac979d"
+      },
+      {
+        "file": "WohBaharein_NightsWeShared_UPLOAD.mp4",
+        "bytes": 35369887,
+        "sha256": "0f975ae60166dde5a61985b5c8526786e610db4e4ebf1aa57b34ea3692d82eb1"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "audio": "AAC stream copied directly from the checked master",
+    "upload_qa": {
+      "frames": 917,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "video_decode": "passed",
+      "video_bitrate": "8993204",
+      "audio": "AAC packet stream SHA256 identical to checked master",
+      "audio_hash": "SHA256=ab9f371dd89458a538c29222dd01ed29eda6e8c9fc64580a30ac5671b5f18cf0",
+      "hook": "passed",
+      "covers": "two 1080x1920 JPEGs",
+      "drive_copy_sha256": "all three files match Desktop",
+      "visual_review": "passed: encoded hook and both covers reviewed at phone size; Urdu readable, subjects clear"
+    },
+    "library_update": {
+      "existing_clips_preserved": 198,
+      "catalog_before": 198,
+      "catalog_after": 200,
+      "new_clips": [
+        {
+          "file": "night_road_city/night_road_city_night-clouds_pixabay156279.mp4",
+          "source": "https://pixabay.com/videos/id-156279/",
+          "status": "USED"
+        },
+        {
+          "file": "night_road_city/night_road_city_night-clouds_pixabay225775.mp4",
+          "source": "https://pixabay.com/videos/id-225775/",
+          "status": "candidate"
+        }
+      ],
+      "all_six_uses_recorded": true,
+      "contact_sheets": "refresh complete"
+    }
+  },
+  "cleanup": "not requested; sources and library retained",
+  "library": {
+    "existing_clips_preserved": 198,
+    "catalog_before": 198,
+    "catalog_after": 200,
+    "new_clips": [
+      {
+        "file": "night_road_city/night_road_city_night-clouds_pixabay156279.mp4",
+        "source": "https://pixabay.com/videos/id-156279/",
+        "status": "USED"
+      },
+      {
+        "file": "night_road_city/night_road_city_night-clouds_pixabay225775.mp4",
+        "source": "https://pixabay.com/videos/id-225775/",
+        "status": "candidate"
+      }
+    ],
+    "all_six_uses_recorded": true,
+    "contact_sheets": "refresh complete"
+  }
+}

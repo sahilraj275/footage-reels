@@ -1,0 +1,12 @@
+{"at": "2026-12-07T18:24:55.102365+00:00", "stage": "evidence_ready", "shot_id": "S01", "candidate_id": "pixabay:370552", "folder": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552"}
+{"at": "2026-12-07T18:25:08.637174+00:00", "stage": "evidence_ready", "shot_id": "S02", "candidate_id": "pixabay:375838", "folder": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S02\\pixabay_375838"}
+{"at": "2026-12-07T18:25:16.824369+00:00", "stage": "evidence_ready", "shot_id": "S03", "candidate_id": "pexels:15232112", "folder": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112"}
+{"at": "2026-12-07T18:25:30.790979+00:00", "stage": "evidence_ready", "shot_id": "S04", "candidate_id": "pixabay:153976", "folder": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976"}
+{"at": "2026-12-07T18:30:36.975876+00:00", "stage": "visual_evaluation", "shot_id": "S01", "candidate_id": "pixabay:370552", "status": "eligible_for_selection", "score": 93, "reasons": ["visually_reviewed_above_threshold"]}
+{"at": "2026-12-07T18:30:37.193139+00:00", "stage": "shot_approved", "shot_id": "S01", "candidate_id": "pixabay:370552", "score": 93}
+{"at": "2026-12-07T18:30:38.067807+00:00", "stage": "visual_evaluation", "shot_id": "S02", "candidate_id": "pixabay:375838", "status": "eligible_for_selection", "score": 88, "reasons": ["visually_reviewed_above_threshold"]}
+{"at": "2026-12-07T18:30:38.703580+00:00", "stage": "shot_approved", "shot_id": "S02", "candidate_id": "pixabay:375838", "score": 88}
+{"at": "2026-12-07T18:30:39.098892+00:00", "stage": "visual_evaluation", "shot_id": "S03", "candidate_id": "pexels:15232112", "status": "eligible_for_selection", "score": 96, "reasons": ["visually_reviewed_above_threshold"]}
+{"at": "2026-12-07T18:30:39.266024+00:00", "stage": "shot_approved", "shot_id": "S03", "candidate_id": "pexels:15232112", "score": 96}
+{"at": "2026-12-07T18:30:39.842992+00:00", "stage": "visual_evaluation", "shot_id": "S04", "candidate_id": "pixabay:153976", "status": "eligible_for_selection", "score": 92, "reasons": ["visually_reviewed_above_threshold"]}
+{"at": "2026-12-07T18:30:40.198359+00:00", "stage": "shot_approved", "shot_id": "S04", "candidate_id": "pixabay:153976", "score": 92}

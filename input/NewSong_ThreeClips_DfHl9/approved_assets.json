@@ -1,0 +1,16 @@
+{
+  "files": {
+    "song.mp3": "ce47ce91b08421c9853dfd273784fd9c97025a15390cdd4adecf5d18d7003149",
+    "lyrics_layout.json": "342a20033a77ea2bffa9a5b626111acd9f6208ca542647e105bbda2f591127ba",
+    "typography_override.json": "559acbd10b04899fa7258c205d0ed8a077c04c728571e12a34866eda78ec21b3",
+    "source_resolution_exception.json": "08c0b224d2a1ce4fa1a33d00115c7886c028fda18324d13325d759095e6924c2",
+    "verified_lyrics.txt": "cb2d68c10d03e265b789dbb80b6231c9e4b42394c7b511bd03b2c9bc16d2a28d",
+    "fonts/ArchivoBlack-Regular.ttf": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "fonts/Allison-Regular.ttf": "990750bc970472808cef2fceaed3424c922e781aee99e57907a68a9932d3a066",
+    "picks/shot_01.mp4": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+    "picks/shot_02.mp4": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+    "picks/shot_03.mp4": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed"
+  },
+  "visual_qa": "PASSED actualsource/context/crop/motion and9composedstills",
+  "authorization": "User exact3files plus explicit resolution exception; new reference typography authorized."
+}

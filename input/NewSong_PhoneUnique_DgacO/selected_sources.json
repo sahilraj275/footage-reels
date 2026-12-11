@@ -1,0 +1,136 @@
+{
+  "sources": [
+    {
+      "shot_id": "S01",
+      "source_url": "https://www.pexels.com/video/a-person-holding-a-hand-with-a-shadow-on-it-14436328/",
+      "source_id": "pexels:14436328",
+      "download": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\14436328-hd_1080_1920_30fps.mp4",
+      "original_download": "C:\\Users\\shahi\\Downloads\\14436328-hd_1080_1920_30fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\picks\\01_hand.mp4",
+      "sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 6.84,
+        "fps": "30000/1001",
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "online",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame visually matched to the selected website still; asset filename can differ from page ID."
+    },
+    {
+      "shot_id": "S02",
+      "source_url": "https://www.pexels.com/video/urban-pigeons-walking-on-sunlit-pavement-40715869/",
+      "source_id": "pexels:40715869",
+      "download": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\17392678_1080_1920_25fps.mp4",
+      "original_download": "C:\\Users\\shahi\\Downloads\\17392678_1080_1920_25fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\picks\\02_pigeons.mp4",
+      "sha256": "b70e45525fe9996b66ef3ca9efd16ce92fb440b3420f2d5ec28aa65f0bc96c4f",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 24.48,
+        "fps": "25/1",
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "online",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame visually matched to the selected website still; asset filename can differ from page ID."
+    },
+    {
+      "shot_id": "S03",
+      "source_url": "https://www.pexels.com/video/tranquil-autumn-swing-in-park-setting-34748154/",
+      "source_id": "pexels:34748154",
+      "download": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\14730552_1080_1920_60fps.mp4",
+      "original_download": "C:\\Users\\shahi\\Downloads\\14730552_1080_1920_60fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\picks\\03_swing.mp4",
+      "sha256": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 13.383333,
+        "fps": "60/1",
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "online",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame visually matched to the selected website still; asset filename can differ from page ID."
+    },
+    {
+      "shot_id": "S04",
+      "source_url": "https://www.pexels.com/video/scenic-city-view-from-bus-window-36354856/",
+      "source_id": "pexels:36354856",
+      "download": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\15420164_1080_1920_30fps.mp4",
+      "original_download": "C:\\Users\\shahi\\Downloads\\15420164_1080_1920_30fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\picks\\04_bus.mp4",
+      "sha256": "4d21ec3c187b18f2f0e6aff6a027b247d0de0424fdd041e4d9ccf50eb01a728a",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 20.3,
+        "fps": "30/1",
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "online",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame visually matched to the selected website still; asset filename can differ from page ID."
+    },
+    {
+      "shot_id": "S05",
+      "source_url": "https://www.pexels.com/video/elegant-vintage-staircase-with-sunlit-shadows-37410234/",
+      "source_id": "pexels:37410234",
+      "download": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\15844424_1080_1920_24fps.mp4",
+      "original_download": "C:\\Users\\shahi\\Downloads\\15844424_1080_1920_24fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\picks\\05_stairs.mp4",
+      "sha256": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 10.01,
+        "fps": "24000/1001",
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "online",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame visually matched to the selected website still; asset filename can differ from page ID."
+    },
+    {
+      "shot_id": "S06",
+      "source_url": "https://www.pexels.com/video/serene-outdoor-metal-wind-chime-in-summer-breeze-34568268/",
+      "source_id": "pexels:34568268",
+      "download": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\14646358_1080_1920_60fps.mp4",
+      "original_download": "C:\\Users\\shahi\\Downloads\\14646358_1080_1920_60fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\picks\\06_chime.mp4",
+      "sha256": "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 9.542867,
+        "fps": "60000/1001",
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "online",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame visually matched to the selected website still; asset filename can differ from page ID."
+    }
+  ],
+  "authorization": "User downloaded selected shots1-5 and replacement6; check and make final video; always sync to Drive after build.",
+  "source_mix": {
+    "library": 0,
+    "fresh_user_download": 6
+  },
+  "rejected": "Original puddle S06 not used."
+}

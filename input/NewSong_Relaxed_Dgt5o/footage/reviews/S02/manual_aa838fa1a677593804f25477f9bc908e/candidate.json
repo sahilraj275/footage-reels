@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:aa838fa1a677593804f25477f9bc908e",
+  "source_id": "manual:aa838fa1a677593804f25477f9bc908e",
+  "provider": "manual",
+  "footage_id": "aa838fa1a677593804f25477f9bc908e",
+  "title": "Small birds around a boat, warm sun and its reflection on a hazy river",
+  "description": "Small birds around a boat, warm sun and its reflection on a hazy river",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/tranquil-boat-ride-at-sunrise-on-river-34765509/",
+  "duration": 30.763333,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Shubh Agrawal",
+  "creator": {
+    "name": "Shubh Agrawal"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Shubh Agrawal"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_02.mp4",
+  "md5": "aa838fa1a677593804f25477f9bc908e",
+  "sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

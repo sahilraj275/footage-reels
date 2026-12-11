@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "total_required_shots": 6,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 6,
+    "library": 0,
+    "approved": 6,
+    "rejected_candidates": 0,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "FINISHED_QA_REQUIRED",
+    "render_inputs_id": "a95b44713a0f3de730bb8b06c651147e71f5602eb13ab1b163c9db077c09afec",
+    "selection_id": "fdbebd4ee2b673d8f0fcbb14b6daee89ebb4c21897ae71b179ff63823386f6e5",
+    "output": "C:\\footage-reels\\output\\NewSong_PhoneUnique_DgacO\\NewSong_PhoneUnique_DgacO_render.mp4",
+    "pid": 24640
+  }
+}

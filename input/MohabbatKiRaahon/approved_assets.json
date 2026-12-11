@@ -1,0 +1,17 @@
+{
+  "authorization": "User downloaded six portrait shots and asked for the final video with the previous video's typography (2026-12-09).",
+  "files": {
+    "song.mp3": "843bb15442bada7f5a67a85bd0f86308aafb1fb3dc0b3fe6402a5c2c4e90bbd2",
+    "lyrics_layout.json": "2fa5d5ed5366431e5c116cae6e46c9e0651016a316e2c172ab795413ca64f7b5",
+    "verified_lyrics.txt": "9bc5ed39d67431773c272abe7b48c15a23d30b2de1853f23fd914c7b91405f91",
+    "typography_override.json": "80f1517d6b98b71a3750ae877dab20177d559a68f427e1034e517423e73405cb",
+    "picks/01_mohabbat_diyas-glowing-night.mp4": "ce1a9523db1bab37f23f15e7eeafca625846c8ec914cc0355252b471940b878d",
+    "picks/02_aakar_balcony-curtain-sunset.mp4": "5ae0225940ace3fdfed08824616dcf578a2104b677eaa2d2df97cf1c9917d4dd",
+    "picks/03_tere_mumbai-night-rain-street.mp4": "11c0474eccd4263e29823da3a71dd7cf2d315b643e06b9df72cf2fbc54685837",
+    "picks/04_tujh_firepit-embers-night.mp4": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed",
+    "picks/05_dil_roadside-lamp-bird-dusk.mp4": "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d",
+    "picks/06_ishq_ganga-sunset-rishikesh.mp4": "9103e39c4cf6a5f4febb2f2aee3576afa31f8547709e25ff8e826db4de4be27a"
+  },
+  "typography": "Same red Roman / white Urdu override as Tu Bhi Tadpe; shared defaults unchanged",
+  "visual_qa": "Required before render"
+}

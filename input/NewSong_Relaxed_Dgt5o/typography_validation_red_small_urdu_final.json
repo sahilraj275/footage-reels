@@ -1,0 +1,21 @@
+{
+  "version": "4.0.1",
+  "authorization": "User2026-12-10: original red with smaller thinner Urdu preview selected; render it and sync.",
+  "source_shots_unchanged": true,
+  "audio_unchanged": true,
+  "configuration_snapshot_unchanged": true,
+  "roman_original_red": true,
+  "urdu_size": 64,
+  "urdu_thinning": [
+    0.35,
+    0.65
+  ],
+  "only_layout_change": "Urdu font size92to64; original lyrics,onsets and positions retained",
+  "full_upload": "one direct9Mbps2pass1080x1920/30fps",
+  "original_delivery": "Preserved",
+  "phone_review": "9actualphoneframes/all8phrases inspected and user selected final treatment",
+  "files": {
+    "typography_override_red_small_urdu_final.json": "67af44b8be17a7f5b4553ffe800e4adfb7607a56431b7be21c0ad555893fc918",
+    "lyrics_layout_small_urdu_preview.json": "2cd6c5f22df3b7427370a952bc7582e4e5dbc101f00bb7d09b7bb4d7329c8faf"
+  }
+}

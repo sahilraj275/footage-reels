@@ -1,0 +1,177 @@
+{
+  "title": "Tera Mera Hai Pyar Amar - Noor-e-Jahaan verse",
+  "duration": 27.609932,
+  "previous_reel": "YourPath_AlreadyPlanned_LampReview",
+  "analysis": {
+    "meaning": "The light of the world and of love are tied to the beloved; the singer expresses distinctive enduring devotion.",
+    "lyrical_context": "New downloaded recording, dual hi/ur medium ASR completed. Roman text cross-checked against published song lyrics. Recording singer/version not independently matched; final closing word bala/bhala and held-note onsets need recheck before production text.",
+    "emotional_progression": "Warm recognition, connectedness, wandering, quiet certainty, enduring care, a peaceful close.",
+    "musical_intensity": "Sung phrases and held notes detected by dual ASR; cut boundaries are approximate segment onsets, not a completed vocal-energy/beat alignment or independent listening verdict. Avoid rushed micro-cuts.",
+    "nostalgia": "Quiet familiar garden, forest walk and a view from the water bank.",
+    "romantic_melancholic_atmosphere": "Tender warm devotion inferred from verified lyrical meaning; not a breakup or grief story.",
+    "story": "Ordinary nature seems to carry the same warm light as the person being loved."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 4.8,
+      "lyrics": "Noor-e-jahaan aur noor-e-mohabbat",
+      "emotional_intent": "The light of the world and of love.",
+      "scene": "Low-angle view of warm sunlight filtering through moving leaves; branches frame a calm dark-green sky opening.",
+      "lighting": "Soft warm backlight, restrained highlights.",
+      "palette": "Deep greens and warm amber.",
+      "perspective": "Stationary ground-level upward camera.",
+      "movement": "Gentle leaf sway; sunlight peeks through the gaps.",
+      "lyric_region": [
+        0.1,
+        0.12,
+        0.9,
+        0.43
+      ],
+      "search_queries": [
+        "sunlight through tree leaves",
+        "golden light tree branches",
+        "sun rays leaves breeze"
+      ],
+      "source_preference": "online",
+      "library_reference_to_inspect": null,
+      "source_status": "EDITORIAL CONCEPT ONLY; no source selected or visually approved"
+    },
+    {
+      "id": "S02",
+      "start": 4.8,
+      "end": 9.26,
+      "lyrics": "Dono jude tujhse piya",
+      "emotional_intent": "Both are connected to you.",
+      "scene": "Flowering bougainvillea branches lean over a quiet garden balcony; flowers and leaves share one soft breeze, with empty space beyond.",
+      "lighting": "Late-afternoon natural side light.",
+      "palette": "Muted pink flowers, olive leaves and warm cream architecture.",
+      "perspective": "Human eye-level medium scene, not isolated macro.",
+      "movement": "Light natural movement in real flowers and leaves.",
+      "lyric_region": [
+        0.1,
+        0.12,
+        0.9,
+        0.43
+      ],
+      "search_queries": [
+        "bougainvillea balcony breeze",
+        "flowers garden wall sunlight",
+        "flowering vine quiet garden"
+      ],
+      "source_preference": "online",
+      "library_reference_to_inspect": null,
+      "source_status": "EDITORIAL CONCEPT ONLY; no source selected or visually approved"
+    },
+    {
+      "id": "S03",
+      "start": 9.26,
+      "end": 13.94,
+      "lyrics": "Paagal ya jogi mujhko kaho tum",
+      "emotional_intent": "Call me mad or a wanderer; love remains sincere.",
+      "scene": "A narrow winding forest footpath between ferns and tall trees, opening into a softly lit clearing.",
+      "lighting": "Soft natural forest light, no exaggerated god rays.",
+      "palette": "Deep green foliage with a warm light opening.",
+      "perspective": "Eye-level ground view, static or gentle stable forward drift.",
+      "movement": "Small fern movement or slow stable walking drift, no shaky footage.",
+      "lyric_region": [
+        0.1,
+        0.12,
+        0.9,
+        0.43
+      ],
+      "search_queries": [
+        "forest path ferns",
+        "woodland path soft light",
+        "forest trail ground view"
+      ],
+      "source_preference": "online",
+      "library_reference_to_inspect": null,
+      "source_status": "EDITORIAL CONCEPT ONLY; no source selected or visually approved"
+    },
+    {
+      "id": "S04",
+      "start": 13.94,
+      "end": 18.42,
+      "lyrics": "Haan mera ishq sabse juda",
+      "emotional_intent": "This love is unlike any other.",
+      "scene": "A quiet lake seen from the bank, framed with reeds; two small waterbirds drift through soft reflections.",
+      "lighting": "Warm subdued late-afternoon light.",
+      "palette": "Muted blue-green water and amber reflection.",
+      "perspective": "Stationary from the bank; full natural setting visible, no drone.",
+      "movement": "Slow natural water ripples and drifting birds.",
+      "lyric_region": [
+        0.1,
+        0.12,
+        0.9,
+        0.43
+      ],
+      "search_queries": [
+        "ducks lake reeds",
+        "quiet lake water birds",
+        "lake reflections shore"
+      ],
+      "source_preference": "online",
+      "library_reference_to_inspect": null,
+      "source_status": "EDITORIAL CONCEPT ONLY; no source selected or visually approved"
+    },
+    {
+      "id": "S05",
+      "start": 18.42,
+      "end": 22.84,
+      "lyrics": "Teri hi khaatir loon sau janam main",
+      "emotional_intent": "For you, I would return a hundred times.",
+      "scene": "A woodland stream flowing between mossy rocks beneath overhanging green branches.",
+      "lighting": "Shaded soft natural light.",
+      "palette": "Forest green and calm silver water.",
+      "perspective": "Low human viewpoint from the bank, stationary.",
+      "movement": "Natural continuous stream flow with restrained leaf movement.",
+      "lyric_region": [
+        0.1,
+        0.12,
+        0.9,
+        0.43
+      ],
+      "search_queries": [
+        "woodland stream moss",
+        "forest brook green branches",
+        "stream moss rocks"
+      ],
+      "source_preference": "library",
+      "library_reference_to_inspect": "pixabay:216134",
+      "source_status": "EDITORIAL CONCEPT ONLY; no source selected or visually approved"
+    },
+    {
+      "id": "S06",
+      "start": 22.84,
+      "end": 27.609932,
+      "lyrics": "Chahe ho jo bhi... (closing phrase; final word to recheck)",
+      "emotional_intent": "Steady devotion regardless of what comes.",
+      "scene": "A warm sunset seen through a real tree silhouette; a small branch moves against a broad uncluttered sky.",
+      "lighting": "Low warm sunset, no large clipped glare.",
+      "palette": "Muted amber sky and deep charcoal branches.",
+      "perspective": "Ground-level static upward view, no aerial or time lapse.",
+      "movement": "Gentle branch sway; natural real-time sky.",
+      "lyric_region": [
+        0.1,
+        0.12,
+        0.9,
+        0.43
+      ],
+      "search_queries": [
+        "sunset tree silhouette breeze",
+        "sun through branches evening",
+        "tree silhouette golden sky"
+      ],
+      "source_preference": "library",
+      "library_reference_to_inspect": "pixabay:239052",
+      "source_status": "EDITORIAL CONCEPT ONLY; no source selected or visually approved"
+    }
+  ],
+  "pitch_stage": "PROPOSED SHOTS ONLY; user review before sourcing/final production",
+  "nature_request": "User specifically asked to include nature shots; this pitch is all nature-led.",
+  "typography": "Existing footage lyric treatment: Roman Bebas plus correctly shaped Urdu Nastaliq, phone-readable contrast and uncluttered space. No new quote supplied; previous Segoe Print quote font is not automatically a lyric template.",
+  "timing_status": "Approximate dual-ASR phrase boundaries, refine sung onsets before final cuts",
+  "sourcing": "Two provisional library candidates (actual contact sheets inspected only) plus four fresh online shots through existing provider order; no candidates approved yet."
+}

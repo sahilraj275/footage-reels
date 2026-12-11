@@ -1,0 +1,236 @@
+{
+  "candidate_id": "pixabay:361058",
+  "source_id": "pixabay:361058",
+  "shot_id": "S06",
+  "shot_fingerprint": "1c94acaa337ecaf4ef20bbcd8e9c18b156d2ca5836acdddcbfc37d811773dd9c",
+  "candidate": {
+    "candidate_id": "pixabay:361058",
+    "source_id": "pixabay:361058",
+    "provider": "pixabay",
+    "footage_id": "361058",
+    "title": "Pixabay video 361058",
+    "description": "",
+    "tags": "branches, sunset, trees, forest, nature, woods, leaves, africa",
+    "preview_url": "https://cdn.pixabay.com/video/2026/06/28/361058_tiny.mp4",
+    "download_url": "https://cdn.pixabay.com/video/2026/06/28/361058_large.mp4",
+    "source_url": "https://pixabay.com/videos/id-361058/",
+    "duration": 14.1,
+    "width": 3840,
+    "height": 2160,
+    "orientation": "horizontal",
+    "author": "BlenderTimer",
+    "creator": {
+      "name": "BlenderTimer",
+      "id": 9538909
+    },
+    "licence": "Pixabay Content License",
+    "license_info": {
+      "name": "Pixabay Content License",
+      "url": "https://pixabay.com/service/license-summary/"
+    },
+    "attribution_requirements": {
+      "required_on_results": true,
+      "text": "Footage from Pixabay",
+      "url": "https://pixabay.com"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": false,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_361058.mp4",
+    "md5": "b3a854b2a4fe6b89b459442eb27b0ce4",
+    "sha256": "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [],
+    "crop_width": 1215.0,
+    "query_matches": [
+      "branches",
+      "leaves",
+      "sunset",
+      "trees"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 17.125,
+    "visual_score": null
+  },
+  "score": 89,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_361058.mp4",
+    "clip_sha256": "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4",
+    "shot_id": "S06",
+    "shot_fingerprint": "1c94acaa337ecaf4ef20bbcd8e9c18b156d2ca5836acdddcbfc37d811773dd9c",
+    "source_info": {
+      "width": 3840,
+      "height": 2160,
+      "duration": 14.1,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 1.0,
+    "speed": 1.0,
+    "crop": [
+      0.341796875,
+      0.0,
+      0.658203125,
+      1.0
+    ],
+    "required_duration": 6.0,
+    "native_crop_width": 1215.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\00_context.jpg",
+        "sha256": "7b5a1f4826f8d57fa5355047c778f0c065fd559da8846c4a6078fd6b63bd3721",
+        "time": 1.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\00_crop.jpg",
+        "sha256": "9c9b2c32026f6633f31ead1cbe5278571acb05f5c90b6cd3be46bc9e82f82ca3",
+        "time": 1.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\01_context.jpg",
+        "sha256": "7feb26abd31fa99deef4d6224590174a862157a43bfb6954b37aaedd6230fb2b",
+        "time": 2.5175
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\01_crop.jpg",
+        "sha256": "695a2c93da08acbc90b63cbe141a31a82b2380edf299a2960d3f0006595dd569",
+        "time": 2.5175
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\02_context.jpg",
+        "sha256": "e8db77010f816cb941192a5b38ba44e48a7bda15d57a21b822dad5e1a908e474",
+        "time": 3.995
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\02_crop.jpg",
+        "sha256": "ff224c49727b079e1676c6475acb8758798da2552349097cf04c8955db700623",
+        "time": 3.995
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\03_context.jpg",
+        "sha256": "c342ba5696a7ad14b48344ae036347adf1a0260402aaa576d64a6109bf5df009",
+        "time": 5.4725
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\03_crop.jpg",
+        "sha256": "cfd6842075ba0a9eafc8e562667feeed99d4fffdc59f8eef2de24dca018b9586",
+        "time": 5.4725
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\04_context.jpg",
+        "sha256": "360982fe7064b8105ea3f1871f50a517a19eb5309e1059638db4fa4ff84ef8e0",
+        "time": 6.95
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\04_crop.jpg",
+        "sha256": "796c3c00d888eccf7406025f4b26bdbfde5837828c616d83cb1c91f53cf57a09",
+        "time": 6.95
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\motion.jpg",
+      "sha256": "ad818af3a64f4123b2afa07fee55f2d7736376e2788f36020bf71b771d907bfc",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S06\\pixabay_361058\\frames.jpg",
+      "sha256": "2062cd43e22ae748e2b1c2f377a6cad4495b35c2bf43aede76d0d4dea32cbad4"
+    },
+    "statistics": {
+      "luminance": 0.2793,
+      "temperature": 0.1933,
+      "clipped_white_fraction": 0.0001,
+      "lyric_region_contrast": 0.2832,
+      "lyric_edge_density": 0.2229,
+      "sampled_motion_difference": 0.0487
+    },
+    "warnings": [
+      "Busy proposed lyric region; inspect readability"
+    ],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "49915b63dfb8f4607999126c4225ba929629a86196d9bc302a59f403bb959891"
+  },
+  "review": {
+    "evidence_id": "49915b63dfb8f4607999126c4225ba929629a86196d9bc302a59f403bb959891",
+    "clip_sha256": "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4",
+    "shot_fingerprint": "1c94acaa337ecaf4ef20bbcd8e9c18b156d2ca5836acdddcbfc37d811773dd9c",
+    "reviewer": "OpenAI Codex, actual vision review, 2026-12-07",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 22,
+      "emotional_relevance": 14,
+      "composition": 12,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "Fine leaves and branches retain plausible shapes as the camera/light shifts; warm sky and small solar highlight are natural in the sampled interval.",
+      "reference_similarity": "Personal close foliage and imperfect handheld drift resemble the branch/sunset reference without studio polish.",
+      "emotional_relevance": "Warm light marks the fond memory in Magar kitna suhana tha.",
+      "composition": "Keep phrase in the dark upper branches, use a light ghost there; the small bright sun/sky region lower left is outside lyric placement. No large clipped white field.",
+      "framing_motion": "Three ordered one-second bursts show continuous gentle drift and leaf motion without time-compressed sunset changes. Native 1215px crop."
+    },
+    "notes": "Actually inspected all five context/crop columns and all three ordered six-frame motion bursts. Compared to shared reference overview. This is editorial evidence, not proof of provenance or an external AI detector. Final encoded typography and cuts still require QA."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 12,
+    "framing_motion": 8
+  }
+}

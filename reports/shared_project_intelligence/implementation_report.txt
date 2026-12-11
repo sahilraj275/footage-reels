@@ -1,0 +1,138 @@
+SHARED PROJECT INTELLIGENCE - 2026-12-06
+
+Canonical instructions
+- Root AGENTS.md is the sole active shared project instruction file.
+- CLAUDE.md contains only @AGENTS.md, UTF-8 without BOM.
+- All ten requested agent operating rules are present. Both agents are directed to
+  the same topic-owned docs/configuration, reference registry and persisted state.
+- Relevant old rules were consolidated, delivered-reel records/lessons retained in
+  docs/PROJECT_HISTORY.md, retired fetch/sandbox/copy instructions removed from the
+  active playbook. Engine guides now contain compatibility links, not duplicate rules.
+- Four historical nested AGENTS.md/CLAUDE.md backups were renamed to inactive .txt
+  audit records with their bytes retained; mappings are in instruction_archive_moves.json.
+
+Shared documentation
+- docs/VISUAL_STYLE.md: full REAL_WORLD_CINEMATIC interpretation, reference scenes,
+  preferred sources, strict rejection, storytelling, evidence and acceptance rubric.
+- docs/FOOTAGE_WORKFLOW.md: library, Pixabay/Coverr/manual Pexels, concrete planning,
+  metadata/visual gates, reports, local manual inputs, provenance, resume and reuse.
+- docs/VIDEO_GENERATION.md: preserved typography, timing, animation, watermark, full
+  audio, grade, rendering, encoded QA, export/delivery and safe source preservation.
+- docs/IMPLEMENTATION_STATUS.md: current implementation, decisions, verification,
+  known limits, pending work and the untouched Baarish draft's exact next context.
+- docs/PROJECT_HISTORY.md: six deliveries, watermark revisions, accepted exceptions,
+  original paths/receipts, unresolved details and reel-specific source/renderer lessons.
+
+Executable configuration and deterministic behaviour
+- config/PROJECT.json maps shared docs/config versions, search restrictions, manual
+  rules, stable tie-breaking and saved-state paths. Existing visual/provider JSON
+  files are reused byte-for-byte, rather than separate agent presets.
+- config/VIDEO_GENERATION.json captures actual established settings. Four old masters
+  omit faststart and two newer ones enable it; explicit per-renderer overrides preserve
+  that observed difference. No renderer was rewritten to match a generalized default.
+- config/generation_baseline.json pins 23 generation/font artifacts and the shared
+  policy/reference fingerprints. Offline validation detects unrecorded drift.
+- New projects freeze five configuration sources (project, visual, provider, generation,
+  references), versions and semantic hashes under footage/configuration/. Resume loads
+  them rather than the next agent's defaults, including bounded custom search budgets.
+- Altered snapshots, mismatching explicit overrides, changed plan/profile and credential
+  fields in configuration are blocked. Matching legacy state is adopted with a note,
+  retaining selections/searches; unrecorded old settings are not invented.
+- Search/manual behaviour consumes shared configuration. Score ties and retrieval ties
+  use ascending candidate ID, aligned with ranking. Already approved saved sources
+  remain selected across restarts, even if another candidate could now rank higher.
+- Binding/handoff checks actual renderer constants/encoding arguments, grade and seed,
+  hashes and configuration. It records font/runtime/browser installation metadata;
+  drift requires revalidation. No text browser is launched just to collect metadata.
+- footage/render_inputs.json records ordered source/provider IDs, SHA256, exact trims,
+  speed/crops, evidence IDs/scores, full-audio hash/duration/ceil frame count, seed,
+  configuration snapshot and renderer/runtime parameters. The unchanged renderer then
+  runs. New metadata does not duplicate an already-running legacy job.
+- High-level pipeline APIs and public CLIs validate the shared policy; safeguards do
+  not rely solely on remembering prose. There is no paid AI service or new dependency.
+
+Shared references
+- references/manifest.json indexes the primary approved benchmark and Aashiq Dil's
+  song-specific reference, scopes and SHA256s; a supporting overview is also pinned.
+- Both originals remain at their old input paths, hash-identical compatibility aliases.
+  The existing visual-profile hash stays unchanged, preserving prior evidence identity.
+- The benchmark tool resolves the shared reference registry. Reference videos remain
+  benchmark-only, never production footage. Prior vision/calibration receipts are
+  historical evidence, not a claim of a new inspection in this task.
+
+Verification
+- 70 regression tests passed, including all previous 56 provider/visual tests.
+- Six CLI handoff checks passed: initialization, unreviewed-library blocking, saved
+  status, all five frozen configs, original plan bytes and state/snapshot binding.
+- Repository validation and the Baarish legacy-draft check passed with zero errors.
+- Syntax checks passed. Shared doc links and the single-root import layout are tested.
+- Snapshot tampering/overrides/credentials and silent quality/provider changes block.
+- All six real renderers' static parameters match recorded shared defaults/overrides.
+- Tests cover legacy adoption, equal-score winner consistency, no source reselection,
+  and rendering-input recording. Vision/launcher fixtures remain explicitly test data.
+- All 20 existing protected render/export/audio/timing/style/QA source files are SHA256-identical.
+- Existing visual profile and provider settings are byte-for-byte unchanged.
+- All 200 library paths, byte sizes and nanosecond mtimes are unchanged. This is a
+  preservation/stat check, not a complete video rehash. Reference copies are SHA256-checked.
+- No network calls, production render/delivery, cleanup or new footage selection ran.
+  Actual Codex/Claude application sessions were not launched; file import syntax and
+  fresh-instance persistence were tested offline.
+
+Important limits
+- Vision/meaning/lyric readability still require actual human or available-agent
+  review; metadata/AST checks cannot certify provenance or arbitrary decoder logic.
+- Dynamic/custom-crop and legacy five-field SHOTS need reviewed adapters. Existing
+  render code, fonts, audio, grade, animations and exports remain protected.
+- A general configuration-migration/portable-workspace-relocation tool is pending.
+  Approved future migrations must retain state and record decisions, never erase
+  approved work. Previously unrecorded settings/runtime cannot be reconstructed.
+- Fixed inputs/seeds improve consistency; byte-identical output on different codec
+  builds/hardware is not promised. New bindings detect runtime/font/browser drift.
+- Complete production video QA remains required for future masters. A completed
+  render is not automatically delivered or published. Cleanup still needs approval.
+- Baarish selection remains reopened, its storyboard a draft. CHALEIN NA is confirmed;
+  recording credits/captions/publishing are unknown. No song work was started here.
+
+Modified existing files
+- AGENTS.md
+- CLAUDE.md
+- engine/FOOTAGE_INTELLIGENCE.md
+- engine/FOOTAGE_PROVIDERS.md
+- engine/footage/manual_reports.py
+- engine/footage/planning.py
+- engine/footage/providers/manual.py
+- engine/footage/ranking.py
+- engine/footage/render_handoff.py
+- engine/footage/workflow.py
+- engine/footage_fetch.py
+- engine/footage_intelligence.py
+- engine/tests/test_provider_workflow.py
+
+Added files
+- config/PROJECT.json
+- config/VIDEO_GENERATION.json
+- config/generation_baseline.json
+- docs/FOOTAGE_WORKFLOW.md
+- docs/IMPLEMENTATION_STATUS.md
+- docs/PROJECT_HISTORY.md
+- docs/VIDEO_GENERATION.md
+- docs/VISUAL_STYLE.md
+- engine/check_project.py
+- engine/footage/shared_project.py
+- engine/tests/test_shared_project.py
+- references/README.md
+- references/aashiq_dil/reference.mp4
+- references/manifest.json
+- references/real_world_cinematic/overview.jpg
+- references/real_world_cinematic/reference.mp4
+
+Useful entry points
+- Read AGENTS.md, then the relevant docs/ file and IMPLEMENTATION_STATUS.md.
+- python engine/check_project.py
+- python engine/check_project.py --project Song
+- python engine/footage_fetch.py status Song
+- python engine/footage_fetch.py resume Song
+
+Receipts: reports/shared_project_intelligence/verification.json, test_output.txt,
+cli_handoff_checks.json, repository_check.json, baarish_handoff_check.json,
+protected_generation_hashes.json and instruction_archive_moves.json.

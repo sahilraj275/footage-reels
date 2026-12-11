@@ -1,0 +1,51 @@
+{
+  "evidence_id": "56c2cc5cad44d763dfe144e8e7d782ea631751f294fdcb9807a1a9619f792701",
+  "clip_sha256": "7d23ee20765a043de30c9e72c48a8221ca76f7a7071fa3f383f32b8f8c87cecb",
+  "shot_fingerprint": "5d9a3eda1739fccc493d23b393b60d76212b5eb54b19a890296c15e1e8fdf8a2",
+  "reviewer": "OpenAI Codex visual review, 2026-12-06",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 21,
+    "emotional_relevance": 14,
+    "composition": 10,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Window bars, curtain folds, floor reflections and real directional window light are consistent through all five views. The source is monochrome, an existing clip property.",
+    "reference_similarity": "The empty home viewpoint and gentle fabric movement are personal; the monochrome source is a deliberate reduced-colour beat rather than a source-palette match.",
+    "emotional_relevance": "Visible fabric movement gives the breath line an intimate physical action before the return to the window.",
+    "composition": "The wider lyric region crosses busy bars and bright panes. Place the actual phrase at y=.15 in the dark top area, above the window structure. The small bright pane areas are not broad lost-white light trails.",
+    "framing_motion": "Native 1080x1920; the three ordered bursts show gentle curtain/fold movement with stationary window bars and no sudden camera motion."
+  },
+  "notes": "Actually inspected every context/crop column in frames.jpg and all three ordered bursts in motion.jpg. Sparse frames are not full playback or proof of provenance. Encoded stills/QA still required; shot-specific framing limitations are recorded above."
+}

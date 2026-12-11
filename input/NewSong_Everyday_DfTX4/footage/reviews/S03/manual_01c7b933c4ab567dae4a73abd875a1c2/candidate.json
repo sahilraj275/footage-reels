@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+  "source_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+  "provider": "manual",
+  "footage_id": "01c7b933c4ab567dae4a73abd875a1c2",
+  "title": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+  "description": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+  "duration": 19.633333,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Surya Selvi",
+  "creator": {
+    "name": "Surya Selvi"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Surya Selvi"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_03.mp4",
+  "md5": "01c7b933c4ab567dae4a73abd875a1c2",
+  "sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

@@ -1,0 +1,33 @@
+{
+  "operation": "Lossless H264 VUI/container metadata correction",
+  "input_sha256": "07f1185a42bb9f9fafa6c5113388a6abaad65885e5446d409293327dd5fbc387",
+  "output_sha256": "ab5aedf716b0b31598a11c8ffa8621ecec0111503abd139448333cdedb362283",
+  "backup": "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_before_metadata_07f1185a42.mp4",
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-threads",
+    "2",
+    "-i",
+    "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_render.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c",
+    "copy",
+    "-bsf:v",
+    "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_metadata_fixed.mp4"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\library\\approved\\rain_windows\\pixabay_263333_6cfc05bdff.mp4",
+  "clip_sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+  "shot_id": "S05",
+  "shot_fingerprint": "9ae316f433c9dfa133c2cf4c51d2bbd45cf0bf3b20ce7375ff428f4057dfa6fd",
+  "source_info": {
+    "width": 3840,
+    "height": 2160,
+    "duration": 16.12,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 1.0,
+  "speed": 1.0,
+  "crop": [
+    0.3416666666666667,
+    0,
+    0.6580729166666667,
+    1.0
+  ],
+  "required_duration": 3.64,
+  "native_crop_width": 1215.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\00_context.jpg",
+      "sha256": "588fe4a734600d46f1dbf4c19bf77de035cab52ba8d8cd0ebb44c456821e704c",
+      "time": 1.04
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\00_crop.jpg",
+      "sha256": "1681a1e103c3fed04c35f568b3a02db572742a080be74052798b5d6a2c228708",
+      "time": 1.04
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\01_context.jpg",
+      "sha256": "6d288559e5f9543248396119f041bea10fa672652d102c18bedb54150d9dceae",
+      "time": 1.9275
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\01_crop.jpg",
+      "sha256": "572927f4a46414fdfd4d3f4ff63ab2562beadd271dd51b3002bb399577ff0bf0",
+      "time": 1.9275
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\02_context.jpg",
+      "sha256": "8c232469515d1fce81fe044dd0b49514f1789010590c66e241dd7e19f2cb6f76",
+      "time": 2.815
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\02_crop.jpg",
+      "sha256": "7888c790fa347d7e6e97462ffdf0c1ca0c081d5ed22311b0926d2e84f744d347",
+      "time": 2.815
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\03_context.jpg",
+      "sha256": "812027cab20cfcc8fa7cf5d2a14b4681da97fe41a93c1aa0a58348c04dbde55d",
+      "time": 3.7025
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\03_crop.jpg",
+      "sha256": "d5dd3ed1bac74e96b9ca48aeb154a6765a11d761f1db9b7f9770a6106328a0b0",
+      "time": 3.7025
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\04_context.jpg",
+      "sha256": "e5b4a4320f30770504016c4900162bf0cc07a6fbe707e796fb0ffd45056f7bdc",
+      "time": 4.59
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\04_crop.jpg",
+      "sha256": "8f8a37b6083bc9772d2c98334da2d9f727b0104d4aa623927c291465c50b0104",
+      "time": 4.59
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\motion.jpg",
+    "sha256": "7cb6f6650898f6154ea158ea995d27e458f4bc66c1f485406f6bf0edbf705065",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_263333\\frames.jpg",
+    "sha256": "60508ec0145ae1a415aaed4706502da540a93139dd24e141238c5329de899b8b"
+  },
+  "statistics": {
+    "luminance": 0.2756,
+    "temperature": -0.0804,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.0533,
+    "lyric_edge_density": 0.086,
+    "sampled_motion_difference": 0.0062
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "40865fa7219074308779e13397da6ae34cb0ca603b74855803ef718709da7310"
+}

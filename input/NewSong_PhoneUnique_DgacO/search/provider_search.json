@@ -1,0 +1,3455 @@
+[
+  {
+    "provider": "pixabay",
+    "query": "sunlight staircase",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:36071",
+        "source_id": "pixabay:36071",
+        "provider": "pixabay",
+        "footage_id": "36071",
+        "title": "Pixabay video 36071",
+        "description": "View through a stone arch into a leafy courtyard of a historic Paris apartment building.",
+        "tags": "courtyard, stone arch, Paris, France, urban garden, apartment building, staircase, greenery, tree, shrub, historic architecture, residential, alleyway, sunlight, travel, Europe, old building, arched passage, leaf, urban oasis",
+        "preview_url": "https://cdn.pixabay.com/video/2020/04/15/36071-409042585_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/04/15/36071-409042585_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-36071/",
+        "duration": 24.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:37965",
+        "source_id": "pixabay:37965",
+        "provider": "pixabay",
+        "footage_id": "37965",
+        "title": "Pixabay video 37965",
+        "description": "Thai Buddhist temple with golden Naga sculptures and a red roof.",
+        "tags": "Thailand, Buddhist temple, Buddhism, Architecture, Naga, Serpent sculpture, Staircase, Gold, Ornament, Red roof, Courtyard, White building, Religion, Sacred, Asian, Statue, Thai, Sunlight, Red, Golden ornamentation",
+        "preview_url": "https://cdn.pixabay.com/video/2020/05/03/37965-415950535_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/05/03/37965-415950535_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-37965/",
+        "duration": 18.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Expatsiam",
+        "creator": {
+          "name": "Expatsiam",
+          "id": 1490930
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3611",
+        "source_id": "pixabay:3611",
+        "provider": "pixabay",
+        "footage_id": "3611",
+        "title": "Pixabay video 3611",
+        "description": "Close-up of an empty escalator moving upward in a modern indoor setting.",
+        "tags": "escalator, moving-staircase, step, staircase, ascending, motion, transportation, indoor, modern, metal, handrail, silver, empty, close-up, low-angle, mechanical, urban, public-space, upward, machine, public-transport",
+        "preview_url": "https://cdn.pixabay.com/video/2016/06/27/3611-172488330_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/06/27/3611-172488330_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3611/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:188912",
+        "source_id": "pixabay:188912",
+        "provider": "pixabay",
+        "footage_id": "188912",
+        "title": "Pixabay video 188912",
+        "description": "",
+        "tags": "grass, plants, wind, sunlight, sunshine, sky, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/11/13/188912-884171167_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/11/13/188912-884171167_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-188912/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "BlenderTimer",
+        "creator": {
+          "name": "BlenderTimer",
+          "id": 9538909
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:253423",
+        "source_id": "pixabay:253423",
+        "provider": "pixabay",
+        "footage_id": "253423",
+        "title": "Pixabay video 253423",
+        "description": "This is one of the most incredible trees I&#x27;ve ever seen!",
+        "tags": "tree, sunlight, sunshine, namibia, africa, branches, leaves",
+        "preview_url": "https://cdn.pixabay.com/video/2025/01/19/253423_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/01/19/253423_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-253423/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "BlenderTimer",
+        "creator": {
+          "name": "BlenderTimer",
+          "id": 9538909
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:331030",
+        "source_id": "pixabay:331030",
+        "provider": "pixabay",
+        "footage_id": "331030",
+        "title": "Pixabay video 331030",
+        "description": "Winter sunrise over a sea of clouds from Froburg, Wisen. A detailed 4K time-lapse captured in Switzerland, showing a sunrise with cirrus clouds above a dense fog layer in the valley and a prominent bare tree silhouette.",
+        "tags": "landscape, clouds, sea of fog, sunlight, tree, nature, light",
+        "preview_url": "https://cdn.pixabay.com/video/2026/01/28/331030_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/01/28/331030_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-331030/",
+        "duration": 22.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:199788",
+        "source_id": "pixabay:199788",
+        "provider": "pixabay",
+        "footage_id": "199788",
+        "title": "Pixabay video 199788",
+        "description": "Sonnenaufgang bei der Fabrik",
+        "tags": "sunrise, clouds, chimney, smoke, industry, sun, sunlight, factory, production",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/08/199788-911378451_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/08/199788-911378451_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-199788/",
+        "duration": 17.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "19168820",
+        "creator": {
+          "name": "19168820",
+          "id": 19168820
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:146169",
+        "source_id": "pixabay:146169",
+        "provider": "pixabay",
+        "footage_id": "146169",
+        "title": "Pixabay video 146169",
+        "description": "Consider donating at buy me a coffee (https://buymeacoffee.com/mpsgroenevk) to help me grown and get access to all of my premium content.",
+        "tags": "clouds, sunlight, view, drone, nature, calm, 4k, netherlands, landscape, sky",
+        "preview_url": "https://cdn.pixabay.com/video/2023/01/11/146169-788789382_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/01/11/146169-788789382_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-146169/",
+        "duration": 56.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:66810",
+        "source_id": "pixabay:66810",
+        "provider": "pixabay",
+        "footage_id": "66810",
+        "title": "Pixabay video 66810",
+        "description": "JustY\u00f8u\u8c03\u8272\u8bad\u7ec3\u8425 \ud83d\udc49 https://reurl.cc/rLZmqE \u4ece0\u57fa\u7840\u5230\u8fdb\u9636, \u7cfb\u7edf\u6df1\u5165\u5b66\u4e60\u8c03\u8272, \u6784\u5efa\u4e2a\u4eba\u7684\u827a\u672f\u98ce\u683c Youtube: JustY\u00f8u Bilibili: JustYou_official Instagram: justyou_capture",
+        "tags": "grass, dew, field, fog, morning, nature, sunshine, green, grassland, farm, sunlight, sunrise, sun",
+        "preview_url": "https://cdn.pixabay.com/video/2021/03/03/66810-520427372_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/03/03/66810-520427372_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-66810/",
+        "duration": 28.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "JustY\u00f8u",
+        "creator": {
+          "name": "JustY\u00f8u",
+          "id": 587443
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:313145",
+        "source_id": "pixabay:313145",
+        "provider": "pixabay",
+        "footage_id": "313145",
+        "title": "Pixabay video 313145",
+        "description": "Autumn morning fog rolling over rolling hills. A detailed 4K time-lapse captured in Switzerland, showing golden morning light illuminating layers of **** moving through a valley with colorful autumn forests.",
+        "tags": "fog, wisps of mist, fall, landscape, nature, morning sun, sunlight, forest, autumnal, autumn colors",
+        "preview_url": "https://cdn.pixabay.com/video/2025/10/31/313145_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/10/31/313145_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-313145/",
+        "duration": 28.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:382582",
+        "source_id": "pixabay:382582",
+        "provider": "pixabay",
+        "footage_id": "382582",
+        "title": "Pixabay video 382582",
+        "description": "",
+        "tags": "netherlands, sun rays, misty forest, sunlight, fog, woodland, nature, sunbeams, trees, morning light, atmospheric, forest",
+        "preview_url": "https://cdn.pixabay.com/video/2026/10/14/382582_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/10/14/382582_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-382582/",
+        "duration": 12.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:49981",
+        "source_id": "pixabay:49981",
+        "provider": "pixabay",
+        "footage_id": "49981",
+        "title": "Pixabay video 49981",
+        "description": "Consider donating at buy me a coffee (https://buymeacoffee.com/mpsgroenevk) to help me grown and get access to all of my premium content.",
+        "tags": "forest, woods, mystical, morning, fairytale, sunlight, sunbeam, fog, trees, path, scenic, leaves, wood, fantasy, live wallpaper",
+        "preview_url": "https://cdn.pixabay.com/video/2020/09/15/49981-459802291_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/09/15/49981-459802291_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-49981/",
+        "duration": 41.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:186405",
+        "source_id": "pixabay:186405",
+        "provider": "pixabay",
+        "footage_id": "186405",
+        "title": "Pixabay video 186405",
+        "description": "Am Schwarzensee, \u00d6sterreich",
+        "tags": "trees, lake, fall, reflection, water, idyllic, autumn mood, lakeside, sunlight, nature, landscape, black lake, austria",
+        "preview_url": "https://cdn.pixabay.com/video/2023/10/25/186405-877993676_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/10/25/186405-877993676_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-186405/",
+        "duration": 13.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:260397",
+        "source_id": "pixabay:260397",
+        "provider": "pixabay",
+        "footage_id": "260397",
+        "title": "Pixabay video 260397",
+        "description": "Winter sunset over a sea of clouds from Wisenberg. A detailed 4K time-lapse captured in Switzerland, showing a vibrant sun star setting above a dense fog layer and a snow-covered pine forest in the foreground.",
+        "tags": "fog, sun, fog ceiling, sunshine, mist, ripe, hoarfrost, winter's day, winter morning, sunrise, sunlight, sunbeams, sea of fog, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2025/02/23/260397_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/02/23/260397_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-260397/",
+        "duration": 40.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:23881",
+        "source_id": "pixabay:23881",
+        "provider": "pixabay",
+        "footage_id": "23881",
+        "title": "Pixabay video 23881",
+        "description": "Golden autumn trees line a park path covered with fallen leaves.",
+        "tags": "autumn, fall, tree, leaf, foliage, yellow, golden, orange, park, avenue, ground, canopy, sunlight, nature, landscape, woodland, deciduous, tranquil, outdoors, scenic",
+        "preview_url": "https://cdn.pixabay.com/video/2019/05/22/23881-337972830_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/05/22/23881-337972830_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-23881/",
+        "duration": 13.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Souzi-B",
+        "creator": {
+          "name": "Souzi-B",
+          "id": 12206506
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:30222",
+        "source_id": "pixabay:30222",
+        "provider": "pixabay",
+        "footage_id": "30222",
+        "title": "Pixabay video 30222",
+        "description": "Sunbeams filter through a misty forest, illuminating the silhouettes of trees.",
+        "tags": "forest, tree, sunlight, sunbeam, fog, mist, woodland, nature, landscape, silhouette, backlight, ray, canopy, trunk, branch, leaf, dawn, serene, atmosphere, shadow",
+        "preview_url": "https://cdn.pixabay.com/video/2019/12/15/30222-380473795_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/12/15/30222-380473795_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-30222/",
+        "duration": 13.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "CLEARSTREAMFILM",
+        "creator": {
+          "name": "CLEARSTREAMFILM",
+          "id": 9289523
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:198488",
+        "source_id": "pixabay:198488",
+        "provider": "pixabay",
+        "footage_id": "198488",
+        "title": "Pixabay video 198488",
+        "description": "",
+        "tags": "beach, coast, ocean, wave, coastal, coastline, horizon, island, paradise, peaceful, sand, sea, seascape, seashore, seaside, shore, sun, sunlight, sunrise, sunset, sunshine",
+        "preview_url": "https://cdn.pixabay.com/video/2024/01/29/198488-907576442_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/01/29/198488-907576442_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-198488/",
+        "duration": 60.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Mario_Krimer",
+        "creator": {
+          "name": "Mario_Krimer",
+          "id": 34815979
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:275633",
+        "source_id": "pixabay:275633",
+        "provider": "pixabay",
+        "footage_id": "275633",
+        "title": "Pixabay video 275633",
+        "description": "Waves against rocks at golden sunrise, slow motion",
+        "tags": "sea, wave, beach, sunset, ocean, sunrise, sunlight, seascape, shore, coastline, island, cliff, coast, splashing, seacoast, light, coastal, splash, shining, stormy, rock, sun",
+        "preview_url": "https://cdn.pixabay.com/video/2025/04/29/275633_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/04/29/275633_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-275633/",
+        "duration": 54.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Mario_Krimer",
+        "creator": {
+          "name": "Mario_Krimer",
+          "id": 34815979
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:4006",
+        "source_id": "pixabay:4006",
+        "provider": "pixabay",
+        "footage_id": "4006",
+        "title": "Pixabay video 4006",
+        "description": "Golden sunlight reflects on gentle waves washing over a sandy beach.",
+        "tags": "sea, ocean, beach, shoreline, sand, wave, seawater, foam, surf, reflection, sunlight, golden-hour, sunset, water, ripple, tide, coast, wet-sand, tranquil, close-up",
+        "preview_url": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-4006/",
+        "duration": 40.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "outlinez",
+        "creator": {
+          "name": "outlinez",
+          "id": 1024927
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:24540",
+        "source_id": "pixabay:24540",
+        "provider": "pixabay",
+        "footage_id": "24540",
+        "title": "Pixabay video 24540",
+        "description": "Sunlight filters through mature trees in a tranquil woodland park.",
+        "tags": "tree, forest, woodland, park, nature, landscape, ivy, trunk, branch, canopy, sunlight, shadow, grass, green, leaf, foliage, old-growth, tranquil, scenic, outdoors",
+        "preview_url": "https://cdn.pixabay.com/video/2019/06/19/24540-343454476_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/06/19/24540-343454476_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-24540/",
+        "duration": 7.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "CLEARSTREAMFILM",
+        "creator": {
+          "name": "CLEARSTREAMFILM",
+          "id": 9289523
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:9584",
+        "source_id": "pixabay:9584",
+        "provider": "pixabay",
+        "footage_id": "9584",
+        "title": "Pixabay video 9584",
+        "description": "A misty forest on mountain slopes, wrapped in drifting clouds.",
+        "tags": "forest, fog, mist, cloud, mountain, conifer, pine, spruce, treetop, ridge, woodland, wilderness, landscape, nature, sunlight, sunbeam, atmosphere, tranquil, aerial-view, drifting",
+        "preview_url": "https://cdn.pixabay.com/video/2017/06/05/9584-220312371_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/06/05/9584-220312371_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-9584/",
+        "duration": 118.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "jon_25",
+        "creator": {
+          "name": "jon_25",
+          "id": 3513303
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:18390",
+        "source_id": "pixabay:18390",
+        "provider": "pixabay",
+        "footage_id": "18390",
+        "title": "Pixabay video 18390",
+        "description": "Aerial view of a sea of clouds at sunrise.",
+        "tags": "aerial, cloud, sun, sunrise, sky, horizon, daylight, dawn, morning, landscape, nature, sunlight, cloudscape, high-altitude, atmosphere, serene, golden-hour, blue-sky, panorama, flight",
+        "preview_url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-18390/",
+        "duration": 11.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Nature-Stock-Footage",
+        "creator": {
+          "name": "Nature-Stock-Footage",
+          "id": 10096666
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:203449",
+        "source_id": "pixabay:203449",
+        "provider": "pixabay",
+        "footage_id": "203449",
+        "title": "Pixabay video 203449",
+        "description": "",
+        "tags": "forest, trees, sunlight, old forest, dark, woods, moss, pacific northwest, light, shine, rays, old, dark forest, green, beautiful, 4k video, sun, morning, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-203449/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "JoshuaWoroniecki",
+        "creator": {
+          "name": "JoshuaWoroniecki",
+          "id": 12734309
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:7924",
+        "source_id": "pixabay:7924",
+        "provider": "pixabay",
+        "footage_id": "7924",
+        "title": "Pixabay video 7924",
+        "description": "Time-lapse of yellow succulent flowers opening and closing in the sunlight.",
+        "tags": "succulent, flower, yellow, bud, bloom, opening, closing, timelapse, plant, nature, macro, close-up, sunlight, sunrise, sunset, growth, botanical, garden, spring, stem",
+        "preview_url": "https://cdn.pixabay.com/video/2017/02/24/7924-205529295_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/02/24/7924-205529295_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-7924/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "NicholasDeloitteMedia",
+        "creator": {
+          "name": "NicholasDeloitteMedia",
+          "id": 2872702
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:91",
+        "source_id": "pixabay:91",
+        "provider": "pixabay",
+        "footage_id": "91",
+        "title": "Pixabay video 91",
+        "description": "Woman photographs a sunny beach and coastal city from a seaside viewpoint.",
+        "tags": "woman, photographer, camera, photography, beach, coastline, sea, ocean, cityscape, skyline, tourist, travel, vacation, viewpoint, overlook, seaside, sunlight, summer, taking-photo, urban",
+        "preview_url": "https://cdn.pixabay.com/video/2015/08/08/91-135735330_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/08/08/91-135735330_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-91/",
+        "duration": 15.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:24541",
+        "source_id": "pixabay:24541",
+        "provider": "pixabay",
+        "footage_id": "24541",
+        "title": "Pixabay video 24541",
+        "description": "A woman and man play ball with a dog on a sunny beach as waves reach the shore.",
+        "tags": "beach, ocean, wave, shoreline, sand, summer, vacation, pet, woman, man, dog, ball, animal, play, fetch, sea, surf, coast, recreation, sunlight, outdoor, seascape",
+        "preview_url": "https://cdn.pixabay.com/video/2019/06/19/24541-343454486_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/06/19/24541-343454486_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-24541/",
+        "duration": 37.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "FreeCreativeStuff",
+        "creator": {
+          "name": "FreeCreativeStuff",
+          "id": 6346290
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2119",
+        "source_id": "pixabay:2119",
+        "provider": "pixabay",
+        "footage_id": "2119",
+        "title": "Pixabay video 2119",
+        "description": "Aerial view over wooded hills reveals islands and sea beneath a glowing sunrise.",
+        "tags": "island, ocean, sunrise, landscape, forest, sunlight, morning, aerial-view, drone, wooded-hill, tree, sea, horizon, sky, cloud, twilight, coast, bay, tropical, orange, forward-motion",
+        "preview_url": "https://cdn.pixabay.com/video/2016/02/11/2119-155244112_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/02/11/2119-155244112_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2119/",
+        "duration": 25.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "bellergy",
+        "creator": {
+          "name": "bellergy",
+          "id": 1846871
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:16453",
+        "source_id": "pixabay:16453",
+        "provider": "pixabay",
+        "footage_id": "16453",
+        "title": "Pixabay video 16453",
+        "description": "A blooming meadow filled with red poppies in warm golden light.",
+        "tags": "poppy, field, flower, red, corn-poppy, meadow, nature, plant, summer, golden-hour, sunlight, grass, landscape, countryside, bloom, floral, wild, serenity, camera-movement, wide-shot",
+        "preview_url": "https://cdn.pixabay.com/video/2018/05/26/16453-272487468_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/05/26/16453-272487468_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-16453/",
+        "duration": 30.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "adonyig",
+        "creator": {
+          "name": "adonyig",
+          "id": 4265448
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:27400",
+        "source_id": "pixabay:27400",
+        "provider": "pixabay",
+        "footage_id": "27400",
+        "title": "Pixabay video 27400",
+        "description": "A gray wolf moves through a sunlit forest in a close wildlife portrait.",
+        "tags": "wolf, gray wolf, animal, mammal, wildlife, nature, forest, woodland, predator, carnivore, canine, fur, walking, close-up, portrait, golden hour, sunlight, alertness, gaze, wild",
+        "preview_url": "https://cdn.pixabay.com/video/2019/09/30/27400-363524230_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/09/30/27400-363524230_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-27400/",
+        "duration": 26.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Zethian",
+        "creator": {
+          "name": "Zethian",
+          "id": 12909724
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:15779",
+        "source_id": "pixabay:15779",
+        "provider": "pixabay",
+        "footage_id": "15779",
+        "title": "Pixabay video 15779",
+        "description": "Sunset over a lake with dramatic clouds and reflections of trees.",
+        "tags": "sunset, lake, cloud, sky, reflection, tree, shoreline, landscape, nature, dusk, evening, orange, blue, golden hour, water, silhouette, calm, horizon, sunlight, cloudscape, twilight, scenic",
+        "preview_url": "https://cdn.pixabay.com/video/2018/04/24/15779-266806346_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/04/24/15779-266806346_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-15779/",
+        "duration": 6.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Felix-Mittermeier",
+        "creator": {
+          "name": "Felix-Mittermeier",
+          "id": 4397258
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "bicycle street reflection",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:4371",
+        "source_id": "pixabay:4371",
+        "provider": "pixabay",
+        "footage_id": "4371",
+        "title": "Pixabay video 4371",
+        "description": "Barcelona streets at night with a bus, traffic and reflections from streetlights.",
+        "tags": "Barcelona, Spain, night, city, urban-street, road, bus, bus stop, car, traffic, motion blur, moving vehicle, streetlight, building, storefront, bicycle, sidewalk, reflection, wet pavement, cityscape, night scene",
+        "preview_url": "https://cdn.pixabay.com/video/2016/08/11/4371-178617291_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/08/11/4371-178617291_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-4371/",
+        "duration": 23.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "tiburi",
+        "creator": {
+          "name": "tiburi",
+          "id": 2851152
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:21782",
+        "source_id": "pixabay:21782",
+        "provider": "pixabay",
+        "footage_id": "21782",
+        "title": "Pixabay video 21782",
+        "description": "Pedestrians walk along a city street beside a parked bicycle.",
+        "tags": "walking, pedestrian, foot, shoe, street, sidewalk, cobblestone, pavement, city, urban, bicycle, cyclist, motion, low-angle, close-up, shadow, storefront, commute, crowd, street-life",
+        "preview_url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21782/",
+        "duration": 44.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "SAHN_VIT",
+        "creator": {
+          "name": "SAHN_VIT",
+          "id": 6616497
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1643",
+        "source_id": "pixabay:1643",
+        "provider": "pixabay",
+        "footage_id": "1643",
+        "title": "Pixabay video 1643",
+        "description": "People walk through a busy street market in a narrow Indian city lane.",
+        "tags": "India, street market, narrow street, pedestrian, crowd, shopping, storefront, shop, vendor, vegetable cart, produce, bicycle, motorcycle, urban, alley, market stall, awning, street sign, city life, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1643/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:5278",
+        "source_id": "pixabay:5278",
+        "provider": "pixabay",
+        "footage_id": "5278",
+        "title": "Pixabay video 5278",
+        "description": "A couple with umbrellas walks along a rainy night street glowing with colorful neon reflections.",
+        "tags": "rain, rainy night, street, wet pavement, reflection, puddle, umbrella, silhouette, pedestrian, couple, walking, city, night, neon light, colorful, car, urban, rainfall, backlight, gesture",
+        "preview_url": "https://cdn.pixabay.com/video/2016/09/14/5278-182817488_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/09/14/5278-182817488_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-5278/",
+        "duration": 61.0,
+        "width": 1840,
+        "height": 1034,
+        "orientation": "horizontal",
+        "author": "waiguobox",
+        "creator": {
+          "name": "waiguobox",
+          "id": 2405726
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:33429",
+        "source_id": "pixabay:33429",
+        "provider": "pixabay",
+        "footage_id": "33429",
+        "title": "Pixabay video 33429",
+        "description": "A narrow historic Barcelona alley decorated with colorful bunting, balconies and hanging laundry.",
+        "tags": "Barcelona, alley, narrow-street, old-town, historic-building, balcony, bunting, flag, laundry, hanging-laundry, bicycle, bicycle-rental, sign, tourism, travel, urban, architecture, pedestrian, street-view, Catalonia, Spain, European-city, colorful",
+        "preview_url": "https://cdn.pixabay.com/video/2020/03/09/33429-396631704_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/03/09/33429-396631704_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-33429/",
+        "duration": 28.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3579",
+        "source_id": "pixabay:3579",
+        "provider": "pixabay",
+        "footage_id": "3579",
+        "title": "Pixabay video 3579",
+        "description": "A man with a messenger bag rides a bicycle through a graffiti-covered urban courtyard.",
+        "tags": "cyclist, bicycle, urban, messenger-bag, man, cycling, commute, transportation, street, graffiti, street-art, courtyard, parked-bicycle, city, pavement, rear-view, departure, casual, lifestyle, outdoor, road-bike, wheel, urban-transport",
+        "preview_url": "https://cdn.pixabay.com/video/2016/06/27/3579-172488170_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/06/27/3579-172488170_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3579/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Pexels",
+        "creator": {
+          "name": "Pexels",
+          "id": 2286921
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:215484",
+        "source_id": "pixabay:215484",
+        "provider": "pixabay",
+        "footage_id": "215484",
+        "title": "Pixabay video 215484",
+        "description": "",
+        "tags": "sea, waves, reflection, undulations",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/06/215484_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/06/215484_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-215484/",
+        "duration": 13.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "xBriantcx",
+        "creator": {
+          "name": "xBriantcx",
+          "id": 36275440
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1697",
+        "source_id": "pixabay:1697",
+        "provider": "pixabay",
+        "footage_id": "1697",
+        "title": "Pixabay video 1697",
+        "description": "A street puppet gestures from a wooden bench beside a bicycle.",
+        "tags": "marionette, puppet, puppeteer, street performance, puppet show, bench, bicycle, urban, street, wooden, gesture, movement, string, man, mustache, red, purple, costume, entertainment, performance",
+        "preview_url": "https://cdn.pixabay.com/video/2015/12/19/1697-149530471_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/12/19/1697-149530471_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1697/",
+        "duration": 29.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Activedia",
+        "creator": {
+          "name": "Activedia",
+          "id": 665768
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:152798",
+        "source_id": "pixabay:152798",
+        "provider": "pixabay",
+        "footage_id": "152798",
+        "title": "Pixabay video 152798",
+        "description": "",
+        "tags": "couple, lovers, hands, love, street, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-152798/",
+        "duration": 27.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "ghasoub",
+        "creator": {
+          "name": "ghasoub",
+          "id": 2782812
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3175",
+        "source_id": "pixabay:3175",
+        "provider": "pixabay",
+        "footage_id": "3175",
+        "title": "Pixabay video 3175",
+        "description": "Busy Indian street with cycle rickshaws, pedestrians and street vendors.",
+        "tags": "India, urban street, street market, cycle rickshaw, auto rickshaw, bicycle, pedestrian, street vendor, produce cart, fruit, shop, storefront, traffic, vehicle, crowd, motion blur, daylight, documentary, public transport, Devanagari script, city life",
+        "preview_url": "https://cdn.pixabay.com/video/2016/05/12/3175-166339863_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/05/12/3175-166339863_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3175/",
+        "duration": 16.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:911",
+        "source_id": "pixabay:911",
+        "provider": "pixabay",
+        "footage_id": "911",
+        "title": "Pixabay video 911",
+        "description": "A helmeted cyclist rides along a quiet, tree-lined road in daylight.",
+        "tags": "bicycle, cyclist, cycling, bicycle-riding, helmet, orange-helmet, maneuver, road, pavement, street, outdoor, sport, recreation, leisure, transport, motion, balance, low-angle, tree, car, summer, side-view",
+        "preview_url": "https://cdn.pixabay.com/video/2015/10/08/911-141888473_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/10/08/911-141888473_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-911/",
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "Vimeo-Free-Videos",
+        "creator": {
+          "name": "Vimeo-Free-Videos",
+          "id": 1283884
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:29507",
+        "source_id": "pixabay:29507",
+        "provider": "pixabay",
+        "footage_id": "29507",
+        "title": "Pixabay video 29507",
+        "description": "Buses arrive and depart at Liverpool's Queen Square station at night.",
+        "tags": "Liverpool, Queen Square, bus, bus station, double-decker bus, public transport, night, city, street, traffic, urban, streetlight, building, bicycle, bicycle rack, railing, travel, England, nighttime, movement",
+        "preview_url": "https://cdn.pixabay.com/video/2019/11/26/29507-375947255_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/11/26/29507-375947255_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-29507/",
+        "duration": 36.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "pauldaley1977",
+        "creator": {
+          "name": "pauldaley1977",
+          "id": 10215152
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:37844",
+        "source_id": "pixabay:37844",
+        "provider": "pixabay",
+        "footage_id": "37844",
+        "title": "Pixabay video 37844",
+        "description": "A bicycle traffic light shows red and amber signals at an urban intersection at dusk.",
+        "tags": "bicycle traffic light, bicycle, traffic light, red light, amber light, urban intersection, city, street, traffic signal, cycling, traffic, evening, dusk, illuminated, building, facade, mural, transportation, road safety, close-up",
+        "preview_url": "https://cdn.pixabay.com/video/2020/05/02/37844-415200781_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/05/02/37844-415200781_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-37844/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "PascalBeckmann",
+        "creator": {
+          "name": "PascalBeckmann",
+          "id": 4116375
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:36604",
+        "source_id": "pixabay:36604",
+        "provider": "pixabay",
+        "footage_id": "36604",
+        "title": "Pixabay video 36604",
+        "description": "Aerial view of a bicycle lane and leafy city street in Bogot\u00e1.",
+        "tags": "bogot\u00e1, drone, city, urban, street, traffic, colombia, bogota, road, bicycle, bike, building",
+        "preview_url": "https://cdn.pixabay.com/video/2020/04/19/36604-411363830_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/04/19/36604-411363830_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-36604/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "530MediaFilms",
+        "creator": {
+          "name": "530MediaFilms",
+          "id": 16123359
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1044",
+        "source_id": "pixabay:1044",
+        "provider": "pixabay",
+        "footage_id": "1044",
+        "title": "Pixabay video 1044",
+        "description": "Black-and-white street scene with pedestrians and cars at a Manhattan intersection.",
+        "tags": "New York City, Manhattan, street, intersection, pedestrian, car, traffic, skyscraper, building, avenue, crosswalk, cityscape, urban, black-and-white, monochrome, walking, commute, architecture, downtown, United States, street-level, motion, city street, daily life",
+        "preview_url": "https://cdn.pixabay.com/video/2015/10/16/1044-142621375_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/10/16/1044-142621375_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-1044/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:42696",
+        "source_id": "pixabay:42696",
+        "provider": "pixabay",
+        "footage_id": "42696",
+        "title": "Pixabay video 42696",
+        "description": "People walk through a sunlit urban walkway.",
+        "tags": "pedestrian, walking, people, crowd, city, urban, park, walkway, sidewalk, tree, sunlight, backlight, shadow, daytime, public-space, bicycle, street, plaza, building, traffic-light",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/20/42696-432087106_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/20/42696-432087106_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-42696/",
+        "duration": 9.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "AlexKopeykin",
+        "creator": {
+          "name": "AlexKopeykin",
+          "id": 6178059
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:36603",
+        "source_id": "pixabay:36603",
+        "provider": "pixabay",
+        "footage_id": "36603",
+        "title": "Pixabay video 36603",
+        "description": "Drone view of a Bogot\u00e1 street with a bicycle lane, passing traffic, and urban greenery.",
+        "tags": "bogot\u00e1, drone, city, urban, street, traffic, colombia, bogota, road, bicycle, bike, building",
+        "preview_url": "https://cdn.pixabay.com/video/2020/04/19/36603-411363826_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/04/19/36603-411363826_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-36603/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "530MediaFilms",
+        "creator": {
+          "name": "530MediaFilms",
+          "id": 16123359
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:36620",
+        "source_id": "pixabay:36620",
+        "provider": "pixabay",
+        "footage_id": "36620",
+        "title": "Pixabay video 36620",
+        "description": "Elevated view of a Bogot\u00e1 intersection with bike lanes, crosswalks and green space.",
+        "tags": "bogot\u00e1, drone, city, urban, street, traffic, colombia, bogota, road, bicycle, bike, building, park, architecture",
+        "preview_url": "https://cdn.pixabay.com/video/2020/04/19/36620-411363855_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/04/19/36620-411363855_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-36620/",
+        "duration": 7.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "530MediaFilms",
+        "creator": {
+          "name": "530MediaFilms",
+          "id": 16123359
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:208442",
+        "source_id": "pixabay:208442",
+        "provider": "pixabay",
+        "footage_id": "208442",
+        "title": "Pixabay video 208442",
+        "description": "",
+        "tags": "basketball, hoop, net, urban, street, outdoors, sports, city",
+        "preview_url": "https://cdn.pixabay.com/video/2024/04/18/208442_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/04/18/208442_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-208442/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "JoshuaWoroniecki",
+        "creator": {
+          "name": "JoshuaWoroniecki",
+          "id": 12734309
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:228447",
+        "source_id": "pixabay:228447",
+        "provider": "pixabay",
+        "footage_id": "228447",
+        "title": "Pixabay video 228447",
+        "description": "Sanfte weiche Wellen",
+        "tags": "waves, water, sunset, light, reflection, beautiful, relaxation, wellness, meditation, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2024/08/27/228447_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/08/27/228447_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-228447/",
+        "duration": 8.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "19168820",
+        "creator": {
+          "name": "19168820",
+          "id": 19168820
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:23258",
+        "source_id": "pixabay:23258",
+        "provider": "pixabay",
+        "footage_id": "23258",
+        "title": "Pixabay video 23258",
+        "description": "Crowds stream through Seoul's brightly lit Myeongdong shopping street at night.",
+        "tags": "Seoul, South Korea, Myeongdong, shopping street, pedestrian, crowd, night, evening, city, urban, storefront, neon sign, illuminated, street food, market, tourism, walking, motion blur, timelapse, Korean sign",
+        "preview_url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-23258/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:39183",
+        "source_id": "pixabay:39183",
+        "provider": "pixabay",
+        "footage_id": "39183",
+        "title": "Pixabay video 39183",
+        "description": "Helmeted cyclist in profile riding outdoors in the dark.",
+        "tags": "cyclist, man, bicycle, helmet, cycling, sport, fitness, outdoor, night, darkness, portrait, profile, side view, safety, cycling jersey, athlete, road, low light, streetlight, endurance",
+        "preview_url": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/05/15/39183-421020269_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-39183/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "movadspro",
+        "creator": {
+          "name": "movadspro",
+          "id": 16563646
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:147560",
+        "source_id": "pixabay:147560",
+        "provider": "pixabay",
+        "footage_id": "147560",
+        "title": "Pixabay video 147560",
+        "description": "",
+        "tags": "bicycle, adventure, mountain, nature, scene, outdoors",
+        "preview_url": "https://cdn.pixabay.com/video/2023/01/22/147560-791705573_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/01/22/147560-791705573_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-147560/",
+        "duration": 17.0,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "ukesh012h",
+        "creator": {
+          "name": "ukesh012h",
+          "id": 33041180
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:35839",
+        "source_id": "pixabay:35839",
+        "provider": "pixabay",
+        "footage_id": "35839",
+        "title": "Pixabay video 35839",
+        "description": "A woman rests outside a storefront on a sunlit street in Vietnam.",
+        "tags": "woman, street, Vietnam, Nha Trang, storefront, sitting, resting, sidewalk, urban, travel, Asia, tropical, sunlight, reflection, glass, candid, local life, street scene, tourism, warm light, shop",
+        "preview_url": "https://cdn.pixabay.com/video/2020/04/12/35839-408600481_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/04/12/35839-408600481_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-35839/",
+        "duration": 7.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "sharaed",
+        "creator": {
+          "name": "sharaed",
+          "id": 10850801
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:27268",
+        "source_id": "pixabay:27268",
+        "provider": "pixabay",
+        "footage_id": "27268",
+        "title": "Pixabay video 27268",
+        "description": "Cyclists ride along a quiet, tree-lined road at dusk.",
+        "tags": "cyclist, bicycle, cycling, road, exercise, fitness, helmet, street, tree-lined, sunset, golden-hour, dusk, motion-blur, low-angle, wide-shot, urban, asphalt, outdoor, recreation, traffic-free",
+        "preview_url": "https://cdn.pixabay.com/video/2019/09/27/27268-363287559_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/09/27/27268-363287559_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-27268/",
+        "duration": 30.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "loilamtan",
+        "creator": {
+          "name": "loilamtan",
+          "id": 4659988
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3899",
+        "source_id": "pixabay:3899",
+        "provider": "pixabay",
+        "footage_id": "3899",
+        "title": "Pixabay video 3899",
+        "description": "Rain runs down a window, blurring the city scene in the background.",
+        "tags": "rain, window, raindrop, water, glass, wet, rainfall, reflection, blur, building, street, urban, overcast, gray, weather, windowpane, droplet, streak, interior, storefront",
+        "preview_url": "https://cdn.pixabay.com/video/2016/07/20/3899-175596491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/07/20/3899-175596491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3899/",
+        "duration": 16.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "MilanWulf",
+        "creator": {
+          "name": "MilanWulf",
+          "id": 2066474
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:33397",
+        "source_id": "pixabay:33397",
+        "provider": "pixabay",
+        "footage_id": "33397",
+        "title": "Pixabay video 33397",
+        "description": "A cyclist rides toward the camera as motorcycles pass along a busy street in Nha Trang, Vietnam.",
+        "tags": "bicycle, cyclist, road, traffic, motorcycle, scooter, cycling, commute, street, Vietnam, Nha Trang, city, transportation, helmet, backpack, red shirt, daytime, documentary, urban, oncoming traffic",
+        "preview_url": "https://cdn.pixabay.com/video/2020/03/08/33397-397128345_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/03/08/33397-397128345_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-33397/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "sharaed",
+        "creator": {
+          "name": "sharaed",
+          "id": 10850801
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1260",
+        "source_id": "pixabay:1260",
+        "provider": "pixabay",
+        "footage_id": "1260",
+        "title": "Pixabay video 1260",
+        "description": "A man folds and rides a modern white electric bicycle in an urban setting.",
+        "tags": "electric bicycle, folding bicycle, folding, bicycle, urban mobility, man, commuting, city, portable, compact, innovation, transportation, cycling, ride, white, wheel, handlebar, modern, outdoor, leisure",
+        "preview_url": "https://cdn.pixabay.com/video/2015/11/03/1260-144566593_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/11/03/1260-144566593_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1260/",
+        "duration": 17.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "Vimeo-Free-Videos",
+        "creator": {
+          "name": "Vimeo-Free-Videos",
+          "id": 1283884
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:5277",
+        "source_id": "pixabay:5277",
+        "provider": "pixabay",
+        "footage_id": "5277",
+        "title": "Pixabay video 5277",
+        "description": "Colorful neon lights reflect in the rain on a wet city street.",
+        "tags": "rain, night, wet pavement, reflection, neon light, city street, asphalt, puddle, water, colorful, red, blue, yellow, urban, abstract, close-up, shimmer, light, rainfall, road",
+        "preview_url": "https://cdn.pixabay.com/video/2016/09/14/5277-182817495_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/09/14/5277-182817495_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-5277/",
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "waiguobox",
+        "creator": {
+          "name": "waiguobox",
+          "id": 2405726
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:233867",
+        "source_id": "pixabay:233867",
+        "provider": "pixabay",
+        "footage_id": "233867",
+        "title": "Pixabay video 233867",
+        "description": "Golden waves detail, slow motion",
+        "tags": "ocean, sea, wave, water, sunset, reflection, gold, shiny, splashing, rippled, flowing, water surface, ripple, seascape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/09/29/233867_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/09/29/233867_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-233867/",
+        "duration": 23.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Mario_Krimer",
+        "creator": {
+          "name": "Mario_Krimer",
+          "id": 34815979
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "bus window evening",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:21115",
+        "source_id": "pixabay:21115",
+        "provider": "pixabay",
+        "footage_id": "21115",
+        "title": "Pixabay video 21115",
+        "description": "A city bus passes along a busy street, creating a pronounced motion blur.",
+        "tags": "bus, city bus, public transport, city traffic, city, street, road, traffic, vehicle, movement, motion blur, speed, passing, blue, white, cityscape, transit, transportation, commute, urban infrastructure",
+        "preview_url": "https://cdn.pixabay.com/video/2019/02/01/21115-315137069_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/02/01/21115-315137069_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21115/",
+        "duration": 6.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3134",
+        "source_id": "pixabay:3134",
+        "provider": "pixabay",
+        "footage_id": "3134",
+        "title": "Pixabay video 3134",
+        "description": "Nighttime cityscape with illuminated skyscrapers and a busy street.",
+        "tags": "city, night, cityscape, skyline, skyscraper, high-rise, office building, downtown, urban, architecture, street, traffic, vehicle, streetlight, window light, business district, evening, illuminated, elevated view, nighttime",
+        "preview_url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3134/",
+        "duration": 54.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Life-Of-Vids",
+        "creator": {
+          "name": "Life-Of-Vids",
+          "id": 1282862
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:7260",
+        "source_id": "pixabay:7260",
+        "provider": "pixabay",
+        "footage_id": "7260",
+        "title": "Pixabay video 7260",
+        "description": "Brooklyn Bridge and the Manhattan skyline at night, with visitors along the waterfront.",
+        "tags": "New York City, Brooklyn Bridge, Manhattan, night, cityscape, skyline, suspension bridge, architecture, skyscraper, waterfront, East River, promenade, visitor, silhouette, illumination, urban, tourism, travel, evening, window light",
+        "preview_url": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-7260/",
+        "duration": 15.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:318540",
+        "source_id": "pixabay:318540",
+        "provider": "pixabay",
+        "footage_id": "318540",
+        "title": "Pixabay video 318540",
+        "description": "Die Sonne geht, das Windrad dreht \ud83d\ude35\u200d\ud83d\udcab",
+        "tags": "sun, heaven, clouds, evening sky, evening atmosphere, windmill, wind energy, rotate, power generation",
+        "preview_url": "https://cdn.pixabay.com/video/2025/11/28/318540_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/11/28/318540_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-318540/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "19168820",
+        "creator": {
+          "name": "19168820",
+          "id": 19168820
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:142755",
+        "source_id": "pixabay:142755",
+        "provider": "pixabay",
+        "footage_id": "142755",
+        "title": "Pixabay video 142755",
+        "description": "",
+        "tags": "bus, riding, passenger, race, city bus, republic of korea",
+        "preview_url": "https://cdn.pixabay.com/video/2022/12/13/142755-780943401_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/12/13/142755-780943401_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-142755/",
+        "duration": 45.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:153976",
+        "source_id": "pixabay:153976",
+        "provider": "pixabay",
+        "footage_id": "153976",
+        "title": "Pixabay video 153976",
+        "description": "Cinematic sunset time-lapse showing crepuscular rays breaking through a dramatic cloud layer. The glowing sun drops slowly behind distant mountains, casting long sunbeams across an orange and blue twilight sky over a vast valley. Scenic evening transition in nature.",
+        "tags": "sunset, sea, sun, evening atmosphere, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-153976/",
+        "duration": 21.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:148594",
+        "source_id": "pixabay:148594",
+        "provider": "pixabay",
+        "footage_id": "148594",
+        "title": "Pixabay video 148594",
+        "description": "",
+        "tags": "fire, evening, nature, forest, autumn, romance, love",
+        "preview_url": "https://cdn.pixabay.com/video/2023/01/30/148594-794221537_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/01/30/148594-794221537_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-148594/",
+        "duration": 20.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Domka_1611",
+        "creator": {
+          "name": "Domka_1611",
+          "id": 32991261
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:6962",
+        "source_id": "pixabay:6962",
+        "provider": "pixabay",
+        "footage_id": "6962",
+        "title": "Pixabay video 6962",
+        "description": "Starry night sky above a mountain ridge near Gurnigel in the Swiss Alps.",
+        "tags": "stars, long exposure, starry sky, heaven, evening sky, landscape, mountains, evening atmosphere, universe, nature, alps, switzerland, gurnigel, gantric, timelaps, earth day",
+        "preview_url": "https://cdn.pixabay.com/video/2016/12/31/6962-197634410_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/12/31/6962-197634410_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-6962/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "TeeFarm",
+        "creator": {
+          "name": "TeeFarm",
+          "id": 199315
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:132932",
+        "source_id": "pixabay:132932",
+        "provider": "pixabay",
+        "footage_id": "132932",
+        "title": "Pixabay video 132932",
+        "description": "",
+        "tags": "sunset, sea, boat, sun, evening, nature, night",
+        "preview_url": "https://cdn.pixabay.com/video/2022/09/29/132932-755272963_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/09/29/132932-755272963_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-132932/",
+        "duration": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "u_zwlh4zbli2",
+        "creator": {
+          "name": "u_zwlh4zbli2",
+          "id": 30068386
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2165",
+        "source_id": "pixabay:2165",
+        "provider": "pixabay",
+        "footage_id": "2165",
+        "title": "Pixabay video 2165",
+        "description": "Cars and trucks travel along a highway in a tilt-shift miniature effect.",
+        "tags": "car, highway, traffic, vehicle, driving, road, truck, bus, commuting, motion, time-lapse, tilt-shift, miniature-effect, telephoto, elevated-view, lane, asphalt, transport, blur, daylight",
+        "preview_url": "https://cdn.pixabay.com/video/2016/02/14/2165-155327596_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/02/14/2165-155327596_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2165/",
+        "duration": 60.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "VariousPhotography",
+        "creator": {
+          "name": "VariousPhotography",
+          "id": 1860391
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:215268",
+        "source_id": "pixabay:215268",
+        "provider": "pixabay",
+        "footage_id": "215268",
+        "title": "Pixabay video 215268",
+        "description": "",
+        "tags": "city, bridge, bus",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/04/215268_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/04/215268_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-215268/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "JamesBarley1985",
+        "creator": {
+          "name": "JamesBarley1985",
+          "id": 44219061
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3681",
+        "source_id": "pixabay:3681",
+        "provider": "pixabay",
+        "footage_id": "3681",
+        "title": "Pixabay video 3681",
+        "description": "A woman relaxes on a bed while watching a tropical sunset through a large window.",
+        "tags": "woman, bedroom, bed, window, tropical, island, sunset, palm tree, ocean view, balcony, landscape, relaxation, sitting, window view, silhouette, summer, travel, resort, turquoise skirt, evening",
+        "preview_url": "https://cdn.pixabay.com/video/2016/07/01/3681-173505067_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/07/01/3681-173505067_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3681/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Skylent",
+        "creator": {
+          "name": "Skylent",
+          "id": 2646302
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:28236",
+        "source_id": "pixabay:28236",
+        "provider": "pixabay",
+        "footage_id": "28236",
+        "title": "Pixabay video 28236",
+        "description": "Raindrops stream down a blue window, blurring the dark city outside.",
+        "tags": "rain, raindrop, window, glass, water, droplet, rainfall, water-streak, wet, weather, blue, beautiful wallpaper, dark, reflection, blur, building, city, storm, gloomy, close-up, background, rain on window",
+        "preview_url": "https://cdn.pixabay.com/video/2019/10/24/28236-368501609_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/10/24/28236-368501609_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-28236/",
+        "duration": 15.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "lawlaw91",
+        "creator": {
+          "name": "lawlaw91",
+          "id": 7186072
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:367164",
+        "source_id": "pixabay:367164",
+        "provider": "pixabay",
+        "footage_id": "367164",
+        "title": "Pixabay video 367164",
+        "description": "",
+        "tags": "landscape, evening, river, railway bridge, osaka suburbs, train, bats, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2026/07/29/367164_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/07/29/367164_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-367164/",
+        "duration": 19.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:26790",
+        "source_id": "pixabay:26790",
+        "provider": "pixabay",
+        "footage_id": "26790",
+        "title": "Pixabay video 26790",
+        "description": "Soft foxtail grass plumes sway gently in the evening light.",
+        "tags": "grass, evening, gentle, wind, movement, nature, beauty, contrast, live wallpaper",
+        "preview_url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-26790/",
+        "duration": 8.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "SamuelFJohanns",
+        "creator": {
+          "name": "SamuelFJohanns",
+          "id": 1207793
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:29507",
+        "source_id": "pixabay:29507",
+        "provider": "pixabay",
+        "footage_id": "29507",
+        "title": "Pixabay video 29507",
+        "description": "Buses arrive and depart at Liverpool's Queen Square station at night.",
+        "tags": "Liverpool, Queen Square, bus, bus station, double-decker bus, public transport, night, city, street, traffic, urban, streetlight, building, bicycle, bicycle rack, railing, travel, England, nighttime, movement",
+        "preview_url": "https://cdn.pixabay.com/video/2019/11/26/29507-375947255_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/11/26/29507-375947255_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-29507/",
+        "duration": 36.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "pauldaley1977",
+        "creator": {
+          "name": "pauldaley1977",
+          "id": 10215152
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:21437",
+        "source_id": "pixabay:21437",
+        "provider": "pixabay",
+        "footage_id": "21437",
+        "title": "Pixabay video 21437",
+        "description": "Red double-decker buses and vans travel along a busy London street.",
+        "tags": "London, England, street, traffic, bus, double-decker bus, red bus, public transport, van, delivery van, road, city, urban, vehicle, traffic sign, lane marking, leafless tree, moving, commute, British",
+        "preview_url": "https://cdn.pixabay.com/video/2019/02/15/21437-317457594_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/02/15/21437-317457594_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21437/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "lizmavor",
+        "creator": {
+          "name": "lizmavor",
+          "id": 11592643
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:319751",
+        "source_id": "pixabay:319751",
+        "provider": "pixabay",
+        "footage_id": "319751",
+        "title": "Pixabay video 319751",
+        "description": "",
+        "tags": "landscape, mountains, japan's northern alps, sea of clouds, mt jonen, evening, natural",
+        "preview_url": "https://cdn.pixabay.com/video/2025/12/04/319751_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/12/04/319751_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-319751/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31787",
+        "source_id": "pixabay:31787",
+        "provider": "pixabay",
+        "footage_id": "31787",
+        "title": "Pixabay video 31787",
+        "description": "Heavy evening traffic moves slowly through the streets of Bangkok.",
+        "tags": "Bangkok, Thailand, traffic, traffic-jam, city, street, car, taxi, tuk-tuk, motorcycle, bus, van, road, evening, night, high-angle, urban, tail-light, rush-hour, reflection, building",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/30/31787-388997508_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/30/31787-388997508_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31787/",
+        "duration": 26.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Expatsiam",
+        "creator": {
+          "name": "Expatsiam",
+          "id": 1490930
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:18386",
+        "source_id": "pixabay:18386",
+        "provider": "pixabay",
+        "footage_id": "18386",
+        "title": "Pixabay video 18386",
+        "description": "An illuminated ferris wheel rises above the historic city center at dusk.",
+        "tags": "ferris wheel, architecture, cityscape, downtown, dusk, evening, landmark, tourism, travel, square, night, illumination, amusement ride, historic building, city, European city, urban, light, wheel, evening illumination",
+        "preview_url": "https://cdn.pixabay.com/video/2018/09/23/18386-291585298_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/09/23/18386-291585298_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-18386/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Nature-Stock-Footage",
+        "creator": {
+          "name": "Nature-Stock-Footage",
+          "id": 10096666
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31967",
+        "source_id": "pixabay:31967",
+        "provider": "pixabay",
+        "footage_id": "31967",
+        "title": "Pixabay video 31967",
+        "description": "Night traffic in Bangkok as a bus, taxis and motorcycles move along a wet city street.",
+        "tags": "urban traffic, Bangkok, Thailand, night, street, city bus, taxi, car, motorcycle, pedestrian, sidewalk, public transport, commute, traffic congestion, wet road, headlight, reflection, elevated roadway, city, passing, evening traffic",
+        "preview_url": "https://cdn.pixabay.com/video/2020/02/05/31967-389724733_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/02/05/31967-389724733_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31967/",
+        "duration": 38.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Expatsiam",
+        "creator": {
+          "name": "Expatsiam",
+          "id": 1490930
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:38590",
+        "source_id": "pixabay:38590",
+        "provider": "pixabay",
+        "footage_id": "38590",
+        "title": "Pixabay video 38590",
+        "description": "A bus arrives at a busy stop on a South Korean city street.",
+        "tags": "bus, bus stop, urban street, public transport, traffic, car, pedestrian, intersection, road, city, South Korea, Korean sign, traffic light, storefront, crosswalk, commute, daytime, orange, vehicle, passing",
+        "preview_url": "https://cdn.pixabay.com/video/2020/05/09/38590-418590043_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/05/09/38590-418590043_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-38590/",
+        "duration": 49.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:84973",
+        "source_id": "pixabay:84973",
+        "provider": "pixabay",
+        "footage_id": "84973",
+        "title": "Pixabay video 84973",
+        "description": "",
+        "tags": "people, sunset, stroll, moscow, glare, sky, culture park, evening, walk, park of culture, live wallpaper",
+        "preview_url": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-84973/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "alexborodai",
+        "creator": {
+          "name": "alexborodai",
+          "id": 22916014
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:186070",
+        "source_id": "pixabay:186070",
+        "provider": "pixabay",
+        "footage_id": "186070",
+        "title": "Pixabay video 186070",
+        "description": "",
+        "tags": "ocean, waves, rocks, beach, dawn, dusk, evening, reflection, scenic, sea, seascape, seashore, summer, sunset, water",
+        "preview_url": "https://cdn.pixabay.com/video/2023/10/22/186070-876973719_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/10/22/186070-876973719_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-186070/",
+        "duration": 25.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Mario_Krimer",
+        "creator": {
+          "name": "Mario_Krimer",
+          "id": 34815979
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:142751",
+        "source_id": "pixabay:142751",
+        "provider": "pixabay",
+        "footage_id": "142751",
+        "title": "Pixabay video 142751",
+        "description": "",
+        "tags": "road, bus, city, traffic, daily life, goyang, republic of korea",
+        "preview_url": "https://cdn.pixabay.com/video/2022/12/13/142751-780943387_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/12/13/142751-780943387_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-142751/",
+        "duration": 34.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:189290",
+        "source_id": "pixabay:189290",
+        "provider": "pixabay",
+        "footage_id": "189290",
+        "title": "Pixabay video 189290",
+        "description": "",
+        "tags": "raindrop, drops, rain, window, window glass, wet, glass",
+        "preview_url": "https://cdn.pixabay.com/video/2023/11/16/189290-885321799_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/11/16/189290-885321799_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-189290/",
+        "duration": 27.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3514",
+        "source_id": "pixabay:3514",
+        "provider": "pixabay",
+        "footage_id": "3514",
+        "title": "Pixabay video 3514",
+        "description": "Urban traffic in Madrid with buses and a scooter in warm, blurred footage.",
+        "tags": "traffic, city, bus, city-bus, public-transport, scooter, street, road, vehicle, urban, pedestrian, commute, Madrid, Spain, motion-blur, fast-motion, warm-light, summer, intersection, vintage, traffic-congestion, transportation",
+        "preview_url": "https://cdn.pixabay.com/video/2016/06/21/3514-171709747_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/06/21/3514-171709747_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3514/",
+        "duration": 9.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "josemdelaa",
+        "creator": {
+          "name": "josemdelaa",
+          "id": 2004715
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:237249",
+        "source_id": "pixabay:237249",
+        "provider": "pixabay",
+        "footage_id": "237249",
+        "title": "Pixabay video 237249",
+        "description": "a ship at sea in complete calm during sunset, filmed on a drone",
+        "tags": "ship, vessel, sea, boat, ocean, water, port, transport, sunset, calm, silence, evening, bay, calmness, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/10/20/237249_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/10/20/237249_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-237249/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Valentin_Aleksandrov",
+        "creator": {
+          "name": "Valentin_Aleksandrov",
+          "id": 33184095
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:226354",
+        "source_id": "pixabay:226354",
+        "provider": "pixabay",
+        "footage_id": "226354",
+        "title": "Pixabay video 226354",
+        "description": "",
+        "tags": "sunset, sun, evening, evening atmosphere, thunderclouds, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2024/08/14/226354_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/08/14/226354_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-226354/",
+        "duration": 30.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:38389",
+        "source_id": "pixabay:38389",
+        "provider": "pixabay",
+        "footage_id": "38389",
+        "title": "Pixabay video 38389",
+        "description": "A vinyl record spins on a turntable in soft window light.",
+        "tags": "turntable, vinyl record, record player, spinning, stylus, tonearm, music, audio, retro, vintage, analog, listening, close-up, home, window, backlight, black, red, rotating, equipment, evening",
+        "preview_url": "https://cdn.pixabay.com/video/2020/05/07/38389-418005848_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/05/07/38389-418005848_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-38389/",
+        "duration": 16.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "coverr",
+    "query": "sunlight staircase",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "bicycle street reflection",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "bus window evening",
+    "candidates": []
+  }
+]

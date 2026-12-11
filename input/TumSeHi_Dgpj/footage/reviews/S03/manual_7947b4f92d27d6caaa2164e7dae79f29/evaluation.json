@@ -1,0 +1,237 @@
+{
+  "candidate_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+  "source_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+  "shot_id": "S03",
+  "shot_fingerprint": "7747072698ba4ad79717806b3572ac748476c765c558d2f5605809c370ef3d64",
+  "candidate": {
+    "candidate_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+    "source_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+    "provider": "manual",
+    "footage_id": "7947b4f92d27d6caaa2164e7dae79f29",
+    "title": "Sunset Sea View | Mumbai",
+    "description": "Sunset Sea View | Mumbai",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/",
+    "duration": 11.526667,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "Sphotoedit",
+    "creator": {
+      "name": "Sphotoedit"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Sphotoedit"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_03.mp4",
+    "md5": "7947b4f92d27d6caaa2164e7dae79f29",
+    "sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "mumbai",
+      "sea",
+      "sunset"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 13.0,
+    "visual_score": null
+  },
+  "score": 90,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_03.mp4",
+    "clip_sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+    "shot_id": "S03",
+    "shot_fingerprint": "7747072698ba4ad79717806b3572ac748476c765c558d2f5605809c370ef3d64",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 11.526667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 10.5,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\00_context.jpg",
+        "sha256": "76cdc4336ef4050d7962d47801b8a71f895a2cadab13c77cc6fc579e7cc4ec6c",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\00_crop.jpg",
+        "sha256": "76cdc4336ef4050d7962d47801b8a71f895a2cadab13c77cc6fc579e7cc4ec6c",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\01_context.jpg",
+        "sha256": "985bb78cfb9bcd6e307d69b3d18f198cfc288ad000ba33e77bf90daccace6c2f",
+        "time": 2.8425
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\01_crop.jpg",
+        "sha256": "985bb78cfb9bcd6e307d69b3d18f198cfc288ad000ba33e77bf90daccace6c2f",
+        "time": 2.8425
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\02_context.jpg",
+        "sha256": "b220b0e363d264c007c8d5761b0f0746baf50e6fc2f9bc23556ec5cecfb33bf6",
+        "time": 5.445
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\02_crop.jpg",
+        "sha256": "b220b0e363d264c007c8d5761b0f0746baf50e6fc2f9bc23556ec5cecfb33bf6",
+        "time": 5.445
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\03_context.jpg",
+        "sha256": "474eb82ed6601b565d55ecdb22f809fc9017005adef38fbcdf8b1c05a5f885c5",
+        "time": 8.0475
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\03_crop.jpg",
+        "sha256": "474eb82ed6601b565d55ecdb22f809fc9017005adef38fbcdf8b1c05a5f885c5",
+        "time": 8.0475
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\04_context.jpg",
+        "sha256": "4c1af48d215bf210dd29926308a3af7cdf41e8dd307fdd1de068973719623dbd",
+        "time": 10.65
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\04_crop.jpg",
+        "sha256": "4c1af48d215bf210dd29926308a3af7cdf41e8dd307fdd1de068973719623dbd",
+        "time": 10.65
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\motion.jpg",
+      "sha256": "28efcf64d14015510ce23b8ba8eb54864779a2149c21ddef9b19e2e4fd8896ba",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S03\\manual_7947b4f92d27d6caaa2164e7dae79f29\\frames.jpg",
+      "sha256": "fbdc8636c776b91d995e01c0cde4dae3d1b2a09e3cb95e3fe8c233febe90d7f1"
+    },
+    "statistics": {
+      "luminance": 0.5564,
+      "temperature": 0.0608,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0434,
+      "lyric_edge_density": 0.0008,
+      "sampled_motion_difference": 0.0195
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "7bcdcab2b0da4d95ff6e10c9f94a85bcdbc216c63d5cde0623a2e1325b8e02d2"
+  },
+  "review": {
+    "evidence_id": "7bcdcab2b0da4d95ff6e10c9f94a85bcdbc216c63d5cde0623a2e1325b8e02d2",
+    "clip_sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+    "shot_fingerprint": "7747072698ba4ad79717806b3572ac748476c765c558d2f5605809c370ef3d64",
+    "reviewer": "Codex actual five context/crop pairs,18ordered motion samples and revised composed phone previews2026-12-09",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 22,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Ripples and surface patterns move coherently with slight camera breathing; hazy small sun and distant horizon stable across five pairs and18motion samples. No accelerated sun or clouds.",
+      "reference_similarity": "Quiet shore-level observed sea with ordinary haze; restrained framing and original detail, no detached drone or synthetic panorama.",
+      "emotional_relevance": "Open water supports Tum se hi and a calm continuation after the sung hook.",
+      "composition": "Initial.28text crossed the small sun. Same typography moved to.18/.205 in broad sky above sun/horizon; actual revised phone previews checked red/white readability with existing per-shot gamma1.7.",
+      "framing_motion": "Native1080x1920first stream59.94fps, normal speed1, source.2-10.7s. Natural wave motion, no loop/freeze or source cut in reviewed samples."
+    },
+    "notes": "Actual frame/motion-sheet inspection only; sparse-sample limitations retained. No provenance certification/full-playback claim. Final text positions checked in composed phone frames; initial plan statistics region is only a screening aid."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

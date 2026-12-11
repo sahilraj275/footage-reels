@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:375838",
+  "source_id": "pixabay:375838",
+  "provider": "pixabay",
+  "footage_id": "375838",
+  "title": "Pixabay video 375838",
+  "description": "",
+  "tags": "cable car, mountain, point of view, travel, transportation, high angle view, nature, ski lift, europe, valley, summer, adventure, journey, riding, sky, overhead cable car, european alps, landscape - scenery, scenics - nature, moving up, green color, meadow, switzerland, mountains, alps",
+  "preview_url": "https://cdn.pixabay.com/video/2026/09/12/375838_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2026/09/12/375838_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-375838/",
+  "duration": 41.174467,
+  "width": 2160,
+  "height": 3840,
+  "orientation": "vertical",
+  "author": "Matthias_Groeneveld",
+  "creator": {
+    "name": "Matthias_Groeneveld",
+    "id": 4535957
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_375838.mp4",
+  "md5": "2398f0d7c131b7d528e33562c0cdc2a3",
+  "sha256": "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b"
+}

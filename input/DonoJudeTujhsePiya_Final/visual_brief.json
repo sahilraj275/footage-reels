@@ -1,0 +1,123 @@
+{
+  "title": "Tera Mera Hai Pyar Amar - Wide Travel Final",
+  "duration": 27.609932,
+  "previous_reel": "YourPath_AlreadyPlanned_LampReview",
+  "analysis": {
+    "meaning": "The light of the world and of love are tied to the beloved; the singer expresses distinctive enduring devotion.",
+    "lyrical_context": "New downloaded recording, dual hi/ur medium ASR completed. Roman text cross-checked against published song lyrics. Recording singer/version not independently matched; final closing word bala/bhala and held-note onsets need recheck before production text.",
+    "emotional_progression": "Warm recognition, connectedness, wandering, quiet certainty, enduring care, a peaceful close.",
+    "musical_intensity": "Sung phrases and held notes detected by dual ASR; cut boundaries are approximate segment onsets, not a completed vocal-energy/beat alignment or independent listening verdict. Avoid rushed micro-cuts.",
+    "nostalgia": "Ordinary ground-level travel memories from a Kashmir-like mountain trip.",
+    "romantic_melancholic_atmosphere": "Tender warm devotion inferred from verified lyrical meaning; not a breakup or grief story.",
+    "story": "A human traveller looks across open skies, green mountains and lake valleys; love feels as wide as the landscape."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 4.85,
+      "lyrics": "Noor-e-jahaan aur noor-e-mohabbat",
+      "emotional_intent": "The light of the world and of love.",
+      "scene": "Wide green mountain valley with low clouds, viewed from a roadside or meadow; horizon low and sky open.",
+      "lighting": "Soft natural overcast or afternoon light.",
+      "palette": "Rich muted green slopes and pale blue-grey cloud sky.",
+      "perspective": "Ground-level stationary human travel viewpoint; no drone.",
+      "movement": "Real clouds and subtle hand-held breathing, no timelapse.",
+      "lyric_region": [
+        0.12,
+        0.12,
+        0.88,
+        0.48
+      ],
+      "search_queries": [
+        "kashmir mountains valley",
+        "green mountains clouds",
+        "mountain valley landscape"
+      ],
+      "source_preference": "online",
+      "source_status": "Exact source approved in motion direction preview followed by explicit final+sync request. Full-length interval and lyric overlays require technical/visual review."
+    },
+    {
+      "id": "S02",
+      "start": 4.85,
+      "end": 9.4,
+      "lyrics": "Dono jude tujhse piya",
+      "emotional_intent": "Both are connected to you.",
+      "scene": "Actual cable-car passenger view across a green mountain valley; identifiable cables and tower establish human travel viewpoint.",
+      "lighting": "Natural diffuse daylight.",
+      "palette": "Soft green grass and cool grey-blue distant hills.",
+      "perspective": "Real passenger viewpoint, not drone.",
+      "movement": "Natural slow cable-car travel; no artificial camera motion.",
+      "lyric_region": [
+        0.12,
+        0.12,
+        0.88,
+        0.48
+      ],
+      "search_queries": [
+        "green meadow mountains",
+        "hiking green valley",
+        "mountain meadow landscape"
+      ],
+      "source_preference": "online",
+      "source_status": "Exact source approved in motion direction preview followed by explicit final+sync request. Full-length interval and lyric overlays require technical/visual review."
+    },
+    {
+      "id": "S03",
+      "start": 9.4,
+      "end": 18.58,
+      "lyrics": "Paagal ya jogi mujhko kaho tum / Haan mera ishq sabse juda",
+      "emotional_intent": "Call me mad or a wanderer; love remains sincere.",
+      "scene": "Wide forward view from a passenger boat between distant lakeside houses and mountains; real boatman/traveller in environment, open sky for text.",
+      "lighting": "Cloudy soft daylight.",
+      "palette": "Muted green-blue water and cream distant houses.",
+      "perspective": "Real seated passenger viewpoint; no aerial or staged commercial pose.",
+      "movement": "Smooth natural passenger-boat movement.",
+      "lyric_region": [
+        0.12,
+        0.12,
+        0.88,
+        0.48
+      ],
+      "search_queries": [
+        "boat lake houses mountains",
+        "kashmir lake boat",
+        "srinagar boat lake"
+      ],
+      "source_preference": "library",
+      "source_status": "Exact source approved in motion direction preview followed by explicit final+sync request. Full-length interval and lyric overlays require technical/visual review."
+    },
+    {
+      "id": "S04",
+      "start": 18.58,
+      "end": 27.609932,
+      "lyrics": "Teri hi khaatir loon sau janam main / Chahe ho jo bhi bhala",
+      "emotional_intent": "Steady devotion regardless of what comes.",
+      "scene": "Wide layered mountain ridges and distant low cloud or haze, viewed naturally from a lookout, no close-up foreground.",
+      "lighting": "Quiet late-afternoon natural light.",
+      "palette": "Muted green/blue-grey layers and soft pale sky.",
+      "perspective": "Ground-level wide outlook; no aerial.",
+      "movement": "Real-time subtle cloud movement or stable natural view.",
+      "lyric_region": [
+        0.12,
+        0.12,
+        0.88,
+        0.48
+      ],
+      "search_queries": [
+        "mountain layers clouds",
+        "mountain valley haze",
+        "mountains landscape sunset"
+      ],
+      "source_preference": "library",
+      "source_status": "Exact source approved in motion direction preview followed by explicit final+sync request. Full-length interval and lyric overlays require technical/visual review."
+    }
+  ],
+  "pitch_stage": "User authorized final lyrics video and Drive sync after reviewing four-source motion preview",
+  "nature_request": "User specifically asked to include nature shots; this pitch is all nature-led.",
+  "typography": "Established Bebas Roman ghost words + shaped Urdu Nastaliq. Full opening Urdu hook at frame0, sung onsets, clear sky and high-contrast readable text. Wide approved framing retained without added camera push.",
+  "timing_status": "Approximate dual-ASR phrase boundaries, refine sung onsets before final cuts",
+  "sourcing": "Preserve exact four previewed IDs/bytes/crops:370552,375838,Pexels15232112,153976. Two online sources and two existing library sources; no re-selection.",
+  "user_feedback": "All six prior shots rejected. No close-up flowers. Wide views, clouds, mountain greenery, Kashmir-like landscape and human-filmed travel footage; lyric readability determines composition. Moving review rather than static stock-image sheet.",
+  "source_approval": "give me the final video with lyrics on the screen and sync to the drive"
+}

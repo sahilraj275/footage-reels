@@ -1,0 +1,4606 @@
+[
+  {
+    "provider": "pixabay",
+    "query": "india railway platform",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:139303",
+        "source_id": "pixabay:139303",
+        "provider": "pixabay",
+        "footage_id": "139303",
+        "title": "Pixabay video 139303",
+        "description": "",
+        "tags": "railway, train, shiva, platform, crossing, travel, transportation, bridge, track, rails, bombay, india",
+        "preview_url": "https://cdn.pixabay.com/video/2022/11/16/139303-772062186_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/11/16/139303-772062186_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-139303/",
+        "duration": 49.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "sharmavinnu0",
+        "creator": {
+          "name": "sharmavinnu0",
+          "id": 1033782
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:32031",
+        "source_id": "pixabay:32031",
+        "provider": "pixabay",
+        "footage_id": "32031",
+        "title": "Pixabay video 32031",
+        "description": "A red passenger train arrives at a Jerusalem station beside tactile platform paving.",
+        "tags": "train, railway, platform, Israel, Jerusalem, passenger-train, public-transport, station, arrival, motion, night, underground, tactile-paving, low-angle, perspective, red, railway-platform, station-sign, welcome, Hebrew, Arabic",
+        "preview_url": "https://cdn.pixabay.com/video/2020/02/06/32031-390497705_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/02/06/32031-390497705_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-32031/",
+        "duration": 31.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "M_N_A",
+        "creator": {
+          "name": "M_N_A",
+          "id": 14670194
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1003",
+        "source_id": "pixabay:1003",
+        "provider": "pixabay",
+        "footage_id": "1003",
+        "title": "Pixabay video 1003",
+        "description": "A black-and-white subway train passes a platform at an urban station.",
+        "tags": "subway, metro, train, station, platform, railway, transit, urban, underground, motion blur, black-and-white, monochrome, passing, transportation, public transport, bench, empty, city, travel, railcar",
+        "preview_url": "https://cdn.pixabay.com/video/2015/10/16/1003-142621162_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/10/16/1003-142621162_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-1003/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:50458",
+        "source_id": "pixabay:50458",
+        "provider": "pixabay",
+        "footage_id": "50458",
+        "title": "Pixabay video 50458",
+        "description": "",
+        "tags": "train, road, railroad, platform, travel, transportation, urban, transport, rail, railway, track, electric, speed, passenger, locomotive",
+        "preview_url": "https://cdn.pixabay.com/video/2020/09/20/50458-460509261_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/09/20/50458-460509261_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-50458/",
+        "duration": 44.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "svetjekolem",
+        "creator": {
+          "name": "svetjekolem",
+          "id": 16856949
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2213",
+        "source_id": "pixabay:2213",
+        "provider": "pixabay",
+        "footage_id": "2213",
+        "title": "Pixabay video 2213",
+        "description": "A passenger train speeds along the tracks beside a brick building.",
+        "tags": "train, passenger train, railway, railway track, rail transport, locomotive, electric train, train carriage, passing, motion blur, speed, commute, travel, transportation, overhead wire, railway infrastructure, brick building, urban, trackside, red, gray",
+        "preview_url": "https://cdn.pixabay.com/video/2016/02/20/2213-156227801_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/02/20/2213-156227801_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2213/",
+        "duration": 13.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "VariousPhotography",
+        "creator": {
+          "name": "VariousPhotography",
+          "id": 1860391
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:9005",
+        "source_id": "pixabay:9005",
+        "provider": "pixabay",
+        "footage_id": "9005",
+        "title": "Pixabay video 9005",
+        "description": "A forward-facing ride speeds through illuminated underground metro tunnels along the tracks.",
+        "tags": "subway, tunnel, railway, track, rail, underground, transit, train, perspective, motion, travel, speed, infrastructure, urban, light, concrete, electric, commute, tunnel lighting, point-of-view, railway track",
+        "preview_url": "https://cdn.pixabay.com/video/2017/05/06/9005-216332135_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/05/06/9005-216332135_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-9005/",
+        "duration": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "tiburi",
+        "creator": {
+          "name": "tiburi",
+          "id": 2851152
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:367164",
+        "source_id": "pixabay:367164",
+        "provider": "pixabay",
+        "footage_id": "367164",
+        "title": "Pixabay video 367164",
+        "description": "",
+        "tags": "landscape, evening, river, railway bridge, osaka suburbs, train, bats, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2026/07/29/367164_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/07/29/367164_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-367164/",
+        "duration": 19.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:7502",
+        "source_id": "pixabay:7502",
+        "provider": "pixabay",
+        "footage_id": "7502",
+        "title": "Pixabay video 7502",
+        "description": "A red regional train passes freight tank cars at a railway station.",
+        "tags": "Germany, railway station, welcome, railway, train, passenger train, freight train, tanker car, platform, rail track, overhead wire, electric train, arrival, passing, red, transportation, railway infrastructure, bridge, cloudy, regional train, motion",
+        "preview_url": "https://cdn.pixabay.com/video/2017/01/24/7502-200794610_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/01/24/7502-200794610_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-7502/",
+        "duration": 29.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Train_Video",
+        "creator": {
+          "name": "Train_Video",
+          "id": 4305534
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2299",
+        "source_id": "pixabay:2299",
+        "provider": "pixabay",
+        "footage_id": "2299",
+        "title": "Pixabay video 2299",
+        "description": "Black-and-white footage of a subway train speeding through a station with motion blur.",
+        "tags": "subway, metro, train, railway, transit, public transport, platform, station, underground, urban, commute, motion blur, moving, speed, monochrome, black-and-white, side view, train window, railcar, electric train",
+        "preview_url": "https://cdn.pixabay.com/video/2016/02/29/2299-157183618_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/02/29/2299-157183618_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2299/",
+        "duration": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31777",
+        "source_id": "pixabay:31777",
+        "provider": "pixabay",
+        "footage_id": "31777",
+        "title": "Pixabay video 31777",
+        "description": "Commuters wait and board a metro train at a busy Bangkok station.",
+        "tags": "metro, Bangkok, Thailand, train, passenger, commuter, platform, crowd, boarding, public transport, station, rush hour, railway, transit, train door, waiting, urban, commute, station staff, face mask",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/30/31777-388997457_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/30/31777-388997457_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31777/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Expatsiam",
+        "creator": {
+          "name": "Expatsiam",
+          "id": 1490930
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3178",
+        "source_id": "pixabay:3178",
+        "provider": "pixabay",
+        "footage_id": "3178",
+        "title": "Pixabay video 3178",
+        "description": "Passenger trains and travelers at a railway station, viewed from above.",
+        "tags": "train, railway station, passenger train, platform, railway track, railcar, passenger, traveler, walking, commuting, public transport, travel, departure, railway, overhead view, station canopy, footbridge, sunlight, urban, railway network, commuter",
+        "preview_url": "https://cdn.pixabay.com/video/2016/05/12/3178-166339003_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/05/12/3178-166339003_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3178/",
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31511",
+        "source_id": "pixabay:31511",
+        "provider": "pixabay",
+        "footage_id": "31511",
+        "title": "Pixabay video 31511",
+        "description": "A metro train passes through an underground station as commuters walk along the platform.",
+        "tags": "Budapest, metro, Hungary, train, subway, platform, station, underground, commuter, passenger, walking, motion-blur, transit, urban, railway, electric-train, column, interior, fluorescent-light, travel",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/23/31511-387662243_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/23/31511-387662243_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31511/",
+        "duration": 21.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "tiburi",
+        "creator": {
+          "name": "tiburi",
+          "id": 2851152
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:199958",
+        "source_id": "pixabay:199958",
+        "provider": "pixabay",
+        "footage_id": "199958",
+        "title": "Pixabay video 199958",
+        "description": "",
+        "tags": "mountain, himalayas, himachal, shiva, manali, travel, india, falls, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-199958/",
+        "duration": 23.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "HarshitAggarwal",
+        "creator": {
+          "name": "HarshitAggarwal",
+          "id": 42294966
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:177314",
+        "source_id": "pixabay:177314",
+        "provider": "pixabay",
+        "footage_id": "177314",
+        "title": "Pixabay video 177314",
+        "description": "",
+        "tags": "train, railway bridge, local railway, sea, estuary, evening, japan, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/08/23/177314-857365374_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/08/23/177314-857365374_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-177314/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:177315",
+        "source_id": "pixabay:177315",
+        "provider": "pixabay",
+        "footage_id": "177315",
+        "title": "Pixabay video 177315",
+        "description": "",
+        "tags": "train, railway bridge, sea, estuary, local railway, rice, landscape, trip, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2023/08/23/177315-857365376_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/08/23/177315-857365376_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-177315/",
+        "duration": 9.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:387491",
+        "source_id": "pixabay:387491",
+        "provider": "pixabay",
+        "footage_id": "387491",
+        "title": "Pixabay video 387491",
+        "description": "",
+        "tags": "india, shiva, varanasi, festival, music, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2026/11/06/387491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-387491/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "u_x477jyb5tc",
+        "creator": {
+          "name": "u_x477jyb5tc",
+          "id": 58450520
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2229",
+        "source_id": "pixabay:2229",
+        "provider": "pixabay",
+        "footage_id": "2229",
+        "title": "Pixabay video 2229",
+        "description": "Passenger train speeds along a single track through a leafy rural landscape.",
+        "tags": "train, railway, railway-track, passenger-train, locomotive, railway-carriage, rail-transport, travel, passing, motion, countryside, woodland, tree, gravel, railway-ballast, railway-line, outdoor, greenery, perspective, daylight",
+        "preview_url": "https://cdn.pixabay.com/video/2016/02/24/2229-156678294_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/02/24/2229-156678294_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2229/",
+        "duration": 29.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Jahhoo",
+        "creator": {
+          "name": "Jahhoo",
+          "id": 1418773
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:373293",
+        "source_id": "pixabay:373293",
+        "provider": "pixabay",
+        "footage_id": "373293",
+        "title": "Pixabay video 373293",
+        "description": "I shoot this from a public area. It features trains/logos of Kyoto Tango Railway. As the videographer, I have NOT obtained a property release. To comply with Pixabay terms and avoid trademark issues, commercial use (ads, merchandise, etc.) is prohibited. Editorial use only.",
+        "tags": "landscape, estuary, railway bridge, private railways, kyoto tango railway, train, historic, evening, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2026/08/29/373293_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/08/29/373293_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-373293/",
+        "duration": 24.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1095",
+        "source_id": "pixabay:1095",
+        "provider": "pixabay",
+        "footage_id": "1095",
+        "title": "Pixabay video 1095",
+        "description": "An Indian train travels through the countryside, alongside hand mehndi and a bowl of vegetable curry.",
+        "tags": "India, Indian, train, passenger train, railway, travel, hand, henna, mehndi, bangle, curry, vegetable stew, chickpea, food, vegetarian, bowl, spice, overhead, close-up, culture",
+        "preview_url": "https://cdn.pixabay.com/video/2015/10/19/1095-143052448_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/10/19/1095-143052448_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1095/",
+        "duration": 13.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "Vimeo-Free-Videos",
+        "creator": {
+          "name": "Vimeo-Free-Videos",
+          "id": 1283884
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3639",
+        "source_id": "pixabay:3639",
+        "provider": "pixabay",
+        "footage_id": "3639",
+        "title": "Pixabay video 3639",
+        "description": "Railway tracks run through a green landscape beside a forest.",
+        "tags": "railway track, railway, rail, railway sleeper, concrete sleeper, ballast, gravel, trackside, perspective, vanishing point, outdoor, green vegetation, forest, transport infrastructure, railway line, track bed, empty track, daylight, rural landscape, rail transport",
+        "preview_url": "https://cdn.pixabay.com/video/2016/06/28/3639-172561652_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/06/28/3639-172561652_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3639/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "superanton",
+        "creator": {
+          "name": "superanton",
+          "id": 303885
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:32000",
+        "source_id": "pixabay:32000",
+        "provider": "pixabay",
+        "footage_id": "32000",
+        "title": "Pixabay video 32000",
+        "description": "View from a moving train across the platforms and tracks at Vienna Westbahnhof.",
+        "tags": "railway station, Vienna, Austria, train, platform, railway track, rail, public transport, travel, urban, architecture, modern architecture, empty, station sign, Wien Westbahnhof, moving train, train window, overhead wire, building, daylight, passenger train, concrete",
+        "preview_url": "https://cdn.pixabay.com/video/2020/02/06/32000-389724774_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/02/06/32000-389724774_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-32000/",
+        "duration": 34.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "MEISTERvideo",
+        "creator": {
+          "name": "MEISTERvideo",
+          "id": 2252986
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:163900",
+        "source_id": "pixabay:163900",
+        "provider": "pixabay",
+        "footage_id": "163900",
+        "title": "Pixabay video 163900",
+        "description": "",
+        "tags": "train, rail, railroad, railway, travel, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/05/20/163900-828705305_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/05/20/163900-828705305_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-163900/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "AndyWolares",
+        "creator": {
+          "name": "AndyWolares",
+          "id": 35304861
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:36662",
+        "source_id": "pixabay:36662",
+        "provider": "pixabay",
+        "footage_id": "36662",
+        "title": "Pixabay video 36662",
+        "description": "View from a moving train passing a Dutch station and green railway scenery.",
+        "tags": "train, railway, railway-track, passenger-train, train-window, rail-travel, movement, point-of-view, station, platform, Netherlands, 's-Hertogenbosch, overhead-wire, countryside, tree, vegetation, urban, passenger, motion-blur, journey",
+        "preview_url": "https://cdn.pixabay.com/video/2020/04/20/36662-411363933_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/04/20/36662-411363933_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-36662/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:281640",
+        "source_id": "pixabay:281640",
+        "provider": "pixabay",
+        "footage_id": "281640",
+        "title": "Pixabay video 281640",
+        "description": "",
+        "tags": "landscape, coastline, japan sea, train, local railway",
+        "preview_url": "https://cdn.pixabay.com/video/2025/05/25/281640_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/05/25/281640_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-281640/",
+        "duration": 31.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2180",
+        "source_id": "pixabay:2180",
+        "provider": "pixabay",
+        "footage_id": "2180",
+        "title": "Pixabay video 2180",
+        "description": "A passenger train travels along the coast at Dawlish in Devon, England.",
+        "tags": "passenger-train, railway, coastal-railway, train, coast, sea, beach, seawall, railway-track, landscape, travel, transport, Devon, Dawlish, England, United-Kingdom, blue-train, moving, overcast, shoreline",
+        "preview_url": "https://cdn.pixabay.com/video/2016/02/16/2180-155747480_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/02/16/2180-155747480_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2180/",
+        "duration": 11.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "InspiredImages",
+        "creator": {
+          "name": "InspiredImages",
+          "id": 57296
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:248891",
+        "source_id": "pixabay:248891",
+        "provider": "pixabay",
+        "footage_id": "248891",
+        "title": "Pixabay video 248891",
+        "description": "",
+        "tags": "train, snow, trees, forest, snow landscape, rail, station, railway tracks, railway line, winter, mountains, cold",
+        "preview_url": "https://cdn.pixabay.com/video/2024/12/26/248891_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/12/26/248891_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-248891/",
+        "duration": 19.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "agentluca",
+        "creator": {
+          "name": "agentluca",
+          "id": 39968068
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:130187",
+        "source_id": "pixabay:130187",
+        "provider": "pixabay",
+        "footage_id": "130187",
+        "title": "Pixabay video 130187",
+        "description": "",
+        "tags": "railroad, train, railway, transportation, netherlands, drenthe, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2022/09/04/130187-746395248_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/09/04/130187-746395248_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-130187/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:110997",
+        "source_id": "pixabay:110997",
+        "provider": "pixabay",
+        "footage_id": "110997",
+        "title": "Pixabay video 110997",
+        "description": "",
+        "tags": "train, travel, switzerland, nature, landscape, railway, tourism, mountains",
+        "preview_url": "https://cdn.pixabay.com/video/2022/03/16/110997-689949711_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/03/16/110997-689949711_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-110997/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Meditation_hypnosis",
+        "creator": {
+          "name": "Meditation_hypnosis",
+          "id": 25780195
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:209494",
+        "source_id": "pixabay:209494",
+        "provider": "pixabay",
+        "footage_id": "209494",
+        "title": "Pixabay video 209494",
+        "description": "",
+        "tags": "train, railway, train tracks, mountain, clouds, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/04/25/209494_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/04/25/209494_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-209494/",
+        "duration": 22.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "43552051",
+        "creator": {
+          "name": "43552051",
+          "id": 43552051
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:127494",
+        "source_id": "pixabay:127494",
+        "provider": "pixabay",
+        "footage_id": "127494",
+        "title": "Pixabay video 127494",
+        "description": "Cheltenham Spa. Give me a thumbs up or a follow if you like this clip.",
+        "tags": "train, railway, station, arriving, transportation",
+        "preview_url": "https://cdn.pixabay.com/video/2022/08/11/127494-738829475_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/08/11/127494-738829475_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-127494/",
+        "duration": 17.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Trek_Jason",
+        "creator": {
+          "name": "Trek_Jason",
+          "id": 18696359
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "india old street",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:1643",
+        "source_id": "pixabay:1643",
+        "provider": "pixabay",
+        "footage_id": "1643",
+        "title": "Pixabay video 1643",
+        "description": "People walk through a busy street market in a narrow Indian city lane.",
+        "tags": "India, street market, narrow street, pedestrian, crowd, shopping, storefront, shop, vendor, vegetable cart, produce, bicycle, motorcycle, urban, alley, market stall, awning, street sign, city life, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1643/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:14476",
+        "source_id": "pixabay:14476",
+        "provider": "pixabay",
+        "footage_id": "14476",
+        "title": "Pixabay video 14476",
+        "description": "A scooter passes a sunlit stone house on a quiet street.",
+        "tags": "house, stone, street, motorbike, old, person, architecture, building, travel, home, tourism, summer, turkey, city",
+        "preview_url": "https://cdn.pixabay.com/video/2018/02/24/14476-257440741_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/02/24/14476-257440741_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-14476/",
+        "duration": 11.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "wastedgeneration",
+        "creator": {
+          "name": "wastedgeneration",
+          "id": 3184449
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:29224",
+        "source_id": "pixabay:29224",
+        "provider": "pixabay",
+        "footage_id": "29224",
+        "title": "Pixabay video 29224",
+        "description": "Camera tilts up along the Gothic tower of Barcelona Cathedral.",
+        "tags": "cathedral, bell tower, Gothic architecture, Barcelona, Spain, church, tower, stone building, historic, medieval, landmark, religion, Catholic, city, old town, street, facade, blue sky, sunlight, tilt-up, travel, tourism",
+        "preview_url": "https://cdn.pixabay.com/video/2019/11/18/29224-374487088_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/11/18/29224-374487088_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-29224/",
+        "duration": 18.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:14088",
+        "source_id": "pixabay:14088",
+        "provider": "pixabay",
+        "footage_id": "14088",
+        "title": "Pixabay video 14088",
+        "description": "Aerial drone view of Olh\u00e3o\u2019s historic center in Portugal, revealing rooftops and streets.",
+        "tags": "Olh\u00e3o, Portugal, Algarve, drone, aerial-view, old-town, city, architecture, building, rooftop, street, church, square, historic-center, white-building, cityscape, panorama, sunlight, travel, drone-flight",
+        "preview_url": "https://cdn.pixabay.com/video/2018/02/03/14088-254146901_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/02/03/14088-254146901_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-14088/",
+        "duration": 15.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Wowa84",
+        "creator": {
+          "name": "Wowa84",
+          "id": 7649734
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:152798",
+        "source_id": "pixabay:152798",
+        "provider": "pixabay",
+        "footage_id": "152798",
+        "title": "Pixabay video 152798",
+        "description": "",
+        "tags": "couple, lovers, hands, love, street, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-152798/",
+        "duration": 27.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "ghasoub",
+        "creator": {
+          "name": "ghasoub",
+          "id": 2782812
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:199958",
+        "source_id": "pixabay:199958",
+        "provider": "pixabay",
+        "footage_id": "199958",
+        "title": "Pixabay video 199958",
+        "description": "",
+        "tags": "mountain, himalayas, himachal, shiva, manali, travel, india, falls, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-199958/",
+        "duration": 23.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "HarshitAggarwal",
+        "creator": {
+          "name": "HarshitAggarwal",
+          "id": 42294966
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:8698",
+        "source_id": "pixabay:8698",
+        "provider": "pixabay",
+        "footage_id": "8698",
+        "title": "Pixabay video 8698",
+        "description": "Busy Indian intersection filled with cars, motorcycles, rickshaws and pedestrians in evening traffic.",
+        "tags": "india, crossroads, traffic, busy, road, street, city, transportation, shiva, car, speed, highway, urban, travel, vehicle",
+        "preview_url": "https://cdn.pixabay.com/video/2017/04/15/8698-213454544_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/04/15/8698-213454544_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-8698/",
+        "duration": 39.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "surendrabhati",
+        "creator": {
+          "name": "surendrabhati",
+          "id": 5044482
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1044",
+        "source_id": "pixabay:1044",
+        "provider": "pixabay",
+        "footage_id": "1044",
+        "title": "Pixabay video 1044",
+        "description": "Black-and-white street scene with pedestrians and cars at a Manhattan intersection.",
+        "tags": "New York City, Manhattan, street, intersection, pedestrian, car, traffic, skyscraper, building, avenue, crosswalk, cityscape, urban, black-and-white, monochrome, walking, commute, architecture, downtown, United States, street-level, motion, city street, daily life",
+        "preview_url": "https://cdn.pixabay.com/video/2015/10/16/1044-142621375_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/10/16/1044-142621375_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-1044/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:32287",
+        "source_id": "pixabay:32287",
+        "provider": "pixabay",
+        "footage_id": "32287",
+        "title": "Pixabay video 32287",
+        "description": "Pedestrians walk along a busy shopping street in Bangalore, India.",
+        "tags": "street, Bangalore, India, Karnataka, pedestrian, shop, storefront, sign, temple, shrine, urban, market, sidewalk, crowd, walking, scooter, traffic, commercial district, sunlight, street scene",
+        "preview_url": "https://cdn.pixabay.com/video/2020/02/13/32287-391434445_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/02/13/32287-391434445_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-32287/",
+        "duration": 7.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "shekharpoorna",
+        "creator": {
+          "name": "shekharpoorna",
+          "id": 9592159
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:387491",
+        "source_id": "pixabay:387491",
+        "provider": "pixabay",
+        "footage_id": "387491",
+        "title": "Pixabay video 387491",
+        "description": "",
+        "tags": "india, shiva, varanasi, festival, music, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2026/11/06/387491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-387491/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "u_x477jyb5tc",
+        "creator": {
+          "name": "u_x477jyb5tc",
+          "id": 58450520
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3175",
+        "source_id": "pixabay:3175",
+        "provider": "pixabay",
+        "footage_id": "3175",
+        "title": "Pixabay video 3175",
+        "description": "Busy Indian street with cycle rickshaws, pedestrians and street vendors.",
+        "tags": "India, urban street, street market, cycle rickshaw, auto rickshaw, bicycle, pedestrian, street vendor, produce cart, fruit, shop, storefront, traffic, vehicle, crowd, motion blur, daylight, documentary, public transport, Devanagari script, city life",
+        "preview_url": "https://cdn.pixabay.com/video/2016/05/12/3175-166339863_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/05/12/3175-166339863_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3175/",
+        "duration": 16.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:21782",
+        "source_id": "pixabay:21782",
+        "provider": "pixabay",
+        "footage_id": "21782",
+        "title": "Pixabay video 21782",
+        "description": "Pedestrians walk along a city street beside a parked bicycle.",
+        "tags": "walking, pedestrian, foot, shoe, street, sidewalk, cobblestone, pavement, city, urban, bicycle, cyclist, motion, low-angle, close-up, shadow, storefront, commute, crowd, street-life",
+        "preview_url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21782/",
+        "duration": 44.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "SAHN_VIT",
+        "creator": {
+          "name": "SAHN_VIT",
+          "id": 6616497
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:208442",
+        "source_id": "pixabay:208442",
+        "provider": "pixabay",
+        "footage_id": "208442",
+        "title": "Pixabay video 208442",
+        "description": "",
+        "tags": "basketball, hoop, net, urban, street, outdoors, sports, city",
+        "preview_url": "https://cdn.pixabay.com/video/2024/04/18/208442_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/04/18/208442_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-208442/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "JoshuaWoroniecki",
+        "creator": {
+          "name": "JoshuaWoroniecki",
+          "id": 12734309
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:23258",
+        "source_id": "pixabay:23258",
+        "provider": "pixabay",
+        "footage_id": "23258",
+        "title": "Pixabay video 23258",
+        "description": "Crowds stream through Seoul's brightly lit Myeongdong shopping street at night.",
+        "tags": "Seoul, South Korea, Myeongdong, shopping street, pedestrian, crowd, night, evening, city, urban, storefront, neon sign, illuminated, street food, market, tourism, walking, motion blur, timelapse, Korean sign",
+        "preview_url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-23258/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:134872",
+        "source_id": "pixabay:134872",
+        "provider": "pixabay",
+        "footage_id": "134872",
+        "title": "Pixabay video 134872",
+        "description": "",
+        "tags": "smartphone, technology, mobile, mobile phone, shiva, instagram, media, communication, marketing, business, office, street, city, town, urban, young, swipe, device, tablet, digital, india, kerala",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/14/134872-760691010_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/14/134872-760691010_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-134872/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "anijom",
+        "creator": {
+          "name": "anijom",
+          "id": 171596
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:203449",
+        "source_id": "pixabay:203449",
+        "provider": "pixabay",
+        "footage_id": "203449",
+        "title": "Pixabay video 203449",
+        "description": "",
+        "tags": "forest, trees, sunlight, old forest, dark, woods, moss, pacific northwest, light, shine, rays, old, dark forest, green, beautiful, 4k video, sun, morning, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-203449/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "JoshuaWoroniecki",
+        "creator": {
+          "name": "JoshuaWoroniecki",
+          "id": 12734309
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31665",
+        "source_id": "pixabay:31665",
+        "provider": "pixabay",
+        "footage_id": "31665",
+        "title": "Pixabay video 31665",
+        "description": "Camera tilts up along a narrow pedestrian street in Monaco, lined with historic buildings and caf\u00e9s.",
+        "tags": "Monaco, alley, pedestrian-street, old-town, architecture, terracotta, narrow-street, stone-pavement, cafe, outdoor-dining, pedestrian, walking, tourism, travel, Europe, Mediterranean, historic, balcony, street-scene, tilt-up",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/28/31665-387972289_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/28/31665-387972289_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31665/",
+        "duration": 23.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31662",
+        "source_id": "pixabay:31662",
+        "provider": "pixabay",
+        "footage_id": "31662",
+        "title": "Pixabay video 31662",
+        "description": "Narrow historic street lined with pastel buildings in Monaco.",
+        "tags": "Monaco, old town, narrow street, alley, Mediterranean, French Riviera, architecture, historic-building, pastel-color, ochre, shutter, window, balcony, street-lamp, archway, pedestrian-street, urban, travel, tourism, Europe, summer, upward-view",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/28/31662-387972259_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/28/31662-387972259_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31662/",
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:216951",
+        "source_id": "pixabay:216951",
+        "provider": "pixabay",
+        "footage_id": "216951",
+        "title": "Pixabay video 216951",
+        "description": "",
+        "tags": "houses, town, buildings, street, urban, old, spanish, walk, island, history, historical, holiday, summer, tenerife, laguna",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/16/216951_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/16/216951_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-216951/",
+        "duration": 33.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "ChristianBodhi",
+        "creator": {
+          "name": "ChristianBodhi",
+          "id": 9869182
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:148500",
+        "source_id": "pixabay:148500",
+        "provider": "pixabay",
+        "footage_id": "148500",
+        "title": "Pixabay video 148500",
+        "description": "",
+        "tags": "rooftops, italian street, people walking, lake garda, sirmione, italy, old buildings, aerial view",
+        "preview_url": "https://cdn.pixabay.com/video/2023/01/29/148500-794344004_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/01/29/148500-794344004_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-148500/",
+        "duration": 44.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AttilaPergel",
+        "creator": {
+          "name": "AttilaPergel",
+          "id": 17025299
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:48686",
+        "source_id": "pixabay:48686",
+        "provider": "pixabay",
+        "footage_id": "48686",
+        "title": "Pixabay video 48686",
+        "description": "Sunlit narrow street in Barcelona lined with historic buildings, balconies and shops.",
+        "tags": "Barcelona, Spain, street, alley, old town, architecture, building, facade, balcony, urban, narrow street, Catalonia, travel, tourism, shop, tobacco shop, red awning, streetlamp, sunlight, Tabacs",
+        "preview_url": "https://cdn.pixabay.com/video/2020/08/31/48686-454879693_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/08/31/48686-454879693_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-48686/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:159908",
+        "source_id": "pixabay:159908",
+        "provider": "pixabay",
+        "footage_id": "159908",
+        "title": "Pixabay video 159908",
+        "description": "",
+        "tags": "couple, people, woman, man, park, young, adult, outdoors, walk, old, lifestyle, love, happy, healthy, outside, together, street, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/04/21/159908-820010934_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/04/21/159908-820010934_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-159908/",
+        "duration": 14.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "MurrrPhoto",
+        "creator": {
+          "name": "MurrrPhoto",
+          "id": 7908956
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:136139",
+        "source_id": "pixabay:136139",
+        "provider": "pixabay",
+        "footage_id": "136139",
+        "title": "Pixabay video 136139",
+        "description": "",
+        "tags": "wedding, telugu wedding, shiva, south india wedding, indian, india, tradition",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/23/136139-764371523_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/23/136139-764371523_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-136139/",
+        "duration": 23.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Prime_Media_Hyderabad",
+        "creator": {
+          "name": "Prime_Media_Hyderabad",
+          "id": 30263971
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31663",
+        "source_id": "pixabay:31663",
+        "provider": "pixabay",
+        "footage_id": "31663",
+        "title": "Pixabay video 31663",
+        "description": "People walk through a narrow alley lined with colorful historic buildings in Monaco.",
+        "tags": "Monaco, alley, narrow-street, old-town, architecture, building, facade, orange, coral, pedestrian, walking, tourism, travel, Europe, Mediterranean, French-Riviera, arch, lantern, balcony, street",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/28/31663-387972268_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/28/31663-387972268_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31663/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:275498",
+        "source_id": "pixabay:275498",
+        "provider": "pixabay",
+        "footage_id": "275498",
+        "title": "Pixabay video 275498",
+        "description": "",
+        "tags": "woman, young, skater, skate, skateboard, sport, skateboarding, style, street, lifestyle, urban, extreme, skateboarder, board",
+        "preview_url": "https://cdn.pixabay.com/video/2025/04/29/275498_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/04/29/275498_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-275498/",
+        "duration": 13.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "blackmarketmusic",
+        "creator": {
+          "name": "blackmarketmusic",
+          "id": 2976878
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:326677",
+        "source_id": "pixabay:326677",
+        "provider": "pixabay",
+        "footage_id": "326677",
+        "title": "Pixabay video 326677",
+        "description": "",
+        "tags": "fireworks, party, celebrate, new year, 2026, extreme, drone, celebration, fun, explosion, ascending, street, house, urban, buildings",
+        "preview_url": "https://cdn.pixabay.com/video/2026/01/08/326677_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/01/08/326677_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-326677/",
+        "duration": 16.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Gylfi",
+        "creator": {
+          "name": "Gylfi",
+          "id": 28844009
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:298643",
+        "source_id": "pixabay:298643",
+        "provider": "pixabay",
+        "footage_id": "298643",
+        "title": "Pixabay video 298643",
+        "description": "Landscape, old Capital Kyoto, Five Story Pagoda",
+        "tags": "landscape, five story pagoda, buddhist temple, sunset, cloud, old capital kyoto, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2025/08/20/298643_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/08/20/298643_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-298643/",
+        "duration": 20.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:173333",
+        "source_id": "pixabay:173333",
+        "provider": "pixabay",
+        "footage_id": "173333",
+        "title": "Pixabay video 173333",
+        "description": "",
+        "tags": "street, crosswalk, people, walking, crossing street, city",
+        "preview_url": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-173333/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "TahaImtiaz16",
+        "creator": {
+          "name": "TahaImtiaz16",
+          "id": 38189550
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:24745",
+        "source_id": "pixabay:24745",
+        "provider": "pixabay",
+        "footage_id": "24745",
+        "title": "Pixabay video 24745",
+        "description": "Aerial night view of people walking through a historic street in Colombia.",
+        "tags": "Colombia, Colonial architecture, Historic street, Old town, Pedestrian street, Night, Aerial view, Drone, Walking, People, Streetlight, Warm light, Rooftop, City, Urban, Tourism, Latin America, Evening, Crowd, Historic center",
+        "preview_url": "https://cdn.pixabay.com/video/2019/06/26/24745-344986279_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/06/26/24745-344986279_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-24745/",
+        "duration": 31.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "julhen1981",
+        "creator": {
+          "name": "julhen1981",
+          "id": 11735531
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:51131",
+        "source_id": "pixabay:51131",
+        "provider": "pixabay",
+        "footage_id": "51131",
+        "title": "Pixabay video 51131",
+        "description": "",
+        "tags": "bologna, street, italy, europe, color, red, architecture, italian, facade, city, tourism, roma, florence, travel, cityscape, historic, old",
+        "preview_url": "https://cdn.pixabay.com/video/2020/09/29/51131-463106379_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/09/29/51131-463106379_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-51131/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "india book market",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:1643",
+        "source_id": "pixabay:1643",
+        "provider": "pixabay",
+        "footage_id": "1643",
+        "title": "Pixabay video 1643",
+        "description": "People walk through a busy street market in a narrow Indian city lane.",
+        "tags": "India, street market, narrow street, pedestrian, crowd, shopping, storefront, shop, vendor, vegetable cart, produce, bicycle, motorcycle, urban, alley, market stall, awning, street sign, city life, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1643/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:185092",
+        "source_id": "pixabay:185092",
+        "provider": "pixabay",
+        "footage_id": "185092",
+        "title": "Pixabay video 185092",
+        "description": "",
+        "tags": "book, wind, literature, education, writing, reading, poetry, novel, author",
+        "preview_url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-185092/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:43459",
+        "source_id": "pixabay:43459",
+        "provider": "pixabay",
+        "footage_id": "43459",
+        "title": "Pixabay video 43459",
+        "description": "A woman sits by a bright window, reading and writing in a notebook at home.",
+        "tags": "girl, writing, student, female, book, school, person, woman",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/30/43459-436106182_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/30/43459-436106182_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-43459/",
+        "duration": 9.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Nicolas_Garay",
+        "creator": {
+          "name": "Nicolas_Garay",
+          "id": 17267912
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:220283",
+        "source_id": "pixabay:220283",
+        "provider": "pixabay",
+        "footage_id": "220283",
+        "title": "Pixabay video 220283",
+        "description": "",
+        "tags": "village, market, india, odisha, people, shiva, orissa, culture, town, cityscape, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/07/09/220283_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/07/09/220283_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-220283/",
+        "duration": 35.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "Bijaypakal",
+        "creator": {
+          "name": "Bijaypakal",
+          "id": 43762462
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:27230",
+        "source_id": "pixabay:27230",
+        "provider": "pixabay",
+        "footage_id": "27230",
+        "title": "Pixabay video 27230",
+        "description": "A warm cup of coffee rests on an open book beside a cozy blanket.",
+        "tags": "coffee, mug, cup, book, reading, open-book, blanket, cozy, morning, warm-light, relaxation, home, still-life, beverage, caffeine, table, close-up, soft-focus, sunlight, comfort, tranquility",
+        "preview_url": "https://cdn.pixabay.com/video/2019/09/25/27230-362518559_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/09/25/27230-362518559_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-27230/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "jeffjacobs1990",
+        "creator": {
+          "name": "jeffjacobs1990",
+          "id": 7438739
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:185096",
+        "source_id": "pixabay:185096",
+        "provider": "pixabay",
+        "footage_id": "185096",
+        "title": "Pixabay video 185096",
+        "description": "",
+        "tags": "book, pages, literature, beach, ocean, education, reading, study, school, learning, poet, writer",
+        "preview_url": "https://cdn.pixabay.com/video/2023/10/15/185096-874643413_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/10/15/185096-874643413_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-185096/",
+        "duration": 13.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:199958",
+        "source_id": "pixabay:199958",
+        "provider": "pixabay",
+        "footage_id": "199958",
+        "title": "Pixabay video 199958",
+        "description": "",
+        "tags": "mountain, himalayas, himachal, shiva, manali, travel, india, falls, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-199958/",
+        "duration": 23.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "HarshitAggarwal",
+        "creator": {
+          "name": "HarshitAggarwal",
+          "id": 42294966
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:15629",
+        "source_id": "pixabay:15629",
+        "provider": "pixabay",
+        "footage_id": "15629",
+        "title": "Pixabay video 15629",
+        "description": "A retro analog alarm clock sits on books against a yellow background.",
+        "tags": "alarm clock, desk clock, time, vintage, retro, analog, clock face, clock hand, book, book stack, still life, close-up, interior, yellow background, green, white, time passing, punctuality, numeral, decoration",
+        "preview_url": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-15629/",
+        "duration": 11.0,
+        "width": 4096,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "wastedgeneration",
+        "creator": {
+          "name": "wastedgeneration",
+          "id": 3184449
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:387491",
+        "source_id": "pixabay:387491",
+        "provider": "pixabay",
+        "footage_id": "387491",
+        "title": "Pixabay video 387491",
+        "description": "",
+        "tags": "india, shiva, varanasi, festival, music, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2026/11/06/387491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-387491/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "u_x477jyb5tc",
+        "creator": {
+          "name": "u_x477jyb5tc",
+          "id": 58450520
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:111280",
+        "source_id": "pixabay:111280",
+        "provider": "pixabay",
+        "footage_id": "111280",
+        "title": "Pixabay video 111280",
+        "description": "",
+        "tags": "antique book, book opening, book scrolling, books, candlelight, compass, gold ring in hand",
+        "preview_url": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-111280/",
+        "duration": 12.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AttilaPergel",
+        "creator": {
+          "name": "AttilaPergel",
+          "id": 17025299
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:261978",
+        "source_id": "pixabay:261978",
+        "provider": "pixabay",
+        "footage_id": "261978",
+        "title": "Pixabay video 261978",
+        "description": "",
+        "tags": "holy quran reading, quran, book reading, islamic, islam, girl, woman, arabic book, mosque, book arabic, islamic book, muslim, islamic quran book",
+        "preview_url": "https://cdn.pixabay.com/video/2025/03/02/261978_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/03/02/261978_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-261978/",
+        "duration": 27.0,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "AbdulWahab_092",
+        "creator": {
+          "name": "AbdulWahab_092",
+          "id": 42320648
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:32287",
+        "source_id": "pixabay:32287",
+        "provider": "pixabay",
+        "footage_id": "32287",
+        "title": "Pixabay video 32287",
+        "description": "Pedestrians walk along a busy shopping street in Bangalore, India.",
+        "tags": "street, Bangalore, India, Karnataka, pedestrian, shop, storefront, sign, temple, shrine, urban, market, sidewalk, crowd, walking, scooter, traffic, commercial district, sunlight, street scene",
+        "preview_url": "https://cdn.pixabay.com/video/2020/02/13/32287-391434445_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/02/13/32287-391434445_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-32287/",
+        "duration": 7.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "shekharpoorna",
+        "creator": {
+          "name": "shekharpoorna",
+          "id": 9592159
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:42932",
+        "source_id": "pixabay:42932",
+        "provider": "pixabay",
+        "footage_id": "42932",
+        "title": "Pixabay video 42932",
+        "description": "A bustling outdoor market filled with vendors and fresh fruit and vegetables.",
+        "tags": "market, outdoor market, produce market, vegetable, fruit, vendor, shopper, crowd, commerce, basket, conical hat, stall, food, traditional market, rural life, daily life, high angle, bustling, daylight, fresh produce, local market, Asian market",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/23/42932-434316667_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/23/42932-434316667_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-42932/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "MingMedia",
+        "creator": {
+          "name": "MingMedia",
+          "id": 16274552
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:136081",
+        "source_id": "pixabay:136081",
+        "provider": "pixabay",
+        "footage_id": "136081",
+        "title": "Pixabay video 136081",
+        "description": "",
+        "tags": "read, book, read book, tea, candlelight, 4k video, flat lay",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/22/136081-764371377_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/22/136081-764371377_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-136081/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Ylanite",
+        "creator": {
+          "name": "Ylanite",
+          "id": 2218222
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:145428",
+        "source_id": "pixabay:145428",
+        "provider": "pixabay",
+        "footage_id": "145428",
+        "title": "Pixabay video 145428",
+        "description": "",
+        "tags": "student, read, write, library, book, read a book",
+        "preview_url": "https://cdn.pixabay.com/video/2023/01/05/145428-787039445_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/01/05/145428-787039445_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-145428/",
+        "duration": 13.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Sang_Soi",
+        "creator": {
+          "name": "Sang_Soi",
+          "id": 27735871
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:111281",
+        "source_id": "pixabay:111281",
+        "provider": "pixabay",
+        "footage_id": "111281",
+        "title": "Pixabay video 111281",
+        "description": "",
+        "tags": "century 17th, antique book, bible, book, candle, compass, dark, dark mode, light, vintage",
+        "preview_url": "https://cdn.pixabay.com/video/2022/03/19/111281-690770684_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/03/19/111281-690770684_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-111281/",
+        "duration": 20.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AttilaPergel",
+        "creator": {
+          "name": "AttilaPergel",
+          "id": 17025299
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3627",
+        "source_id": "pixabay:3627",
+        "provider": "pixabay",
+        "footage_id": "3627",
+        "title": "Pixabay video 3627",
+        "description": "People walk along a busy city street, filmed at pavement level with a focus on feet and shoes.",
+        "tags": "shoe, sneaker, sandal, foot, leg, pedestrian, crowd, walking, street, sidewalk, pavement, city, urban, stroller, wheel, market, shopping, low-angle, close-up, movement, everyday-life",
+        "preview_url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3627/",
+        "duration": 16.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:4730",
+        "source_id": "pixabay:4730",
+        "provider": "pixabay",
+        "footage_id": "4730",
+        "title": "Pixabay video 4730",
+        "description": "Shoppers walk through a softly blurred indoor market lined with fresh produce.",
+        "tags": "indoor market, food market, vegetable, fruit, produce, grocery, shopping, shopper, customer, walking, market stall, aisle, retail, fresh food, local market, crowd, motion blur, defocused, candid, commerce",
+        "preview_url": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-4730/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:275107",
+        "source_id": "pixabay:275107",
+        "provider": "pixabay",
+        "footage_id": "275107",
+        "title": "Pixabay video 275107",
+        "description": "A roadside Mint mix seller in india",
+        "tags": "road, highway, street, countryside, roadside, travel, footpath, india, delhi, local, crowd, people, shiva, cart, shopping, market, fruits, fresh, organic, mint, peppermint, juice, drink, smoothie",
+        "preview_url": "https://cdn.pixabay.com/video/2025/04/27/275107_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/04/27/275107_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-275107/",
+        "duration": 6.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "PatternsWorld",
+        "creator": {
+          "name": "PatternsWorld",
+          "id": 49884097
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:846",
+        "source_id": "pixabay:846",
+        "provider": "pixabay",
+        "footage_id": "846",
+        "title": "Pixabay video 846",
+        "description": "A quiet modern library aisle with bookshelves, tall windows and natural light.",
+        "tags": "library, book, bookshelf, aisle, corridor, window, interior, architecture, education, knowledge, reading, study, literature, shelf, daylight, modern, quiet, empty, perspective, ceiling light",
+        "preview_url": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-846/",
+        "duration": 13.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "klimkin",
+        "creator": {
+          "name": "klimkin",
+          "id": 1298145
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:23258",
+        "source_id": "pixabay:23258",
+        "provider": "pixabay",
+        "footage_id": "23258",
+        "title": "Pixabay video 23258",
+        "description": "Crowds stream through Seoul's brightly lit Myeongdong shopping street at night.",
+        "tags": "Seoul, South Korea, Myeongdong, shopping street, pedestrian, crowd, night, evening, city, urban, storefront, neon sign, illuminated, street food, market, tourism, walking, motion blur, timelapse, Korean sign",
+        "preview_url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-23258/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3175",
+        "source_id": "pixabay:3175",
+        "provider": "pixabay",
+        "footage_id": "3175",
+        "title": "Pixabay video 3175",
+        "description": "Busy Indian street with cycle rickshaws, pedestrians and street vendors.",
+        "tags": "India, urban street, street market, cycle rickshaw, auto rickshaw, bicycle, pedestrian, street vendor, produce cart, fruit, shop, storefront, traffic, vehicle, crowd, motion blur, daylight, documentary, public transport, Devanagari script, city life",
+        "preview_url": "https://cdn.pixabay.com/video/2016/05/12/3175-166339863_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/05/12/3175-166339863_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3175/",
+        "duration": 16.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:136139",
+        "source_id": "pixabay:136139",
+        "provider": "pixabay",
+        "footage_id": "136139",
+        "title": "Pixabay video 136139",
+        "description": "",
+        "tags": "wedding, telugu wedding, shiva, south india wedding, indian, india, tradition",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/23/136139-764371523_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/23/136139-764371523_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-136139/",
+        "duration": 23.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Prime_Media_Hyderabad",
+        "creator": {
+          "name": "Prime_Media_Hyderabad",
+          "id": 30263971
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:123514",
+        "source_id": "pixabay:123514",
+        "provider": "pixabay",
+        "footage_id": "123514",
+        "title": "Pixabay video 123514",
+        "description": "Donate me a cup of coffee. Thank you very much!",
+        "tags": "read a book, library, book, man, the student, read, learn, youth",
+        "preview_url": "https://cdn.pixabay.com/video/2022/07/08/123514-728292574_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/07/08/123514-728292574_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-123514/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Sang_Soi",
+        "creator": {
+          "name": "Sang_Soi",
+          "id": 27735871
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:39888",
+        "source_id": "pixabay:39888",
+        "provider": "pixabay",
+        "footage_id": "39888",
+        "title": "Pixabay video 39888",
+        "description": "People browse books at a book fair.",
+        "tags": "book, bookstore, book-fair, bookshelf, book-stack, book-browsing, customer, bookseller, shopping, literature, publishing, education, knowledge, reading, trade-show, exhibition, paper, indoor, conversation, retail",
+        "preview_url": "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-39888/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "AlexKopeykin",
+        "creator": {
+          "name": "AlexKopeykin",
+          "id": 6178059
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:122235",
+        "source_id": "pixabay:122235",
+        "provider": "pixabay",
+        "footage_id": "122235",
+        "title": "Pixabay video 122235",
+        "description": "Donate me a cup of coffee. Thank you very much!",
+        "tags": "read a book, library, book, man, young, literary, read the book, read, learn, the student",
+        "preview_url": "https://cdn.pixabay.com/video/2022/06/27/122235-724743717_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/06/27/122235-724743717_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-122235/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Sang_Soi",
+        "creator": {
+          "name": "Sang_Soi",
+          "id": 27735871
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:122234",
+        "source_id": "pixabay:122234",
+        "provider": "pixabay",
+        "footage_id": "122234",
+        "title": "Pixabay video 122234",
+        "description": "Donate me a cup of coffee. Thank you very much!",
+        "tags": "read a book, library, book, man, young, literary, read the book, read, learn, the student",
+        "preview_url": "https://cdn.pixabay.com/video/2022/06/27/122234-724743714_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/06/27/122234-724743714_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-122234/",
+        "duration": 7.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Sang_Soi",
+        "creator": {
+          "name": "Sang_Soi",
+          "id": 27735871
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:263881",
+        "source_id": "pixabay:263881",
+        "provider": "pixabay",
+        "footage_id": "263881",
+        "title": "Pixabay video 263881",
+        "description": "",
+        "tags": "market, colorful, overhead",
+        "preview_url": "https://cdn.pixabay.com/video/2025/03/11/263881_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/03/11/263881_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-263881/",
+        "duration": 12.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "conghuynh8",
+        "creator": {
+          "name": "conghuynh8",
+          "id": 17203262
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:27444",
+        "source_id": "pixabay:27444",
+        "provider": "pixabay",
+        "footage_id": "27444",
+        "title": "Pixabay video 27444",
+        "description": "A stack of books and textbooks in warm sunlight indoors.",
+        "tags": "book, book-stack, textbook, reference-book, encyclopedia, novel, paperback, hardcover, paper, page, bookshelf, library, education, study, knowledge, literature, reading, sunlight, indoor, panning",
+        "preview_url": "https://cdn.pixabay.com/video/2019/10/01/27444-363961136_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/10/01/27444-363961136_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-27444/",
+        "duration": 9.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:44927",
+        "source_id": "pixabay:44927",
+        "provider": "pixabay",
+        "footage_id": "44927",
+        "title": "Pixabay video 44927",
+        "description": "Aerial drone view of vendors trading fish from boats on a flooded river in Vietnam.",
+        "tags": "floating market, fish, fish market, boat, fisherman, vendor, river, flood, floodwater, water, aerial, drone, overhead, trade, basket, canopy, tree, Vietnam, blue, rural, navigation, market, person",
+        "preview_url": "https://cdn.pixabay.com/video/2020/07/18/44927-441206491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/07/18/44927-441206491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-44927/",
+        "duration": 23.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "MingMedia",
+        "creator": {
+          "name": "MingMedia",
+          "id": 16274552
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "india chai stall",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:30329",
+        "source_id": "pixabay:30329",
+        "provider": "pixabay",
+        "footage_id": "30329",
+        "title": "Pixabay video 30329",
+        "description": "Street vendor pours steaming Indian chai from a brass vessel into a cup.",
+        "tags": "chai, tea, India, Mumbai, tea-vendor, street-food, tea-making, pouring, steam, brass-vessel, copper, earthen-cup, milk-tea, hot-drink, foam, traditional, serving, close-up, hand, tea-stall",
+        "preview_url": "https://cdn.pixabay.com/video/2019/12/18/30329-380713873_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/12/18/30329-380713873_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-30329/",
+        "duration": 64.0,
+        "width": 1980,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Stock-Freelr",
+        "creator": {
+          "name": "Stock-Freelr",
+          "id": 3055020
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1643",
+        "source_id": "pixabay:1643",
+        "provider": "pixabay",
+        "footage_id": "1643",
+        "title": "Pixabay video 1643",
+        "description": "People walk through a busy street market in a narrow Indian city lane.",
+        "tags": "India, street market, narrow street, pedestrian, crowd, shopping, storefront, shop, vendor, vegetable cart, produce, bicycle, motorcycle, urban, alley, market stall, awning, street sign, city life, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1643/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:87041",
+        "source_id": "pixabay:87041",
+        "provider": "pixabay",
+        "footage_id": "87041",
+        "title": "Pixabay video 87041",
+        "description": "",
+        "tags": "rice fields, terraces, mountain, rice, soil, mu cang chai, vietnam",
+        "preview_url": "https://cdn.pixabay.com/video/2021/08/31/87041-601076215_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/08/31/87041-601076215_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-87041/",
+        "duration": 14.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "trilemedia",
+        "creator": {
+          "name": "trilemedia",
+          "id": 18833692
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:199958",
+        "source_id": "pixabay:199958",
+        "provider": "pixabay",
+        "footage_id": "199958",
+        "title": "Pixabay video 199958",
+        "description": "",
+        "tags": "mountain, himalayas, himachal, shiva, manali, travel, india, falls, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-199958/",
+        "duration": 23.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "HarshitAggarwal",
+        "creator": {
+          "name": "HarshitAggarwal",
+          "id": 42294966
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:387491",
+        "source_id": "pixabay:387491",
+        "provider": "pixabay",
+        "footage_id": "387491",
+        "title": "Pixabay video 387491",
+        "description": "",
+        "tags": "india, shiva, varanasi, festival, music, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2026/11/06/387491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-387491/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "u_x477jyb5tc",
+        "creator": {
+          "name": "u_x477jyb5tc",
+          "id": 58450520
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:18091",
+        "source_id": "pixabay:18091",
+        "provider": "pixabay",
+        "footage_id": "18091",
+        "title": "Pixabay video 18091",
+        "description": "Ripe yellow bananas are displayed in a cardboard box at a market stall.",
+        "tags": "banana, fruit, market, market stall, produce, yellow, ripe, fresh, bunch, hand, arranging, display, close-up, food, grocery, cardboard box, retail, tropical fruit, shopping, stall",
+        "preview_url": "https://cdn.pixabay.com/video/2018/09/05/18091-288458770_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/09/05/18091-288458770_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-18091/",
+        "duration": 7.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "andrej567",
+        "creator": {
+          "name": "andrej567",
+          "id": 10002262
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:136139",
+        "source_id": "pixabay:136139",
+        "provider": "pixabay",
+        "footage_id": "136139",
+        "title": "Pixabay video 136139",
+        "description": "",
+        "tags": "wedding, telugu wedding, shiva, south india wedding, indian, india, tradition",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/23/136139-764371523_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/23/136139-764371523_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-136139/",
+        "duration": 23.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Prime_Media_Hyderabad",
+        "creator": {
+          "name": "Prime_Media_Hyderabad",
+          "id": 30263971
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:364191",
+        "source_id": "pixabay:364191",
+        "provider": "pixabay",
+        "footage_id": "364191",
+        "title": "Pixabay video 364191",
+        "description": "",
+        "tags": "village, ethnic, clay houses, traditional, roofs, lo lo chai, lao sa, dong van, mountains, karst, valley, ha giang, vietnam, drone, aerial, 4k",
+        "preview_url": "https://cdn.pixabay.com/video/2026/07/15/364191_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/07/15/364191_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-364191/",
+        "duration": 14.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Hoangbuifilms",
+        "creator": {
+          "name": "Hoangbuifilms",
+          "id": 50711758
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:8124",
+        "source_id": "pixabay:8124",
+        "provider": "pixabay",
+        "footage_id": "8124",
+        "title": "Pixabay video 8124",
+        "description": "Evening view of Dresden\u2019s Striezelmarkt Christmas market at Altmarkt.",
+        "tags": "Christmas-market, Dresden, Striezelmarkt, Altmarkt, Christmas, Germany, Saxony, Ferris-wheel, Christmas-pyramid, Christmas-tree, market-stall, illumination, twilight, evening, historic-architecture, city-square, crowd, festival, winter, travel",
+        "preview_url": "https://cdn.pixabay.com/video/2017/03/03/8124-207209004_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/03/03/8124-207209004_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-8124/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "glorydays2012pro",
+        "creator": {
+          "name": "glorydays2012pro",
+          "id": 3791746
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:24602",
+        "source_id": "pixabay:24602",
+        "provider": "pixabay",
+        "footage_id": "24602",
+        "title": "Pixabay video 24602",
+        "description": "Bustling Seoul night market with street food stalls, glowing neon signs and passing crowds.",
+        "tags": "Seoul, South Korea, night market, street food, food stall, food vendor, street vendor, crowd, pedestrian, cooking, customer, neon sign, storefront, urban, tourism, travel, motion blur, night, market, Korean cuisine",
+        "preview_url": "https://cdn.pixabay.com/video/2019/06/23/24602-344986228_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/06/23/24602-344986228_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-24602/",
+        "duration": 9.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:151",
+        "source_id": "pixabay:151",
+        "provider": "pixabay",
+        "footage_id": "151",
+        "title": "Pixabay video 151",
+        "description": "Fresh tomatoes and vegetables at a busy indoor market as shoppers pass by.",
+        "tags": "market, market stall, tomato, green bean, avocado, leafy green, herb, vegetable, fresh produce, vendor, customer, shopping, fresh, food, indoor, grocery, close-up, shallow depth of field, red, green",
+        "preview_url": "https://cdn.pixabay.com/video/2015/08/08/151-135737478_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/08/08/151-135737478_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-151/",
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:149934",
+        "source_id": "pixabay:149934",
+        "provider": "pixabay",
+        "footage_id": "149934",
+        "title": "Pixabay video 149934",
+        "description": "",
+        "tags": "tajmahal, marble, india, architecture, shiva, mausoleum, travel",
+        "preview_url": "https://cdn.pixabay.com/video/2023/02/09/149934-797511790_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/02/09/149934-797511790_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-149934/",
+        "duration": 5.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Charity_donate",
+        "creator": {
+          "name": "Charity_donate",
+          "id": 33501723
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:200435",
+        "source_id": "pixabay:200435",
+        "provider": "pixabay",
+        "footage_id": "200435",
+        "title": "Pixabay video 200435",
+        "description": "",
+        "tags": "buildings, sunrise, shiva, cablebridge, hyderabad, drone, city, architecture, india, landscape, Telangana, India, Hyderabad",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/13/200435-912684337_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/13/200435-912684337_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-200435/",
+        "duration": 21.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Hemanth28",
+        "creator": {
+          "name": "Hemanth28",
+          "id": 30860466
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:4730",
+        "source_id": "pixabay:4730",
+        "provider": "pixabay",
+        "footage_id": "4730",
+        "title": "Pixabay video 4730",
+        "description": "Shoppers walk through a softly blurred indoor market lined with fresh produce.",
+        "tags": "indoor market, food market, vegetable, fruit, produce, grocery, shopping, shopper, customer, walking, market stall, aisle, retail, fresh food, local market, crowd, motion blur, defocused, candid, commerce",
+        "preview_url": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-4730/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:180875",
+        "source_id": "pixabay:180875",
+        "provider": "pixabay",
+        "footage_id": "180875",
+        "title": "Pixabay video 180875",
+        "description": "",
+        "tags": "sea, beach, coast, sand, outdoor, shiva, transport, drone, people, tourism, adventure, nature landscape, south india, india",
+        "preview_url": "https://cdn.pixabay.com/video/2023/09/16/180875-865216875_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/09/16/180875-865216875_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-180875/",
+        "duration": 21.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "vikashkr50",
+        "creator": {
+          "name": "vikashkr50",
+          "id": 35301037
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:227134",
+        "source_id": "pixabay:227134",
+        "provider": "pixabay",
+        "footage_id": "227134",
+        "title": "Pixabay video 227134",
+        "description": "",
+        "tags": "seafood, cook, pa, stove, india, shiva, food",
+        "preview_url": "https://cdn.pixabay.com/video/2024/08/18/227134_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/08/18/227134_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-227134/",
+        "duration": 12.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "kurt_BID",
+        "creator": {
+          "name": "kurt_BID",
+          "id": 45319899
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:44435",
+        "source_id": "pixabay:44435",
+        "provider": "pixabay",
+        "footage_id": "44435",
+        "title": "Pixabay video 44435",
+        "description": "",
+        "tags": "birds, shiva, king fisher, wildlife, india",
+        "preview_url": "https://cdn.pixabay.com/video/2020/07/11/44435-439384213_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/07/11/44435-439384213_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-44435/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "photokabazar",
+        "creator": {
+          "name": "photokabazar",
+          "id": 17258903
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:267751",
+        "source_id": "pixabay:267751",
+        "provider": "pixabay",
+        "footage_id": "267751",
+        "title": "Pixabay video 267751",
+        "description": "",
+        "tags": "tents, stall, travel, traditional, tourism, street, shop, people, outdoor, holiday, food, festival, asian, asia, walk, urban, town, tourist, temple, square, sell, sale, retail, night",
+        "preview_url": "https://cdn.pixabay.com/video/2025/03/26/267751_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/03/26/267751_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-267751/",
+        "duration": 20.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "TungArt7",
+        "creator": {
+          "name": "TungArt7",
+          "id": 38741244
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3953",
+        "source_id": "pixabay:3953",
+        "provider": "pixabay",
+        "footage_id": "3953",
+        "title": "Pixabay video 3953",
+        "description": "A vendor prepares hanging serrano ham at a market stall.",
+        "tags": "ham, cured-meat, pork, meat, butcher, market, food, deli, Spain, Spanish, serrano-ham, Iberian-ham, hanging, carving, preparation, traditional, gastronomy, tapas, glove, red, leg, stall",
+        "preview_url": "https://cdn.pixabay.com/video/2016/07/22/3953-175963596_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/07/22/3953-175963596_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3953/",
+        "duration": 21.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "tiburi",
+        "creator": {
+          "name": "tiburi",
+          "id": 2851152
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:200297",
+        "source_id": "pixabay:200297",
+        "provider": "pixabay",
+        "footage_id": "200297",
+        "title": "Pixabay video 200297",
+        "description": "",
+        "tags": "mountains, ladakh, shiva, travel, india, drone, landscape, hanle",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/12/200297-912370117_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/12/200297-912370117_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-200297/",
+        "duration": 19.0,
+        "width": 1440,
+        "height": 2560,
+        "orientation": "vertical",
+        "author": "HarshitAggarwal",
+        "creator": {
+          "name": "HarshitAggarwal",
+          "id": 42294966
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31958",
+        "source_id": "pixabay:31958",
+        "provider": "pixabay",
+        "footage_id": "31958",
+        "title": "Pixabay video 31958",
+        "description": "Nighttime street scene in Bangkok with food stalls, motorcycles and busy traffic.",
+        "tags": "Bangkok, Thailand, night, street, street-food, food-stall, motorcycle, motorbike-taxi, taxi, traffic, urban, nightlife, market, vendor, pedestrian, vehicle, travel, wet-road, neon-light, motion-blur",
+        "preview_url": "https://cdn.pixabay.com/video/2020/02/05/31958-389713831_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/02/05/31958-389713831_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31958/",
+        "duration": 34.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Expatsiam",
+        "creator": {
+          "name": "Expatsiam",
+          "id": 1490930
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:152203",
+        "source_id": "pixabay:152203",
+        "provider": "pixabay",
+        "footage_id": "152203",
+        "title": "Pixabay video 152203",
+        "description": "indian tradition",
+        "tags": "man, stairs, walk, shiva, hike, travel, backpacker, nature, india",
+        "preview_url": "https://cdn.pixabay.com/video/2023/02/25/152203-802335648_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/02/25/152203-802335648_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-152203/",
+        "duration": 8.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "u_87zyvw82yc",
+        "creator": {
+          "name": "u_87zyvw82yc",
+          "id": 31542246
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:314472",
+        "source_id": "pixabay:314472",
+        "provider": "pixabay",
+        "footage_id": "314472",
+        "title": "Pixabay video 314472",
+        "description": "",
+        "tags": "sunrise, nature, landscape, shiva, winter, mountains, india",
+        "preview_url": "https://cdn.pixabay.com/video/2025/11/07/314472_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/11/07/314472_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-314472/",
+        "duration": 14.0,
+        "width": 2572,
+        "height": 1439,
+        "orientation": "horizontal",
+        "author": "bilalgraphyy",
+        "creator": {
+          "name": "bilalgraphyy",
+          "id": 23704943
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:118414",
+        "source_id": "pixabay:118414",
+        "provider": "pixabay",
+        "footage_id": "118414",
+        "title": "Pixabay video 118414",
+        "description": "",
+        "tags": "lake, pangong lake, ladakh, shiva, india",
+        "preview_url": "https://cdn.pixabay.com/video/2022/05/28/118414-714832485_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/05/28/118414-714832485_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-118414/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "u_eofayi9q8c",
+        "creator": {
+          "name": "u_eofayi9q8c",
+          "id": 27703759
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:136134",
+        "source_id": "pixabay:136134",
+        "provider": "pixabay",
+        "footage_id": "136134",
+        "title": "Pixabay video 136134",
+        "description": "",
+        "tags": "wedding, telugu wedding, south wedding, indian, india, celebration, shiva, tradition",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/23/136134-764371502_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/23/136134-764371502_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-136134/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Prime_Media_Hyderabad",
+        "creator": {
+          "name": "Prime_Media_Hyderabad",
+          "id": 30263971
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:199956",
+        "source_id": "pixabay:199956",
+        "provider": "pixabay",
+        "footage_id": "199956",
+        "title": "Pixabay video 199956",
+        "description": "",
+        "tags": "mountains, snow, himalayas, manali, himachal, travel, shiva, india, landscape, nature, arabiccontest",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/09/199956-911694856_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/09/199956-911694856_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-199956/",
+        "duration": 24.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "HarshitAggarwal",
+        "creator": {
+          "name": "HarshitAggarwal",
+          "id": 42294966
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:200818",
+        "source_id": "pixabay:200818",
+        "provider": "pixabay",
+        "footage_id": "200818",
+        "title": "Pixabay video 200818",
+        "description": "",
+        "tags": "road, mountain, lonely, india, bengal, asia, shiva, travel, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/16/200818-913891903_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/16/200818-913891903_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-200818/",
+        "duration": 11.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "rkaps434",
+        "creator": {
+          "name": "rkaps434",
+          "id": 38272316
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:257128",
+        "source_id": "pixabay:257128",
+        "provider": "pixabay",
+        "footage_id": "257128",
+        "title": "Pixabay video 257128",
+        "description": "",
+        "tags": "river, sunset, trees, forest, shiva, evening, india",
+        "preview_url": "https://cdn.pixabay.com/video/2025/02/08/257128_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/02/08/257128_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-257128/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Anilsharma26",
+        "creator": {
+          "name": "Anilsharma26",
+          "id": 13475484
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:42932",
+        "source_id": "pixabay:42932",
+        "provider": "pixabay",
+        "footage_id": "42932",
+        "title": "Pixabay video 42932",
+        "description": "A bustling outdoor market filled with vendors and fresh fruit and vegetables.",
+        "tags": "market, outdoor market, produce market, vegetable, fruit, vendor, shopper, crowd, commerce, basket, conical hat, stall, food, traditional market, rural life, daily life, high angle, bustling, daylight, fresh produce, local market, Asian market",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/23/42932-434316667_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/23/42932-434316667_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-42932/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "MingMedia",
+        "creator": {
+          "name": "MingMedia",
+          "id": 16274552
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:200298",
+        "source_id": "pixabay:200298",
+        "provider": "pixabay",
+        "footage_id": "200298",
+        "title": "Pixabay video 200298",
+        "description": "",
+        "tags": "travel, ladakh, shiva, mountains, india, drone, landscape, hanle",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/12/200298-912370118_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/12/200298-912370118_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-200298/",
+        "duration": 20.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "HarshitAggarwal",
+        "creator": {
+          "name": "HarshitAggarwal",
+          "id": 42294966
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "coverr",
+    "query": "india railway platform",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "india old street",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "india book market",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "india chai stall",
+    "candidates": []
+  }
+]

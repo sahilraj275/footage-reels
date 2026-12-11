@@ -1,0 +1,21 @@
+{
+  "title": "Tu Mera Naam Le — Phir Se Pyaar",
+  "duration": 15.024717,
+  "previous_reel": "DonoJudeTujhsePiya_Final",
+  "status": "PROPOSED_SHOTLIST_ONLY",
+  "analysis": {
+    "meaning": "The speaker wants to hear their name from the beloved and fall in love again, every time they see them.",
+    "context": "Tender romantic address to a beloved, not a breakup or absence story.",
+    "emotional_progression": "Soft invitation, renewed affection, an everyday view that remains beautiful, a returning refrain.",
+    "musical_intensity": "Sung phrase structure from dual-language ASR; no separate musical-intensity measurement or direct listening claimed.",
+    "atmosphere": "Warm coastal dusk; familiar, peaceful and affectionate.",
+    "story": "The seaside evening you would happily live again.",
+    "timing_status": "Approximate phrase cuts, final onsets require vocal-energy refinement."
+  },
+  "shots": [
+    {"id":"S01","start":0.0,"end":3.24,"lyrics":"Tu mera naam le aise ki","emotional_intent":"soft invitation","scene":"waves rolling over wet beach sand with a warm dusk horizon","lighting":"sunset","palette":"peach sky, natural dark blue water, warm sand","perspective":"ground-level low camera from the shore","movement":"real wave breaking and receding","lyric_region":[0.08,0.12,0.92,0.5],"source_preference":"online","search_queries":["beach sunset waves","shore waves dusk","sea wet sand sunset"],"proposed_candidate":"pixabay:138588","approval":"UNVERIFIED_FULL_INTERVAL"},
+    {"id":"S02","start":3.24,"end":6.0,"lyrics":"Phir se pyaar ho jaaye","emotional_intent":"renewed affection","scene":"a couple walking on a seaside promenade as small silhouettes against dusk sky","lighting":"last light","palette":"muted peach and blue sky, dark human silhouettes","perspective":"human eye-level from the promenade","movement":"ordinary walking","lyric_region":[0.08,0.12,0.92,0.5],"source_preference":"online","search_queries":["seaside promenade evening","couple walking beach sunset","seafront walking dusk"],"proposed_candidate":"pixabay:20454","approval":"UNVERIFIED_FULL_INTERVAL"},
+    {"id":"S03","start":6.0,"end":11.9,"lyrics":"Tujhe har roz dekhun aur mujhe har baar ho jaaye","emotional_intent":"a familiar view that remains beautiful","scene":"wide moving sea beneath a peach amber horizon","lighting":"sunset","palette":"soft amber pink sky and dark blue water","perspective":"human eye-level from the shore","movement":"restrained natural small waves","lyric_region":[0.08,0.12,0.92,0.5],"source_preference":"library","search_queries":["sunset sea horizon","sea waves evening","ocean peach sky"],"proposed_candidate":"pixabay:21175","approval":"UNVERIFIED_FULL_INTERVAL"},
+    {"id":"S04","start":11.9,"end":15.024717,"lyrics":"Phir se pyaar ho jaaye","emotional_intent":"warm refrain and desire to repeat the evening","scene":"wide sunset shore with surf washing across wet sand","lighting":"sunset","palette":"warm clouds and restrained sand reflections","perspective":"human shore-level wide view","movement":"natural surf spreading and receding","lyric_region":[0.08,0.12,0.92,0.5],"source_preference":"library","search_queries":["sunset waves wet beach","sea sunset shore","waves sand dusk"],"proposed_candidate":"pixabay:216199","approval":"UNVERIFIED_FULL_INTERVAL"}
+  ]
+}

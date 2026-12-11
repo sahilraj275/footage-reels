@@ -1,0 +1,54 @@
+[
+  {
+    "shot_id": "S01",
+    "file": "shot_01.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\14831569_1080_1920_30fps.mp4",
+    "source_url": "https://www.pexels.com/video/quiet-night-street-with-soft-lamplight-35010963/",
+    "source_id": "pexels:35010963",
+    "creator": "Raaj Ugar",
+    "what": "Quiet night street with soft lamplight",
+    "country": "Clip-page tag Mumbai Night; linked preview filename bangalore-street. Both support India, but exact city is unresolved.",
+    "native": "1080x1920 portrait first stream",
+    "sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+    "identity_evidence": "Actual download frame matched to saved official source-page preview, not filename order."
+  },
+  {
+    "shot_id": "S02",
+    "file": "shot_02.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\17221944_1080_1920_30fps.mp4",
+    "source_url": "https://www.pexels.com/video/nighttime-rain-on-bustling-city-streets-40316687/",
+    "source_id": "pexels:40316687",
+    "creator": "Thanzeena Husain",
+    "what": "Nighttime rain on bustling city streets",
+    "country": "Clip-page India Rain and Kerala Rain tags. Country supported by source metadata; exact city unknown.",
+    "native": "1080x1920 portrait first stream",
+    "sha256": "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+    "identity_evidence": "Actual download frame matched to saved official source-page preview, not filename order."
+  },
+  {
+    "shot_id": "S03",
+    "file": "shot_03.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\12630301_1080_1920_30fps.mp4",
+    "source_url": "https://www.pexels.com/video/serene-sunset-over-dal-lake-in-kashmir-29284005/",
+    "source_id": "pexels:29284005",
+    "creator": "TheLadOfAlps",
+    "what": "Sunset over Dal Lake in Kashmir",
+    "country": "Clip description names Dal Lake, Kashmir; clip tags include Srinagar and Jammu And Kashmir. Other broad tags are not treated as exact locations.",
+    "native": "1080x1920 portrait first stream",
+    "sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+    "identity_evidence": "Actual download frame matched to saved official source-page preview, not filename order."
+  },
+  {
+    "shot_id": "S04",
+    "file": "shot_04.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\15096411_1080_1920_60fps.mp4",
+    "source_url": "https://www.pexels.com/video/tranquil-boat-ride-on-ganges-river-sunset-35622767/",
+    "source_id": "pexels:35622767",
+    "creator": "Gaurav Rajit Maurya",
+    "what": "Boat on the Ganges at Varanasi",
+    "country": "Clip description explicitly names Ganges at Varanasi, with Varanasi/Banaras and Indian Landscape tags.",
+    "native": "1080x1920 portrait first stream",
+    "sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+    "identity_evidence": "Actual download frame matched to saved official source-page preview, not filename order."
+  }
+]

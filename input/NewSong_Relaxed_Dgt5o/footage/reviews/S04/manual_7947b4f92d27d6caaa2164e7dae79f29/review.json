@@ -1,0 +1,51 @@
+{
+  "evidence_id": "5326c2c6b85c518304216e07f4c59ef5fd46eea57e2438d11bc73ad388412ed3",
+  "clip_sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+  "shot_fingerprint": "c0039131f144592163922481fa3913068fd597e8a90096d6a3f9950fe8a44b5f",
+  "reviewer": "Codex actual5context/crop pairs and18ordered motion samples per shot plus25composed phone stills2026-12-10",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Small hazy sun, distant horizon and coherent near-water ripples stable across five pairs/eighteen ordered frames; genuine minor handheld breathing. No synthetic signs seen.",
+    "reference_similarity": "Quiet personal sea view with open sky, reflecting the reference calm-water visual breathing room.",
+    "emotional_relevance": "Simple open horizon lets the last wish linger, then returns to birds at the loop.",
+    "composition": "Red/white text at.15/.175 above tiny sun/horizon, with fixed watermark lower. Final returned opening phrase at.43/.455 remains readable over quiet sea; actual25phone stills inspected.",
+    "framing_motion": "1080x1920 first stream, source.2-7.213288s speed1. Natural subtle waves, no speed manipulation or reused consecutive-reel source."
+  },
+  "notes": "Actual sampled evidence inspection, not a continuous-playback/device/provenance certification. Preserve sparse-sample limits; encoded visual and technical QA required."
+}

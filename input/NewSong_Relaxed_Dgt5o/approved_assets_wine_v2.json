@@ -1,0 +1,14 @@
+{
+  "authorization": "User requested muted wine-type readable Roman red and smaller thinner Urdu.",
+  "files": {
+    "song.mp3": "3b0e882e3ae1741599cd7fbebcb981d613fbd8c45a563bc24d8457c7d0dd4d2f",
+    "verified_lyrics.txt": "d099f755c9199175c4360b97d4c5b441764e3ac3ad6f48afed656de8ced99332",
+    "picks/shot_01.mp4": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+    "picks/shot_02.mp4": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+    "picks/shot_03.mp4": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+    "picks/shot_04.mp4": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+    "lyrics_layout_wine_v2.json": "2cd6c5f22df3b7427370a952bc7582e4e5dbc101f00bb7d09b7bb4d7329c8faf",
+    "typography_override_wine_v2.json": "24cd82323d94d42c6daea8be6c525d1132479e9d90781f83631bf7ba672b1be3"
+  },
+  "visual_qa": "PASSED actual8composed phone previews and before_after comparison; encoded QA remains required"
+}

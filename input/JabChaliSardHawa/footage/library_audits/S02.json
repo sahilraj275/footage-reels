@@ -1,0 +1,45 @@
+{
+  "shot_id": "S02",
+  "shot_fingerprint": "729018b4cb8852e1b82c0239bd595e7e6106ef42fb152c33c461c6c2c53e9cd0",
+  "catalog_sha256": "179a663c9ee1f1d244e2c5d1005c37765fd2760cf0932cf67e49ae5f98771a0c",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual library contact sheet screening 2026-12-09",
+  "approved_index_fingerprint": "ab9fdf36e344c2447c5e9b3bcfe4ed0f6edcdbb895dcc1d5996ea05608f8c85b",
+  "inspected_sheets": [
+    "c807fc3caf537cda54f38bb6291ec2eb1a5b98dffc2e03b489013501cfa101f2",
+    "7ebe110db3d14423e89d6219e0d30abf0a91d563a76d3e6b266b7f47d0d57c04"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "c807fc3caf537cda54f38bb6291ec2eb1a5b98dffc2e03b489013501cfa101f2"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "7ebe110db3d14423e89d6219e0d30abf0a91d563a76d3e6b266b7f47d0d57c04"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:190482": "Elevated dense city traffic/light trails, wrong personal viewpoint.",
+    "pixabay:217605": "Illuminated monumental facade and reflections, not ordinary phone street.",
+    "pixabay:19627": "Glowing high-rise highway scene, too commercial and detached.",
+    "pixabay:56076": "City buildings and traffic from elevated viewpoint, different setting.",
+    "pixabay:86625": "Close rain on tiles, no composed lamp context.",
+    "pixabay:154401": "Wet old-town lane with dense facades, no concrete India evidence.",
+    "pixabay:390565": "Vehicle windshield and many lamps, unclear India source evidence.",
+    "pixabay:16224": "Very shallow defocused drops and red light, bokeh filler."
+  },
+  "required_candidate_ids": [
+    "pixabay:190482",
+    "pixabay:217605",
+    "pixabay:19627",
+    "pixabay:56076",
+    "pixabay:86625",
+    "pixabay:154401",
+    "pixabay:390565",
+    "pixabay:16224"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "User downloaded the four shortlisted fresh India sources and requested final build. Preserve these selections; no forced reuse. Screening only, no full-interval library approval.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

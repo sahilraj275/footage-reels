@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:603b0419c81fbe3105ce5fd8a7497cae",
+  "source_id": "manual:603b0419c81fbe3105ce5fd8a7497cae",
+  "provider": "manual",
+  "footage_id": "603b0419c81fbe3105ce5fd8a7497cae",
+  "title": "Sunset over Dal Lake in Kashmir",
+  "description": "Sunset over Dal Lake in Kashmir",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/serene-sunset-over-dal-lake-in-kashmir-29284005/",
+  "duration": 6.6,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "TheLadOfAlps",
+  "creator": {
+    "name": "TheLadOfAlps"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "TheLadOfAlps"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_03.mp4",
+  "md5": "603b0419c81fbe3105ce5fd8a7497cae",
+  "sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

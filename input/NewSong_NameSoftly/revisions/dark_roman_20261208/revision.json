@@ -1,0 +1,18 @@
+{
+  "status": "FINAL_LOCAL_QA_PASSED",
+  "scope": "Restore requested dark Roman with readable white Urdu intersections and closing placement on brighter sand; approved footage/audio/other timing/grade retained.",
+  "original_final": "C:\\footage-reels\\output\\NewSong_NameSoftly\\TuMeraNaamLe_FINAL.mp4",
+  "original_final_sha256": "ab5aedf716b0b31598a11c8ffa8621ecec0111503abd139448333cdedb362283",
+  "new_layout_sha256": "7c56ebab0f0dec2702719d2da1c05808c09f66c7eee13eeab1c59cba10af6b54",
+  "approved_sources_retained": true,
+  "full_audio_retained": true,
+  "new_source_search": false,
+  "delivery_or_sync_requested": false,
+  "root_cause": "Automatic luminance test sampled darker clouds; some Roman ghosts used the warm light-grey setting and became faint over the coast. User requests earlier dark appearance.",
+  "renderer_sha256": "a29d050d34d5c27b2b2671f1826eb6fd0baae1462ddcfd4d2e1ec139c267aa17",
+  "urdu_contrast": "Existing white Urdu held over dark Roman, avoiding black-on-black overlaps.",
+  "closing_placement": "Closing block0.205height lower onto bright wet sand, away from dark waves.",
+  "final": "C:\\footage-reels\\output\\NewSong_NameSoftly\\TuMeraNaamLe_DarkRoman_FINAL.mp4",
+  "sha256": "07b43cf82530538fd148d3bf310db6da2a3ca91d4042c3734e4b1906e70ce1c1",
+  "qa_report": "C:\\footage-reels\\output\\NewSong_NameSoftly\\qa_dark_roman\\report.json"
+}

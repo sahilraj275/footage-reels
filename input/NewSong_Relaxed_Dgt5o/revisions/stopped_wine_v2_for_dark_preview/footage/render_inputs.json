@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "configuration_snapshot_id": "b964e83a58239533c1a069862bd8b53bdd557bd763b58971cfd18842e9b879f3",
+  "configuration_version": "2026-12-10.2",
+  "plan_fingerprint": "6625a2b4686594e8fcf2b9e97a599f0de12a956e86f0f10e9da4b040431cc58b",
+  "renderer": "C:\\footage-reels\\engine\\render_kya_yeh_mumkin_wine_v2.py",
+  "renderer_sha256": "e3138acbd2f988090b677961d8b360db37eee114e3fb1db1a97ed3d9379da761",
+  "audio_sha256": "3b0e882e3ae1741599cd7fbebcb981d613fbd8c45a563bc24d8457c7d0dd4d2f",
+  "audio_duration_seconds": 29.653288,
+  "frame_count": 890,
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "count_rule": "ceil(audio_duration_seconds * fps)"
+  },
+  "random_seed": 7,
+  "parameters": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "look": "moody_cinema",
+    "seeds": [
+      7
+    ],
+    "flags": {
+      "-v": [
+        "error",
+        "error",
+        "error",
+        "error"
+      ],
+      "-threads": [
+        "2",
+        "2"
+      ],
+      "-filter_threads": [
+        "1",
+        "1"
+      ],
+      "-map": [
+        "0:v:0",
+        "0:v:0",
+        "1:a:0"
+      ],
+      "-an": [
+        "-sn",
+        "-pass"
+      ],
+      "-sn": [
+        "-dn"
+      ],
+      "-dn": [
+        "-vf"
+      ],
+      "-f": [
+        "rawvideo",
+        "rawvideo",
+        "null"
+      ],
+      "-pix_fmt": [
+        "rgb24",
+        "rgb24",
+        "yuv420p"
+      ],
+      "-show_entries": [
+        "format=duration",
+        "stream=width,height"
+      ],
+      "-of": [
+        "csv=p=0",
+        "csv=p=0"
+      ],
+      "-y": [
+        "-threads"
+      ],
+      "-i": [
+        "-"
+      ],
+      "-": [
+        "-i"
+      ],
+      "-vf": [
+        "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+      ],
+      "-c:v": [
+        "libx264"
+      ],
+      "-preset": [
+        "slow"
+      ],
+      "-tune": [
+        "film"
+      ],
+      "-profile:v": [
+        "high"
+      ],
+      "-level": [
+        "4.2"
+      ],
+      "-color_range": [
+        "tv"
+      ],
+      "-colorspace": [
+        "bt709"
+      ],
+      "-color_primaries": [
+        "bt709"
+      ],
+      "-color_trc": [
+        "bt709"
+      ],
+      "-bsf:v": [
+        "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0"
+      ],
+      "-b:v": [
+        "9M"
+      ],
+      "-maxrate": [
+        "12M"
+      ],
+      "-bufsize": [
+        "18M"
+      ],
+      "-g": [
+        "60"
+      ],
+      "-threads:v": [
+        "2"
+      ],
+      "-pass": [
+        "1",
+        "2"
+      ],
+      "-c:a": [
+        "aac"
+      ],
+      "-b:a": [
+        "256k"
+      ],
+      "-ar": [
+        "48000"
+      ],
+      "-movflags": [
+        "+faststart"
+      ],
+      "-select_streams": [
+        "v:0"
+      ]
+    },
+    "saved_effects": {
+      "PUSH": 0.07,
+      "SAT": {},
+      "LOOP_OUT": 0.36,
+      "LOOP_IN": 0.2
+    }
+  },
+  "runtime": {
+    "python": "3.10.7",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "Pillow": "11.1.0",
+      "opencv-python": null,
+      "opencv-python-headless": "5.0.0.93",
+      "faster-whisper": "1.2.1"
+    },
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "fonts": {
+      "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+      "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+    },
+    "text_browser": {
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+      "installed_version_directories": [
+        "158.0.4370.61"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 7.5,
+      "candidate_id": "manual:aa838fa1a677593804f25477f9bc908e",
+      "source_id": "manual:aa838fa1a677593804f25477f9bc908e",
+      "source_path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_01.mp4",
+      "source_sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+      "in_point": 0.2,
+      "source_end": 7.7,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "eae9bb14ada0e92bbd55f9bb80de56dd1dfc2e472a110d46b50b08b7dac6f7cf",
+      "score": 95
+    },
+    {
+      "id": "S02",
+      "start": 7.5,
+      "end": 15.08,
+      "candidate_id": "manual:7792edd5e7d8187f8e67a311e494bdf9",
+      "source_id": "manual:7792edd5e7d8187f8e67a311e494bdf9",
+      "source_path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_02.mp4",
+      "source_sha256": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+      "in_point": 4.6,
+      "source_end": 12.18,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "8a27eb4e85025987929f11147e33aca3e5c05f11afebf73a098993c4a09b8136",
+      "score": 92
+    },
+    {
+      "id": "S03",
+      "start": 15.08,
+      "end": 22.64,
+      "candidate_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+      "source_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+      "source_path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_03.mp4",
+      "source_sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+      "in_point": 0.2,
+      "source_end": 7.76,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "176ba7bf4743cf55bd0955b99ad4a63bc6f4c456fdc221ba726aff4800f945c1",
+      "score": 91
+    },
+    {
+      "id": "S04",
+      "start": 22.64,
+      "end": 29.653288,
+      "candidate_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+      "source_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+      "source_path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_04.mp4",
+      "source_sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+      "in_point": 0.2,
+      "source_end": 7.213288,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "5326c2c6b85c518304216e07f4c59ef5fd46eea57e2438d11bc73ad388412ed3",
+      "score": 92
+    }
+  ],
+  "render_inputs_id": "045b0de43935ade57d44f255cffeb4eb630c626b22fc1878f424ffe83f120ed7"
+}

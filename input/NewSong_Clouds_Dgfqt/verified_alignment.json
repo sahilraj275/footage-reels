@@ -1,0 +1,13 @@
+{
+  "cuts": [
+    9.48,
+    18.78,
+    23.68,
+    28.32,
+    33.32
+  ],
+  "audio_duration": 37.780272,
+  "frames": 1134,
+  "method": "Existing dual-language medium ASR plus vocal-band RMS levels; held words retain ASR starts.",
+  "recording_artist": "unverified"
+}

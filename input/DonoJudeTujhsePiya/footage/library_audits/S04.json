@@ -1,0 +1,55 @@
+{
+  "shot_id": "S04",
+  "shot_fingerprint": "1221cd5a46f3946b416af87f1556aabebc91eb710bf2dd0b7c501d598ed35aee",
+  "catalog_sha256": "e34be08f3bef09f3bbf99b4c56459a964ed1dc0ef60b10961443ab5ed66af28e",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual seven library contact-sheet inspection",
+  "approved_index_fingerprint": "a2b135d6a7c86ba2b33e67aeabdefe945a01607978127fbba640a153965c4955",
+  "inspected_sheets": [
+    "56600595c529a7277d41f7e6c1d31e53604b4f6b7e228f0a6e95364bde84a521",
+    "1f27bb1328b647711977c13e2c4e5b50fab30c745a1a55156474cc5ec10707b5",
+    "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05",
+    "193808afe1d887982f8c37e5e53a37c5248ac47d8ea58c0abeb397309d07ac56"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\flowers.jpg",
+      "sha256": "56600595c529a7277d41f7e6c1d31e53604b4f6b7e228f0a6e95364bde84a521"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "1f27bb1328b647711977c13e2c4e5b50fab30c745a1a55156474cc5ec10707b5"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "193808afe1d887982f8c37e5e53a37c5248ac47d8ea58c0abeb397309d07ac56"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:317868": "Contact sheet: moonlit sea and cloudy sky, wrong scene for these green nature slots.",
+    "pixabay:227567": "Contact sheet: small wave washing sunlit sand; no leafy canopy or lake birds.",
+    "pixabay:305322": "Contact sheet: orange moon reflection over water, no lake birds or reeds.",
+    "pixabay:163869": "Contact sheet: water lily bloom among pads, not the wider lake-with-waterbirds composition.",
+    "pixabay:37697": "Contact sheet: blue starry lake and tree reflection; no waterbirds and wrong late-afternoon light.",
+    "pixabay:84910": "Contact sheet: blue isolated raindrops, not a quiet lake bank.",
+    "pixabay:86625": "Contact sheet: bright hard rain on ground; wrong subject and mood.",
+    "pixabay:217605": "Contact sheet: wet plaza/building at night; no lake/birds."
+  },
+  "required_candidate_ids": [
+    "pixabay:317868",
+    "pixabay:227567",
+    "pixabay:305322",
+    "pixabay:163869",
+    "pixabay:37697",
+    "pixabay:84910",
+    "pixabay:86625",
+    "pixabay:217605"
+  ],
+  "library_sufficient": false,
+  "gap_reason": "No correct forest trail or quiet lake-waterbirds composition in the actually inspected required sheets. Fresh source needed.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

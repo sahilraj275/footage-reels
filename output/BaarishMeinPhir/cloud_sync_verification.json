@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "method": "Actual Google Drive for desktop accessibility inspection",
+  "application": "GoogleDriveFS 134.0.1.0",
+  "status": "Up to date",
+  "sync_label": "Synced less than a minute ago",
+  "files": [
+    {
+      "file": "BaarishMeinPhir_AWishInTheRain_UPLOAD.mp4",
+      "cloud_status": "Successfully uploaded"
+    },
+    {
+      "file": "BaarishMeinPhir_cover1_thehro_rain.jpg",
+      "cloud_status": "Successfully uploaded"
+    },
+    {
+      "file": "BaarishMeinPhir_cover2_khwahish_lamp.jpg",
+      "cloud_status": "Successfully uploaded"
+    }
+  ],
+  "note": "Observed all three named rows as Successfully uploaded after Drive-folder copy. Desktop and Drive copies were SHA256-verified by deliver_baarish.py."
+}

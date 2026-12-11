@@ -1,0 +1,206 @@
+{
+  "renderer": "C:\\footage-reels\\engine\\render_kishaqse.py",
+  "renderer_sha256": "452cbeea99c6c528c1b4c5acfddddad533496fc6c6fa35124ca076686d173bb1",
+  "plan_fingerprint": "b447ad9fe5c9f1f59ed7396f8b04b575d4c0753dda55c86b2b63844e302f0b9c",
+  "project": "C:\\footage-reels\\input\\KisHaqSe",
+  "audio_sha256": "7b6a6df11708609eb35ad4d1c6e7ed630b0c18316e9349868ae96ba8a3727b29",
+  "shots": [
+    [
+      0.0,
+      "1_tumhein_night_path.mp4",
+      1.0,
+      1.0,
+      0.5,
+      0.68
+    ],
+    [
+      5.92,
+      "2_narmi_willow_dusk.mp4",
+      1.0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      12.34,
+      "3_rishta_dried_flowers_window.mp4",
+      1.0,
+      1.0,
+      0.5,
+      0.9
+    ],
+    [
+      18.6,
+      "4_nafrat_foggy_park_bench.mp4",
+      1.0,
+      1.0,
+      0.5,
+      1.1
+    ],
+    [
+      23.87,
+      "5_safar_train_window.mp4",
+      2.0,
+      1.0,
+      0.5,
+      1.15
+    ],
+    [
+      29.87,
+      "6_suhana_sunset_branches.mp4",
+      1.0,
+      1.0,
+      0.5,
+      1.05
+    ],
+    [
+      35.87,
+      "7_tere_courtyard_bulbs.mp4",
+      1.0,
+      1.0,
+      0.5,
+      0.92
+    ],
+    [
+      42.45,
+      "8_zamana_snowy_night_street.mp4",
+      1.0,
+      1.0,
+      0.5,
+      0.95
+    ]
+  ],
+  "output": "C:\\footage-reels\\output\\KisHaqSe\\KisHaqSe_render.mp4",
+  "shared": {
+    "configuration_snapshot_id": "d654e3e04f3e800e8158db4b00d8b5f23784094021b342ae6033390b45668faf",
+    "configuration_version": "2026-12-06.2",
+    "parameters": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "look": "moody_cinema",
+      "seeds": [
+        7
+      ],
+      "flags": {
+        "-v": [
+          "error",
+          "error",
+          "error",
+          "error"
+        ],
+        "-threads": [
+          "2",
+          "2"
+        ],
+        "-filter_threads": [
+          "1"
+        ],
+        "-map": [
+          "0:v:0",
+          "0:v",
+          "1:a"
+        ],
+        "-an": [
+          "-sn"
+        ],
+        "-sn": [
+          "-dn"
+        ],
+        "-dn": [
+          "-vf"
+        ],
+        "-f": [
+          "rawvideo",
+          "rawvideo"
+        ],
+        "-pix_fmt": [
+          "rgb24",
+          "rgb24",
+          "yuv420p"
+        ],
+        "-show_entries": [
+          "format=duration",
+          "stream=width,height"
+        ],
+        "-of": [
+          "csv=p=0",
+          "csv=p=0"
+        ],
+        "-y": [
+          "-threads"
+        ],
+        "-i": [
+          "-"
+        ],
+        "-": [
+          "-i"
+        ],
+        "-c:v": [
+          "libx264"
+        ],
+        "-crf": [
+          "15"
+        ],
+        "-preset": [
+          "slow"
+        ],
+        "-colorspace": [
+          "bt709"
+        ],
+        "-color_primaries": [
+          "bt709"
+        ],
+        "-color_trc": [
+          "bt709"
+        ],
+        "-c:a": [
+          "aac"
+        ],
+        "-b:a": [
+          "256k"
+        ],
+        "-threads:v": [
+          "2"
+        ],
+        "-select_streams": [
+          "v:0"
+        ]
+      },
+      "saved_effects": {
+        "PUSH": 0.07,
+        "SAT": {
+          "0": 1.8,
+          "7": 1.25
+        },
+        "LOOP_OUT": 0.36,
+        "LOOP_IN": 0.2
+      }
+    },
+    "runtime": {
+      "python": "3.10.7",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.2.6",
+        "Pillow": "11.1.0",
+        "opencv-python": null,
+        "opencv-python-headless": "5.0.0.93",
+        "faster-whisper": "1.2.1"
+      },
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+      "fonts": {
+        "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+        "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+        "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+      },
+      "text_browser": {
+        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+        "installed_version_directories": [
+          "158.0.4370.61"
+        ]
+      }
+    }
+  }
+}

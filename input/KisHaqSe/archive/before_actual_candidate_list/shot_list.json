@@ -1,0 +1,141 @@
+{
+  "stage": "pitch_only",
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 5.92,
+      "lyric": "Tumhein rokun to kis haq se",
+      "scene": "A person walking away along a quiet blue-hour lane",
+      "source": "new online",
+      "why": "Let the person leave without chasing or staged acting.",
+      "status": "Planned fresh shot; not yet sourced",
+      "queries": [
+        "person walking street evening",
+        "walking away dusk street",
+        "back view walking street"
+      ]
+    },
+    {
+      "shot": 2,
+      "start": 5.92,
+      "end": 12.34,
+      "lyric": "Mujhe chhodo to narmi se",
+      "scene": "Leaves moving gently beside a home window or balcony",
+      "source": "new online",
+      "why": "Make the goodbye feel gentle through real small movement.",
+      "status": "Planned fresh shot; not yet sourced",
+      "queries": [
+        "tree branches window breeze",
+        "leaves balcony evening",
+        "tree window evening"
+      ]
+    },
+    {
+      "shot": 3,
+      "start": 12.34,
+      "end": 18.6,
+      "lyric": "Jo rishta reh nahi sakta",
+      "scene": "Faded flowers on a real windowsill",
+      "source": "library candidate",
+      "why": "A memory remains in an ordinary home; no broken-object melodrama.",
+      "status": "3 source frames inspected; full review pending",
+      "queries": [
+        "flowers window evening",
+        "dried flowers windowsill",
+        "flowers table window"
+      ],
+      "path": "library/flowers/flowers_dried-flowers-window_pexels9354232.mp4",
+      "source_id": "pexels:9354232",
+      "source_url": "https://www.pexels.com/video/9354232/",
+      "in_point": 1.0,
+      "image": "pitch_review/S03_4s.jpg"
+    },
+    {
+      "shot": 4,
+      "start": 18.6,
+      "end": 23.87,
+      "lyric": "Use nafrat na banne do",
+      "scene": "An empty neighbourhood bench beneath a warm lamp",
+      "source": "new online",
+      "why": "The place remains warm and welcoming after someone leaves.",
+      "status": "Planned fresh shot; not yet sourced",
+      "queries": [
+        "bench street lamp night",
+        "empty bench evening",
+        "park bench lamp"
+      ]
+    },
+    {
+      "shot": 5,
+      "start": 23.87,
+      "end": 29.87,
+      "lyric": "Adhoora sa safar apna",
+      "scene": "Railway tracks seen through a moving train window",
+      "source": "library candidate",
+      "why": "An unfinished journey from an actual passenger viewpoint.",
+      "status": "3 source frames inspected; full review pending",
+      "queries": [
+        "train window dusk",
+        "railway window evening",
+        "train journey window"
+      ],
+      "path": "library/night_road_city/night_road_city_train-window_pixabay169826.mp4",
+      "source_id": "pixabay:169826",
+      "source_url": "https://pixabay.com/videos/id-169826/",
+      "in_point": 2.0,
+      "image": "pitch_review/S05_5s.jpg"
+    },
+    {
+      "shot": 6,
+      "start": 29.87,
+      "end": 35.87,
+      "lyric": "Magar kitna suhana tha",
+      "scene": "Sunset seen through branches from ground level",
+      "source": "new online",
+      "why": "Turn toward the warmth of the good memories.",
+      "status": "Planned fresh shot; not yet sourced",
+      "queries": [
+        "sunset tree branches",
+        "sunset garden leaves",
+        "sunset through trees"
+      ]
+    },
+    {
+      "shot": 7,
+      "start": 35.87,
+      "end": 42.45,
+      "lyric": "Tere sang jo bhi guzra",
+      "scene": "Warm porch bulbs with roof or foliage visible",
+      "source": "new online",
+      "why": "A familiar shared place, rather than a posed couple.",
+      "status": "Planned fresh shot; not yet sourced",
+      "queries": [
+        "porch hanging lights night",
+        "outdoor bulbs evening",
+        "garden string lights night"
+      ]
+    },
+    {
+      "shot": 8,
+      "start": 42.45,
+      "end": 49.06517,
+      "lyric": "Wahi mera zamana tha",
+      "scene": "A quiet empty lane with receding lamps, at eye level",
+      "source": "new online",
+      "why": "Return to the opening kind of place, now empty: acceptance. Hold for the Wafa pickup.",
+      "status": "Planned fresh shot; not yet sourced",
+      "queries": [
+        "quiet lane night",
+        "empty street lamps",
+        "street evening eye level"
+      ]
+    }
+  ],
+  "ending_pickup": {
+    "word": "Wafa",
+    "start": 47.99,
+    "end": 48.98
+  },
+  "uncertain_lyric": "Line 4 pronoun Us/Use needs verification before typography"
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-07",
+  "authorization": "make the final video and sync to the drive",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\YourPath_StopStressing",
+  "files": [
+    {
+      "file": "YourPath_StopStressing_UPLOAD.mp4",
+      "bytes": 24499436,
+      "sha256": "26d4494782ba63629701ab1fd0727d2486454fcf5eb75206557cc93d07e79bc5"
+    },
+    {
+      "file": "Cover_1_YourPath.jpg",
+      "bytes": 220232,
+      "sha256": "736bbdf7b992940a42787efc41a0e758ce5a63d7908593f05d1ae0ab06518c8c"
+    },
+    {
+      "file": "Cover_2_StopStressing.jpg",
+      "bytes": 184580,
+      "sha256": "4e129301e768d817e9af7698347e7b1837f28f6beb780a1ebeb2613a2f0b5378"
+    }
+  ],
+  "master_sha256": "f167b468e8e4498af00fa10ae47fa50a66a8f49c74308f8ff88deb1b44d1e379",
+  "aac_packets_identical": true,
+  "drive_sync_requested": true,
+  "upload_visual_status": "PASSED"
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "authorization": "great make the final video",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\GiveItYourAll_HeavyRain",
+  "files": [
+    {
+      "file": "GiveItYourAll_HeavyRain_UPLOAD.mp4",
+      "bytes": 13654572,
+      "sha256": "065ce6d3b48cbca145457cd52b0b40f3cb9d0a3414d0603f54911560b0d6da25"
+    },
+    {
+      "file": "Cover_1_GiveItYourAll.jpg",
+      "bytes": 161702,
+      "sha256": "9df66b92b11a0e62b2a7ad433d3070a8df5e9933c2d1935534665e6d4c2b3418"
+    },
+    {
+      "file": "Cover_2_HeavyRain.jpg",
+      "bytes": 130826,
+      "sha256": "1688e5c1d0134852a7bf6302ec7a4992bf57fb94f4a9c18a9324ba565d5d16fa"
+    }
+  ],
+  "master_sha256": "d7b88f95629dcc902caeeea12b032882f26f657bf8989263a8356445d5e79a53",
+  "aac_packets_identical": true,
+  "drive_sync_requested": true,
+  "upload_visual_status": "PASSED",
+  "status": "DELIVERED_DRIVE_SYNC_VERIFIED",
+  "library_preservation": "COMPLETE210clips;3new;original207 unchanged;selected local delivery use recorded",
+  "drive_destination": "H:\\My Drive\\Footage Reels\\GiveItYourAll_HeavyRain",
+  "drive_copy_verified": true,
+  "drive_upload_status": "VERIFIED_ONLINE",
+  "cloud_folder_url": "https://drive.google.com/drive/folders/1LA0hmLlTqAjS4KNoid-viZx8sM1T_i8p"
+}

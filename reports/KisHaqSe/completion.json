@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "master_qa": "PASSED",
+  "delivery_qa": "PASSED",
+  "drive_sync": "VERIFIED",
+  "library": "COMPLETED",
+  "all_original_200_clips_preserved": true,
+  "files": [
+    {
+      "file": "KisHaqSe_AGentleGoodbye_UPLOAD.mp4",
+      "bytes": 57075673,
+      "sha256": "d7af3f64b93345d54a104ccc10c3a93587f8017daee0ac8adc314954d001cef6"
+    },
+    {
+      "file": "KisHaqSe_cover1_tumhein_rokun.jpg",
+      "bytes": 245107,
+      "sha256": "068f094c503164505573bd434b6d9e059e87c3c93c4887c32bebdc4783d48983"
+    },
+    {
+      "file": "KisHaqSe_cover2_suhana.jpg",
+      "bytes": 343568,
+      "sha256": "5b68baf4f13b510edfe148080b0d73999cd124e99d4ece912a0cb0adf13f5e4b"
+    }
+  ],
+  "remaining_work": []
+}

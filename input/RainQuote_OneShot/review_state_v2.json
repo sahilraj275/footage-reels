@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "status": "FINAL_DELIVERED_DRIVE_SYNC_VERIFIED",
+  "audio": "C:\\footage-reels\\input\\RainQuote_OneShot\\song.mp3",
+  "audio_duration": 11.681043,
+  "video_rendered": true,
+  "quote": "Give it your all,\nAnd then let it go.",
+  "source": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\manual\\shot_01.mp4",
+  "source_url": "https://www.pexels.com/video/street-lamps-on-rainy-evening-5765474/",
+  "creator": "Phil Desforges",
+  "source_sha256": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+  "crop_native": [
+    1460,
+    0,
+    1080,
+    1920
+  ],
+  "in_point": 0.3,
+  "speed": 1.0,
+  "sample_times": [
+    0.3,
+    5.5,
+    11.5
+  ],
+  "font": "Freehand Signature by MJType; thin low-profile signature treatment",
+  "exact_font_identity_of_reference": "unconfirmed; no exact-match claim",
+  "font_source": "https://www.dafont.com/freehand-2.font",
+  "font_license": "Included Read Me permits commercial use.",
+  "gold_rgb": [
+    229,
+    185,
+    97
+  ],
+  "line_widths": [
+    347,
+    414
+  ],
+  "line_top_y": [
+    742,
+    809
+  ],
+  "grade": "existing unchanged moody_cinema",
+  "next": "Await explicit approval of new shot/font; complete exact interval visual review before any final video.",
+  "source_start_note": "Stock begins0.3s after dark lead-in; user audio starts0 unchanged.",
+  "approval": "great make the final video",
+  "upload": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\GiveItYourAll_HeavyRain\\GiveItYourAll_HeavyRain_UPLOAD.mp4",
+  "upload_sha256": "065ce6d3b48cbca145457cd52b0b40f3cb9d0a3414d0603f54911560b0d6da25",
+  "cloud_folder_url": "https://drive.google.com/drive/folders/1LA0hmLlTqAjS4KNoid-viZx8sM1T_i8p"
+}

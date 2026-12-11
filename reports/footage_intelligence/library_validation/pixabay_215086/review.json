@@ -1,0 +1,51 @@
+{
+  "evidence_id": "9a9c5d2127b72c97140040667f2d936520268ac8a813557546f7e9db9da9a0c7",
+  "clip_sha256": "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f",
+  "shot_fingerprint": "d49ccac870f4e8399fa11a3e92f15f4067b98c0e0649392f0e992a2f8b19eb86",
+  "reviewer": "Codex vision inspection, 2026-12-06",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 13,
+    "composition": 12,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "A real table, glass candle, uneven dark wall, door and foliage remain coherent across samples; practical-light falloff and slight flame variation look natural.",
+    "reference_similarity": "Ordinary courtyard warmth and darkness match the intimacy of the reference lamp; the subject is a table candle rather than the same fixture.",
+    "emotional_relevance": "A still evening waiting space supports reflection, although a more solitary outdoor lamp could fit this particular shot more closely.",
+    "composition": "Dark wall at y=.44-.60 offers a restrained lyric position; avoid the candle below and brighter window/foliage above. This is a narrower usable region, hence 12/15.",
+    "framing_motion": "Stationary native portrait footage with subtle natural flame movement in sampled bursts; some low-light softness remains."
+  },
+  "notes": "Actually inspected five full-context/crop samples and all three ordered six-frame motion bursts through view_image. Sparse samples; no full playback or provenance certification. Validation only, not a user-approved pick."
+}

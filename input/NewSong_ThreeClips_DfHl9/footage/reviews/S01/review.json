@@ -1,0 +1,51 @@
+{
+  "evidence_id": "51ed104e101e0f0a07d2f71fa286df1682b782d43478411818362e17fa3af791",
+  "clip_sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+  "shot_fingerprint": "60284719125907636e64f82283d114edc9a050b00f21c82fc7e2a735e2bb6e63",
+  "reviewer": "Codex actual5context/crop pairs and18ordered temporal samples per source, plus9composed phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Real balcony glazing and leaves anchor the moon; gentle coherent handheld sway and leaf motion across all temporal bursts. Moon details remain aligned with foreground occlusion; no observed synthetic signs.",
+    "reference_similarity": "Personal night-time sky and garden views reflect intimate user screenshot composition; exact supplied files requested.",
+    "emotional_relevance": "Calm devotion in the sung phrase, intimate upward night scene.",
+    "composition": "All10context/crop frames and finalphone layout checked, central subjects retained; upper clear lyric band avoids moon and fixed watermark.",
+    "framing_motion": "Native720x1280, genuine sampled gentle movement. Native1080rule fails, separately authorized exact-byte upscaling; lower motion/detail score retained."
+  },
+  "notes": "Original URL/country/device/licence not established. Sparse sampled review does not establish provenance or prove all frames free of brief defects. No audio from video sources enters output."
+}

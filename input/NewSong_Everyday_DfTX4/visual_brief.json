@@ -1,0 +1,163 @@
+{
+  "title": "Saiyaara - Yaadon Ke Taare - Everyday Memories",
+  "duration": 23.151701,
+  "analysis": {
+    "meaning": "Shared memories and the days spent together cannot simply be forgotten.",
+    "lyrical_context": "Saiyaara verse Yaadon ke taare; prompt-free medium Hindi and Urdu transcripts already saved. Original song identified; downloaded recording singer/version unverified.",
+    "emotional_progression": "Remembering the bond, refusing its loss, opening old memories, holding on to passing moments.",
+    "musical_intensity": "Soft flowing vocal with held notes and four sung lines across the full supplied 23.151701 seconds.",
+    "nostalgia": "Ordinary Indian journeys, the riverfront, rainy cafe windows and a familiar chai stall.",
+    "romantic_melancholic_atmosphere": "Tender wistful longing rather than dramatic despair.",
+    "story": "Everyday Indian places bring shared memories back into view."
+  },
+  "previous_reel": "NewSong_PhoneUnique_DgacO",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 5.92,
+      "lyrics": "Yaadon ke taare tootenge kaise",
+      "scene": "Indian train ride alongside green fields",
+      "source_url": "https://www.pexels.com/video/railway-vibes-28212369/",
+      "source_id": "pexels:28212369",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait per source page",
+      "source_duration_page_or_api_seconds": 19,
+      "source_preference": "online",
+      "preview": "search/pexels_28212369.jpg",
+      "observations": "Actual linked still: edge of a passenger coach, curved railway lines, green fields and cloudy sky. Grounded real passenger viewpoint; clear sky for lyrics. Initial opener candidate, actual motion pending.",
+      "status": "WEBSITE_STILL_REVIEWED_COUNTRY_SUPPORTED_FULL_MOTION_UNVERIFIED",
+      "country": "India",
+      "country_evidence": "Clip page tags explicitly include Indian Train, Train India, Indian Railway and Indian Railways. Exact city/route unverified.",
+      "country_evidence_url": "https://www.pexels.com/video/railway-vibes-28212369/",
+      "emotional_intent": "Familiar everyday places bring shared memories back",
+      "lighting": "Natural overcast, pastel evening or indoor available light",
+      "palette": "Muted real greens, pastel river light and warm cafe/stall tones",
+      "perspective": "Personal passenger, river-edge or seated viewpoint",
+      "movement": "Real train travel, birds, rain and tea preparation; natural speed",
+      "lyric_region": [
+        0.08,
+        0.36,
+        0.92,
+        0.62
+      ],
+      "search_queries": [
+        "india train fields",
+        "indian railway passenger",
+        "india train cloudy sky"
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 5.92,
+      "end": 11.28,
+      "lyrics": "Mere hain jo woh roothenge kaise",
+      "scene": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+      "source_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+      "source_id": "pexels:37298724",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait per source page",
+      "source_duration_page_or_api_seconds": 13,
+      "source_preference": "online",
+      "preview": "search/pexels_37298724.jpg",
+      "observations": "Actual linked still inspected alongside two other Varanasi candidates: human viewpoint at the river edge, tied painted boats in foreground, birds crossing and open pastel sky over water. Chosen for quieter intimate nostalgia and useful sky lyric space. Full source movement/timebase, native-byte probing and final phone typography review pending download.",
+      "status": "WEBSITE_STILL_REVIEWED_COUNTRY_SUPPORTED_FULL_MOTION_UNVERIFIED",
+      "country": "India",
+      "country_evidence": "Clip title and description explicitly identify Ganges riverboats at Varanasi; page has Banaras, Varanasi, Uttar Pradesh and India Nature tags.",
+      "country_evidence_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+      "creator": "Arto Suraj",
+      "creator_credit_note": "Creator requests attribution in bio. If used, preserve source and add appropriate Arto Suraj footage credit in captions; page lists Pexels free licence.",
+      "emotional_intent": "Familiar everyday places bring shared memories back",
+      "lighting": "Natural overcast, pastel evening or indoor available light",
+      "palette": "Muted real greens, pastel river light and warm cafe/stall tones",
+      "perspective": "Personal passenger, river-edge or seated viewpoint",
+      "movement": "Real train travel, birds, rain and tea preparation; natural speed",
+      "lyric_region": [
+        0.08,
+        0.36,
+        0.92,
+        0.62
+      ],
+      "search_queries": [
+        "varanasi river boats",
+        "ganges boats birds",
+        "varanasi river sunset"
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 11.28,
+      "end": 17.48,
+      "lyrics": "Beete dinon ki kholi kitaabein",
+      "scene": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+      "source_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+      "source_id": "pexels:33741230",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native 9:16 portrait per source page; no landscape crop",
+      "source_duration_page_or_api_seconds": 19,
+      "source_preference": "online",
+      "preview": "search/pexels_33741230.jpg",
+      "observations": "Actual linked native portrait still inspected: casual seated viewpoint, table/plates in foreground, window and parked scooter outside on wet street. Intimate everyday rainy-day memory. Preferred over the alternate Kolkata street candidate, which has a broad modern road and passing van. Full source motion, downloaded-byte probe and phone typography/sequence review pending.",
+      "status": "WEBSITE_STILL_REVIEWED_NATIVE_PORTRAIT_COUNTRY_SUPPORTED_FULL_MOTION_UNVERIFIED",
+      "country": "India",
+      "country_evidence": "Clip title and description explicitly identify a rainy view from a cafe window in Mumbai. Clip-specific location evidence, not creator nationality.",
+      "country_evidence_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+      "creator": "Surya Selvi",
+      "emotional_intent": "Familiar everyday places bring shared memories back",
+      "lighting": "Natural overcast, pastel evening or indoor available light",
+      "palette": "Muted real greens, pastel river light and warm cafe/stall tones",
+      "perspective": "Personal passenger, river-edge or seated viewpoint",
+      "movement": "Real train travel, birds, rain and tea preparation; natural speed",
+      "lyric_region": [
+        0.08,
+        0.36,
+        0.92,
+        0.62
+      ],
+      "search_queries": [
+        "mumbai cafe rain",
+        "mumbai rainy window",
+        "india cafe window"
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 17.48,
+      "end": 23.151701,
+      "lyrics": "Guzre palon ko kaise bhula dein",
+      "scene": "Chai being poured at an Indian street stall",
+      "source_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/",
+      "source_id": "pexels:40764758",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait per source page",
+      "source_duration_page_or_api_seconds": 21,
+      "source_preference": "online",
+      "preview": "search/pexels_40764758.jpg",
+      "observations": "Actual linked still: tea stream poured into a metal pot, real counter, warm steam/light. Everyday chai memory and action rather than a generic foreign ferry cup. Source is listed100fps; actual playback/motion and full lyric readability remain unverified until download.",
+      "status": "WEBSITE_STILL_REVIEWED_COUNTRY_SUPPORTED_FULL_MOTION_UNVERIFIED",
+      "country": "India",
+      "country_evidence": "Clip title explicitly says India and description identifies authentic Indian chai at a local street tea stall. Exact city unverified; creator Mumbai base is not used as location evidence.",
+      "country_evidence_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/",
+      "emotional_intent": "Familiar everyday places bring shared memories back",
+      "lighting": "Natural overcast, pastel evening or indoor available light",
+      "palette": "Muted real greens, pastel river light and warm cafe/stall tones",
+      "perspective": "Personal passenger, river-edge or seated viewpoint",
+      "movement": "Real train travel, birds, rain and tea preparation; natural speed",
+      "lyric_region": [
+        0.08,
+        0.36,
+        0.92,
+        0.62
+      ],
+      "search_queries": [
+        "india chai stall",
+        "indian tea preparation",
+        "chai pouring street"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\BaarishMeinPhir_AWishInTheRain",
+  "drive": "H:\\My Drive\\Footage Reels\\BaarishMeinPhir_AWishInTheRain",
+  "files": [
+    {
+      "file": "BaarishMeinPhir_AWishInTheRain_UPLOAD.mp4",
+      "bytes": 33077878,
+      "sha256": "8f221de1b3f13d72fb88dd7cfed93039a59cc27a908ba987cb49d588ae02aece"
+    },
+    {
+      "file": "BaarishMeinPhir_cover1_thehro_rain.jpg",
+      "bytes": 272049,
+      "sha256": "fe0c93f0c71061ed14faffba9288c6e0effb9bcbae3c0f529b7fceba35708e7f"
+    },
+    {
+      "file": "BaarishMeinPhir_cover2_khwahish_lamp.jpg",
+      "bytes": 188937,
+      "sha256": "d2098088fe5b82bb8ec5708aff299fb290875b22b7ef9c61344686e8ea71f010"
+    }
+  ],
+  "robocopy_exit_code": 1,
+  "audio": "AAC stream copied directly from the checked master",
+  "cloud_sync_verification": "output\\BaarishMeinPhir\\cloud_sync_verification.json",
+  "upload_qa": "output\\BaarishMeinPhir\\delivery_qa.json",
+  "delivery_status": "DELIVERED_AND_CLOUD_SYNC_CONFIRMED"
+}

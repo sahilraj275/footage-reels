@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-09",
+  "footage_sources": [
+    "https://www.pexels.com/video/34579328/",
+    "(Pexels balcony clip; page URL not yet supplied, file 12007843)",
+    "https://www.pexels.com/video/12518558/",
+    "https://pixabay.com/videos/id-385002/",
+    "https://www.pexels.com/video/serene-sunset-with-streetlight-silhouette-40818060/",
+    "https://pixabay.com/videos/id-371629/"
+  ],
+  "autocomplete": [
+    {
+      "folder": "MohabbatKiRaahon_NightFlame",
+      "query": "mohabbat ki raahon mein",
+      "service": "youtube",
+      "suggestions": [
+        "mohabbat ki raahon mein aakar to dekho",
+        "mohabbat ki raahon mein aakar to dekho song",
+        "mohabbat ki raahon mein aakar to dekho lyrics",
+        "mohabbat ki raahon mein",
+        "mohabbat ki raahon mein aakar to dekho nusrat fateh ali khan",
+        "mohabbat ki raahon mein aakar ke dekho",
+        "mohabbat ki raahon mein aakar to dekho lofi",
+        "mohabbat ki raahon mein aakar to dekho remix",
+        "mohabbat ki raahon mein aakar to dekho tumhe dillagi bhul jaani padegi",
+        "mohabbat ki raahon mein aakar to dekho kavvali"
+      ]
+    },
+    {
+      "folder": "MohabbatKiRaahon_NightFlame",
+      "query": "mohabbat ki raahon mein",
+      "service": "google",
+      "suggestions": [
+        "mohabbat ki raahon mein aakar to dekho",
+        "mohabbat ki raahon mein",
+        "mohabbat ki raahon mein aakar to dekho lyrics",
+        "मोहब्बत की राहों में आकर तो देखो",
+        "mohabbat ki rahon mein chalna sambhal ke",
+        "mohabbat ki rahon mein",
+        "mohabbat ki rahon mein chalna sambhal ke lyrics",
+        "mohabbat ki rahon mein hum sath hote",
+        "mohabbat ki raahon mein aakar to dekho song",
+        "mohabbat ki raahon mein aakar"
+      ]
+    },
+    {
+      "folder": "MohabbatKiRaahon_NightFlame",
+      "query": "ishq hai dillagi nahi lyrics",
+      "service": "youtube",
+      "suggestions": [
+        "ishq hai dillagi nahi lyrics",
+        "ishq hai dillagi nahi nusrat fateh ali khan lyrics"
+      ]
+    },
+    {
+      "folder": "MohabbatKiRaahon_NightFlame",
+      "query": "ishq hai dillagi nahi lyrics",
+      "service": "google",
+      "suggestions": [
+        "ishq hai dillagi nahi lyrics"
+      ]
+    }
+  ],
+  "recording_artist_version": "Unverified",
+  "song_identity": "Probable Tumhe Dillagi ghazal lineage; recording unverified"
+}

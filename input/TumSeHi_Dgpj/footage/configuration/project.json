@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "configuration_version": "2026-12-09.2",
+  "canonical_instructions": "AGENTS.md",
+  "claude_import": "@AGENTS.md",
+  "documents": {
+    "visual_style": "docs/VISUAL_STYLE.md",
+    "footage_workflow": "docs/FOOTAGE_WORKFLOW.md",
+    "video_generation": "docs/VIDEO_GENERATION.md",
+    "implementation_status": "docs/IMPLEMENTATION_STATUS.md",
+    "project_history": "docs/PROJECT_HISTORY.md"
+  },
+  "configurations": {
+    "visual": {
+      "path": "engine/footage/profiles/REAL_WORLD_CINEMATIC.json",
+      "version": "1"
+    },
+    "providers": {
+      "path": "engine/footage/provider_settings.json",
+      "version": "1.0.0"
+    },
+    "generation": {
+      "path": "config/VIDEO_GENERATION.json",
+      "version": "1.0.2"
+    },
+    "references": {
+      "path": "references/manifest.json",
+      "version": "1.0.0"
+    }
+  },
+  "selection": {
+    "rank_order": [
+      "score_descending",
+      "candidate_id_ascending"
+    ],
+    "retrieval_order": [
+      "retrieval_priority_descending",
+      "candidate_id_ascending"
+    ],
+    "reuse_saved_approved_selection": true,
+    "library_first": true,
+    "source_mix": {
+      "preferred_library_shots_min": 2,
+      "max_library_shots": 3,
+      "require_relevant_match": true,
+      "remaining_shots": "new_online_footage",
+      "count_unit": "shot",
+      "freshness_baseline": "library_at_project_initialization",
+      "apply_to": "new_projects",
+      "preserve_existing_saved_selections": true
+    },
+    "manual_provider": "manual_pexels",
+    "automated_provider_order_from": "providers.provider_order",
+    "opening_hook_review": {
+      "required": true,
+      "review_type": "editorial_actual_source_comparison",
+      "policy": "Place the strongest eligible visual moment at frame0with readable lyrics and immediate natural movement.",
+      "criteria": [
+        "composition at phone size",
+        "lyric and emotional fit",
+        "immediate real motion",
+        "clear lyric space",
+        "natural light and sharp native source detail"
+      ],
+      "record": [
+        "compared sources and intervals",
+        "selected source and in-point",
+        "selection reason"
+      ],
+      "numeric_weights_and_thresholds": "unchanged",
+      "outcome_guarantee": false,
+      "existing_projects": "preserve frozen snapshots and approved selections"
+    },
+    "phone_style_sourcing": {
+      "required": true,
+      "review_type": "editorial_actual_source_review",
+      "policy": "Search for shots that feel personally filmed by an ordinary person on a phone.",
+      "prefer": [
+        "everyday street, rooftop, balcony, window or passenger viewpoints",
+        "beautiful clouds grounded by ordinary roofs, wires, trees or birds",
+        "natural light and plausible exposure",
+        "still framing or gentle genuine handheld movement",
+        "night-mood warm single-light scenes (bonfire sparks, rain under a street lamp, lamp through leaves, fairy lights, lit night street, lone boat at sunset); see VISUAL_STYLE 2026-12-09"
+      ],
+      "avoid": [
+        "excessively polished commercial or tourism postcard footage",
+        "artificial shake added to fake phone capture"
+      ],
+      "recording_device_claim": "Only claim actual phone capture when source evidence verifies it.",
+      "numeric_weights_and_thresholds": "unchanged",
+      "existing_projects": "preserve frozen snapshots and approved selections",
+      "timelapse_policy": "Existing rejection remains; the approved Tera Mera Rishta sunset exception is project-specific.",
+      "country_preference": {
+        "default": "India",
+        "required_for_current_saiyaara_shortlist": true,
+        "evidence_required": "Record clip-specific source-page location, India-specific description/tags or concrete country evidence; not query keywords or creator nationality alone.",
+        "exact_city_claim": "Only when supported by source evidence.",
+        "existing_projects": "Preserve existing approved selections; explicit user overrides win."
+      }
+    }
+  },
+  "manual_fallback": {
+    "directory": "footage/manual",
+    "filename_pattern": "shot_{number:02}.mp4",
+    "manifest": "sources.csv",
+    "search_base_url": "https://www.pexels.com/search/videos/",
+    "queries_per_missing_shot": 3,
+    "api_allowed": false,
+    "scraping_allowed": false,
+    "visual_review_required": true
+  },
+  "persistence": {
+    "state": "footage/progress.json",
+    "configuration_snapshot": "footage/configuration/manifest.json",
+    "renderer_contract": "footage/render.json",
+    "render_input_manifest": "footage/render_inputs.json",
+    "resume_configuration_policy": "reuse_frozen_snapshot; reject_overrides",
+    "legacy_state_policy": "adopt_matching_plan_profile_without_reselection",
+    "shot_statuses": [
+      "PENDING",
+      "SEARCHING_PIXABAY",
+      "SEARCHING_COVERR",
+      "AWAITING_VISUAL_VERIFICATION",
+      "APPROVED",
+      "MISSING_FOOTAGE",
+      "MANUAL_FOOTAGE_RECEIVED",
+      "REJECTED"
+    ]
+  },
+  "search": {
+    "min_variations": 3,
+    "max_variations": 5,
+    "max_query_words": 9,
+    "abstract_terms": [
+      "heartbreak",
+      "loneliness",
+      "lonely",
+      "sadness",
+      "sad",
+      "nostalgia",
+      "nostalgic",
+      "emotion",
+      "romantic",
+      "melancholy",
+      "melancholic",
+      "love",
+      "memories",
+      "longing"
+    ],
+    "abstract_phrases": [
+      "broken heart",
+      "missing someone",
+      "missing you"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:343095",
+  "source_id": "pixabay:343095",
+  "provider": "pixabay",
+  "footage_id": "343095",
+  "title": "Pixabay video 343095",
+  "description": "",
+  "tags": "flowers, sakura, spring, flowering, breeze, japan",
+  "preview_url": "https://cdn.pixabay.com/video/2026/03/29/343095_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2026/03/29/343095_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-343095/",
+  "duration": 30.45,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "Kanenori",
+  "creator": {
+    "name": "Kanenori",
+    "id": 4749850
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya\\footage\\pixabay\\pixabay_343095.mp4",
+  "md5": "1955bd49159dbece966cb24e675713f4",
+  "sha256": "3091b23bfbd76f98abb2c59ef16d12ddcee97e6c85e2dc7192a87374d231324b"
+}

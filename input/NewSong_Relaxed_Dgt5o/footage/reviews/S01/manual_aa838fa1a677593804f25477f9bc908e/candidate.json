@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:aa838fa1a677593804f25477f9bc908e",
+  "source_id": "manual:aa838fa1a677593804f25477f9bc908e",
+  "provider": "manual",
+  "footage_id": "aa838fa1a677593804f25477f9bc908e",
+  "title": "Soft peach sky and water behind silhouetted train-side railing",
+  "description": "Soft peach sky and water behind silhouetted train-side railing",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/sunset-captured-from-train-in-mumbai-18294277/",
+  "duration": 30.763333,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Shrey Vartak",
+  "creator": {
+    "name": "Shrey Vartak"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Shrey Vartak"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_01.mp4",
+  "md5": "aa838fa1a677593804f25477f9bc908e",
+  "sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

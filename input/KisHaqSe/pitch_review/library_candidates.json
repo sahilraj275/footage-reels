@@ -1,0 +1,36 @@
+[
+  {
+    "shot_id": "S03",
+    "library_path": "library\\flowers\\flowers_dried-flowers-window_pexels9354232.mp4",
+    "sample_times": [
+      1.0,
+      4.0,
+      7.0
+    ],
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 13.213806,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "status": "pitch candidate only; 3 sampled frames, full interval/crop/motion approval pending"
+  },
+  {
+    "shot_id": "S05",
+    "library_path": "library\\night_road_city\\night_road_city_train-window_pixabay169826.mp4",
+    "sample_times": [
+      2.0,
+      5.0,
+      8.0
+    ],
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 14.433333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "status": "pitch candidate only; 3 sampled frames, full interval/crop/motion approval pending"
+  }
+]

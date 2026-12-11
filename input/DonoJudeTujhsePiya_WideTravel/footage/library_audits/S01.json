@@ -1,0 +1,55 @@
+{
+  "shot_id": "S01",
+  "shot_fingerprint": "dbe76f9d14bbdfca5e0ee396c2e7eb4e6c95b54f1c2ab37aa7c3f06a2cd4337f",
+  "catalog_sha256": "e34be08f3bef09f3bbf99b4c56459a964ed1dc0ef60b10961443ab5ed66af28e",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual current library contact-sheet review, continuing same unchanged212clip library",
+  "approved_index_fingerprint": "a2b135d6a7c86ba2b33e67aeabdefe945a01607978127fbba640a153965c4955",
+  "inspected_sheets": [
+    "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05",
+    "193808afe1d887982f8c37e5e53a37c5248ac47d8ea58c0abeb397309d07ac56",
+    "da096a764ec00f34fab9df5ea4a763362e1c9d510d4f10963cb68ebb86b3214b",
+    "86784c033e2d125ee543137a9abbfd49ab4c1df1f20f7319d82da4bb016b03ee"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "193808afe1d887982f8c37e5e53a37c5248ac47d8ea58c0abeb397309d07ac56"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "da096a764ec00f34fab9df5ea4a763362e1c9d510d4f10963cb68ebb86b3214b"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\sunset_sun.jpg",
+      "sha256": "86784c033e2d125ee543137a9abbfd49ab4c1df1f20f7319d82da4bb016b03ee"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:338627": "Inspected current library sheet: distant urban rooftops under dusk sky, no green mountain valley.",
+    "pixabay:254636": "Sheet: strong magenta sunset above dark treeline, not Kashmir-like green mountains/cloud travel view.",
+    "pixabay:317868": "Sheet: stylised moonlit sea; not desired green ground-level mountain travel.",
+    "pixabay:182475": "Sheet: pagoda/urban skyline against clouds, not the requested valley.",
+    "pixabay:367164": "Sheet: distant bridge over calm river at dusk; not green mountain ridge, meadow or hillside trail.",
+    "pixabay:223459": "Sheet: cloud/sea split framing; not mountain greenery.",
+    "pixabay:260677": "Sheet: gold sky with wispy clouds and low trees, no green valley or people.",
+    "pixabay:325502": "Sheet: snowy trees from an overhead viewpoint; unsuitable aerial/winter look."
+  },
+  "required_candidate_ids": [
+    "pixabay:338627",
+    "pixabay:254636",
+    "pixabay:317868",
+    "pixabay:182475",
+    "pixabay:367164",
+    "pixabay:223459",
+    "pixabay:260677",
+    "pixabay:325502"
+  ],
+  "library_sufficient": false,
+  "gap_reason": "No correct wide Kashmir-like green mountain/meadow/cloud/trail travel framing among these actually inspected sheet candidates. Close-up/busy/urban/synthetic/aerial-looking alternatives not used.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

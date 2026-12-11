@@ -1,0 +1,51 @@
+{
+  "evidence_id": "7c0cb96a5064a4f350c35a8f5ba8f55de68f2b62ac35d8b5576967e2f16b8383",
+  "clip_sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+  "shot_fingerprint": "1db507981b490dd7929c208de03ebe5d2a846fcfa765fbf7fb1e27ed1da7f232",
+  "reviewer": "Codex actual5context/crop pairs+18ordered motion samples and final phone-size text previews",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Natural sleeve, ring and hand against warm wall with tree shadows. Fingers open, curl and withdraw smoothly across sampled sequence; no object melting or implausible scale. Clear personal viewpoint.",
+    "reference_similarity": "Human eye-level/personal home/passenger framing, everyday physical context and natural light. Same intimacy principles as reference; fresh subjects rather than sky/roof repeats.",
+    "emotional_relevance": "Tender devotion and small details of an ordinary day, matching the Ishq bhi tu verse. All six actual sources chosen/downloaded by user.",
+    "composition": "Upper warm wall keeps text above hand gesture. Final positions in lyrics_layout.json/text_placement_review.json supersede initial proposed lyric-region estimate. Fine white Urdu over pinned dark Roman, watermark fixed at1470; actual21phone stills plus revised11samples checked.",
+    "framing_motion": "Actual1080x1920first video stream, sourcein.15/speed1, no loop or missing duration. Five source/crop pairs plus three six-frame motion bursts actually inspected."
+  },
+  "notes": "No exception to hard gates. Samples do not certify recording device or exhaustive provenance. Gentle real camera motion retained, no artificial shake added. Initial aa retained with full hook visible at0; full supplied audio unchanged."
+}

@@ -1,0 +1,55 @@
+{
+  "video": "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_dark_roman_render.mp4",
+  "sha256": "07b43cf82530538fd148d3bf310db6da2a3ca91d4042c3734e4b1906e70ce1c1",
+  "checks": {
+    "1080x1920": true,
+    "fps30": true,
+    "frames451": true,
+    "bt709": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "no_black_cut_or_loop_samples": true,
+    "ending_matches_checked_scene": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 721187,
+    "output_samples_48k": 721187,
+    "delay_samples": 0,
+    "correlation": 0.9999533233388352,
+    "gain_db": -0.005901458172955158
+  },
+  "frame_count": 451,
+  "first_frame_mean_rgb_difference": 2.258102655606996,
+  "ending_background_mean_rgb_difference": 5.170479717813051,
+  "loop_scene_mean_luma_change": 2.5559350887345715,
+  "loop_note": "Intentional hard cut from golden shoreline to wide sunset surf. Opening full Urdu hook returns before seam; no inserted black frame. Source-scene appearance tested independently.",
+  "hook_exit_code": 0,
+  "hook_output": "NewSong_NameSoftly_dark_roman_render\n  frame0: brightness 92, contrast 42, colourfulness 62\n  motion: first 1 s 6.5%  |  first 3 s 9.1%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\NewSong_NameSoftly\\qa_dark_roman\\NewSong_NameSoftly_dark_roman_render_hook.jpg\n",
+  "manual_status": "PASSED",
+  "actual_encoded_visual_review": {
+    "reviewer": "Codex actual encoded phone and18+ordered temporal samples review",
+    "date": "2026-12-08",
+    "artifacts": [
+      "encoded_phone_sheet_1.jpg",
+      "encoded_phone_sheet_2.jpg",
+      "encoded_motion_sheet.jpg"
+    ],
+    "observations": [
+      "Dark Roman verified in actual encoded opening/word pairs and later phrase ghosts. White Urdu remains distinct over dark Roman intersections.",
+      "S01first hook/sky, S02cloud-beach words and S03closing wet-sand words are readable at390x693phone size; no local light-grey fallback.",
+      "Closing phrase placement stays over bright sand as surf moves; watermark remains separate and unchanged.",
+      "Both cuts and return hook atloop retain clean intentional source changes, no black flashes or added source movement."
+    ],
+    "limitation": "Sampled encoded phone frames and ordered temporal bursts inspected; no claim of full continuous playback."
+  },
+  "revision_audio_payload": {
+    "previous": "SHA256=95e6bce2c387e066be99c045e8daae5d7f2edfd3d21211853aa51ae47c1415b3",
+    "corrected": "SHA256=95e6bce2c387e066be99c045e8daae5d7f2edfd3d21211853aa51ae47c1415b3",
+    "identical": true
+  }
+}

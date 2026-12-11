@@ -1,0 +1,1153 @@
+[
+  {
+    "provider": "pixabay",
+    "query": "wind chime garden",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:2442",
+        "source_id": "pixabay:2442",
+        "provider": "pixabay",
+        "footage_id": "2442",
+        "title": "Pixabay video 2442",
+        "description": "A metal wind chime sways gently in the breeze against a blue sky.",
+        "tags": "wind chime, wind, breeze, swaying, movement, metal, tube, silver, hanging, outdoor, blue sky, sunlight, sound, music, garden, close-up, nature, tranquil, percussion, string",
+        "preview_url": "https://cdn.pixabay.com/video/2016/03/13/2442-159155343_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/03/13/2442-159155343_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2442/",
+        "duration": 18.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "danielverhoef",
+        "creator": {
+          "name": "danielverhoef",
+          "id": 1854571
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:9734",
+        "source_id": "pixabay:9734",
+        "provider": "pixabay",
+        "footage_id": "9734",
+        "title": "Pixabay video 9734",
+        "description": "Yellow cosmos flowers gently sway in a garden against a softly blurred background.",
+        "tags": "flower, nature, petals, plant, wind, garden",
+        "preview_url": "https://cdn.pixabay.com/video/2017/06/09/9734-221163205_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/06/09/9734-221163205_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-9734/",
+        "duration": 24.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "kieutruongphoto",
+        "creator": {
+          "name": "kieutruongphoto",
+          "id": 5099306
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:57431",
+        "source_id": "pixabay:57431",
+        "provider": "pixabay",
+        "footage_id": "57431",
+        "title": "Pixabay video 57431",
+        "description": "",
+        "tags": "japanese wind chime, art, bokeh",
+        "preview_url": "https://cdn.pixabay.com/video/2020/11/26/57431-484931087_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/11/26/57431-484931087_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-57431/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "morn_japan",
+        "creator": {
+          "name": "morn_japan",
+          "id": 18677924
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:197946",
+        "source_id": "pixabay:197946",
+        "provider": "pixabay",
+        "footage_id": "197946",
+        "title": "Pixabay video 197946",
+        "description": "",
+        "tags": "grass, plant, dry, park, garden, botanical, spring, summer, leaves, wind, close up, green, forest, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2024/01/24/197946-906217105_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/01/24/197946-906217105_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-197946/",
+        "duration": 55.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Engin_Akyurt",
+        "creator": {
+          "name": "Engin_Akyurt",
+          "id": 3656355
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:384550",
+        "source_id": "pixabay:384550",
+        "provider": "pixabay",
+        "footage_id": "384550",
+        "title": "Pixabay video 384550",
+        "description": "",
+        "tags": "republic of korea, nature, landscape, wind",
+        "preview_url": "https://cdn.pixabay.com/video/2026/10/22/384550_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/10/22/384550_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-384550/",
+        "duration": 27.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:203923",
+        "source_id": "pixabay:203923",
+        "provider": "pixabay",
+        "footage_id": "203923",
+        "title": "Pixabay video 203923",
+        "description": "Thanks everyone for your comments :) and for donations: PayPal: rsforukraine@gmail.com",
+        "tags": "grass, field, wind, flowers, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2024/03/12/203923-922675870_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/03/12/203923-922675870_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-203923/",
+        "duration": 21.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "RuslanSikunov",
+        "creator": {
+          "name": "RuslanSikunov",
+          "id": 11647343
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:158384",
+        "source_id": "pixabay:158384",
+        "provider": "pixabay",
+        "footage_id": "158384",
+        "title": "Pixabay video 158384",
+        "description": "Ein herzliches Dankesch\u00f6n an das Pixabay-Team f\u00fcr die Auszeichnung ! \ud83d\udc99 ... und nat\u00fcrlich auch euch allen ! \ud83d\udc99 ... ich freue mich sehr ! \ud83e\udd0d\ud83d\udc99\ud83e\udd0d",
+        "tags": "clouds, cloudscape, wind, nature, blue sky",
+        "preview_url": "https://cdn.pixabay.com/video/2023/04/11/158384-816637349_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/04/11/158384-816637349_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-158384/",
+        "duration": 25.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:152740",
+        "source_id": "pixabay:152740",
+        "provider": "pixabay",
+        "footage_id": "152740",
+        "title": "Pixabay video 152740",
+        "description": "",
+        "tags": "reeds, grass, wind, golden sunshine, afternoon",
+        "preview_url": "https://cdn.pixabay.com/video/2023/03/01/152740-803732906_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/03/01/152740-803732906_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-152740/",
+        "duration": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "dangtran_official",
+        "creator": {
+          "name": "dangtran_official",
+          "id": 33735105
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:311442",
+        "source_id": "pixabay:311442",
+        "provider": "pixabay",
+        "footage_id": "311442",
+        "title": "Pixabay video 311442",
+        "description": "Hikers in a golden autumn larch forest in Gletschbode. A detailed 4K macro video near Gletsch, Switzerland, capturing two hikers walking past a large rock and vibrant yellow larch trees under a sunny sky in the Swiss Alps",
+        "tags": "fall, larches, autumn leaves, wind, autumn storm, autumn wind, windy, coniferous forest, nature, landscape, mountains, autumn colors",
+        "preview_url": "https://cdn.pixabay.com/video/2025/10/22/311442_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/10/22/311442_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-311442/",
+        "duration": 50.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:11051",
+        "source_id": "pixabay:11051",
+        "provider": "pixabay",
+        "footage_id": "11051",
+        "title": "Pixabay video 11051",
+        "description": "Aerial view of green fields with long wind turbine shadows.",
+        "tags": "wind turbine, shadow, aerial view, farmland, field, crop, landscape, road, green, sunlight, renewable energy, wind energy, agriculture, drone, top-down, countryside, tree, wind farm, geometric pattern, wind turbine shadow, field and road, drone footage",
+        "preview_url": "https://cdn.pixabay.com/video/2017/07/31/11051-227807749_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/07/31/11051-227807749_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-11051/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Aenigmatis-3D",
+        "creator": {
+          "name": "Aenigmatis-3D",
+          "id": 1894940
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:182517",
+        "source_id": "pixabay:182517",
+        "provider": "pixabay",
+        "footage_id": "182517",
+        "title": "Pixabay video 182517",
+        "description": "",
+        "tags": "cosmos, flowers, wind, field, meadow, autumn, spring",
+        "preview_url": "https://cdn.pixabay.com/video/2023/09/27/182517-868916307_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/09/27/182517-868916307_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-182517/",
+        "duration": 28.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:242228",
+        "source_id": "pixabay:242228",
+        "provider": "pixabay",
+        "footage_id": "242228",
+        "title": "Pixabay video 242228",
+        "description": "",
+        "tags": "flower garden, stream, wind, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/11/19/242228_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/11/19/242228_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-242228/",
+        "duration": 34.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:188912",
+        "source_id": "pixabay:188912",
+        "provider": "pixabay",
+        "footage_id": "188912",
+        "title": "Pixabay video 188912",
+        "description": "",
+        "tags": "grass, plants, wind, sunlight, sunshine, sky, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/11/13/188912-884171167_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/11/13/188912-884171167_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-188912/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "BlenderTimer",
+        "creator": {
+          "name": "BlenderTimer",
+          "id": 9538909
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:276624",
+        "source_id": "pixabay:276624",
+        "provider": "pixabay",
+        "footage_id": "276624",
+        "title": "Pixabay video 276624",
+        "description": "\u0432\u0435\u0440\u0431\u0430",
+        "tags": "verba, spring, branch, wind, nature, april",
+        "preview_url": "https://cdn.pixabay.com/video/2025/05/04/276624_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/05/04/276624_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-276624/",
+        "duration": 7.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "white_crows_nest",
+        "creator": {
+          "name": "white_crows_nest",
+          "id": 3568834
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:16160",
+        "source_id": "pixabay:16160",
+        "provider": "pixabay",
+        "footage_id": "16160",
+        "title": "Pixabay video 16160",
+        "description": "Lightning flashes over rough ocean waves beneath dark storm clouds at night.",
+        "tags": "storm, ocean, sky, rain, the waves, wind, dark clouds, rolling sea, anger, a strong wind, clouds, sea, night, darkness, rainy, cloudy, water, lightning",
+        "preview_url": "https://cdn.pixabay.com/video/2018/05/11/16160-269534741_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/05/11/16160-269534741_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-16160/",
+        "duration": 40.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Macb3t",
+        "creator": {
+          "name": "Macb3t",
+          "id": 8900437
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:47905",
+        "source_id": "pixabay:47905",
+        "provider": "pixabay",
+        "footage_id": "47905",
+        "title": "Pixabay video 47905",
+        "description": "Aerial view of wind turbines turning above a fog-covered rural landscape.",
+        "tags": "wind turbine, wind farm, renewable energy, wind power, clean energy, aerial, drone, fog, mist, cloud, countryside, landscape, turbine blade, rotation, electricity, sustainability, overcast, green energy, rural, road, Nouvelle-Aquitaine, France, Saint-F\u00e9lix",
+        "preview_url": "https://cdn.pixabay.com/video/2020/08/23/47905-452168431_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/08/23/47905-452168431_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-47905/",
+        "duration": 38.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "WestNL",
+        "creator": {
+          "name": "WestNL",
+          "id": 12115786
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:354006",
+        "source_id": "pixabay:354006",
+        "provider": "pixabay",
+        "footage_id": "354006",
+        "title": "Pixabay video 354006",
+        "description": "",
+        "tags": "nature, landscape, forest, wind, sky, weather, ecology, mountain",
+        "preview_url": "https://cdn.pixabay.com/video/2026/05/21/354006_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/05/21/354006_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-354006/",
+        "duration": 19.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "slava_film",
+        "creator": {
+          "name": "slava_film",
+          "id": 54489155
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:163869",
+        "source_id": "pixabay:163869",
+        "provider": "pixabay",
+        "footage_id": "163869",
+        "title": "Pixabay video 163869",
+        "description": "",
+        "tags": "flower, water lilies, lake, aquatic plants, wind, nature, pink",
+        "preview_url": "https://cdn.pixabay.com/video/2023/05/20/163869-828669760_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/05/20/163869-828669760_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-163869/",
+        "duration": 28.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:90085",
+        "source_id": "pixabay:90085",
+        "provider": "pixabay",
+        "footage_id": "90085",
+        "title": "Pixabay video 90085",
+        "description": "",
+        "tags": "flower garden, autumn, wind, plant, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2021/09/28/90085-618449912_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/09/28/90085-618449912_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-90085/",
+        "duration": 48.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:188021",
+        "source_id": "pixabay:188021",
+        "provider": "pixabay",
+        "footage_id": "188021",
+        "title": "Pixabay video 188021",
+        "description": "",
+        "tags": "autumn leaves, wind, autumn colors, fall, autumn",
+        "preview_url": "https://cdn.pixabay.com/video/2023/11/05/188021-881528788_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/11/05/188021-881528788_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-188021/",
+        "duration": 65.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caromaria",
+        "creator": {
+          "name": "caromaria",
+          "id": 37915556
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:307864",
+        "source_id": "pixabay:307864",
+        "provider": "pixabay",
+        "footage_id": "307864",
+        "title": "Pixabay video 307864",
+        "description": "",
+        "tags": "wind, electricity, windpower, rice, vietnam, nature, farming, green, sunset",
+        "preview_url": "https://cdn.pixabay.com/video/2025/10/04/307864_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/10/04/307864_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-307864/",
+        "duration": 19.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "Ponnguyenduy",
+        "creator": {
+          "name": "Ponnguyenduy",
+          "id": 38215211
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:164215",
+        "source_id": "pixabay:164215",
+        "provider": "pixabay",
+        "footage_id": "164215",
+        "title": "Pixabay video 164215",
+        "description": "",
+        "tags": "flower, poppy, wind, wildflower, plant, macro, affix, red",
+        "preview_url": "https://cdn.pixabay.com/video/2023/05/23/164215-829639524_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/05/23/164215-829639524_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-164215/",
+        "duration": 37.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:186514",
+        "source_id": "pixabay:186514",
+        "provider": "pixabay",
+        "footage_id": "186514",
+        "title": "Pixabay video 186514",
+        "description": "",
+        "tags": "leaf, red, maple, fall, tree, wind, autumn",
+        "preview_url": "https://cdn.pixabay.com/video/2023/10/25/186514-878145197_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/10/25/186514-878145197_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-186514/",
+        "duration": 16.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "MountainDweller",
+        "creator": {
+          "name": "MountainDweller",
+          "id": 16471232
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:185092",
+        "source_id": "pixabay:185092",
+        "provider": "pixabay",
+        "footage_id": "185092",
+        "title": "Pixabay video 185092",
+        "description": "",
+        "tags": "book, wind, literature, education, writing, reading, poetry, novel, author",
+        "preview_url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-185092/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:276646",
+        "source_id": "pixabay:276646",
+        "provider": "pixabay",
+        "footage_id": "276646",
+        "title": "Pixabay video 276646",
+        "description": "Rustic barn in a green field with a forest edge. A detailed 4K video captured in Switzerland, showing a stone barn nestled on a grassy hill behind a vibrant green crop field blowing in the wind.",
+        "tags": "meadow, grass, spring meadow, wind, nature, landscape, dandruff, tool shed",
+        "preview_url": "https://cdn.pixabay.com/video/2025/05/04/276646_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/05/04/276646_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-276646/",
+        "duration": 57.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:163874",
+        "source_id": "pixabay:163874",
+        "provider": "pixabay",
+        "footage_id": "163874",
+        "title": "Pixabay video 163874",
+        "description": "",
+        "tags": "flower, iris, wind, flora, plant, garden, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/05/20/163874-828669782_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/05/20/163874-828669782_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-163874/",
+        "duration": 32.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:163875",
+        "source_id": "pixabay:163875",
+        "provider": "pixabay",
+        "footage_id": "163875",
+        "title": "Pixabay video 163875",
+        "description": "",
+        "tags": "flower, peony, plant, garden, wind, flora",
+        "preview_url": "https://cdn.pixabay.com/video/2023/05/20/163875-828705271_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/05/20/163875-828705271_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-163875/",
+        "duration": 21.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:133336",
+        "source_id": "pixabay:133336",
+        "provider": "pixabay",
+        "footage_id": "133336",
+        "title": "Pixabay video 133336",
+        "description": "",
+        "tags": "chrysanthemum, dlowers, garden, autumn, wind",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/03/133336-756469410_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/03/133336-756469410_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-133336/",
+        "duration": 21.0,
+        "width": 4096,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:784",
+        "source_id": "pixabay:784",
+        "provider": "pixabay",
+        "footage_id": "784",
+        "title": "Pixabay video 784",
+        "description": "A traditional windmill grinds grain into flour and fills sacks.",
+        "tags": "windmill, mill, wind, grain, wheat, flour, sack, milling, wind-power, sail, machinery, interior, dust, traditional, historic, rural, agriculture, production, craftsmanship, heritage",
+        "preview_url": "https://cdn.pixabay.com/video/2015/09/16/784-139519770_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/09/16/784-139519770_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-784/",
+        "duration": 23.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Vimeo-Free-Videos",
+        "creator": {
+          "name": "Vimeo-Free-Videos",
+          "id": 1283884
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:26790",
+        "source_id": "pixabay:26790",
+        "provider": "pixabay",
+        "footage_id": "26790",
+        "title": "Pixabay video 26790",
+        "description": "Soft foxtail grass plumes sway gently in the evening light.",
+        "tags": "grass, evening, gentle, wind, movement, nature, beauty, contrast, live wallpaper",
+        "preview_url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-26790/",
+        "duration": 8.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "SamuelFJohanns",
+        "creator": {
+          "name": "SamuelFJohanns",
+          "id": 1207793
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "coverr",
+    "query": "wind chime garden",
+    "candidates": []
+  }
+]

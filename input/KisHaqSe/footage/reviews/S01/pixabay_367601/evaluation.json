@@ -1,0 +1,235 @@
+{
+  "candidate_id": "pixabay:367601",
+  "source_id": "pixabay:367601",
+  "shot_id": "S01",
+  "shot_fingerprint": "33a1f05506b9fcafaa2d5166654fdfee99c418dccd5bc961faba96037b0bdc5b",
+  "candidate": {
+    "candidate_id": "pixabay:367601",
+    "source_id": "pixabay:367601",
+    "provider": "pixabay",
+    "footage_id": "367601",
+    "title": "Pixabay video 367601",
+    "description": "",
+    "tags": "night, walk, walking, road, forest, city, trail, garden, outdoors, rest, park, trees, outside, street, sidewalk, spring, summer, nature",
+    "preview_url": "https://cdn.pixabay.com/video/2026/07/30/367601_tiny.mp4",
+    "download_url": "https://cdn.pixabay.com/video/2026/07/30/367601_large.mp4",
+    "source_url": "https://pixabay.com/videos/id-367601/",
+    "duration": 22.42,
+    "width": 3840,
+    "height": 2160,
+    "orientation": "horizontal",
+    "author": "Cviri",
+    "creator": {
+      "name": "Cviri",
+      "id": 56931880
+    },
+    "licence": "Pixabay Content License",
+    "license_info": {
+      "name": "Pixabay Content License",
+      "url": "https://pixabay.com/service/license-summary/"
+    },
+    "attribution_requirements": {
+      "required_on_results": true,
+      "text": "Footage from Pixabay",
+      "url": "https://pixabay.com"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": false,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_367601.mp4",
+    "md5": "a7c6ad039848f7f444a28ffd31527da6",
+    "sha256": "3b455cf6572a41faab34856c0b57c5a7647a8f77f1d785574641df87d63d4dec"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [],
+    "crop_width": 1215.0,
+    "query_matches": [
+      "night",
+      "street",
+      "walking"
+    ],
+    "personal_context": [
+      "street"
+    ],
+    "retrieval_priority": 15.125,
+    "visual_score": null
+  },
+  "score": 91,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_367601.mp4",
+    "clip_sha256": "3b455cf6572a41faab34856c0b57c5a7647a8f77f1d785574641df87d63d4dec",
+    "shot_id": "S01",
+    "shot_fingerprint": "33a1f05506b9fcafaa2d5166654fdfee99c418dccd5bc961faba96037b0bdc5b",
+    "source_info": {
+      "width": 3840,
+      "height": 2160,
+      "duration": 22.42,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 1.0,
+    "speed": 1.0,
+    "crop": [
+      0.341796875,
+      0.0,
+      0.658203125,
+      1.0
+    ],
+    "required_duration": 5.92,
+    "native_crop_width": 1215.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\00_context.jpg",
+        "sha256": "197d6157347327bfdcf514b2e22ba3add8670e77df73e23b626a67331250e2b9",
+        "time": 1.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\00_crop.jpg",
+        "sha256": "3e92f67819cb142813888f247891564562f920b4566640ccc88a48aa7cf7d256",
+        "time": 1.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\01_context.jpg",
+        "sha256": "e1c00552c51420c2b2f2fe856d1665227a39eddce094f79b290bad974c4aea5a",
+        "time": 2.4975
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\01_crop.jpg",
+        "sha256": "fabf505e46971c165760907d155b59a0adc0f6a2cf20a9b914dac5f970c4cc75",
+        "time": 2.4975
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\02_context.jpg",
+        "sha256": "10c607a5099bf39579c004287b5794b22f9d6d99503fe80f07c593d3efe829b6",
+        "time": 3.955
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\02_crop.jpg",
+        "sha256": "863d7c1fbf9865b8b8b5b762cc0b972c5d1ca07005f4a472e762f8bae2b3396a",
+        "time": 3.955
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\03_context.jpg",
+        "sha256": "5e151b2fb8cc9e087d65f8c05dc550d5975519f34bc7223790824ee4d69a5dcf",
+        "time": 5.4125
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\03_crop.jpg",
+        "sha256": "313d345d9139182b021a0c31e14514b43902d8bce6f340959f143243830e2ab0",
+        "time": 5.4125
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\04_context.jpg",
+        "sha256": "278f388dd92a178defeee56c32605485d4c6de4092c841ffdbec8cbf65f1a4e0",
+        "time": 6.87
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\04_crop.jpg",
+        "sha256": "db92cf767e6bf03ea54825cfbcb6cb0324a71a091fcfa6508f8928124ba8c551",
+        "time": 6.87
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\motion.jpg",
+      "sha256": "b01ce650e849fe5d1373eb50bd2a944504333bde6c462bd3cdd3753daeab248f",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S01\\pixabay_367601\\frames.jpg",
+      "sha256": "9de859a48a7c152f05d58e652af6cf4d804778c1fa1f5893660c760839fdfa3d"
+    },
+    "statistics": {
+      "luminance": 0.1882,
+      "temperature": 0.0596,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1168,
+      "lyric_edge_density": 0.0776,
+      "sampled_motion_difference": 0.0129
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "ac11f1312502fb48fc32696019c6d58526e9b867e54a4700dec95669e1e6544c"
+  },
+  "review": {
+    "evidence_id": "ac11f1312502fb48fc32696019c6d58526e9b867e54a4700dec95669e1e6544c",
+    "clip_sha256": "3b455cf6572a41faab34856c0b57c5a7647a8f77f1d785574641df87d63d4dec",
+    "shot_fingerprint": "33a1f05506b9fcafaa2d5166654fdfee99c418dccd5bc961faba96037b0bdc5b",
+    "reviewer": "OpenAI Codex, actual vision review, 2026-12-07",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 12,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Five samples show coherent paved path, benches, hedges and receding practical lamps; no object distortions or synthetic illumination.",
+      "reference_similarity": "Ground-level personal walk matches the reference restraint and inhabited streets.",
+      "emotional_relevance": "The empty departing viewpoint supports letting go without chasing an actor.",
+      "composition": "Dark upper sky accommodates the opening full Urdu and pairs; lamps stay small and watermark sits over paving.",
+      "framing_motion": "Three ordered motion bursts show continuous gentle forward movement with natural slight handheld sway; native 1215px portrait crop."
+    },
+    "notes": "Actually inspected all five context/crop columns and all three ordered six-frame motion bursts. Compared to shared reference overview. This is editorial evidence, not proof of provenance or an external AI detector. Final encoded typography and cuts still require QA."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 12,
+    "framing_motion": 9
+  }
+}

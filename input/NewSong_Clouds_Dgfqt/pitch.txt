@@ -1,0 +1,10 @@
+TERA MERA RISHTA PURANA - SIX PHONE VIEWS FINAL
+Full37.780272s user audio,1134frames1080x1920/30.
+Final C:\footage-reels\output\NewSong_Clouds_Dgfqt\TeraMeraRishta_PhoneViews_FINAL.mp4
+SHA256 8cc38d01169756f317410c107d329b41e888f7cbde4cf783d533f82d1e23245c
+
+Sources: selected_sources.json. Original rain-window4rejected. Six other chosen sources retained.
+Text: dark Roman, small fine Urdu phrase58px/400, following attached reference.
+S01time-compressed sunset kept under explicit user exception; resume_authorized.py is the correct entrypoint.
+Encoded technical/actual visual QA passed; hook result retained honestly in qa_master/report.json.
+No Desktop/Drive package, cloud sync or cleanup requested/performed.

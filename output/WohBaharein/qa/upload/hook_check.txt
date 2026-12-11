@@ -1,0 +1,6 @@
+WohBaharein_NightsWeShared_UPLOAD
+  frame0: brightness 42, contrast 31, colourfulness 29
+  motion: first 1 s 3.3%  |  first 3 s 4.3%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  numbers OK
+  sheet: output\WohBaharein\qa\upload\WohBaharein_NightsWeShared_UPLOAD_hook.jpg

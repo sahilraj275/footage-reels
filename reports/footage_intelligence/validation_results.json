@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "candidate_id": "pexels:6316944",
+      "status": "eligible_for_selection",
+      "score": 91,
+      "reasons": [
+        "visually_reviewed_above_threshold"
+      ]
+    },
+    {
+      "candidate_id": "pixabay:157352",
+      "status": "rejected",
+      "score": 20,
+      "reasons": [
+        "strict_visual_violation:suspected_synthetic_environment",
+        "strict_visual_violation:implausible_moon_scale_and_composition",
+        "strict_visual_violation:distracting_motion",
+        "authenticity_uncertain_or_rejected",
+        "visual_check_failed_or_missing:plausible_objects_scale",
+        "visual_check_failed_or_missing:no_synthetic_signs",
+        "visual_check_failed_or_missing:gentle_motion",
+        "visual_check_failed_or_missing:lyric_space_usable"
+      ]
+    },
+    {
+      "candidate_id": "pixabay:209264",
+      "status": "rejected",
+      "score": null,
+      "reasons": [
+        "prohibited_metadata:space_fantasy"
+      ]
+    },
+    {
+      "candidate_id": "pixabay:215086",
+      "status": "eligible_for_selection",
+      "score": 88,
+      "reasons": [
+        "visually_reviewed_above_threshold"
+      ]
+    },
+    {
+      "candidate_id": "pixabay:232408",
+      "status": "rejected",
+      "score": null,
+      "reasons": [
+        "prohibited_metadata:space_fantasy"
+      ]
+    }
+  ],
+  "profile": "REAL_WORLD_CINEMATIC",
+  "profile_fingerprint": "01c5d011a1b582f5ea0842266d6081ca2262d19d26a8981427c7bebd73babea9",
+  "no_live_api_requests": true,
+  "no_new_paid_services": true,
+  "limitations": [
+    "Sparse visual review, not full video playback",
+    "Scores are editorial judgments, not trained classifier probabilities",
+    "No current reel picks or delivery altered"
+  ]
+}

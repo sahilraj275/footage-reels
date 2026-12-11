@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "title": "Supplied reference: visual calibration, not a new reel",
+  "duration": 20.7333333333,
+  "analysis": {
+    "meaning": "Visible reference lyrics move from affection to unreturned love and a repeatedly broken heart; visual calibration only.",
+    "lyrical_context": "Visible on-screen words are used as labels, not a new transcription or synchronization source.",
+    "emotional_progression": "Moon and warm sunset, everyday sky, a solitary courtyard lamp, then a dark interior car view.",
+    "musical_intensity": "Not analysed in this visual-only benchmark; future song briefs must record an actual listening assessment.",
+    "nostalgia": "Ordinary neighbourhood details, wires, a roof and familiar travel perspective make the images intimate.",
+    "romantic_melancholic_atmosphere": "Tender early images settle into a quieter, darker final environment.",
+    "story": "Looking up around the neighbourhood, lingering under a courtyard light, then travelling home."
+  },
+  "previous_reel": null,
+  "shots": [
+    {
+      "id": "R01",
+      "start": 0,
+      "end": 3.5,
+      "lyrics": "Kis tarah",
+      "emotional_intent": "quiet admiration",
+      "scene": "moon behind electrical wires",
+      "lighting": "night",
+      "palette": "muted charcoal sky and warm moon",
+      "perspective": "looking up from street",
+      "movement": "stationary slight human drift",
+      "search_queries": [
+        "moon power lines",
+        "moon residential wires",
+        "moon rooftop night"
+      ],
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.62
+      ],
+      "required_duration": 3.5,
+      "fingerprint": "865d2d0e33742e8a543a2f0c129f82224474c735178d026558419687f8328acc"
+    },
+    {
+      "id": "R02",
+      "start": 3.5,
+      "end": 5.9,
+      "lyrics": "Ishq muhabbat tumse hui",
+      "emotional_intent": "affection and warmth",
+      "scene": "sunset behind trees",
+      "lighting": "sunset",
+      "palette": "dusty orange and dark foliage",
+      "perspective": "ground level looking up",
+      "movement": "stationary",
+      "search_queries": [
+        "sunset tree branches",
+        "evening sun trees",
+        "sunset residential garden"
+      ],
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.62
+      ],
+      "required_duration": 2.4,
+      "fingerprint": "e819ef798ccebe33b3ded7510f12a1f860aebdcc961984e22b300d183e7c5a22"
+    },
+    {
+      "id": "R03",
+      "start": 5.9,
+      "end": 8.2,
+      "lyrics": "Ek tarfa hua",
+      "emotional_intent": "an open moment becoming uncertain",
+      "scene": "clouds above streetlight",
+      "lighting": "late afternoon",
+      "palette": "natural blue grey and soft sunlight",
+      "perspective": "looking up from roadside",
+      "movement": "gentle handheld",
+      "search_queries": [
+        "clouds streetlight",
+        "sun behind clouds",
+        "sky residential trees"
+      ],
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.62
+      ],
+      "required_duration": 2.3,
+      "fingerprint": "5330ba9657ff8a81e5fbe66f46acb0c1b21781fc7207389e0aaaf9c00e95f8b1"
+    },
+    {
+      "id": "R04",
+      "start": 8.2,
+      "end": 10.1666666667,
+      "lyrics": "Pyaar mera",
+      "emotional_intent": "distance and solitude",
+      "scene": "small moon above residential roof",
+      "lighting": "dusk",
+      "palette": "quiet grey sky and dark roof",
+      "perspective": "looking up beside house",
+      "movement": "stationary",
+      "search_queries": [
+        "moon residential rooftop",
+        "moon house roof",
+        "evening moon building"
+      ],
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.62
+      ],
+      "required_duration": 1.966667,
+      "fingerprint": "a8db748bc79a2c490c1f0c2c49797e244b1daa917550d427c719ee64cb68e699"
+    },
+    {
+      "id": "R05",
+      "start": 10.1666666667,
+      "end": 16.3,
+      "lyrics": "Tune kabhi socha na tha",
+      "emotional_intent": "waiting and reflection",
+      "scene": "lamp under courtyard roof",
+      "lighting": "night",
+      "palette": "warm practical lamp in natural darkness",
+      "perspective": "eye level from courtyard",
+      "movement": "near stationary",
+      "search_queries": [
+        "courtyard lamp night",
+        "outdoor lamp roof",
+        "warm garden light"
+      ],
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.62
+      ],
+      "required_duration": 6.133333,
+      "fingerprint": "fb18b25aa3c1613c5cd00a184a0d195da92e1483d3b9d2c53178b44dd6b9ce35"
+    },
+    {
+      "id": "R06",
+      "start": 16.3,
+      "end": 20.7333333333,
+      "lyrics": "Toote ga dil har dafa",
+      "emotional_intent": "moving on while the feeling remains",
+      "scene": "night road through windshield",
+      "lighting": "night",
+      "palette": "dark road with sparse warm lights and blue dashboard",
+      "perspective": "inside passenger seat",
+      "movement": "smooth vehicle motion",
+      "search_queries": [
+        "night drive windshield",
+        "car interior night road",
+        "passenger view night"
+      ],
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.62
+      ],
+      "required_duration": 4.433333,
+      "fingerprint": "b44a9f2a7afc8b98b9519d5a44124fd7cfacc912ed8c652c95354ef573d54b58"
+    }
+  ],
+  "status": "editorial plan; source clips require visual review and user pick approval"
+}

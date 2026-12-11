@@ -1,0 +1,67 @@
+[
+  {
+    "query": "clouds rooftops sky",
+    "candidates": []
+  },
+  {
+    "query": "clouds street light",
+    "candidates": []
+  },
+  {
+    "query": "sky power lines",
+    "candidates": [
+      {
+        "id": 180969,
+        "pageURL": "https://pixabay.com/videos/id-180969/",
+        "type": "film",
+        "tags": "windmill, turbine, power, electricity, sky, wind, farmland, rural, netherlands, friesland",
+        "duration": 20,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2023/09/17/180969-865402716_large.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 7619487,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/09/17/180969-865402716_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2023/09/17/180969-865402716_medium.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 4511313,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/09/17/180969-865402716_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2023/09/17/180969-865402716_small.mp4",
+            "width": 540,
+            "height": 960,
+            "size": 3265462,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/09/17/180969-865402716_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2023/09/17/180969-865402716_tiny.mp4",
+            "width": 360,
+            "height": 640,
+            "size": 1894334,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/09/17/180969-865402716_tiny.jpg"
+          }
+        },
+        "views": 4881,
+        "downloads": 2420,
+        "likes": 39,
+        "comments": 8,
+        "user_id": 4535957,
+        "user": "Matthias_Groeneveld",
+        "userImageURL": "https://cdn.pixabay.com/user/2025/01/04/15-54-05-617_250x250.jpg",
+        "noAiTraining": true,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/4535957/",
+        "name": "windmill, turbine, power",
+        "heading": "",
+        "description": ""
+      }
+    ]
+  }
+]

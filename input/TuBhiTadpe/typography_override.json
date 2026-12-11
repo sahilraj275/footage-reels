@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "scope": "This Tu Bhi Tadpe reel",
+  "authorization": "User: 'textgraphy should be similar to this reference and make the final video' (image: big red DIL, white Urdu line across it)",
+  "reference": "User image: large deep-red DIL, white Urdu crossing its middle over a night lamp + flowers",
+  "roman": {
+    "font": "Bebas Neue",
+    "rgb": [
+      180,
+      8,
+      8
+    ],
+    "opacity": 0.9,
+    "cap_height_px": 210
+  },
+  "urdu": {
+    "font": "Noto Nastaliq Urdu",
+    "size": 92,
+    "size_note": "58 in Saiyaara; 92 matches the user reference image (Urdu ~42% frame width)",
+    "weight": 400,
+    "thinning": ".65 alpha + .35 eroded alpha",
+    "colour": "warm white"
+  },
+  "same_as": "input/NewSong_Everyday_DfTX4/typography_override.json (Saiyaara)",
+  "shared_style_changed": false
+}

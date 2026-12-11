@@ -1,0 +1,340 @@
+# Footage Reels: lyric reels from real stock footage
+
+A SEPARATE project from `C:\music` (the @alfaaz.in.motion teal / wine illustrated reels). None of the teal / wine rules
+apply here (no Kinna couple, no ChatGPT images, no brand grade, no font H, no teal masters). Keep files, notes and
+deliveries apart: nothing from this project goes into `C:\music`, and nothing from there comes here unless the user asks.
+
+## Format (from the reference reel the user liked, 2026-12-05)
+Real-life free stock clips (moon, sunset, lamp, rain, night drive...) cut hard on the sung lines, one clip per line,
+telling a mood arc (e.g. sunset -> night = love -> loss). Text laid out like the reference:
+- **First half = WORD PAIRS:** a big grey semi-transparent Bebas Neue word (40-66 % of the width) per sung word, with its
+  own big Urdu Nastaliq word overlapping one corner diagonally; pairs placed round the frame in empty sky; words of one
+  phrase can stay together (KIS top right + TARAH lower left).
+- **Second half = PHRASE MODE:** a small fixed Urdu phrase with the big grey word changing under it on each onset
+  (slight x jitter).
+- Colour follows the background: dark ghost + black Urdu on bright sky, light ghost + white Urdu on dark.
+- Text sits in the clip's darkest empty area (night highway: the sky, not the light trails). No dark band.
+- Text pops in from ~40 % opacity with a slight scale (a fade from 0 leaves a text-less frame after each cut).
+- Loop: the last ~0.36 s fades the current words out and frame 0's words back in.
+- Audio untouched (the user's file start to end, no trim / fade); frames = ceil(T x 30); 1080x1920, 30 fps.
+- **WATERMARK (user reference confirmed, 2026-12-06):** handle `scenebysahil`; show `© @scenebysahil`.
+  Match the watermark POSITION AND OPACITY in the user's supplied reference screenshot only; do not copy its
+  illustrated reel style. Fixed lower centre: x=540, y=1470 on 1080x1920 (about 76.6% down). No vertical movement,
+  including at lyric changes, shot cuts or the loop. Soft warm white Segoe UI Regular, 32 px, 38% opacity, very light
+  shadow (12%). `engine/watermark.py` is shared by all six renderers. For future reels reserve clear lyric space
+  around this fixed watermark instead of moving it. The earlier 70% bold / moving watermark draft was superseded
+  by this reference. This is a page watermark; singer/source credits remain separate. No dark band.
+- **HOUSE LOOK = MOODY CINEMA (user, 2026-12-05: "moody cinema will be the one for our videos"):** every reel is graded
+  with `engine/looks.py` look `moody_cinema` (render default `--look moody_cinema`): deeper contrast, teal shadows, amber
+  highlights, matte blacks, purples pulled to blue (one palette across clips), warm halation round lights, soft bloom,
+  vignette, film grain. Check new clips with `python engine/compare_looks.py moody_cinema` (contact sheet) before render.
+  The grade cannot recover clipped whites (blown light trails): reject clips with big blown areas at fetch time.
+  Premium also needs: sharp real 4K/1080p clips (no AI), calm slow motion, no shaky handheld.
+
+## PERSONAL LOOK, NOT STOCK (user, 2026-12-05: "the videos should look like a person has clicked those, not ... taken
+from the internet")
+Every clip must look like someone filmed their own life on a phone: the moon above a building / over the sea from the
+shore, roses in a hand or a garden with raindrops, stars over a house roof, a candle on a real table, a wet street. REJECT
+the stock look: subjects on black / studio backgrounds, telescope moons, Milky Way astro shots, drone / aerial shots,
+timelapses, macro product shots, glossy CGI-like scenes (Pixabay still lets some AI art through: check every sheet by
+eye). Search with everyday words (holding, hand, window, street, rooftop, table, city); `footage_fetch.py` penalises
+STOCKY tags and boosts PERSONAL ones. Avoid signs / readable text in frame (set the crop centre away from them).
+
+## How a footage reel starts (user's words -> what to do; saved 2026-12-05: "remember ... how we were doing all this new
+## type of video building ... so you and codex can build this new type of videos")
+Claude (CLAUDE.md) and Codex (AGENTS.md) follow the same rules: AGENTS.md is an exact copy of this file. Whoever edits one
+copies it over the other in the same step (write with Python or an editor, never PowerShell 5.1 Set-Content, which adds
+a BOM).
+- **Telling it apart from a teal / wine reel:** footage = real filmed clips + big grey word + Urdu line. If the user's
+  message says "footage", sends a stock / phone-footage reference reel (SnapReels / IG lyric page download), or a
+  vocals-only MP3 with such a reference, work HERE. If unsure, pitch as footage and say once "say alfaaz for a teal /
+  wine reel".
+- **SHOT SOURCING ORDER (user, 2026-12-06):** existing shot library FIRST -> Pixabay only for missing shots ->
+  manual Pexels only for gaps that remain. Apply this to every new reel, with or without a reference.
+- **A) "new song, pitch me" (no reference):** intake (step 1) -> pick a mood arc of 6-8 shots, one per sung line (e.g.
+  sunset -> night = love -> loss) -> inspect `library/catalog.csv` + relevant library sheets and choose the best fits
+  for each line -> list the remaining gaps -> `footage_fetch.py` only for those gaps -> contact sheets -> copy the best
+  one per line into `input/<Song>/picks/` named `<n>_<word>_<what>.mp4` and show the user (they approve the clips) ->
+  render -> QA -> user watches -> "deliver it" -> step 5. Write `input/<Song>/pitch.txt` (lyric table: time, line,
+  meaning, shot; STORY in one line; SEARCH lines; credits).
+- **B) "i want that type of shots" + a reference video (the Aashiq Dil way):**
+  1. Copy the reference to `input/<Song>/reference.mp4`; check whether its audio is the user's MP3 (it usually is).
+  2. Find its cuts (ffmpeg scene detection, `select='gt(scene,0.3)'`, plus a contact sheet of 3 frames per shot) and
+     write down per shot: start time, what is filmed, camera angle (e.g. LOOKING UP at night), text mode.
+  3. Whisper the song; the reference's cuts sit on the sung lines: COPY THE CUTS (within ~0.2 s) and the text mode.
+  4. Name the shot TYPE + a one-line STORY ("walking home, looking up"); same kind of shot, never the same clip.
+  5. Search the existing library first for the best matching shot types and camera angles. Use Pixabay only for
+     missing shots. Everyday Indian streets / homes can be scarce there; if a suitable shot is still missing after
+     checking Pixabay results, write `input/<Song>/pexels_list.txt` only for those remaining gaps (line, shot type,
+     1-2 Pexels search URLs; phone look, no drone / studio / time-lapse / readable signs, vertical >=1080p or landscape
+     4K) and ask the user to download by hand into Downloads. Example: `input/AashiqDil/pexels_list.txt`.
+  6. Pick the user's Pexels files up from Downloads (ffprobe each: names lie), copy them to `input/<Song>/pexels/`, make
+     a frame sheet, choose one per shot + the in-point (skip religious buildings, signs), put them in `picks/`.
+  7. Render, QA, show the video; the user says "deliver it" -> step 5 + 6.
+- **Text language:** the Urdu Nastaliq line comes from the reference when there is one, else written from the lyric
+  (Punjabi = Shahmukhi, as Tere Layi Gulab). Big grey word = the Roman sung word in Bebas Neue caps.
+- **Still ask, never invent:** singer / credits, captions, publishing details. Watermark handle is `scenebysahil`.
+
+## Coverr access (shared by Codex and Claude; user, 2026-12-06)
+- Coverr stock-shot search is available. Read `COVERR_API_KEY` from `C:\footage-reels\.env`; the same project-local
+  environment file serves both agents. Never place the key value in these notes, code, logs, URLs or commits.
+- User-provided free quota: 50 API requests per hour, shared across Codex and Claude. Cache and reuse results;
+  count combined requests, respect rate-limit responses, and avoid duplicate searches. Prefer the `x-api-key`
+  request header. Keep keys out of command output and error traces.
+- Use real filmed stock only; reject AI-generated media, studio-looking shots, drones and time-lapses as above.
+  Check the source licence / attribution requirements and available unwatermarked resolution before selecting a clip.
+- Coverr is an additional source. Keep the existing source order unless the user directs a specific provider.
+  For the current Baarish Mein Phir pitch, the user has reopened shot selection and requested Pixabay exploration;
+  the library storyboard is a draft, not an approved selection. Wait for the user's next task before further work.
+
+## Provider architecture and resume (latest user request, 2026-12-06)
+- Follow `engine/FOOTAGE_PROVIDERS.md`. Keep the existing library FIRST; remaining gaps use strict order
+  Pixabay API -> Coverr API -> manual Pexels. Coverr is now the secondary automated provider, superseding the
+  older "additional source"/Pixabay-then-manual wording below. No Pexels API, website scraping or registration bypass.
+- Use `python engine/footage_fetch.py init <Song> --plan input/<Song>/shot_plan.json` then `resume <Song>`.
+  This replaces the old one-shot positional-query fetch commands elsewhere in this history. The same validated
+  shot plan, lyrics and timings survive every restart. Actual library gap audits remain mandatory before APIs.
+- Persistent per-shot state is `input/<Song>/footage/progress.json`. Keep approved shots while other shots search.
+  Never restart successful API searches/downloads. Unverified candidates wait for real human/vision-agent review;
+  do not fabricate reviews, call metadata a visual pass, reduce 80/100, substitute placeholders or generate AI footage.
+- API candidates are in `footage/pixabay/` and `footage/coverr/`; exact source/crop/interval review bundles are in
+  `footage/reviews/`. After actual review save review.json, then resume. Changed reviews/evidence revoke cached approval.
+- After both provider budgets fail, open `footage/reports/missing_footage.html`: one consolidated report with each
+  missing line's scene, emotion, timeline, lighting, perspective, movement, native crop needs and 3 Pexels SEARCH links.
+  User files go to `input/<Song>/footage/manual/shot_XX.mp4`; sources.csv contains actual source URL and optional creator.
+  Detect/probe every manual file, first video stream, and apply identical visual/sequence gates. No name-based size assumptions.
+- Common provider adapters and quota-aware HTTP client live in `engine/footage/providers/`. Keys come from environment
+  first, with project .env fallback. Never print keys or signed URL tokens. Shared private SQLite cache/quota ledger:
+  `.cache/footage/providers.sqlite3`; both agents use it. Coverr remains <=50 requests/hour; 429 cooldowns honor server data.
+  Pixabay uses film-only search + >=24h cache. Coverr uses free/non-AI filters and portrait preference, returned download
+  URLs, expiry refresh and API attribution in the review report. Do not place provider logos on reel frames.
+- New approved sources augment the safe library at `library/approved/index.json` with category, original provider/URL,
+  available creator data, licence/attribution, mood/tags, dimensions/duration, historical score, approval and usage records.
+  Reuse without re-download, but review for the new shot/context. Manual files are copied independently for preservation.
+  Never delete library clips. After actual delivery/publication, `record-use <Song> --publication-id <actual-id>` records
+  only current selected sources; the existing build_library.py step still runs. It now also scans footage/pixabay,
+  footage/coverr and footage/manual and matches provider metadata by MD5, preserving all downloaded candidates as well
+  as winners. Never clean these folders until the library preservation step has succeeded. Prefer fresh equivalents.
+- Bind an already-authored per-song renderer with `bind-renderer <Song> --renderer engine/render_<song>.py`.
+  The latest user request explicitly authorizes automatic background rendering once EVERY shot is APPROVED and the
+  actual full-sequence editorial review passes. This supersedes the earlier separate pre-render clip-permission step;
+  no extra permission question. Preserve lyric/font/animation/transition/audio/grade/composition/export code and settings.
+  The handoff checks hashes, timelines, source intervals/crops, stages approved bytes safely and allows only one heavy render.
+  Missing/unverified/rejected footage or sequence failures block final rendering. No incomplete preview unless requested.
+- Rendering needs an existing matching renderer and unchanged song.mp3; it cannot invent lyrics or typography.
+  Existing static P + six-field SHOTS are inspected without importing/executing render code during binding. Unsupported
+  dynamic/custom crop contracts stop for an explicit adapter. Running renders survive resume; finished masters still need
+  the existing encoded QA + user viewing. Delivery and cleanup remain separately authorized exactly as before.
+
+## Permanent footage intelligence: REAL_WORLD_CINEMATIC (user, 2026-12-06)
+- For ALL future footage sourcing use `engine/FOOTAGE_INTELLIGENCE.md` and the reusable profile
+  `engine/footage/profiles/REAL_WORLD_CINEMATIC.json`. This supersedes the old likes/keyword-only fetch ranking.
+  Source selection only: keep lyrics, synchronization, typography, animation, transitions, audio, composition,
+  `engine/looks.py`, renderers and exports unchanged. Select source lighting/palette for the individual song;
+  this profile does not change the existing grade or impose one source palette on every song.
+- Read/listen to the song first. Write `input/<Song>/visual_brief.json` with meaning, context, emotion progression,
+  musical intensity, nostalgia, atmosphere, story and `previous_reel` (the immediately preceding catalog reel name).
+  Each shot records ID, unchanged start/end, lyrics, required duration, emotional intent, physical scene, lighting,
+  palette, perspective, movement, lyric region and 3-5 concrete physical search variations. Never recycle a fixed
+  list of subjects for every song or generate an alleged song analysis from keyword rules.
+- `python engine/footage_intelligence.py plan <brief.json> --out <shot_plan.json>` then `library --plan <plan>
+  --shot S01 --out <library_report.json>` FIRST. Actually inspect the library sheets and promising in-points.
+  Keep every library clip safe. Use Pixabay only for a recorded remaining gap; manual Pexels for gaps after that.
+- The old freeform fetch invocation is now gated. Use `python engine/footage_fetch.py <Song> --plan <plan.json>
+  --shot S01 --library-audit <filled_gap_audit.json> --per 30 --get 5`. Complete the audit from ACTUAL inspection;
+  never fabricate reviewer names, sheet inspection or candidate observations. Fetch downloads candidates, not picks.
+- Hard-reject AI flags, suspected synthesis, CGI, space/fantasy, unrealistic moons, studio/commercial stock,
+  drones/time-lapse, embedded branding/text and distracting motion regardless of keyword relevance or total score.
+  Broad moon/sky/stars tags alone are allowed. Metadata eligibility is always UNVERIFIED, with no invented visual score.
+- Use `evidence` for the exact clip, in-point, speed, crop and shot. Actually open full-context/crop frames and
+  ordered motion samples, and preview the real interval if uncertain. Fill `review.json` only after real human or
+  vision-agent inspection. Without vision, require manual review; do not silently approve. No paid external AI API.
+- `evaluate` applies weights 35 authenticity / 25 reference aesthetic / 15 emotion / 15 composition & readability /
+  10 framing & motion. Initial configurable threshold is 80/100; strict failures always reject. `rank` uses verified
+  scores, never API order or likes. Review records are hash-bound to footage, shot, crop, interval and evidence;
+  changes require a new review. Selection/rejection reasons are logged, including uncertain candidates and gaps.
+- Run `sequence` with one eligible evaluation per shot, then fill its actual editorial review of atmosphere,
+  temperature, story progression, connections, quality, repetition and lyric framing. Resolve warnings with a
+  specific story reason or replace the clip. Only `ready_for_user_clip_approval` proceeds to the existing user
+  contact-sheet approval and still/render workflow. Never lower standards silently to fill a missing shot.
+- Primary aesthetic benchmark is `input/VisualReference/reference.mp4`, SHA256 beginning c38e4641b9faee.
+  Calibration/evidence: `reports/footage_intelligence/reference_calibration.json` and `benchmark/`. Its 720p,
+  embedded lyrics and creator handle are benchmark-only, never acceptable source attributes. No original reel
+  picks were changed by this upgrade. Current Baarish Mein Phir selection remains reopened, awaiting the next task.
+
+## Pipeline
+1. Intake: `input/<Song>/song.mp3`; `python engine/transcribe_clip.py input/<Song>/song.mp3 input/<Song>/whisper.json`
+   (faster-whisper hi + ur, ~100 s); snap onsets with `python engine/snap_onsets.py input/<Song>/song.mp3 <times...>`
+   and find line breaks with `--levels 8.5-9.8 ...` (dip then rise = cut; whisper line starts are often 0.3 s early).
+   Search spellings: add a SEEDS entry, `python engine/seo_suggest.py <Song>` -> `reports/seo/`.
+2. Footage: FIRST inspect `library/catalog.csv` + relevant `library/sheets/` for every lyric line and choose the
+   best fitting existing clips. Record the library selections and missing shot types in `input/<Song>/pitch.txt`.
+   THEN search Pixabay only for the gaps: `python engine/footage_fetch.py <Song> "q1" "q2" ... [--per 30] [--get 5]`
+   -> `input/<Song>/clips/` + `credits.json` + contact sheets. Show the combined library + new picks before rendering.
+   - Pixabay API (key in `.env` PIXABAY_KEY, git-ignored, never commit). Pexels API keys are paused (manual Pexels OK).
+     Never Pinterest / TikTok reposts.
+   - Pixabay "popular" is half AI/CGI: video_type=film + reject AI/3D tags; tags must contain the query words;
+     short 2-3 word queries work best.
+3. Render: copy the NEWEST template `engine/render_phirse.py` (reel #4: word pairs + phrase mode, Urdu colour follows
+   the background, `force` dark ghost, per-shot gamma) to `render_<song>.py`, edit P / OUT / --out, SHOTS (start, clip,
+   in-point, speed, crop centre, gamma) and GROUPS (text layout). `--stills "0,2,4"` first, look at phone size, then the full render to
+   `output/<Song>/`. Urdu text goes through `engine/html_text.py` (headless Edge): run it from **PowerShell**, not Git
+   Bash (Git Bash returns rc 0 with no PNG). Fonts in `input/fonts` (Bebas Neue, Noto Nastaliq Urdu, OFL).
+4. QA: `python engine/hook_check.py <video>`; frames from the encoded file at every cut and the loop seam.
+5. Deliver: copy the newest `engine/deliver_phirse.py` -> `deliver_<song>.py` (MASTER, DEST, file + cover names): 2-pass x264 9 Mbps upload file + 2 covers into
+   `C:\Users\shahi\OneDrive\Desktop\Footage Reels\<Reel>`, robocopy to `H:\My Drive\Footage Reels` (NOT Teal Reels),
+   SHA256 check.
+6. After delivery: `python engine/build_library.py` (adds the reel's clips to `library/`), then clean up `output/<Song>`;
+   Downloads sources only if MD5 matches `input/`, sent to the RECYCLE BIN (PowerShell
+   `[Microsoft.VisualBasic.FileIO.FileSystem]::DeleteFile(path,'OnlyErrorDialogs','SendToRecycleBin')`), never rm.
+   NEVER delete clips from `library/` (see SHOT LIBRARY). Never touch unrelated Downloads files.
+
+## SHOT LIBRARY (user, 2026-12-05: "keep it safe ... sometimes we will use some shots in some videos if it match the
+## songs lyrics")
+`library/<theme>/` holds one hard-linked copy of EVERY clip ever fetched or downloaded (200 after reel #6), with
+`library/catalog.csv` (what, USED / shortlisted / candidate, used in which reel + word, source, licence) and
+`library/sheets/<theme>.jpg` (green = used).
+- For EVERY new song, inspect the catalog and relevant theme sheets BEFORE any online footage search or download.
+  Compare the best candidates for each lyric line by subject, mood, personal phone look, usable crop and text space;
+  inspect several frames / in-points of promising clips. USED, shortlisted and candidate clips are all eligible.
+- Reuse the best fitting existing shots. Record chosen library paths and any gaps in `input/<Song>/pitch.txt`, then
+  search Pixabay only for those gaps. Check source IDs / MD5s to avoid downloading clips already held in the library.
+- Candidate names come from the old search query, so trust the actual frames. Preserve the existing rule against
+  using the same shot in two consecutive reels. Keep every library clip safe; never delete one. Keep candidate
+  `clips/` folders until `build_library.py` has preserved their footage.
+
+## Machine
+Ryzen 5 5500U, 7 GB RAM, integrated GPU. One heavy render at a time (check for C:\music / Codex renders first:
+PowerShell `Get-CimInstance Win32_Process -Filter "name='python.exe' or name='ffmpeg.exe'" | select ProcessId,CommandLine`;
+chroma-mcp python processes are the memory plugin, not renders). A full 37 s render takes ~6-8 min: run it in the
+background. Tools (tested 2026-12-05): Python 3.10, numpy 2.2, opencv 5.0, Pillow 11.1, faster-whisper 1.2, ffmpeg 9.0,
+Edge for `html_text.py`.
+
+## Working rules (both agents)
+- Audio untouched (user's file start to end, no trim / fade); frames = ceil(T x 30).
+- Pexels file names lie about size: ffprobe every file; some have two video streams (read the first, `-map 0:v:0`).
+  Match files by MD5 / ffprobe, never by name order (reel #4: two clips got swapped because a sorted sheet was read
+  in the wrong order).
+- Pixabay key lives in `.env`: never print it, never commit it.
+- Platform data (from the music page, likely true here): a readable full line on frame 0 gives the lowest skip rate;
+  15 s or less gets ~3x the views of 25 s+; `hook_check.py` wants movement in the first second and colourfulness >= 25
+  (a dark night opener scoring 21 was accepted by the user).
+- Show the user before each step that costs their time: the pitch, the picks (contact sheet), the stills, the render.
+  Deliver ONLY on "deliver it". Ask before cleanup.
+
+## CODEX NOTES (sandbox)
+- Codex runs sandboxed (`~/.codex/config.toml`: windows sandbox "unelevated"). Ask the user to approve: network for
+  `footage_fetch.py` (Pixabay API); writes outside C:ootage-reels for delivery (OneDrive Desktop, H:\My Drive) and
+  for Downloads cleanup; launching Edge (`html_text.py`) and ffmpeg.
+- If `html_text.py` writes no PNG inside the sandbox, rerun that command with approval (it needs its own Edge profile
+  in %TEMP%); never fall back to Pillow for Urdu (no shaping: the letters break).
+- Claude's private memory is NOT visible to Codex: everything needed is in this file. After a reel, add it to
+  "Reels so far" + its lessons here, and copy this file over CLAUDE.md in the same step (Python, no BOM).
+
+## RECIPE: one reel, command by command (reel #4 "Phir Se Jaane Wala Hai" is the worked example)
+1. `input/<Song>/song.mp3` (copy from Downloads) -> `python engine/transcribe_clip.py input/<Song>/song.mp3
+   input/<Song>/whisper.json` -> write the lyric table (time, line, meaning, shot) into `input/<Song>/pitch.txt` (see
+   `input/PhirSeJaaneWala/pitch.txt`); pitch the story to the user; flag words whisper is unsure of.
+2. Shots: search `library/catalog.csv` + relevant `library/sheets/` FIRST and inspect the strongest existing clips.
+   Record the best fits and remaining gaps in pitch.txt. ONLY THEN run `python engine/footage_fetch.py <Song> "q1"
+   "q2" ... --per 30 --get 5` for the missing shots; inspect every new sheet and reject stock (see PERSONAL LOOK).
+   If a gap remains after Pixabay, write `input/<Song>/pexels_list.txt` for that gap and ask the user to download.
+   Copy Pexels files to `input/<Song>/pexels/`, ffprobe each, make a 3-frames-per-clip sheet, show the user.
+3. Copy picks to `input/<Song>/picks/<n>_<word>_<what>.mp4`; make a layout sheet (one frame per pick with 0.1 height
+   marks) to choose where the text goes (darkest empty area); show the user the picks.
+4. Cuts: `python engine/snap_onsets.py input/<Song>/song.mp3 <whisper times>` + `--levels` round each line break.
+5. `copy engine
+ender_phirse.py engine
+ender_<song>.py`; edit P, OUT, --out name, SHOTS, GROUPS (first half
+   `E("en"...)` + `E("ur"...)` pairs, second half `line(...)`), the `force` loop (dark ghost on bright shots), SAT.
+6. From PowerShell: `python engine/render_<song>.py --stills "0.3,1.2,5.0,11.0,16.0,20.0,24.0,28.5,35.0"`; look at
+   the stills (combine them into one sheet); fix washed-out words (force dark ghost, move text, gamma 1.4 to darken a
+   bright busy shot, white Urdu over the darkest object). Repeat until every word reads.
+7. Full render (background): `python engine/render_<song>.py` -> `output/<Song>/<Name>_render.mp4`.
+8. QA: ffprobe (frames = ceil(T x 30), audio full length), `python engine/hook_check.py <video>`, one frame at every
+   cut +/- 0.05 s and at T-0.3 s (loop: frame 0's words back). Show the user the video path.
+9. On "deliver it": `copy engine\deliver_phirse.py engine\deliver_<song>.py`, edit names + 2 cover times, run it;
+   check SHA256 lines; `python engine/build_library.py`; update "Reels so far" + lessons; copy CLAUDE.md <-> AGENTS.md.
+10. On "clean up": recycle `output/<Song>` and the MD5-matched Downloads sources (see step 6 of Pipeline).
+
+## Reels so far
+- Watermark revision of #1-#6 (2026-12-06): DELIVERED at the user's "deliver it and sync to drive" request.
+  Six upload videos and twelve covers from `output/Scenebysahil_ReferenceWatermark/` replaced the existing files
+  in Desktop and `H:\My Drive\Footage Reels` reel folders. All 18 assets SHA256-verified on both destinations;
+  Google Drive desktop app confirmed "Up to date" and successful uploads. This remains six reels.
+  Reference watermark: fixed `© @scenebysahil` at (540,1470), Segoe UI Regular 32 px, 38% opacity.
+  All original frame counts preserved; complete decode passed, AAC payload hashes identical, audio start / duration
+  unchanged. Phir Se retains the original accepted colourfulness-21 hook warning; no new warning was introduced.
+  Replaced Desktop / Drive originals are backed up in `output/WatermarkOriginals/20261206T102553Z/`; two unwatermarked upload sources are
+  also archived in `input/WatermarkOriginals/` for Aashiq Dil and Phir Se. Use these archives for later revisions;
+  the other four original render masters remain available. Library rebuilt: all 200 existing video files preserved,
+  200 catalog entries, sheets refreshed. Receipts: `output/Scenebysahil_ReferenceWatermark/delivery_manifest.json`
+  and `library_preservation.json`. Cleanup not requested. The older 70% draft in
+  `output/Scenebysahil_Watermarked/` is superseded; do not deliver it.
+- #1 Ishq Mohabbat Tumse Hui (2026-12-05): sunset sea -> sun through leaves -> sun sinking -> moon behind fence ->
+  raindrops -> night highway. Delivered `Footage Reels\IshqMohabbat_SunsetToNight`. Open: singer name, which page,
+  captions.
+- #2 Tere Layi Gulab Ve (Punjabi, 42.9 s, 2026-12-05): rose garden -> hand + rose -> star over rooftops -> moon over a
+  balloon cart -> crescent over a city -> lamp in night rain -> night road -> monsoon palms. `engine/render_gulab.py`
+  (per-shot gamma lift for dark clips, Shahmukhi text), delivered `Footage Reels\TereLayiGulab_RosesToStars`.
+  Open: singer, page, captions.
+- #3 Aashiq Dil Tera Purana Hai Yeh (24.3 s, 2026-12-05): COPIED THE SHOT TYPE of the user's reference
+  (`input/AashiqDil/reference.mp4`): phone footage LOOKING UP, dusk -> night: moon over a tree -> rain road -> jasmine ->
+  pigeons round a street light -> moths round a lamp (aashiq) -> night street -> hanging bulbs -> lit arches.
+  `engine/render_aashiq.py`, delivered `Footage Reels\AashiqDil_LookingUp`. Open: singer, page, captions.
+- #4 Phir Se Jaane Wala Hai (working title, 37.4 s, 2026-12-05, path A, no reference): night rain under a street lamp ->
+  dark curtain blowing -> dried flowers by a misty window -> dark room + floor lamp -> moon behind a tree -> train window
+  at dusk -> car in night rain -> night road through the windshield. Word pairs lines 1-4, phrase mode 5-8.
+  `engine/render_phirse.py`, delivered `Footage Reels\PhirSe_RainToNight`. Open: line 3 word ("lagaane"? left off
+  screen), real title, singer, page, captions.
+- #5 Tere Badle Main Ro Leta (working reel title; original composition Mujhe Teri Mohabbat Ka, 41.17 s,
+  2026-12-06): all six approved clips from Pixabay: roof rain + warm light -> hands catching rain -> rainy night
+  window -> hanging wicker lamp at blue hour -> quiet wet lane -> rain puddle. Word pairs 0-24.03 s, phrase mode
+  afterwards; full Urdu opening line readable on frame 0. `engine/render_terebadle.py`, rendered + QA passed in
+  `output/TereBadleMainRoLeta/TereBadleMainRoLeta_render.mp4` (1236 frames). Delivered on 2026-12-06 at the user's
+  "sync to the drive" request to `Footage Reels\TereBadle_RainAndWarmth`: 9 Mbps upload + two covers, Desktop and
+  H: copies SHA256-verified. Upload AAC audio stream copied directly from the checked master. Eight sources added
+  to the library (198 clips total); all 190 existing library files preserved. Open: recording singer/version,
+  page, captions; mein/se preposition omitted from screen. Cleanup not requested.
+- #6 Woh Baharein, Woh Chandni Raatein (working reel title, 30.54 s, 2026-12-06): five library clips reused,
+  only the cloud gap newly sourced from Pixabay. Night leaves under a lamp -> moon above a tree -> hanging bulbs ->
+  dark clouds + small crescent -> empty lamplit lane -> moon through branches. All six picks approved by the user.
+  `engine/render_wohbaharein.py`, rendered + encoded QA passed at
+  `output/WohBaharein/WohBaharein_render.mp4` (917 frames, 1080x1920, 30 fps). Full audio preserved, zero delay;
+  word pairs 0-14.77 s, phrase mode afterwards, opening Urdu line readable on frame 0 and returned for the loop.
+  Delivered on 2026-12-06 at the user's "Sync it to the drive on the same folder" request to
+  `Footage Reels\WohBaharein_NightsWeShared`: 9 Mbps upload + two covers, Desktop and H: copies SHA256-verified.
+  Upload has 917 frames, complete decode + hook passed; its AAC packet stream is identical to the checked master.
+  Library updated to 200 clips: selected cloud + backup added, all 198 existing files preserved, six uses recorded
+  and contact sheets refreshed. Cleanup not requested. Open: recording singer/version, page, captions. Final sung word is PAAOGE in
+  both ASR passes; do not change it to the original composition's LAOGE. Original delivery had no watermark.
+- Lessons #6: a different in-point can fix a dark hook without abandoning the personal night shot. The leaf/lamp
+  opener uses in 3.5 s, gamma .62 and saturation 1.8: encoded hook contrast 31, colourfulness 29, motion 3.5%.
+  Use `compare_looks.py moody_cinema --renderer render_wohbaharein` for the current six-shot grade sheet.
+  Check cloud motion at several times; film results can still contain time-compressed footage. The approved new
+  cloud shot 156279 is open sky, no rooftop; this variation was disclosed in final_picks.jpg. Existing empty-lane
+  clip 94978 is Venice, despite the old library filename containing india; do not infer location from filenames.
+- Lessons #5: always inspect the library for the best fits first; search Pixabay only for the remaining gaps before
+  handing the user manual downloads. General rain / night
+  shots were available; the user accepted overcast hands, a blue-hour single lamp and a wet lane instead of a chair.
+  Reject `isAiGenerated=true` even in `video_type=film`; visually reject unflagged CGI-like skyline clips too.
+  API byte estimates can differ slightly from the actual CDN file: verify resolution, duration and beginning / middle /
+  end decoding rather than rejecting a complete file for a few metadata bytes. For a 12 s 1080x1920 shot on this
+  machine, stream one decoded frame at a time (see render_terebadle.py), not a full raw shot buffer. Still decoding
+  needs enough output time for a complete native-rate frame (1 s plus `-frames:v 1`). `compare_looks.py` now accepts
+  `--renderer render_terebadle`. Place phrase text below the lamp fringe; the loop's opening phrase returns as well.
+  The library updater now keeps stable existing clip paths and retains library-only catalog entries; it never
+  removes a renamed library link. Natural requests such as "sync to the drive" authorize the delivery workflow.
+- Lessons #4: the user rejected daytime / bright stock clips for the opening shots even after grading: open on a
+  NIGHT / moving personal clip (rain falling). 6 of 8 final clips were the user's Pexels downloads: for a home / Indian
+  mood write the Pexels list from the start. Busy bright frames (window bars): darken the shot (gamma 1.4) and set
+  white Urdu over the darkest object rather than fighting for a bright patch.
+- Lessons #3: a reference reel = copy its cuts too (its cuts sat within 0.2 s of our sung lines). Pixabay had NONE of
+  the look-up neighbourhood shots (36 candidates, all stock): go straight to the user's Pexels download list. Phrase
+  mode text like the reference: Urdu ALWAYS white, drawn AFTER the grey word, running through the word's middle (above
+  the word it vanishes on bright sky); ghost on dark = warm mid grey (168,158,144) @0.66; force a dark ghost on busy
+  bright clips (jasmine). moody_cinema drains lavender dusk to grey (hook_check colourfulness 14): per-shot SAT x2.0
+  after the grade, before the text. Pexels clips may show religious buildings late in the clip: pick the in-point.
+- Lessons #2: INDIAN look = the user downloads from Pexels by hand (Pixabay has almost no real Indian footage; give
+  keywords per shot; vertical >= 1080p, landscape needs 4K). Pexels file names can lie (a "1080_1920" file was 720p:
+  always ffprobe), some clips carry two video streams (read the first), slowed clips need ffmpeg -t of the OUTPUT length.

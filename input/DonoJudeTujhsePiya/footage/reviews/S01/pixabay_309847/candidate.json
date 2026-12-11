@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:309847",
+  "source_id": "pixabay:309847",
+  "provider": "pixabay",
+  "footage_id": "309847",
+  "title": "Pixabay video 309847",
+  "description": "",
+  "tags": "tree, sunlight, nature, green leaves, sky, natural beauty, peaceful, environment, forest, outdoors, branches, green, blue sky, calm, freshness, nature video, relaxing, landscape, sunlight through leaves, morning light",
+  "preview_url": "https://cdn.pixabay.com/video/2025/10/14/309847_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2025/10/14/309847_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-309847/",
+  "duration": 17.250567,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "NaturevistaPK",
+  "creator": {
+    "name": "NaturevistaPK",
+    "id": 51393400
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya\\footage\\pixabay\\pixabay_309847.mp4",
+  "md5": "3bb5e74326ef794022f59cf83db0db86",
+  "sha256": "a9e0755a46ec8943db07038f2b267268dd02328d029167ec700689ec1008745b"
+}

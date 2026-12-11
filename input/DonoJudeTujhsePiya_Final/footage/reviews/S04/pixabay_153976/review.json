@@ -1,0 +1,51 @@
+{
+  "evidence_id": "10eaa9e74f4afb9f8176af95d1f7016689c924174e775bd008dfd864c0ac4217",
+  "clip_sha256": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+  "shot_fingerprint": "07811fac36af3afa3dc445655ee2da7e1941f7aea974e933f9d614ef9f4c777a",
+  "reviewer": "Codex actual context/crop/ordered-motion review plus13 rendered phone-size lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Wide ridges/sky, natural slow camera drift and cloud movement, small sun highlight; full9.03s review interval.",
+    "reference_similarity": "Natural human travel, light and setting; exact source from user-approved moving preview.",
+    "emotional_relevance": "Wide mountain/cloud/travel world supports warm devotion and explicit user feedback.",
+    "composition": "Actual19.9/21.8/25.5s phone stills: Urdu phrases clearly shaped and readable over ghost words in open sky.",
+    "framing_motion": "Full reviewed duration, native vertical crop, speed1; no added zoom/loop/artificial movers or close-ups."
+  },
+  "notes": "Final+sync authorized after four-source preview. Actually inspected five context/crop pairs and18 ordered temporal samples per source,13 lyric phone stills; corrected Mohabbat position rechecked. Full27.609932s source audio retained. No unverified Kashmir location claim."
+}

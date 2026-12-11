@@ -1,0 +1,49 @@
+{
+  "video": "C:\\footage-reels\\output\\NewSong_Clouds_Dgfqt\\NewSong_Clouds_Dgfqt_render.mp4",
+  "sha256": "8cc38d01169756f317410c107d329b41e888f7cbde4cf783d533f82d1e23245c",
+  "checks": {
+    "1080x1920": true,
+    "fps30": true,
+    "frames1134": true,
+    "bt709": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "no_black_cut_or_loop_samples": true,
+    "ending_matches_checked_scene": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 1813454,
+    "output_samples_48k": 1813454,
+    "delay_samples": 0,
+    "correlation": 0.9999937372620575,
+    "gain_db": -0.004781658825895551
+  },
+  "frame_count": 1134,
+  "first_frame_mean_rgb_difference": 1.7482637281378601,
+  "ending_background_mean_rgb_difference": 1.843826278659612,
+  "loop_scene_mean_luma_change": 3.2109291409465044,
+  "loop_note": "Intentional neighbourhood dusk-to-rooftop-sunset source cut. First full Urdu line and Roman word return atloop. No inserted black frame; ending tested against checked scene.",
+  "hook_exit_code": 1,
+  "hook_output": "NewSong_Clouds_Dgfqt_render\n  frame0: brightness 79, contrast 37, colourfulness 76\n  motion: first 1 s 1.3%  |  first 3 s 1.2%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: almost nothing moves in the first second (1.3% of pixels/frame)\n  sheet: C:\\footage-reels\\output\\NewSong_Clouds_Dgfqt\\qa_master\\NewSong_Clouds_Dgfqt_render_hook.jpg\n",
+  "manual_status": "PASSED",
+  "hook_review_complete": true,
+  "actual_encoded_visual_review": {
+    "reviewer": "Codex actual20encoded phone frames plus36ordered temporal tiles",
+    "date": "2026-12-08",
+    "observations": [
+      "Six chosen phone-like views retained, rain-window4absent. Actual hard cuts and source motion inspected; no black flashes or placeholder/frozen scenes.",
+      "Pinned dark Roman plus small fine Urdu58pxline remains shaped and phone-readable; no oversized individual Urdu words. Moon uses restrained charcoal grey as recorded, other scenes dark28/26/26.",
+      "Text stays above roof/pole/moon and outside watermark; fixed watermark remains at540/1470.",
+      "Opening has the full Urdu sentence fromframe0; ending hook returns before intentional cut to opening. Actual sun/cloud time compression in S01is explicitly user-authorized and not disguised as natural speed."
+    ],
+    "limitation": "Sampled encoded frames and ordered motion bursts, not a claim of full continuous playback."
+  },
+  "hook_status": "WARNING_OPENING_MOTION_BELOW_TARGET",
+  "hook_assessment": "Opening1.3percent motion is below3percent target, with brightness79/contrast37/colour76passing. Complete first lyric and user-selected rooftop sunset are visible. Preserve exact six user-selected clips and approved S01exception; do not change threshold, claim numbers OK or misrepresent the separate timelapse permission as approval of numeric QA.",
+  "source_exception": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\sunset_exception.json"
+}

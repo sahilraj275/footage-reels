@@ -1,0 +1,6 @@
+Offline Hindi/Urdu ASR reconciled with published Tum Se Hi lyric. Shor, Thodi spellings corrected. Opening onsets agree between languages; no reliable sung words after11.38s. Tail VAD hi/en empty, initial30s ASR hallucination rejected. Preserve full audio; hold only existing Tum Se Hi phrase during music. Recording singer/version UNVERIFIED.
+0.00 شور میں خاموشی ہے
+3.92 تھوڑی سی بے ہوشی ہے
+7.30 تم سے ہی
+11.38 تم سے ہی
+17.80 تم سے ہی

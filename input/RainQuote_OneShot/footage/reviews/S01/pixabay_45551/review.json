@@ -1,0 +1,53 @@
+{
+  "evidence_id": "3fa23a0bc8aafaad3f86a070e100b70a9f0c4837f4fd1db4767750a4de47f6cb",
+  "clip_sha256": "f39264bd67b57f69a386dedc085f4c82117055acf6aee0a5ade54ef768a95ff3",
+  "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+  "reviewer": "Codex actual visual inspection",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [
+    "staged_fruit_subject_wrong_scene"
+  ],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": false,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": false,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 31,
+    "reference_similarity": 4,
+    "emotional_relevance": 3,
+    "composition": 9,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Coherent red apple, wet railing, green foliage and actual water splashes remain consistent across samples.",
+    "reference_similarity": "Staged apple closeup with daytime foliage differs strongly from the dark open-air rain reference.",
+    "emotional_relevance": "Fruit is the dominant subject, which user did not request. Falling rain is sparse in the dark upper area.",
+    "composition": "Red apple dominates lower centre and quote field remains product-style rather than quiet night sky.",
+    "framing_motion": "Stationary camera with natural water drops/splashes visible across all three motion bursts; sufficient crop but wrong scene."
+  },
+  "notes": "Inspected all five full-context/crop pairs and three ordered motion bursts; rejected for mismatch."
+}

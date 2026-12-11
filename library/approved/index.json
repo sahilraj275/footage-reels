@@ -1,0 +1,3214 @@
+{
+  "schema_version": 1,
+  "entries": {
+    "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0": {
+      "candidate": {
+        "candidate_id": "pixabay:263333",
+        "source_id": "pixabay:263333",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\rain_water\\rain_water_rain-window_pixabay263333.mp4",
+        "md5": "89f1ad913733558b4c5e8f962503855e",
+        "width": 3840,
+        "height": 2160,
+        "duration": 16.12,
+        "tags": "showers, nature, water, dark, herb, leaves, bloom, rain, window, bokeh, glass",
+        "description": "rain window",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://pixabay.com/videos/id-263333/",
+        "author": "mootlak",
+        "licence": "Pixabay Content License",
+        "prior_reels": [
+          "TereBadleMainRoLeta"
+        ],
+        "catalog_status": "USED",
+        "legacy_search": "rain window night",
+        "source_provider": "library",
+        "sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\pixabay_263333_6cfc05bdff.mp4",
+      "sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+      "md5": "89f1ad913733558b4c5e8f962503855e",
+      "category": "rain_windows",
+      "mood": "Ask the moment to stay; immediate visible rain movement.",
+      "tags": "showers, nature, water, dark, herb, leaves, bloom, rain, window, bokeh, glass",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "BaarishMeinPhir",
+          "shot_id": "S01",
+          "shot_fingerprint": "fa861859b07ed9dd58e8d5085caa6feba888b66e5a41b5262754b9605c506c03",
+          "score": 92
+        },
+        {
+          "project": "BaarishMeinPhir",
+          "shot_id": "S07",
+          "shot_fingerprint": "0843d11d21614c290fbeb93b6d397bccfe5c1202b6a6de58757bfeee3f73a26b",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "BaarishMeinPhir",
+          "publication_id": "delivery:BaarishMeinPhir_AWishInTheRain:2026-12-06"
+        }
+      ]
+    },
+    "5064673d97631ec067cefe4a09f2dde0c29dc8ddbe6a7e867efa7202bda7ee8d": {
+      "candidate": {
+        "candidate_id": "pixabay:134054",
+        "source_id": "pixabay:134054",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\rain_water\\rain_water_balcony-rain_pixabay134054.mp4",
+        "md5": "6b6826232f69858ec6ade9161d1af992",
+        "width": 3840,
+        "height": 2160,
+        "duration": 20.053333,
+        "tags": "rain, raindrop, balcony, storm, thunderstorm, eve, road, wind, hachenburg, railing",
+        "description": "balcony rain",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://pixabay.com/videos/id-134054/",
+        "author": "Matias_Luge",
+        "licence": "Pixabay Content License",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "balcony rain",
+        "source_provider": "library",
+        "sha256": "5064673d97631ec067cefe4a09f2dde0c29dc8ddbe6a7e867efa7202bda7ee8d",
+        "visual_verification_status": "verified",
+        "quality_score": 94,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\pixabay_134054_5064673d97.mp4",
+      "sha256": "5064673d97631ec067cefe4a09f2dde0c29dc8ddbe6a7e867efa7202bda7ee8d",
+      "md5": "6b6826232f69858ec6ade9161d1af992",
+      "category": "rain_windows",
+      "mood": "Drops slip away even while the speaker asks someone to stay.",
+      "tags": "rain, raindrop, balcony, storm, thunderstorm, eve, road, wind, hachenburg, railing",
+      "quality_score": 94,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "BaarishMeinPhir",
+          "shot_id": "S02",
+          "shot_fingerprint": "4426646a6d5ffdb523cc588c2e0681ccef95516bf4c11da5d260169a3757401d",
+          "score": 94
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "BaarishMeinPhir",
+          "publication_id": "delivery:BaarishMeinPhir_AWishInTheRain:2026-12-06"
+        }
+      ]
+    },
+    "3ad5535315d48dd6e08e124f3c531099da26ff5838dec8c6f00a69fc8ff8308b": {
+      "candidate": {
+        "candidate_id": "pexels:19193293",
+        "source_id": "pexels:19193293",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_lamp-room_pexels19193293.mp4",
+        "md5": "54569ed2f9940f402edf0393906e4591",
+        "width": 1080,
+        "height": 1920,
+        "duration": 11.266667,
+        "tags": "",
+        "description": "lamp room",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://www.pexels.com/video/19193293/",
+        "author": "(user download)",
+        "licence": "Pexels License",
+        "prior_reels": [
+          "PhirSeJaaneWala"
+        ],
+        "catalog_status": "USED",
+        "legacy_search": "",
+        "source_provider": "library",
+        "sha256": "3ad5535315d48dd6e08e124f3c531099da26ff5838dec8c6f00a69fc8ff8308b",
+        "visual_verification_status": "verified",
+        "quality_score": 90,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\pexels_19193293_3ad5535315.mp4",
+      "sha256": "3ad5535315d48dd6e08e124f3c531099da26ff5838dec8c6f00a69fc8ff8308b",
+      "md5": "54569ed2f9940f402edf0393906e4591",
+      "category": "rain_windows",
+      "mood": "Hold the long wish in a lived-in space with a single light left on.",
+      "tags": "",
+      "quality_score": 90,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "BaarishMeinPhir",
+          "shot_id": "S03",
+          "shot_fingerprint": "8fa99f19d12594a2a8a98161b01c8cfa1e13140488be41ab1c9823a0293a46b8",
+          "score": 90
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "BaarishMeinPhir",
+          "publication_id": "delivery:BaarishMeinPhir_AWishInTheRain:2026-12-06"
+        }
+      ]
+    },
+    "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f": {
+      "candidate": {
+        "candidate_id": "pixabay:215086",
+        "source_id": "pixabay:215086",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_candle-on-table_pixabay215086.mp4",
+        "md5": "57ded516762e578ccf0400fe65be4ecf",
+        "width": 1440,
+        "height": 2732,
+        "duration": 11.733333,
+        "tags": "table, candle, table setting, outdoors, lights, night",
+        "description": "candle on table",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://pixabay.com/videos/id-215086/",
+        "author": "u_mv4esujzr4",
+        "licence": "Pixabay Content License",
+        "prior_reels": [],
+        "catalog_status": "shortlisted",
+        "legacy_search": "candle table night",
+        "source_provider": "library",
+        "sha256": "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f",
+        "visual_verification_status": "verified",
+        "quality_score": 91,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rooftops\\pixabay_215086_66d08d9417.mp4",
+      "sha256": "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f",
+      "md5": "57ded516762e578ccf0400fe65be4ecf",
+      "category": "rooftops",
+      "mood": "A small warm light becomes the unspoken invitation to answer.",
+      "tags": "table, candle, table setting, outdoors, lights, night",
+      "quality_score": 91,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "BaarishMeinPhir",
+          "shot_id": "S04",
+          "shot_fingerprint": "7ed00d5e5605b6cb0a88e3e25021b2ec34af63c9edace03eb2b780a9c019d311",
+          "score": 91
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "BaarishMeinPhir",
+          "publication_id": "delivery:BaarishMeinPhir_AWishInTheRain:2026-12-06"
+        }
+      ]
+    },
+    "fbdb1283e356d568bfb19895304fea2e6fa6ab2923dab806cb6e132fa5ef4379": {
+      "candidate": {
+        "candidate_id": "pixabay:190805",
+        "source_id": "pixabay:190805",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\rain_water\\rain_water_wet-leaves-night_pixabay190805.mp4",
+        "md5": "27f014ff1318d295aeb0ba0cba3edf77",
+        "width": 1080,
+        "height": 1920,
+        "duration": 10.61,
+        "tags": "rain, leaves, boulevard, city, street, night",
+        "description": "wet leaves night",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://pixabay.com/videos/id-190805/",
+        "author": "fxzh",
+        "licence": "Pixabay Content License",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "wet leaves night",
+        "source_provider": "library",
+        "sha256": "fbdb1283e356d568bfb19895304fea2e6fa6ab2923dab806cb6e132fa5ef4379",
+        "visual_verification_status": "verified",
+        "quality_score": 87,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\pixabay_190805_fbdb1283e3.mp4",
+      "sha256": "fbdb1283e356d568bfb19895304fea2e6fa6ab2923dab806cb6e132fa5ef4379",
+      "md5": "27f014ff1318d295aeb0ba0cba3edf77",
+      "category": "quiet_streets",
+      "mood": "An unanswered look travels outside into a quiet wet street.",
+      "tags": "rain, leaves, boulevard, city, street, night",
+      "quality_score": 87,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "BaarishMeinPhir",
+          "shot_id": "S05",
+          "shot_fingerprint": "9ae316f433c9dfa133c2cf4c51d2bbd45cf0bf3b20ce7375ff428f4057dfa6fd",
+          "score": 87
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "BaarishMeinPhir",
+          "publication_id": "delivery:BaarishMeinPhir_AWishInTheRain:2026-12-06"
+        }
+      ]
+    },
+    "7d23ee20765a043de30c9e72c48a8221ca76f7a7071fa3f383f32b8f8c87cecb": {
+      "candidate": {
+        "candidate_id": "pexels:10531277",
+        "source_id": "pexels:10531277",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\home_window\\home_window_dark-curtain_pexels10531277.mp4",
+        "md5": "e4847c4a62a3d3487590192e7e73df90",
+        "width": 1080,
+        "height": 1920,
+        "duration": 10.301667,
+        "tags": "",
+        "description": "dark curtain",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://www.pexels.com/video/10531277/",
+        "author": "(user download)",
+        "licence": "Pexels License",
+        "prior_reels": [
+          "PhirSeJaaneWala"
+        ],
+        "catalog_status": "USED",
+        "legacy_search": "",
+        "source_provider": "library",
+        "sha256": "7d23ee20765a043de30c9e72c48a8221ca76f7a7071fa3f383f32b8f8c87cecb",
+        "visual_verification_status": "verified",
+        "quality_score": 85,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\pexels_10531277_7d23ee2076.mp4",
+      "sha256": "7d23ee20765a043de30c9e72c48a8221ca76f7a7071fa3f383f32b8f8c87cecb",
+      "md5": "e4847c4a62a3d3487590192e7e73df90",
+      "category": "rain_windows",
+      "mood": "The room takes a breath while the speaker cannot.",
+      "tags": "",
+      "quality_score": 85,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "BaarishMeinPhir",
+          "shot_id": "S06",
+          "shot_fingerprint": "5d9a3eda1739fccc493d23b393b60d76212b5eb54b19a890296c15e1e8fdf8a2",
+          "score": 85
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "BaarishMeinPhir",
+          "publication_id": "delivery:BaarishMeinPhir_AWishInTheRain:2026-12-06"
+        }
+      ]
+    },
+    "3b455cf6572a41faab34856c0b57c5a7647a8f77f1d785574641df87d63d4dec": {
+      "candidate": {
+        "candidate_id": "pixabay:367601",
+        "source_id": "pixabay:367601",
+        "provider": "pixabay",
+        "footage_id": "367601",
+        "title": "Pixabay video 367601",
+        "description": "",
+        "tags": "night, walk, walking, road, forest, city, trail, garden, outdoors, rest, park, trees, outside, street, sidewalk, spring, summer, nature",
+        "source_url": "https://pixabay.com/videos/id-367601/",
+        "duration": 22.42,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Cviri",
+        "creator": {
+          "name": "Cviri",
+          "id": 56931880
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 91,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_367601.mp4",
+        "md5": "a7c6ad039848f7f444a28ffd31527da6",
+        "sha256": "3b455cf6572a41faab34856c0b57c5a7647a8f77f1d785574641df87d63d4dec"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\warm_lights\\pixabay_367601_3b455cf657.mp4",
+      "sha256": "3b455cf6572a41faab34856c0b57c5a7647a8f77f1d785574641df87d63d4dec",
+      "md5": "a7c6ad039848f7f444a28ffd31527da6",
+      "category": "warm_lights",
+      "mood": "Let the person leave without chasing or staged acting.",
+      "tags": "night, walk, walking, road, forest, city, trail, garden, outdoors, rest, park, trees, outside, street, sidewalk, spring, summer, nature",
+      "quality_score": 91,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "KisHaqSe",
+          "shot_id": "S01",
+          "shot_fingerprint": "33a1f05506b9fcafaa2d5166654fdfee99c418dccd5bc961faba96037b0bdc5b",
+          "score": 91
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "KisHaqSe",
+          "publication_id": "delivery:KisHaqSe_AGentleGoodbye:2026-12-07"
+        }
+      ]
+    },
+    "3d5ce40a75020dc2f18c7b4e91c484c920664ec3d53290bd9a7736029c45af78": {
+      "candidate": {
+        "candidate_id": "pixabay:221787",
+        "source_id": "pixabay:221787",
+        "provider": "pixabay",
+        "footage_id": "221787",
+        "title": "Pixabay video 221787",
+        "description": "As the red sunset sets, the wind blows and the willow tree branches sway gently.",
+        "tags": "willow tree, sunset, wind, sky, shaking, park, evening, tree branches, leaves, afternoon",
+        "source_url": "https://pixabay.com/videos/id-221787/",
+        "duration": 11.733333,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "santorihan",
+        "creator": {
+          "name": "santorihan",
+          "id": 36048513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 87,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_221787.mp4",
+        "md5": "f2249e18c0bc9dcc9f120eb8a6fa8293",
+        "sha256": "3d5ce40a75020dc2f18c7b4e91c484c920664ec3d53290bd9a7736029c45af78"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\pixabay_221787_3d5ce40a75.mp4",
+      "sha256": "3d5ce40a75020dc2f18c7b4e91c484c920664ec3d53290bd9a7736029c45af78",
+      "md5": "f2249e18c0bc9dcc9f120eb8a6fa8293",
+      "category": "moon_sky",
+      "mood": "Make the goodbye feel gentle through real small movement.",
+      "tags": "willow tree, sunset, wind, sky, shaking, park, evening, tree branches, leaves, afternoon",
+      "quality_score": 87,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "KisHaqSe",
+          "shot_id": "S02",
+          "shot_fingerprint": "e954a37804815ff084c695d12a85ba9dc374e7b05e1198728f8df366cb406a93",
+          "score": 87
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "KisHaqSe",
+          "publication_id": "delivery:KisHaqSe_AGentleGoodbye:2026-12-07"
+        }
+      ]
+    },
+    "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9": {
+      "candidate": {
+        "candidate_id": "pexels:9354232",
+        "source_id": "pexels:9354232",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\flowers\\flowers_dried-flowers-window_pexels9354232.mp4",
+        "md5": "397d1942832b90d239b369fdeb135f10",
+        "width": 1080,
+        "height": 1920,
+        "duration": 13.213806,
+        "tags": "",
+        "description": "dried flowers window",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://www.pexels.com/video/9354232/",
+        "author": "(user download)",
+        "licence": "Pexels License",
+        "prior_reels": [
+          "PhirSeJaaneWala"
+        ],
+        "catalog_status": "USED",
+        "legacy_search": "",
+        "sha256": "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\pexels_9354232_5e927971b2.mp4",
+      "sha256": "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+      "md5": "397d1942832b90d239b369fdeb135f10",
+      "category": "rain_windows",
+      "mood": "A memory remains in an ordinary home; no broken-object melodrama.",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "KisHaqSe",
+          "shot_id": "S03",
+          "shot_fingerprint": "b30591afd420d8e160652bab9ad37ab1be1cd67d3945d17eff87c3b62f0d33f7",
+          "score": 93
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "KisHaqSe",
+          "publication_id": "delivery:KisHaqSe_AGentleGoodbye:2026-12-07"
+        }
+      ]
+    },
+    "f5302429efeb8ae34597770f377915f88af611799ae1f6a043f42ca816d4dfc7": {
+      "candidate": {
+        "candidate_id": "pixabay:137702",
+        "source_id": "pixabay:137702",
+        "provider": "pixabay",
+        "footage_id": "137702",
+        "title": "Pixabay video 137702",
+        "description": "",
+        "tags": "autumn, fall, leaves, bench, park, forest, trees, grass, calm, walk, recreation, mist, fog",
+        "source_url": "https://pixabay.com/videos/id-137702/",
+        "duration": 30.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "ChristianBodhi",
+        "creator": {
+          "name": "ChristianBodhi",
+          "id": 9869182
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 88,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_137702.mp4",
+        "md5": "37cba2e1961a965f1ecfc5d67b341d40",
+        "sha256": "f5302429efeb8ae34597770f377915f88af611799ae1f6a043f42ca816d4dfc7"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\pixabay_137702_f5302429ef.mp4",
+      "sha256": "f5302429efeb8ae34597770f377915f88af611799ae1f6a043f42ca816d4dfc7",
+      "md5": "37cba2e1961a965f1ecfc5d67b341d40",
+      "category": "rain_windows",
+      "mood": "Remember an empty shared place calmly, without anger.",
+      "tags": "autumn, fall, leaves, bench, park, forest, trees, grass, calm, walk, recreation, mist, fog",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "KisHaqSe",
+          "shot_id": "S04",
+          "shot_fingerprint": "2c3aa68c2a59d865c7d5e787c6fad18790538e4d05db8efb06133f4bfb9721aa",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "KisHaqSe",
+          "publication_id": "delivery:KisHaqSe_AGentleGoodbye:2026-12-07"
+        }
+      ]
+    },
+    "c101aa89282ca1a6c6aac744841813ad2707e49ac9d6394b14ee3d81f229984a": {
+      "candidate": {
+        "candidate_id": "pixabay:169826",
+        "source_id": "pixabay:169826",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\night_road_city\\night_road_city_train-window_pixabay169826.mp4",
+        "md5": "6cfaf77a232e940b76fc9c36891fa2f5",
+        "width": 1080,
+        "height": 1920,
+        "duration": 14.433333,
+        "tags": "train, window, rain, journey",
+        "description": "train window",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://pixabay.com/videos/id-169826/",
+        "author": "u_1n0fyfzdff",
+        "licence": "Pixabay Content License",
+        "prior_reels": [
+          "PhirSeJaaneWala"
+        ],
+        "catalog_status": "USED",
+        "legacy_search": "rain window",
+        "sha256": "c101aa89282ca1a6c6aac744841813ad2707e49ac9d6394b14ee3d81f229984a",
+        "visual_verification_status": "verified",
+        "quality_score": 94,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\pixabay_169826_c101aa8928.mp4",
+      "sha256": "c101aa89282ca1a6c6aac744841813ad2707e49ac9d6394b14ee3d81f229984a",
+      "md5": "6cfaf77a232e940b76fc9c36891fa2f5",
+      "category": "rain_windows",
+      "mood": "An unfinished journey from an actual passenger viewpoint.",
+      "tags": "train, window, rain, journey",
+      "quality_score": 94,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "KisHaqSe",
+          "shot_id": "S05",
+          "shot_fingerprint": "4cd3e3a4780006315e082de8b1771ee3b5ff54a95d7a492e792afc1a67f0dcb3",
+          "score": 94
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "KisHaqSe",
+          "publication_id": "delivery:KisHaqSe_AGentleGoodbye:2026-12-07"
+        }
+      ]
+    },
+    "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4": {
+      "candidate": {
+        "candidate_id": "pixabay:361058",
+        "source_id": "pixabay:361058",
+        "provider": "pixabay",
+        "footage_id": "361058",
+        "title": "Pixabay video 361058",
+        "description": "",
+        "tags": "branches, sunset, trees, forest, nature, woods, leaves, africa",
+        "source_url": "https://pixabay.com/videos/id-361058/",
+        "duration": 14.1,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "BlenderTimer",
+        "creator": {
+          "name": "BlenderTimer",
+          "id": 9538909
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 89,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_361058.mp4",
+        "md5": "b3a854b2a4fe6b89b459442eb27b0ce4",
+        "sha256": "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\sunsets\\pixabay_361058_befd65c644.mp4",
+      "sha256": "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4",
+      "md5": "b3a854b2a4fe6b89b459442eb27b0ce4",
+      "category": "sunsets",
+      "mood": "Turn toward the warmth of the good memories.",
+      "tags": "branches, sunset, trees, forest, nature, woods, leaves, africa",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "KisHaqSe",
+          "shot_id": "S06",
+          "shot_fingerprint": "1c94acaa337ecaf4ef20bbcd8e9c18b156d2ca5836acdddcbfc37d811773dd9c",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "KisHaqSe",
+          "publication_id": "delivery:KisHaqSe_AGentleGoodbye:2026-12-07"
+        }
+      ]
+    },
+    "5ca2e128a9cd165c878882a3269c4691bce9a0ad893e9c67d906c94d84f62594": {
+      "candidate": {
+        "candidate_id": "pexels:16516145",
+        "source_id": "pexels:16516145",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_bulbs_pexels16516145.mp4",
+        "md5": "79df6bdef500d05c3b5cdd8ffe22044f",
+        "width": 1080,
+        "height": 1920,
+        "duration": 21.7,
+        "tags": "",
+        "description": "bulbs",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://www.pexels.com/video/16516145/",
+        "author": "(user download)",
+        "licence": "Pexels License",
+        "prior_reels": [
+          "AashiqDil",
+          "WohBaharein"
+        ],
+        "catalog_status": "USED",
+        "legacy_search": "Warm hanging bulbs and plants at night",
+        "sha256": "5ca2e128a9cd165c878882a3269c4691bce9a0ad893e9c67d906c94d84f62594",
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\pexels_16516145_5ca2e128a9.mp4",
+      "sha256": "5ca2e128a9cd165c878882a3269c4691bce9a0ad893e9c67d906c94d84f62594",
+      "md5": "79df6bdef500d05c3b5cdd8ffe22044f",
+      "category": "rain_windows",
+      "mood": "A familiar shared place, rather than a posed couple.",
+      "tags": "",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "KisHaqSe",
+          "shot_id": "S07",
+          "shot_fingerprint": "5a24bbaf7df6e969101f2dff4d507c185d797ba54262c90a518f527a3f2bc2a0",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "KisHaqSe",
+          "publication_id": "delivery:KisHaqSe_AGentleGoodbye:2026-12-07"
+        }
+      ]
+    },
+    "b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934": {
+      "candidate": {
+        "candidate_id": "pixabay:63970",
+        "source_id": "pixabay:63970",
+        "provider": "pixabay",
+        "footage_id": "63970",
+        "title": "Pixabay video 63970",
+        "description": "A donation is appreciated to cover the costs of making these free videos.",
+        "tags": "snow, cold, winter, dark, night, 4k, evening, snowing, city, urban, shops, street, empty, quiet, peaceful",
+        "source_url": "https://pixabay.com/videos/id-63970/",
+        "duration": 31.113333,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 91,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_63970.mp4",
+        "md5": "367c1e132844a98f2894a9315548abd1",
+        "sha256": "b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\pixabay_63970_b4f0f664e5.mp4",
+      "sha256": "b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934",
+      "md5": "367c1e132844a98f2894a9315548abd1",
+      "category": "quiet_streets",
+      "mood": "Return to the opening kind of place, now empty: acceptance. Hold for the Wafa pickup.",
+      "tags": "snow, cold, winter, dark, night, 4k, evening, snowing, city, urban, shops, street, empty, quiet, peaceful",
+      "quality_score": 91,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "KisHaqSe",
+          "shot_id": "S08",
+          "shot_fingerprint": "44418e89b26409c8f9d46b4c4ffe11e450fef8ade87a84a54772c7b9d1db7466",
+          "score": 91
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "KisHaqSe",
+          "publication_id": "delivery:KisHaqSe_AGentleGoodbye:2026-12-07"
+        }
+      ]
+    },
+    "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886": {
+      "candidate": {
+        "candidate_id": "manual:00b3d08f7a24f36ed21b2badfba3e4bd",
+        "source_id": "manual:00b3d08f7a24f36ed21b2badfba3e4bd",
+        "provider": "manual",
+        "footage_id": "00b3d08f7a24f36ed21b2badfba3e4bd",
+        "title": "Heavy rain falling through open air at night, lit by a real exterior light, with a small roof edge or ordinary neighbourhood context; no roof-drip closeup.",
+        "description": "Heavy rain falling through open air at night, lit by a real exterior light, with a small roof edge or ordinary neighbourhood context; no roof-drip closeup.",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/street-lamps-on-rainy-evening-5765474/",
+        "duration": 13.763333,
+        "width": 3840,
+        "height": 1920,
+        "orientation": "horizontal",
+        "author": "Phil Desforges",
+        "creator": {
+          "name": "Phil Desforges"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Phil Desforges"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 91,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\manual\\shot_01.mp4",
+        "md5": "00b3d08f7a24f36ed21b2badfba3e4bd",
+        "sha256": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\manual_00b3d08f7a24f36ed21b2badfba3e4bd_6541124468.mp4",
+      "sha256": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+      "md5": "00b3d08f7a24f36ed21b2badfba3e4bd",
+      "category": "rain_windows",
+      "mood": "Letting go after giving your best; on-screen words are the supplied English quote only.",
+      "tags": "",
+      "quality_score": 91,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "RainQuote_OneShot",
+          "shot_id": "S01",
+          "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+          "score": 91
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "RainQuote_OneShot",
+          "publication_id": "local_delivery_2026-12-07_GiveItYourAllHeavyRain"
+        }
+      ]
+    },
+    "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8": {
+      "candidate": {
+        "candidate_id": "pexels:19765526",
+        "source_id": "pexels:19765526",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_moth-lamp_pexels19765526.mp4",
+        "md5": "49cd3a03d1b7dd3f4336b075e68d014e",
+        "width": 1080,
+        "height": 1920,
+        "duration": 18.266667,
+        "tags": "",
+        "description": "moth lamp",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://www.pexels.com/video/19765526/",
+        "author": "(user download)",
+        "licence": "Pexels License",
+        "prior_reels": [
+          "AashiqDil"
+        ],
+        "catalog_status": "USED",
+        "legacy_search": "",
+        "source_provider": "library",
+        "sha256": "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\pexels_19765526_b02ed3b3a0.mp4",
+      "sha256": "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+      "md5": "49cd3a03d1b7dd3f4336b075e68d014e",
+      "category": "moon_sky",
+      "mood": "Feel safe, unhurried and reassured.",
+      "tags": "",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "YourPath_AlreadyPlanned_LampReview",
+          "shot_id": "S01",
+          "shot_fingerprint": "4a04115022402fff03a388418467998a1df675450c16efd341a4f2c8da76d949",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "YourPath_AlreadyPlanned_LampReview",
+          "publication_id": "delivered_YourPath_StopStressing_2026-12-07"
+        }
+      ]
+    },
+    "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b": {
+      "candidate": {
+        "candidate_id": "pixabay:370552",
+        "source_id": "pixabay:370552",
+        "provider": "pixabay",
+        "footage_id": "370552",
+        "title": "Pixabay video 370552",
+        "description": "",
+        "tags": "scottish mountain, mountains, nature, landscape, summit, clouds, valley, sky, scenic",
+        "source_url": "https://pixabay.com/videos/id-370552/",
+        "duration": 10.033333,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Jacko-007",
+        "creator": {
+          "name": "Jacko-007",
+          "id": 53104683
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_370552.mp4",
+        "md5": "3757f7b34dd89c9c4b8335de0035c05b",
+        "sha256": "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\pixabay_370552_ef4567388d.mp4",
+      "sha256": "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b",
+      "md5": "3757f7b34dd89c9c4b8335de0035c05b",
+      "category": "moon_sky",
+      "mood": "The light of the world and of love.",
+      "tags": "scottish mountain, mountains, nature, landscape, summit, clouds, valley, sky, scenic",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "DonoJudeTujhsePiya_Final",
+          "shot_id": "S01",
+          "shot_fingerprint": "df3e71055bdbd9ed3816458d4670a85ac7164d62e99162792707052b01239b04",
+          "score": 93
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "DonoJudeTujhsePiya_Final",
+          "publication_id": "delivered_DonoJudeTujhsePiya_WideTravel_2026-12-08"
+        }
+      ]
+    },
+    "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b": {
+      "candidate": {
+        "candidate_id": "pixabay:375838",
+        "source_id": "pixabay:375838",
+        "provider": "pixabay",
+        "footage_id": "375838",
+        "title": "Pixabay video 375838",
+        "description": "",
+        "tags": "cable car, mountain, point of view, travel, transportation, high angle view, nature, ski lift, europe, valley, summer, adventure, journey, riding, sky, overhead cable car, european alps, landscape - scenery, scenics - nature, moving up, green color, meadow, switzerland, mountains, alps",
+        "source_url": "https://pixabay.com/videos/id-375838/",
+        "duration": 41.174467,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 88,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_375838.mp4",
+        "md5": "2398f0d7c131b7d528e33562c0cdc2a3",
+        "sha256": "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\night_drives\\pixabay_375838_e66f74e8ec.mp4",
+      "sha256": "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b",
+      "md5": "2398f0d7c131b7d528e33562c0cdc2a3",
+      "category": "night_drives",
+      "mood": "Both are connected to you.",
+      "tags": "cable car, mountain, point of view, travel, transportation, high angle view, nature, ski lift, europe, valley, summer, adventure, journey, riding, sky, overhead cable car, european alps, landscape - scenery, scenics - nature, moving up, green color, meadow, switzerland, mountains, alps",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "DonoJudeTujhsePiya_Final",
+          "shot_id": "S02",
+          "shot_fingerprint": "4e09c64abebb03c8fa5b2737179b172e65aed9c20b86c3213626c5fef05ae72c",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "DonoJudeTujhsePiya_Final",
+          "publication_id": "delivered_DonoJudeTujhsePiya_WideTravel_2026-12-08"
+        }
+      ]
+    },
+    "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45": {
+      "candidate": {
+        "candidate_id": "pexels:15232112",
+        "source_id": "pexels:15232112",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\rain_water\\rain_water_boat-on-a-lake-between-old-houses-cloudy-sky-day_pexels15232112.mp4",
+        "md5": "e93dbee250e8f729661338b753ca18d7",
+        "width": 1080,
+        "height": 1920,
+        "duration": 18.866667,
+        "tags": "",
+        "description": "boat on a lake between old houses, cloudy sky, day",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://www.pexels.com/video/15232112/",
+        "author": "(user download)",
+        "licence": "Pexels License",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "",
+        "source_provider": "library",
+        "sha256": "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+        "visual_verification_status": "verified",
+        "quality_score": 96,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\pexels_15232112_690f4c5bba.mp4",
+      "sha256": "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+      "md5": "e93dbee250e8f729661338b753ca18d7",
+      "category": "moon_sky",
+      "mood": "Call me mad or a wanderer; love remains sincere.",
+      "tags": "",
+      "quality_score": 96,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "DonoJudeTujhsePiya_Final",
+          "shot_id": "S03",
+          "shot_fingerprint": "64977f51072cba6f66d7b4e47628fe95a45bec3ad3cdfffb8ceb1ef48ef0d897",
+          "score": 96
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "DonoJudeTujhsePiya_Final",
+          "publication_id": "delivered_DonoJudeTujhsePiya_WideTravel_2026-12-08"
+        }
+      ]
+    },
+    "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22": {
+      "candidate": {
+        "candidate_id": "pixabay:153976",
+        "source_id": "pixabay:153976",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\rain_water\\rain_water_sun-setting-horizon-sea_pixabay153976.mp4",
+        "md5": "48ccbdbf80d9a48c65d0dcafc2033a5e",
+        "width": 3840,
+        "height": 2160,
+        "duration": 21.386667,
+        "tags": "sunset, sea, sun, evening atmosphere, nature, landscape",
+        "description": "sun setting horizon sea",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://pixabay.com/videos/id-153976/",
+        "author": "adege",
+        "licence": "Pixabay Content License",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "sun setting horizon sea",
+        "source_provider": "library",
+        "sha256": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\pixabay_153976_17583287e9.mp4",
+      "sha256": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+      "md5": "48ccbdbf80d9a48c65d0dcafc2033a5e",
+      "category": "moon_sky",
+      "mood": "Steady devotion regardless of what comes.",
+      "tags": "sunset, sea, sun, evening atmosphere, nature, landscape",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "DonoJudeTujhsePiya_Final",
+          "shot_id": "S04",
+          "shot_fingerprint": "07811fac36af3afa3dc445655ee2da7e1941f7aea974e933f9d614ef9f4c777a",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "DonoJudeTujhsePiya_Final",
+          "publication_id": "delivered_DonoJudeTujhsePiya_WideTravel_2026-12-08"
+        }
+      ]
+    },
+    "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c": {
+      "candidate": {
+        "candidate_id": "pixabay:216199",
+        "source_id": "pixabay:216199",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\rain_water\\rain_water_sunset-sea_pixabay216199.mp4",
+        "md5": "0c38d4191404d7b46c964219c21e8b81",
+        "width": 2160,
+        "height": 3840,
+        "duration": 7.333333,
+        "tags": "beach, sea, waves, sunset, dusk, sky, twilight, horizon, clouds, nature",
+        "description": "sunset sea",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://pixabay.com/videos/id-216199/",
+        "author": "suniljoseph",
+        "licence": "Pixabay Content License",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "sunset sea",
+        "source_provider": "library",
+        "sha256": "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c",
+        "visual_verification_status": "verified",
+        "quality_score": 94,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\pixabay_216199_48d028c131.mp4",
+      "sha256": "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c",
+      "md5": "0c38d4191404d7b46c964219c21e8b81",
+      "category": "moon_sky",
+      "mood": "soft invitation and falling in love again",
+      "tags": "beach, sea, waves, sunset, dusk, sky, twilight, horizon, clouds, nature",
+      "quality_score": 94,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_NameSoftly",
+          "shot_id": "S01",
+          "shot_fingerprint": "c73ce21a391c73baad27c993cb11d0000755f62b3944865d6b955a21c1119ae3",
+          "score": 94
+        }
+      ],
+      "usage_history": []
+    },
+    "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae": {
+      "candidate": {
+        "candidate_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+        "source_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+        "provider": "manual",
+        "footage_id": "c0c1df1a62db64269b6222772e9d2190",
+        "title": "wide sunset beach with footprints, natural surf and open clouded sky",
+        "description": "wide sunset beach with footprints, natural surf and open clouded sky",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/serene-sunset-beach-with-waves-and-footprints-35625491/",
+        "duration": 11.728383,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\manual\\shot_02.mp4",
+        "md5": "c0c1df1a62db64269b6222772e9d2190",
+        "sha256": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\manual_c0c1df1a62db64269b6222772e9d2190_5744f127a7.mp4",
+      "sha256": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+      "md5": "c0c1df1a62db64269b6222772e9d2190",
+      "category": "moon_sky",
+      "mood": "a familiar view that remains beautiful",
+      "tags": "",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_NameSoftly",
+          "shot_id": "S02",
+          "shot_fingerprint": "e79ee0a691e488b0bd3f14815edcaf42cace68c4330753842fdb350a61619a45",
+          "score": 92
+        }
+      ],
+      "usage_history": []
+    },
+    "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac": {
+      "candidate": {
+        "candidate_id": "pixabay:227567",
+        "source_id": "pixabay:227567",
+        "provider": "library",
+        "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_door-light_pixabay227567.mp4",
+        "md5": "ecbaa47f3999f8997e9dc42ac6b090c2",
+        "width": 2160,
+        "height": 3840,
+        "duration": 18.733333,
+        "tags": "beach, sea, waves, sunrise, reflections, light, sand, light breeze, summer, holiday, dawn, doré, luminous, mousse, foam, movement, twinkle, morning, promenade, ballad, contemplate, fire, the water, to flow",
+        "description": "door light",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://pixabay.com/videos/id-227567/",
+        "author": "TatianaTz",
+        "licence": "Pixabay Content License",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "door light",
+        "source_provider": "library",
+        "sha256": "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac",
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\warm_lights\\pixabay_227567_12819af8ea.mp4",
+      "sha256": "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac",
+      "md5": "ecbaa47f3999f8997e9dc42ac6b090c2",
+      "category": "warm_lights",
+      "mood": "warm returning refrain",
+      "tags": "beach, sea, waves, sunrise, reflections, light, sand, light breeze, summer, holiday, dawn, doré, luminous, mousse, foam, movement, twinkle, morning, promenade, ballad, contemplate, fire, the water, to flow",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_NameSoftly",
+          "shot_id": "S03",
+          "shot_fingerprint": "7071320c7deca7a4b72a11a889f53fce78db724a3163c8f4012c7223d7c351fc",
+          "score": 92
+        }
+      ],
+      "usage_history": []
+    },
+    "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d": {
+      "candidate": {
+        "candidate_id": "manual:225b48a6606b01ebf30575bb983ddc1b",
+        "source_id": "manual:225b48a6606b01ebf30575bb983ddc1b",
+        "provider": "manual",
+        "footage_id": "225b48a6606b01ebf30575bb983ddc1b",
+        "title": "Orange clouds and setting sun above ordinary rooftops",
+        "description": "Orange clouds and setting sun above ordinary rooftops",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/stunning-urban-sunset-silhouette-video-36744509/",
+        "duration": 25.033333,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold",
+          "explicit_user_override_source_time_compression_S01_only"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_01.mp4",
+        "md5": "225b48a6606b01ebf30575bb983ddc1b",
+        "sha256": "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\manual_225b48a6606b01ebf30575bb983ddc1b_e25322a086.mp4",
+      "sha256": "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+      "md5": "225b48a6606b01ebf30575bb983ddc1b",
+      "category": "moon_sky",
+      "mood": "Personal memory and restless longing moving toward release",
+      "tags": "",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Clouds_Dgfqt",
+          "shot_id": "S01",
+          "shot_fingerprint": "ecac475b29a0c03b1d782922681efa9c98da9f0df0e23f9925c544115a9d388e",
+          "score": 92
+        }
+      ],
+      "usage_history": []
+    },
+    "c223f01aa0c136a4aa1bddfa86792179f49913bffd2b0279b9d4a883089afb11": {
+      "candidate": {
+        "candidate_id": "manual:6efd4be93280a2c1f0beb383ec129674",
+        "source_id": "manual:6efd4be93280a2c1f0beb383ec129674",
+        "provider": "manual",
+        "footage_id": "6efd4be93280a2c1f0beb383ec129674",
+        "title": "Pink cloud streaks above roof edges and TV aerials",
+        "description": "Pink cloud streaks above roof edges and TV aerials",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/glowing-sky-6353206/",
+        "duration": 15.9159,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_02.mp4",
+        "md5": "6efd4be93280a2c1f0beb383ec129674",
+        "sha256": "c223f01aa0c136a4aa1bddfa86792179f49913bffd2b0279b9d4a883089afb11",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\manual_6efd4be93280a2c1f0beb383ec129674_c223f01aa0.mp4",
+      "sha256": "c223f01aa0c136a4aa1bddfa86792179f49913bffd2b0279b9d4a883089afb11",
+      "md5": "6efd4be93280a2c1f0beb383ec129674",
+      "category": "moon_sky",
+      "mood": "Personal memory and restless longing moving toward release",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Clouds_Dgfqt",
+          "shot_id": "S02",
+          "shot_fingerprint": "25f435c43209a637672959a7141c9e92c7b2416742525ce6a2d669c78ca2b20b",
+          "score": 93
+        }
+      ],
+      "usage_history": []
+    },
+    "7c16668fe3de2cb58b0eb79f672985e06c6008e0c580be54c30c7a449ac417f1": {
+      "candidate": {
+        "candidate_id": "manual:8697b87284790788e36c9a1a2424723d",
+        "source_id": "manual:8697b87284790788e36c9a1a2424723d",
+        "provider": "manual",
+        "footage_id": "8697b87284790788e36c9a1a2424723d",
+        "title": "Looking up at grey clouds, wires and birds from a street",
+        "description": "Looking up at grey clouds, wires and birds from a street",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/dramatic-skyline-with-power-lines-and-birds-36688669/",
+        "duration": 10.333333,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_03.mp4",
+        "md5": "8697b87284790788e36c9a1a2424723d",
+        "sha256": "7c16668fe3de2cb58b0eb79f672985e06c6008e0c580be54c30c7a449ac417f1",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\manual_8697b87284790788e36c9a1a2424723d_7c16668fe3.mp4",
+      "sha256": "7c16668fe3de2cb58b0eb79f672985e06c6008e0c580be54c30c7a449ac417f1",
+      "md5": "8697b87284790788e36c9a1a2424723d",
+      "category": "moon_sky",
+      "mood": "Personal memory and restless longing moving toward release",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Clouds_Dgfqt",
+          "shot_id": "S03",
+          "shot_fingerprint": "4c7dfc7e6d45dbab0e3fa1f8d459d926c0a1483b88278c65b72d46168e8939e1",
+          "score": 93
+        }
+      ],
+      "usage_history": []
+    },
+    "f6d58051d6914404a6e60b44bfa8d30b57d2c9aec27fac9317fb07d240d81968": {
+      "candidate": {
+        "candidate_id": "pexels:6316944",
+        "source_id": "pexels:6316944",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\downloads\\6316944-hd_1080_1920_25fps.mp4",
+        "md5": "4d5fc7d7855c15f3a1b13ad5ce1be145",
+        "width": 1080,
+        "height": 1920,
+        "duration": 7.28,
+        "tags": "",
+        "description": "moon tree",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://www.pexels.com/video/6316944/",
+        "author": "(user download)",
+        "licence": "Pexels License",
+        "prior_reels": [
+          "AashiqDil",
+          "WohBaharein"
+        ],
+        "catalog_status": "USED",
+        "legacy_search": "Small moon above a neighbourhood tree",
+        "source_provider": "library",
+        "sha256": "f6d58051d6914404a6e60b44bfa8d30b57d2c9aec27fac9317fb07d240d81968",
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\pexels_6316944_f6d58051d6.mp4",
+      "sha256": "f6d58051d6914404a6e60b44bfa8d30b57d2c9aec27fac9317fb07d240d81968",
+      "md5": "4d5fc7d7855c15f3a1b13ad5ce1be145",
+      "category": "moon_sky",
+      "mood": "Personal memory and restless longing moving toward release",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Clouds_Dgfqt",
+          "shot_id": "S04",
+          "shot_fingerprint": "cbbee7a55a525a4a13159e7cc2088e20a6519b161ef23a61eb4e70b4b8c1f291",
+          "score": 93
+        }
+      ],
+      "usage_history": []
+    },
+    "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d": {
+      "candidate": {
+        "candidate_id": "manual:e0d0572f5b644281dffa35f82a2934aa",
+        "source_id": "manual:e0d0572f5b644281dffa35f82a2934aa",
+        "provider": "manual",
+        "footage_id": "e0d0572f5b644281dffa35f82a2934aa",
+        "title": "A roadside lamp and perched bird against the dusk sky",
+        "description": "A roadside lamp and perched bird against the dusk sky",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/serene-sunset-with-streetlight-silhouette-40818060/",
+        "duration": 14.5145,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_05.mp4",
+        "md5": "e0d0572f5b644281dffa35f82a2934aa",
+        "sha256": "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\manual_e0d0572f5b644281dffa35f82a2934aa_b7f1c7795e.mp4",
+      "sha256": "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d",
+      "md5": "e0d0572f5b644281dffa35f82a2934aa",
+      "category": "moon_sky",
+      "mood": "Personal memory and restless longing moving toward release",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Clouds_Dgfqt",
+          "shot_id": "S05",
+          "shot_fingerprint": "7d070add1bb3e367bd084f48233676b5739508286f8b010f206cfaa9feb2c4e7",
+          "score": 93
+        }
+      ],
+      "usage_history": []
+    },
+    "c26ba9593a217968dccaeba97055a2dda8bca73359d095bdba7c0420974a51da": {
+      "candidate": {
+        "candidate_id": "pixabay:371211",
+        "source_id": "pixabay:371211",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\downloads\\371211_small.mp4",
+        "md5": "01ceb7818657a2ad92360d04586c3dde",
+        "width": 1080,
+        "height": 1920,
+        "duration": 19.966667,
+        "tags": "sunset, sky, palm tree, silhouette, iraq, middle east, gradient, 4k, cinematic, dusk, twilight, orange sky, purple sky, nature, landscape, horizon, peaceful, bird, outdoor, rural, b-roll, background, stock footage, golden hour, scenic⁠",
+        "description": "sunset silhouette tree",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://pixabay.com/videos/id-371211/",
+        "author": "5omar",
+        "licence": "Pixabay Content License",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "sunset silhouette tree",
+        "source_provider": "library",
+        "sha256": "c26ba9593a217968dccaeba97055a2dda8bca73359d095bdba7c0420974a51da",
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ]
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\pixabay_371211_c26ba9593a.mp4",
+      "sha256": "c26ba9593a217968dccaeba97055a2dda8bca73359d095bdba7c0420974a51da",
+      "md5": "01ceb7818657a2ad92360d04586c3dde",
+      "category": "moon_sky",
+      "mood": "Personal memory and restless longing moving toward release",
+      "tags": "sunset, sky, palm tree, silhouette, iraq, middle east, gradient, 4k, cinematic, dusk, twilight, orange sky, purple sky, nature, landscape, horizon, peaceful, bird, outdoor, rural, b-roll, background, stock footage, golden hour, scenic⁠",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Clouds_Dgfqt",
+          "shot_id": "S06",
+          "shot_fingerprint": "2798ded9bd4b254be3f55ce4f8bddead336e052b90dff781cca1a256c2ac0935",
+          "score": 93
+        }
+      ],
+      "usage_history": []
+    },
+    "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92": {
+      "candidate": {
+        "candidate_id": "manual:526b3e16537cd25bbd4d9ed65616d783",
+        "source_id": "manual:526b3e16537cd25bbd4d9ed65616d783",
+        "provider": "manual",
+        "footage_id": "526b3e16537cd25bbd4d9ed65616d783",
+        "title": "Hand reaching into warm sunlight and tree shadows",
+        "description": "Hand reaching into warm sunlight and tree shadows",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/a-person-holding-a-hand-with-a-shadow-on-it-14436328/",
+        "duration": 6.84,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_01.mp4",
+        "md5": "526b3e16537cd25bbd4d9ed65616d783",
+        "sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\warm_lights\\manual_526b3e16537cd25bbd4d9ed65616d783_b26ee85d95.mp4",
+      "sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+      "md5": "526b3e16537cd25bbd4d9ed65616d783",
+      "category": "warm_lights",
+      "mood": "Tender devotion noticed in an ordinary day",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "shot_id": "S01",
+          "shot_fingerprint": "1db507981b490dd7929c208de03ebe5d2a846fcfa765fbf7fb1e27ed1da7f232",
+          "score": 93
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "publication_id": "delivery:EkDilEkJaan_IshqBhiTu:2026-12-08"
+        }
+      ]
+    },
+    "b70e45525fe9996b66ef3ca9efd16ce92fb440b3420f2d5ec28aa65f0bc96c4f": {
+      "candidate": {
+        "candidate_id": "manual:9e70358702605cfc6bac316c922222e5",
+        "source_id": "manual:9e70358702605cfc6bac316c922222e5",
+        "provider": "manual",
+        "footage_id": "9e70358702605cfc6bac316c922222e5",
+        "title": "Two pigeons walking together on pavement",
+        "description": "Two pigeons walking together on pavement",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/urban-pigeons-walking-on-sunlit-pavement-40715869/",
+        "duration": 24.48,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_02.mp4",
+        "md5": "9e70358702605cfc6bac316c922222e5",
+        "sha256": "b70e45525fe9996b66ef3ca9efd16ce92fb440b3420f2d5ec28aa65f0bc96c4f",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\everyday_moments\\manual_9e70358702605cfc6bac316c922222e5_b70e45525f.mp4",
+      "sha256": "b70e45525fe9996b66ef3ca9efd16ce92fb440b3420f2d5ec28aa65f0bc96c4f",
+      "md5": "9e70358702605cfc6bac316c922222e5",
+      "category": "everyday_moments",
+      "mood": "Tender devotion noticed in an ordinary day",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "shot_id": "S02",
+          "shot_fingerprint": "248daba6f89aa40faece37e87b2c4978c0eed9c4be0e08d08a73acfd2bfde3ae",
+          "score": 93
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "publication_id": "delivery:EkDilEkJaan_IshqBhiTu:2026-12-08"
+        }
+      ]
+    },
+    "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5": {
+      "candidate": {
+        "candidate_id": "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+        "source_id": "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+        "provider": "manual",
+        "footage_id": "5c3f78c356b5c06dfea7b7cb301f5f20",
+        "title": "Empty garden swing beneath a tree",
+        "description": "Empty garden swing beneath a tree",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/tranquil-autumn-swing-in-park-setting-34748154/",
+        "duration": 13.383333,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_03.mp4",
+        "md5": "5c3f78c356b5c06dfea7b7cb301f5f20",
+        "sha256": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\ocean_nature\\manual_5c3f78c356b5c06dfea7b7cb301f5f20_225e37fc30.mp4",
+      "sha256": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+      "md5": "5c3f78c356b5c06dfea7b7cb301f5f20",
+      "category": "ocean_nature",
+      "mood": "Tender devotion noticed in an ordinary day",
+      "tags": "",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "shot_id": "S03",
+          "shot_fingerprint": "8ba7779db9c8e094f1bd991fd76ccb038aedf8e268dbe2b48abfd0f8d8dc8530",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "publication_id": "delivery:EkDilEkJaan_IshqBhiTu:2026-12-08"
+        }
+      ]
+    },
+    "4d21ec3c187b18f2f0e6aff6a027b247d0de0424fdd041e4d9ccf50eb01a728a": {
+      "candidate": {
+        "candidate_id": "manual:c8e9411c0b528a82313b74da1f47d48c",
+        "source_id": "manual:c8e9411c0b528a82313b74da1f47d48c",
+        "provider": "manual",
+        "footage_id": "c8e9411c0b528a82313b74da1f47d48c",
+        "title": "Green bus seat and ordinary street through the window",
+        "description": "Green bus seat and ordinary street through the window",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/scenic-city-view-from-bus-window-36354856/",
+        "duration": 20.3,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_04.mp4",
+        "md5": "c8e9411c0b528a82313b74da1f47d48c",
+        "sha256": "4d21ec3c187b18f2f0e6aff6a027b247d0de0424fdd041e4d9ccf50eb01a728a",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\manual_c8e9411c0b528a82313b74da1f47d48c_4d21ec3c18.mp4",
+      "sha256": "4d21ec3c187b18f2f0e6aff6a027b247d0de0424fdd041e4d9ccf50eb01a728a",
+      "md5": "c8e9411c0b528a82313b74da1f47d48c",
+      "category": "rain_windows",
+      "mood": "Tender devotion noticed in an ordinary day",
+      "tags": "",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "shot_id": "S04",
+          "shot_fingerprint": "8091d801f3e3b73f7fb369caade6656a61aa1e3ac0351cdd0af580e4c0f6efa6",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "publication_id": "delivery:EkDilEkJaan_IshqBhiTu:2026-12-08"
+        }
+      ]
+    },
+    "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7": {
+      "candidate": {
+        "candidate_id": "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+        "source_id": "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+        "provider": "manual",
+        "footage_id": "ba1ee9bfe8bdf66fc88254f8c11d47bb",
+        "title": "Sunlight crossing a quiet staircase",
+        "description": "Sunlight crossing a quiet staircase",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/elegant-vintage-staircase-with-sunlit-shadows-37410234/",
+        "duration": 10.01,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_05.mp4",
+        "md5": "ba1ee9bfe8bdf66fc88254f8c11d47bb",
+        "sha256": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\warm_lights\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb_e96cd2d0d8.mp4",
+      "sha256": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+      "md5": "ba1ee9bfe8bdf66fc88254f8c11d47bb",
+      "category": "warm_lights",
+      "mood": "Tender devotion noticed in an ordinary day",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "shot_id": "S05",
+          "shot_fingerprint": "88f6429e34418c29c8bc29fced02a8882e81712a31d0afc6b30b9af685068383",
+          "score": 93
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "publication_id": "delivery:EkDilEkJaan_IshqBhiTu:2026-12-08"
+        }
+      ]
+    },
+    "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d": {
+      "candidate": {
+        "candidate_id": "manual:2e6058d40379eef6af5ea4d3725c112d",
+        "source_id": "manual:2e6058d40379eef6af5ea4d3725c112d",
+        "provider": "manual",
+        "footage_id": "2e6058d40379eef6af5ea4d3725c112d",
+        "title": "Wind chime hanging beneath an ordinary porch roof",
+        "description": "Wind chime hanging beneath an ordinary porch roof",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/serene-outdoor-metal-wind-chime-in-summer-breeze-34568268/",
+        "duration": 9.542867,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_06.mp4",
+        "md5": "2e6058d40379eef6af5ea4d3725c112d",
+        "sha256": "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rooftops\\manual_2e6058d40379eef6af5ea4d3725c112d_f5216d0e42.mp4",
+      "sha256": "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d",
+      "md5": "2e6058d40379eef6af5ea4d3725c112d",
+      "category": "rooftops",
+      "mood": "Tender devotion noticed in an ordinary day",
+      "tags": "",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "shot_id": "S06",
+          "shot_fingerprint": "0c438eb8dfee3fe90d34b8a5850d8ded03f72ce95bef2b45b3759fa949aafdf1",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_PhoneUnique_DgacO",
+          "publication_id": "delivery:EkDilEkJaan_IshqBhiTu:2026-12-08"
+        }
+      ]
+    },
+    "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00": {
+      "candidate": {
+        "candidate_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+        "source_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+        "provider": "manual",
+        "footage_id": "9fb4782fee7362f16d29085c5e5beda6",
+        "title": "Indian train ride alongside green fields",
+        "description": "Indian train ride alongside green fields",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/railway-vibes-28212369/",
+        "duration": 19.135783,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_01.mp4",
+        "md5": "9fb4782fee7362f16d29085c5e5beda6",
+        "sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\manual_9fb4782fee7362f16d29085c5e5beda6_5de059ae15.mp4",
+      "sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+      "md5": "9fb4782fee7362f16d29085c5e5beda6",
+      "category": "rain_windows",
+      "mood": "Familiar everyday places bring shared memories back",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Everyday_DfTX4",
+          "shot_id": "S01",
+          "shot_fingerprint": "8763f7e97875674edea78e1fc75391bd8424f2174d0ebebca3e15f8ea416ab56",
+          "score": 93
+        }
+      ],
+      "usage_history": []
+    },
+    "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae": {
+      "candidate": {
+        "candidate_id": "manual:328e2cfa65c8117971dce1a67970be25",
+        "source_id": "manual:328e2cfa65c8117971dce1a67970be25",
+        "provider": "manual",
+        "footage_id": "328e2cfa65c8117971dce1a67970be25",
+        "title": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+        "description": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+        "duration": 13.416667,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Arto Suraj",
+        "creator": {
+          "name": "Arto Suraj"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Arto Suraj"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_02.mp4",
+        "md5": "328e2cfa65c8117971dce1a67970be25",
+        "sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\manual_328e2cfa65c8117971dce1a67970be25_212b7fceb2.mp4",
+      "sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+      "md5": "328e2cfa65c8117971dce1a67970be25",
+      "category": "moon_sky",
+      "mood": "Familiar everyday places bring shared memories back",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Everyday_DfTX4",
+          "shot_id": "S02",
+          "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+          "score": 93
+        }
+      ],
+      "usage_history": []
+    },
+    "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5": {
+      "candidate": {
+        "candidate_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+        "source_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+        "provider": "manual",
+        "footage_id": "01c7b933c4ab567dae4a73abd875a1c2",
+        "title": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+        "description": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+        "duration": 19.633333,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Surya Selvi",
+        "creator": {
+          "name": "Surya Selvi"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Surya Selvi"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_03.mp4",
+        "md5": "01c7b933c4ab567dae4a73abd875a1c2",
+        "sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\manual_01c7b933c4ab567dae4a73abd875a1c2_cd1ae77845.mp4",
+      "sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+      "md5": "01c7b933c4ab567dae4a73abd875a1c2",
+      "category": "rain_windows",
+      "mood": "Familiar everyday places bring shared memories back",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Everyday_DfTX4",
+          "shot_id": "S03",
+          "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+          "score": 93
+        }
+      ],
+      "usage_history": []
+    },
+    "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f": {
+      "candidate": {
+        "candidate_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+        "source_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+        "provider": "manual",
+        "footage_id": "6f82a8ca4f91929e41364616530ac0ab",
+        "title": "Chai being poured at an Indian street stall",
+        "description": "Chai being poured at an Indian street stall",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/",
+        "duration": 21.6,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "name": ""
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": ""
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 93,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_04.mp4",
+        "md5": "6f82a8ca4f91929e41364616530ac0ab",
+        "sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\manual_6f82a8ca4f91929e41364616530ac0ab_9b412a36be.mp4",
+      "sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+      "md5": "6f82a8ca4f91929e41364616530ac0ab",
+      "category": "quiet_streets",
+      "mood": "Familiar everyday places bring shared memories back",
+      "tags": "",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Everyday_DfTX4",
+          "shot_id": "S04",
+          "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+          "score": 93
+        }
+      ],
+      "usage_history": []
+    },
+    "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba": {
+      "candidate": {
+        "candidate_id": "manual:c42f366fefad06e220e9a9738c7cc1fe",
+        "source_id": "manual:c42f366fefad06e220e9a9738c7cc1fe",
+        "provider": "manual",
+        "footage_id": "c42f366fefad06e220e9a9738c7cc1fe",
+        "title": "Quiet night street with soft lamplight",
+        "description": "Quiet night street with soft lamplight",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/quiet-night-street-with-soft-lamplight-35010963/",
+        "duration": 10.266667,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Raaj Ugar",
+        "creator": {
+          "name": "Raaj Ugar"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Raaj Ugar"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 91,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_01.mp4",
+        "md5": "c42f366fefad06e220e9a9738c7cc1fe",
+        "sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\manual_c42f366fefad06e220e9a9738c7cc1fe_027d4841a5.mp4",
+      "sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+      "md5": "c42f366fefad06e220e9a9738c7cc1fe",
+      "category": "quiet_streets",
+      "mood": "Quiet remembrance and regret",
+      "tags": "",
+      "quality_score": 91,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "JabChaliSardHawa",
+          "shot_id": "S01",
+          "shot_fingerprint": "1dd79e3f30a4ca0428a9ca484bfe6dffb1c6c716da990d42bb1e25d8e6281de9",
+          "score": 91
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "JabChaliSardHawa",
+          "publication_id": "drive-folder-delivery-2026-12-09-JabChaliSardHawa"
+        }
+      ]
+    },
+    "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951": {
+      "candidate": {
+        "candidate_id": "manual:e9bf85e5eed5a38adefbd78feff79126",
+        "source_id": "manual:e9bf85e5eed5a38adefbd78feff79126",
+        "provider": "manual",
+        "footage_id": "e9bf85e5eed5a38adefbd78feff79126",
+        "title": "Nighttime rain on bustling city streets",
+        "description": "Nighttime rain on bustling city streets",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/nighttime-rain-on-bustling-city-streets-40316687/",
+        "duration": 6.333333,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Thanzeena Husain",
+        "creator": {
+          "name": "Thanzeena Husain"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Thanzeena Husain"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 88,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_02.mp4",
+        "md5": "e9bf85e5eed5a38adefbd78feff79126",
+        "sha256": "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\manual_e9bf85e5eed5a38adefbd78feff79126_5c5cb4a9cd.mp4",
+      "sha256": "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+      "md5": "e9bf85e5eed5a38adefbd78feff79126",
+      "category": "rain_windows",
+      "mood": "Quiet remembrance and regret",
+      "tags": "",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "JabChaliSardHawa",
+          "shot_id": "S02",
+          "shot_fingerprint": "729018b4cb8852e1b82c0239bd595e7e6106ef42fb152c33c461c6c2c53e9cd0",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "JabChaliSardHawa",
+          "publication_id": "drive-folder-delivery-2026-12-09-JabChaliSardHawa"
+        }
+      ]
+    },
+    "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e": {
+      "candidate": {
+        "candidate_id": "manual:603b0419c81fbe3105ce5fd8a7497cae",
+        "source_id": "manual:603b0419c81fbe3105ce5fd8a7497cae",
+        "provider": "manual",
+        "footage_id": "603b0419c81fbe3105ce5fd8a7497cae",
+        "title": "Sunset over Dal Lake in Kashmir",
+        "description": "Sunset over Dal Lake in Kashmir",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/serene-sunset-over-dal-lake-in-kashmir-29284005/",
+        "duration": 6.6,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "TheLadOfAlps",
+        "creator": {
+          "name": "TheLadOfAlps"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "TheLadOfAlps"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 89,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_03.mp4",
+        "md5": "603b0419c81fbe3105ce5fd8a7497cae",
+        "sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\sunsets\\manual_603b0419c81fbe3105ce5fd8a7497cae_026c1ed488.mp4",
+      "sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+      "md5": "603b0419c81fbe3105ce5fd8a7497cae",
+      "category": "sunsets",
+      "mood": "Quiet remembrance and regret",
+      "tags": "",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "JabChaliSardHawa",
+          "shot_id": "S03",
+          "shot_fingerprint": "25ae2365d5e617a3210f12d57e66d4cf93c8af61094f43c44763585d6c9750ae",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "JabChaliSardHawa",
+          "publication_id": "drive-folder-delivery-2026-12-09-JabChaliSardHawa"
+        }
+      ]
+    },
+    "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec": {
+      "candidate": {
+        "candidate_id": "manual:ea6da072fa5e695842304e2e20f37c49",
+        "source_id": "manual:ea6da072fa5e695842304e2e20f37c49",
+        "provider": "manual",
+        "footage_id": "ea6da072fa5e695842304e2e20f37c49",
+        "title": "Boat on the Ganges at Varanasi",
+        "description": "Boat on the Ganges at Varanasi",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/tranquil-boat-ride-on-ganges-river-sunset-35622767/",
+        "duration": 13.133333,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Gaurav Rajit Maurya",
+        "creator": {
+          "name": "Gaurav Rajit Maurya"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Gaurav Rajit Maurya"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 90,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_04.mp4",
+        "md5": "ea6da072fa5e695842304e2e20f37c49",
+        "sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\manual_ea6da072fa5e695842304e2e20f37c49_1797854ebf.mp4",
+      "sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+      "md5": "ea6da072fa5e695842304e2e20f37c49",
+      "category": "quiet_streets",
+      "mood": "Quiet remembrance and regret",
+      "tags": "",
+      "quality_score": 90,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "JabChaliSardHawa",
+          "shot_id": "S04",
+          "shot_fingerprint": "936429b5c6ddd6972326e6408cf5c5aad88f5d296e127bcb05e0b4a9601032b8",
+          "score": 90
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "JabChaliSardHawa",
+          "publication_id": "drive-folder-delivery-2026-12-09-JabChaliSardHawa"
+        }
+      ]
+    },
+    "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d": {
+      "candidate": {
+        "candidate_id": "manual:d967ac0834f127cee1bec47160b71aaf",
+        "source_id": "manual:d967ac0834f127cee1bec47160b71aaf",
+        "provider": "manual",
+        "footage_id": "d967ac0834f127cee1bec47160b71aaf",
+        "title": "Bustling Night Street in Urban India",
+        "description": "Bustling Night Street in Urban India",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/bustling-night-street-in-urban-india-34759747/",
+        "duration": 11.233333,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Raaj Ugar",
+        "creator": {
+          "name": "Raaj Ugar"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Raaj Ugar"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 94,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [
+          "AashiqDil",
+          "TuBhiTadpe"
+        ],
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_01.mp4",
+        "md5": "d967ac0834f127cee1bec47160b71aaf",
+        "sha256": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\manual_d967ac0834f127cee1bec47160b71aaf_22c1e4aef8.mp4",
+      "sha256": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+      "md5": "d967ac0834f127cee1bec47160b71aaf",
+      "category": "quiet_streets",
+      "mood": "Romantic absorption and quiet everyday memories",
+      "tags": "",
+      "quality_score": 94,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "TumSeHi_Dgpj",
+          "shot_id": "S01",
+          "shot_fingerprint": "84f5c334e5645f07fb4268118761f37811c6d9215075dac3e2026cdcd0bb8832",
+          "score": 94
+        }
+      ],
+      "usage_history": []
+    },
+    "9b5c26282c0bce9baa436c11ffa75f9f2659342bd281bd2b864c58f89f8a467d": {
+      "candidate": {
+        "candidate_id": "manual:50aa6513c09cc5849657535a8939a18c",
+        "source_id": "manual:50aa6513c09cc5849657535a8939a18c",
+        "provider": "manual",
+        "footage_id": "50aa6513c09cc5849657535a8939a18c",
+        "title": "Enchanting Christmas Lights on Kolkata Streets",
+        "description": "Enchanting Christmas Lights on Kolkata Streets",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/enchanting-christmas-lights-on-kolkata-streets-35314761/",
+        "duration": 10.833333,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Souhityo Das",
+        "creator": {
+          "name": "Souhityo Das"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Souhityo Das"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 88,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_02.mp4",
+        "md5": "50aa6513c09cc5849657535a8939a18c",
+        "sha256": "9b5c26282c0bce9baa436c11ffa75f9f2659342bd281bd2b864c58f89f8a467d",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\manual_50aa6513c09cc5849657535a8939a18c_9b5c26282c.mp4",
+      "sha256": "9b5c26282c0bce9baa436c11ffa75f9f2659342bd281bd2b864c58f89f8a467d",
+      "md5": "50aa6513c09cc5849657535a8939a18c",
+      "category": "quiet_streets",
+      "mood": "Romantic absorption and quiet everyday memories",
+      "tags": "",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "TumSeHi_Dgpj",
+          "shot_id": "S02",
+          "shot_fingerprint": "e4ec8d85e3779a9cc7627d68f56815ab79fcd5b553bf56da9598c975e345c38a",
+          "score": 88
+        }
+      ],
+      "usage_history": []
+    },
+    "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3": {
+      "candidate": {
+        "candidate_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+        "source_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+        "provider": "manual",
+        "footage_id": "7947b4f92d27d6caaa2164e7dae79f29",
+        "title": "Sunset Sea View | Mumbai",
+        "description": "Sunset Sea View | Mumbai",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/",
+        "duration": 11.526667,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Sphotoedit",
+        "creator": {
+          "name": "Sphotoedit"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Sphotoedit"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 90,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_03.mp4",
+        "md5": "7947b4f92d27d6caaa2164e7dae79f29",
+        "sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\sunsets\\manual_7947b4f92d27d6caaa2164e7dae79f29_ca3bd2d17f.mp4",
+      "sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+      "md5": "7947b4f92d27d6caaa2164e7dae79f29",
+      "category": "sunsets",
+      "mood": "Romantic absorption and quiet everyday memories",
+      "tags": "",
+      "quality_score": 90,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "TumSeHi_Dgpj",
+          "shot_id": "S03",
+          "shot_fingerprint": "7747072698ba4ad79717806b3572ac748476c765c558d2f5605809c370ef3d64",
+          "score": 90
+        },
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "shot_id": "S04",
+          "shot_fingerprint": "c0039131f144592163922481fa3913068fd597e8a90096d6a3f9950fe8a44b5f",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "publication_id": "delivery:Desktop+Drive-folder:KyaYehMumkinHai_SunsetHope:2026-12-10"
+        },
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "publication_id": "delivery:Desktop+Drive-folder:KyaYehMumkinHai_SunsetHope_SmallUrdu:2026-12-10"
+        }
+      ]
+    },
+    "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7": {
+      "candidate": {
+        "candidate_id": "manual:decbd5da5a89fc84d4057b25e39bca55",
+        "source_id": "manual:decbd5da5a89fc84d4057b25e39bca55",
+        "provider": "manual",
+        "footage_id": "decbd5da5a89fc84d4057b25e39bca55",
+        "title": "Sunset Over Mumbai's Iconic Coastline",
+        "description": "Sunset Over Mumbai's Iconic Coastline",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/sunset-over-mumbai-s-iconic-coastline-28955423/",
+        "duration": 24.3,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Deepti Parmar",
+        "creator": {
+          "name": "Deepti Parmar"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Deepti Parmar"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 91,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_04.mp4",
+        "md5": "decbd5da5a89fc84d4057b25e39bca55",
+        "sha256": "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\sunsets\\manual_decbd5da5a89fc84d4057b25e39bca55_4589d54f2d.mp4",
+      "sha256": "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7",
+      "md5": "decbd5da5a89fc84d4057b25e39bca55",
+      "category": "sunsets",
+      "mood": "Romantic absorption and quiet everyday memories",
+      "tags": "",
+      "quality_score": 91,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "TumSeHi_Dgpj",
+          "shot_id": "S04",
+          "shot_fingerprint": "c3bdb069e8d51153a9c43860d43007d4140d3442c24abb9fe5635b86a818a524",
+          "score": 91
+        }
+      ],
+      "usage_history": []
+    },
+    "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a": {
+      "candidate": {
+        "candidate_id": "manual:aa838fa1a677593804f25477f9bc908e",
+        "source_id": "manual:aa838fa1a677593804f25477f9bc908e",
+        "provider": "manual",
+        "footage_id": "aa838fa1a677593804f25477f9bc908e",
+        "title": "Soft peach sky and water behind silhouetted train-side railing",
+        "description": "Soft peach sky and water behind silhouetted train-side railing",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/sunset-captured-from-train-in-mumbai-18294277/",
+        "duration": 30.763333,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Shrey Vartak",
+        "creator": {
+          "name": "Shrey Vartak"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Shrey Vartak"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 95,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_01.mp4",
+        "md5": "aa838fa1a677593804f25477f9bc908e",
+        "sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\manual_aa838fa1a677593804f25477f9bc908e_8b3fbfc840.mp4",
+      "sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+      "md5": "aa838fa1a677593804f25477f9bc908e",
+      "category": "moon_sky",
+      "mood": "Tender hope that affection will be reciprocated",
+      "tags": "",
+      "quality_score": 95,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "shot_id": "S01",
+          "shot_fingerprint": "1cd14ee9907a97b0b960729e3e8dd99dd9041cbd5443aed6758388451ca39f9a",
+          "score": 95
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "publication_id": "delivery:Desktop+Drive-folder:KyaYehMumkinHai_SunsetHope:2026-12-10"
+        },
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "publication_id": "delivery:Desktop+Drive-folder:KyaYehMumkinHai_SunsetHope_SmallUrdu:2026-12-10"
+        }
+      ]
+    },
+    "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb": {
+      "candidate": {
+        "candidate_id": "manual:7792edd5e7d8187f8e67a311e494bdf9",
+        "source_id": "manual:7792edd5e7d8187f8e67a311e494bdf9",
+        "provider": "manual",
+        "footage_id": "7792edd5e7d8187f8e67a311e494bdf9",
+        "title": "Small birds around a boat, warm sun and its reflection on a hazy river",
+        "description": "Small birds around a boat, warm sun and its reflection on a hazy river",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/tranquil-boat-ride-at-sunrise-on-river-34765509/",
+        "duration": 21.933333,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Shubh Agrawal",
+        "creator": {
+          "name": "Shubh Agrawal"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Shubh Agrawal"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 92,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_02.mp4",
+        "md5": "7792edd5e7d8187f8e67a311e494bdf9",
+        "sha256": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\everyday_moments\\manual_7792edd5e7d8187f8e67a311e494bdf9_c0fb3258cc.mp4",
+      "sha256": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+      "md5": "7792edd5e7d8187f8e67a311e494bdf9",
+      "category": "everyday_moments",
+      "mood": "Tender hope that affection will be reciprocated",
+      "tags": "",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "shot_id": "S02",
+          "shot_fingerprint": "7f819940e52aa8437a8faa14d89465c51cc83470398fc3d96b1be2fe664b5cfc",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "publication_id": "delivery:Desktop+Drive-folder:KyaYehMumkinHai_SunsetHope:2026-12-10"
+        },
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "publication_id": "delivery:Desktop+Drive-folder:KyaYehMumkinHai_SunsetHope_SmallUrdu:2026-12-10"
+        }
+      ]
+    },
+    "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b": {
+      "candidate": {
+        "candidate_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+        "source_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+        "provider": "manual",
+        "footage_id": "327c6cfa30ab4dfaf1462723726c2cd9",
+        "title": "Sun and a shimmering path of light on gentle shore waves",
+        "description": "Sun and a shimmering path of light on gentle shore waves",
+        "tags": "",
+        "source_url": "https://www.pexels.com/video/serene-sunset-over-gentle-ocean-waves-35462024/",
+        "duration": 12.266667,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Loveena Lopes",
+        "creator": {
+          "name": "Loveena Lopes"
+        },
+        "licence": "Pexels License",
+        "license_info": {
+          "name": "Pexels License",
+          "url": "https://www.pexels.com/license/"
+        },
+        "attribution_requirements": {
+          "text": "Creator information supplied in sources.csv",
+          "creator": "Loveena Lopes"
+        },
+        "visual_verification_status": "verified",
+        "quality_score": 91,
+        "acceptance_reason": [
+          "visually_reviewed_above_threshold"
+        ],
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_03.mp4",
+        "md5": "327c6cfa30ab4dfaf1462723726c2cd9",
+        "sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+        "source_provider": "pexels",
+        "provenance_complete": true,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "path": "C:\\footage-reels\\library\\approved\\warm_lights\\manual_327c6cfa30ab4dfaf1462723726c2cd9_dbaadb1d8e.mp4",
+      "sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+      "md5": "327c6cfa30ab4dfaf1462723726c2cd9",
+      "category": "warm_lights",
+      "mood": "Tender hope that affection will be reciprocated",
+      "tags": "",
+      "quality_score": 91,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "shot_id": "S03",
+          "shot_fingerprint": "db6de1384bd13e17283701740734a44bc7d229420d5ff7df1124fb725fc1ccad",
+          "score": 91
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "publication_id": "delivery:Desktop+Drive-folder:KyaYehMumkinHai_SunsetHope:2026-12-10"
+        },
+        {
+          "project": "NewSong_Relaxed_Dgt5o",
+          "publication_id": "delivery:Desktop+Drive-folder:KyaYehMumkinHai_SunsetHope_SmallUrdu:2026-12-10"
+        }
+      ]
+    },
+    "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed": {
+      "candidate": {
+        "candidate_id": "user_supplied:b6f35692242c091f8276",
+        "source_id": "user_supplied:b6f35692242c091f8276",
+        "provider": "user_supplied",
+        "footage_id": "b6f35692242c091f8276",
+        "title": "Moon framed by leafy branches beside a glass balcony",
+        "description": "Moon framed by leafy branches beside a glass balcony",
+        "tags": "",
+        "source_url": "",
+        "duration": 7.533008,
+        "width": 720,
+        "height": 1280,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {},
+        "licence": "",
+        "license_info": {},
+        "attribution_requirements": {},
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_ThreeClips_DfHl9\\picks\\shot_03.mp4",
+        "md5": "7a2595c8f532a327edcf41aafd34e35e",
+        "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_b6f35692242c091f8276_b6f3569224.mp4",
+      "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+      "md5": "7a2595c8f532a327edcf41aafd34e35e",
+      "category": "moon_sky",
+      "mood": "Tender devotion and finding oneself in a loved one",
+      "tags": "",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "shot_id": "S01",
+          "shot_fingerprint": "60284719125907636e64f82283d114edc9a050b00f21c82fc7e2a735e2bb6e63",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
+        }
+      ]
+    },
+    "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d": {
+      "candidate": {
+        "candidate_id": "user_supplied:d288fc59ac35c2718199",
+        "source_id": "user_supplied:d288fc59ac35c2718199",
+        "provider": "user_supplied",
+        "footage_id": "d288fc59ac35c2718199",
+        "title": "Warm hanging lights and flowering tree in a quiet garden",
+        "description": "Warm hanging lights and flowering tree in a quiet garden",
+        "tags": "",
+        "source_url": "",
+        "duration": 24.101607,
+        "width": 720,
+        "height": 1280,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {},
+        "licence": "",
+        "license_info": {},
+        "attribution_requirements": {},
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_ThreeClips_DfHl9\\picks\\shot_01.mp4",
+        "md5": "432ca6247389d8be2ad614df6de4df81",
+        "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rooftops\\user_supplied_d288fc59ac35c2718199_d288fc59ac.mp4",
+      "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+      "md5": "432ca6247389d8be2ad614df6de4df81",
+      "category": "rooftops",
+      "mood": "Tender devotion and finding oneself in a loved one",
+      "tags": "",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "shot_id": "S02",
+          "shot_fingerprint": "afdc74502c96abeba1c8e41f4f0f15cbcb476b5f9d48e361048456e7d185f5bb",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
+        }
+      ]
+    },
+    "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281": {
+      "candidate": {
+        "candidate_id": "user_supplied:a4a42ae5e8d9dd7039d1",
+        "source_id": "user_supplied:a4a42ae5e8d9dd7039d1",
+        "provider": "user_supplied",
+        "footage_id": "a4a42ae5e8d9dd7039d1",
+        "title": "Small moon behind clouds above green neighbourhood trees",
+        "description": "Small moon behind clouds above green neighbourhood trees",
+        "tags": "",
+        "source_url": "",
+        "duration": 22.8,
+        "width": 576,
+        "height": 1024,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {},
+        "licence": "",
+        "license_info": {},
+        "attribution_requirements": {},
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": null,
+        "watermarked": null,
+        "prior_reels": [],
+        "path": "C:\\footage-reels\\input\\NewSong_ThreeClips_DfHl9\\picks\\shot_02.mp4",
+        "md5": "3420b59a1901a2bd7e348937cd6db747",
+        "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_a4a42ae5e8d9dd7039d1_a4a42ae5e8.mp4",
+      "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+      "md5": "3420b59a1901a2bd7e348937cd6db747",
+      "category": "moon_sky",
+      "mood": "Tender devotion and finding oneself in a loved one",
+      "tags": "",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "shot_id": "S03",
+          "shot_fingerprint": "f867bc4de739565f81777dc78d8a9678e0d992498e585a656fa8cf16825d2cc1",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewSong_ThreeClips_DfHl9",
+          "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
+        }
+      ]
+    }
+  }
+}

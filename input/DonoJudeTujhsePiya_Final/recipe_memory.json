@@ -1,0 +1,241 @@
+{
+  "status": "DELIVERED_DRIVE_FOLDER_VERIFIED",
+  "date": "2026-12-08",
+  "authorization": "give me the final video with lyrics on the screen and sync to the drive",
+  "project": "DonoJudeTujhsePiya_Final",
+  "song": "Tera Mera Hai Pyar Amar - Noor-e-Jahaan verse",
+  "audio_duration": 27.609932,
+  "full_audio": true,
+  "frames": 829,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "source_order": [
+    "pixabay:370552",
+    "pixabay:375838",
+    "pexels:15232112",
+    "pixabay:153976"
+  ],
+  "cuts": [
+    0,
+    4.85,
+    9.4,
+    18.58,
+    27.609932
+  ],
+  "camera_push": 0,
+  "style": "Existing moody_cinema seed7; grey Bebas Roman and shaped Urdu Nastaliq; fixed @scenebysahil watermark",
+  "lyric_verification": "Prompt-free hi/ur and prompted Urdu windows plus vocal energy; bhala confirmed in original artist official YouTube description https://www.youtube.com/watch?v=OJixIQFF-wA",
+  "source_review": "Five context/crop pairs and18 ordered motion tiles inspected per full final source interval; source scores93/88/96/92; actual sequence passed",
+  "asset_guard": {
+    "user_approval": "give me the final video with lyrics on the screen and sync to the drive",
+    "date": "2026-12-07",
+    "files": {
+      "song.mp3": "d0a8691d38efded6e97b376642737942416b1790678833b5fa26b8b6cdb52187",
+      "lyrics_layout.json": "56eb94fe255c275752ca754e687b297cc5e441cfc1157390a17159542d75d5d2",
+      "verified_lyrics.txt": "e3bf509f2bf7caa629102a3a5d1d93113d927e42a01f08be74105e14224b6714",
+      "picks/01_mountains.mp4": "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b",
+      "picks/02_valley.mp4": "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b",
+      "picks/03_boat.mp4": "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+      "picks/04_sky.mp4": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+      "C:\\footage-reels\\input\\fonts\\BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "C:\\footage-reels\\input\\fonts\\NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd"
+    },
+    "preserve_preview_sources": true,
+    "audio_untouched": true,
+    "layout_refinement": "Mohabbat Urdu moved into clear sky after actual phone review; same established style."
+  },
+  "hashes": {
+    "input\\DonoJudeTujhsePiya_Final\\song.mp3": "d0a8691d38efded6e97b376642737942416b1790678833b5fa26b8b6cdb52187",
+    "input\\DonoJudeTujhsePiya_Final\\lyrics_layout.json": "56eb94fe255c275752ca754e687b297cc5e441cfc1157390a17159542d75d5d2",
+    "engine\\render_donojude.py": "4a8730305aa73cef32b26b52507ce8cf5a179d8b04c4af3cadec43701bc34704",
+    "input\\DonoJudeTujhsePiya_Final\\footage\\render_inputs.json": "dedf4192afec7f7b031884e519c9ce2946578ef2ed320d88654218afd397f8c0"
+  },
+  "qa": {
+    "master": {
+      "video": "output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_Final_render.mp4",
+      "sha256": "60029079615daf8c1cb23a8456456e30f21ea11076e2d627794f9604e609fcb6",
+      "checks": {
+        "1080x1920": true,
+        "fps30": true,
+        "frames829": true,
+        "bt709": true,
+        "complete_decode": true,
+        "full_audio_not_truncated": true,
+        "zero_delay": true,
+        "audio_correlation": true,
+        "audio_gain_unchanged": true,
+        "matches_checked_first_frame": true,
+        "no_black_cut_or_loop_samples": true,
+        "ending_matches_checked_scene": true
+      },
+      "technical_status": "PASSED",
+      "audio": {
+        "source_samples_48k": 1325277,
+        "output_samples_48k": 1325277,
+        "delay_samples": 0,
+        "correlation": 0.9998616198235388,
+        "gain_db": -0.014114014431956787
+      },
+      "frame_count": 829,
+      "first_frame_mean_rgb_difference": 1.6713949974279836,
+      "ending_background_mean_rgb_difference": 4.992742504409171,
+      "loop_scene_mean_luma_change": 38.50233523019547,
+      "loop_note": "Intentional source hard cut from warm ridges/sky to opening green mountain. No inserted black frame; source-scene appearance tested independently.",
+      "hook_exit_code": 1,
+      "hook_output": "DonoJudeTujhsePiya_Final_render\n  frame0: brightness 122, contrast 73, colourfulness 24\n  motion: first 1 s 7.5%  |  first 3 s 7.2%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is dull (colourfulness 24 < 25)\n  sheet: C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\qa_master\\DonoJudeTujhsePiya_Final_render_hook.jpg\n",
+      "manual_status": "PASSED",
+      "manual_observations": "Actually inspected both12-frame encoded phone sheets and29 ordered motion tiles. Properly joined Urdu, readable sky placement including Mohabbat, wide approved framing, clean cuts, source movement, no black seam or conspicuous artifacts; watermark retained. Intentional sunset-to-mountain hard cut at loop.",
+      "hook_exception": "Colourfulness24 below25 retained for exact user-approved mountain preview and established unchanged grade; motion7.5percent passes. No global threshold or colour change; numbers OK not claimed."
+    },
+    "upload": {
+      "video": "C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_WideTravel_UPLOAD.mp4",
+      "sha256": "0b1c96c27af3b864bc32968701b00b34000679ec83caac6334fbafec2f575fe3",
+      "checks": {
+        "1080x1920": true,
+        "fps30": true,
+        "frames829": true,
+        "bt709": true,
+        "complete_decode": true,
+        "full_audio_not_truncated": true,
+        "zero_delay": true,
+        "audio_correlation": true,
+        "audio_gain_unchanged": true,
+        "matches_checked_first_frame": true,
+        "no_black_cut_or_loop_samples": true,
+        "ending_matches_checked_scene": true
+      },
+      "technical_status": "PASSED",
+      "audio": {
+        "source_samples_48k": 1325277,
+        "output_samples_48k": 1325277,
+        "delay_samples": 0,
+        "correlation": 0.9998616198235388,
+        "gain_db": -0.014114014431956787
+      },
+      "frame_count": 829,
+      "first_frame_mean_rgb_difference": 1.893998521090535,
+      "ending_background_mean_rgb_difference": 4.671526455026455,
+      "loop_scene_mean_luma_change": 38.41755803112139,
+      "loop_note": "Intentional source hard cut from warm ridges/sky to opening green mountain. No inserted black frame; source-scene appearance tested independently.",
+      "hook_exit_code": 1,
+      "hook_output": "DonoJudeTujhsePiya_WideTravel_UPLOAD\n  frame0: brightness 122, contrast 73, colourfulness 24\n  motion: first 1 s 7.1%  |  first 3 s 6.7%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is dull (colourfulness 24 < 25)\n  sheet: C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\qa_upload\\DonoJudeTujhsePiya_WideTravel_UPLOAD_hook.jpg\n",
+      "manual_status": "PASSED",
+      "manual_observations": "Actually reviewed12 encoded phone frames and29 ordered motion tiles after final9Mbps export. Approved wide framing/grade preserved, Urdu shaped/readable, Mohabbat over sky, continuous natural source movement, no conspicuous codec artifacts or black cuts; ending hook/cut deliberate.",
+      "hook_exception": "Exact approved opening and unchanged grade retained: colourfulness24<25; motion7.1percent passes. No global threshold changed and no numbers OK claim."
+    },
+    "small": {
+      "request": "Prior smaller-file preference; current final lyric video and Drive sync authorization",
+      "interpretation": "smaller file size, full duration retained",
+      "original_bytes": 32175849,
+      "small_bytes": 14647246,
+      "reduction_percent": 54.5,
+      "file": "C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_WideTravel_SMALL.mp4",
+      "sha256": "5241d8d6a0080805a08d85cd9956b4520da8d63c1aa89d07c71d32af93f05b88",
+      "checks": {
+        "1080x1920": true,
+        "fps30": true,
+        "frames829": true,
+        "bt709": true,
+        "complete_decode": true,
+        "identical_complete_audio_packets": true,
+        "smaller_than_original": true
+      },
+      "technical_status": "PASSED",
+      "manual_status": "PASSED",
+      "video_duration": "27.633333",
+      "audio_duration": "27.609932",
+      "audio_start_time": "0.000000",
+      "encoding": "4Mbps two-pass x264 medium/film; copied checked AAC audio",
+      "scope": "Compact alternative honoring the prior smaller-file preference; original9Mbps upload and shared generation settings unchanged",
+      "manual_observations": "Actually reviewed6encoded phone frames and18motion tiles; lyric readability and natural movement preserved, no conspicuous compression artifacts. Complete audio packets identical."
+    }
+  },
+  "delivery": {
+    "date": "2026-12-08",
+    "authorization": "give me the final video with lyrics on the screen and sync to the drive",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\DonoJudeTujhsePiya_WideTravel",
+    "files": [
+      {
+        "file": "DonoJudeTujhsePiya_WideTravel_UPLOAD.mp4",
+        "bytes": 32175849,
+        "sha256": "0b1c96c27af3b864bc32968701b00b34000679ec83caac6334fbafec2f575fe3"
+      },
+      {
+        "file": "Cover_1_NoorEJahaan.jpg",
+        "bytes": 210187,
+        "sha256": "9b721dcc549a070415ffcdbe68f3e06adffdc0817aad430ad120fffb9d3b1c4b"
+      },
+      {
+        "file": "Cover_2_DonoJude.jpg",
+        "bytes": 377889,
+        "sha256": "1da97851014f769e66796beb762fa72e1e4ddffde15c41bbc8800f82ba18dd5d"
+      },
+      {
+        "file": "DonoJudeTujhsePiya_WideTravel_SMALL.mp4",
+        "bytes": 14647246,
+        "sha256": "5241d8d6a0080805a08d85cd9956b4520da8d63c1aa89d07c71d32af93f05b88"
+      }
+    ],
+    "master_sha256": "60029079615daf8c1cb23a8456456e30f21ea11076e2d627794f9604e609fcb6",
+    "aac_packets_identical": true,
+    "drive_sync_requested": true,
+    "upload_visual_status": "PASSED"
+  },
+  "drive_sync": {
+    "date": "2026-12-08",
+    "authorization": "give me the final video with lyrics on the screen and sync to the drive",
+    "source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\DonoJudeTujhsePiya_WideTravel",
+    "destination": "H:\\My Drive\\Footage Reels\\DonoJudeTujhsePiya_WideTravel",
+    "robocopy_exit": 1,
+    "elapsed_seconds": 0.25,
+    "files": [
+      {
+        "file": "DonoJudeTujhsePiya_WideTravel_UPLOAD.mp4",
+        "bytes": 32175849,
+        "sha256": "0b1c96c27af3b864bc32968701b00b34000679ec83caac6334fbafec2f575fe3",
+        "drive_path": "H:\\My Drive\\Footage Reels\\DonoJudeTujhsePiya_WideTravel\\DonoJudeTujhsePiya_WideTravel_UPLOAD.mp4",
+        "sha256_verified": true
+      },
+      {
+        "file": "Cover_1_NoorEJahaan.jpg",
+        "bytes": 210187,
+        "sha256": "9b721dcc549a070415ffcdbe68f3e06adffdc0817aad430ad120fffb9d3b1c4b",
+        "drive_path": "H:\\My Drive\\Footage Reels\\DonoJudeTujhsePiya_WideTravel\\Cover_1_NoorEJahaan.jpg",
+        "sha256_verified": true
+      },
+      {
+        "file": "Cover_2_DonoJude.jpg",
+        "bytes": 377889,
+        "sha256": "1da97851014f769e66796beb762fa72e1e4ddffde15c41bbc8800f82ba18dd5d",
+        "drive_path": "H:\\My Drive\\Footage Reels\\DonoJudeTujhsePiya_WideTravel\\Cover_2_DonoJude.jpg",
+        "sha256_verified": true
+      },
+      {
+        "file": "DonoJudeTujhsePiya_WideTravel_SMALL.mp4",
+        "bytes": 14647246,
+        "sha256": "5241d8d6a0080805a08d85cd9956b4520da8d63c1aa89d07c71d32af93f05b88",
+        "drive_path": "H:\\My Drive\\Footage Reels\\DonoJudeTujhsePiya_WideTravel\\DonoJudeTujhsePiya_WideTravel_SMALL.mp4",
+        "sha256_verified": true
+      }
+    ],
+    "drive_folder_copy": "VERIFIED",
+    "cloud_upload_completion": "NOT_INDEPENDENTLY_CONFIRMED",
+    "desktop_or_browser_control": false
+  },
+  "library_preservation": {
+    "previous_count": 212,
+    "current_count": 222,
+    "errors": [],
+    "status": "PASSED",
+    "scope": "All prior paths, sizes, mtimes and catalog MD5 preserved; no deletion."
+  },
+  "lessons": [
+    "Use wide real human-filmed travel with open space for readable lyrics; no flower closeups.",
+    "Do not claim all footage was filmed in Kashmir.",
+    "Use background render/copy/hash checks; Drive-folder copy is distinct from cloud completion."
+  ],
+  "cleanup": "Not requested; sources, candidates and previous revisions retained."
+}

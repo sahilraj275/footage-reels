@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "scope": "This Saiyaara reel",
+  "authorization": "User requested final with attached coloured typography reference",
+  "reference": "User image: large deep-red TADPAN, small white Urdu crossing its middle on dark footage",
+  "roman": {
+    "font": "Bebas Neue",
+    "rgb": [
+      180,
+      8,
+      8
+    ],
+    "opacity": 0.9
+  },
+  "urdu": {
+    "font": "Noto Nastaliq Urdu",
+    "size": 58,
+    "weight": 400,
+    "thinning": ".65 alpha + .35 eroded alpha",
+    "colour": "warm white"
+  },
+  "shared_style_changed": false
+}

@@ -1,0 +1,23 @@
+{
+  "sequence_id": "3304ade6ba7e3b6fdb20a17e623e2bcc8eebfba1e9f42a11064990487a09e594",
+  "reviewer": "Codex actual four source/motion reviews and 19 phone-layout stills, with revised river placement checked",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Four familiar Indian places: passenger train, Varanasi river edge, Mumbai cafe and chai stall. Observed everyday viewpoints, no staged drama.",
+    "colour_temperature": "Protected moody_cinema maintained. Natural overcast green/pastel river/cool rain/warm stall changes were inspected together in phone previews; gentle nostalgic progression.",
+    "emotional_progression": "Journey brings memories, river holds longing, cafe rain opens the past, familiar chai closes the thought.",
+    "scene_connections": "Hard cuts on saved four sung-line starts 5.92,11.28,17.48. No additional blank transition, no audio cut or fade.",
+    "quality": "All four downloaded first video streams are native1080x1920. Each actual5context/crop pairs and18motion samples passed unchanged source gates.",
+    "repetition": "Four distinct fresh source IDs/bytes; no previous selected clips. Landscape Chennai withdrawn, final cafe is native portrait.",
+    "lyric_framing": "User-authorized deep-red Roman RGB180/8/8 at.90 with thin58px white Urdu through its centre. Actual phone stills checked. River moved to water region; fixed watermark clear at1470. Full opening Urdu returns at loop."
+  },
+  "warning_resolutions": {}
+}

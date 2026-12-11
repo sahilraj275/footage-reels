@@ -1,0 +1,34 @@
+## Pending image reviews
+
+- 2026-12-07 Rain quote REVIEW02 APPROVED: user: "great make the final video".
+  Approval applies to sheet SHA256eb129a8b2d2b2304e992a3e28ea5760772c9028f99932ad42f0490cb59bdb7e9,
+  Pexels5765474 rain and the fine gold Freehand Signature overlay. Explicit final
+  render authorised; preserve exact typography, crop and grade. Actual interval
+  review91/100 and one-shot editorial review saved; background render begun.
+  Full11.681043s audio retained. Encoded QA and final local deliverable pending.
+
+- 2026-12-07 Rain quote REVIEW01 REJECTED: user said rain was not heavy enough
+  and font did not match the screenshot. Preserve old sheet/source as rejected;
+  neither roof runoff188929 nor La Belle Aurore is approved for this reel.
+  REVIEW02 proposes a different real source, Pexels5765474 by Phil Desforges,
+  wind-driven open-air rain under a curved exterior lamp. Native1080x1920 crop
+  from3840x1920 source, unchanged moody_cinema grade, full11.681043s source audio
+  retained for later rendering. Handwriting changed to much thinner, flatter,
+  right-slanted Freehand Signature (MJType, included commercial-use permission),
+  matching the fine signature character more closely; exact font identity remains
+  unconfirmed. Source0.3 onward avoids its own brief dark lead-in; no audio cut.
+  New assets under approval_v2/, old preserved. Manual browser acquisition accurately
+  recorded in browser_provenance.json. New image sheet still awaiting user approval;
+  no final video, Drive sync, final quality-pass claim, or global typography change.
+
+- 2026-12-07 Rain quote: user requested one beautiful heavy-rain outdoor shot and
+  the exact English quote "Give it your all, / And then let it go." in thin gold
+  handwriting like their screenshot; explicitly requires image-sheet approval
+  before final video. First review uses real library Pixabay188929 (roof rain,
+  warm hanging lamp), existing moody_cinema grade and La Belle Aurore script in
+  RGB229/185/97, two fixed centred lines around41% frame height. Three moments
+  on the sheet are the SAME shot, not a montage. New audio11.681043s archived
+  unchanged under input/RainQuote_OneShot. Song/version unverified; no fabricated
+  lyrics/credits. This format is a request-specific override, not a global style
+  change. Review pending; no video rendered or final delivery/sync performed.
+

@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "prior_clip_count": 200,
+  "current_catalog_count": 200,
+  "all_original_paths_sizes_mtimes_md5_catalog_entries_preserved": true,
+  "distinct_delivered_sources": 6,
+  "shot_uses": 7,
+  "only_selected_sources_marked_used": true,
+  "no_library_deletions": true,
+  "checks": "Original clip path/size/mtime and catalog MD5 preserved; selected source hashes were verified during visual review and rendering. This is not a fresh full rehash of all 200 files."
+}

@@ -1,0 +1,238 @@
+{
+  "candidate_id": "manual:603b0419c81fbe3105ce5fd8a7497cae",
+  "source_id": "manual:603b0419c81fbe3105ce5fd8a7497cae",
+  "shot_id": "S03",
+  "shot_fingerprint": "25ae2365d5e617a3210f12d57e66d4cf93c8af61094f43c44763585d6c9750ae",
+  "candidate": {
+    "candidate_id": "manual:603b0419c81fbe3105ce5fd8a7497cae",
+    "source_id": "manual:603b0419c81fbe3105ce5fd8a7497cae",
+    "provider": "manual",
+    "footage_id": "603b0419c81fbe3105ce5fd8a7497cae",
+    "title": "Sunset over Dal Lake in Kashmir",
+    "description": "Sunset over Dal Lake in Kashmir",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/serene-sunset-over-dal-lake-in-kashmir-29284005/",
+    "duration": 6.6,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "TheLadOfAlps",
+    "creator": {
+      "name": "TheLadOfAlps"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "TheLadOfAlps"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_03.mp4",
+    "md5": "603b0419c81fbe3105ce5fd8a7497cae",
+    "sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "dal",
+      "kashmir",
+      "lake",
+      "sunset"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 17.0,
+    "visual_score": null
+  },
+  "score": 89,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_03.mp4",
+    "clip_sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+    "shot_id": "S03",
+    "shot_fingerprint": "25ae2365d5e617a3210f12d57e66d4cf93c8af61094f43c44763585d6c9750ae",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 6.6,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.3,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 4.4,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\00_context.jpg",
+        "sha256": "7fb7baa22413b8f91fedea47d74e6a2b1fe4d89a418d0164316ab9b35e93ecdb",
+        "time": 0.34
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\00_crop.jpg",
+        "sha256": "7fb7baa22413b8f91fedea47d74e6a2b1fe4d89a418d0164316ab9b35e93ecdb",
+        "time": 0.34
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\01_context.jpg",
+        "sha256": "0fd081b324d2864ff87adccf54ac5d99a75d0f95a3fa02d119fd921bd108ba08",
+        "time": 1.4175
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\01_crop.jpg",
+        "sha256": "0fd081b324d2864ff87adccf54ac5d99a75d0f95a3fa02d119fd921bd108ba08",
+        "time": 1.4175
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\02_context.jpg",
+        "sha256": "b49e4dfbfd272ee955bf34b1a911ee6ffc9b810c8932cd4ef06f4eeda2c32582",
+        "time": 2.495
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\02_crop.jpg",
+        "sha256": "b49e4dfbfd272ee955bf34b1a911ee6ffc9b810c8932cd4ef06f4eeda2c32582",
+        "time": 2.495
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\03_context.jpg",
+        "sha256": "aecd4525dd481a41e65f5fac1dd56fb71f7520fe230215357924d27795d80f4c",
+        "time": 3.5725
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\03_crop.jpg",
+        "sha256": "aecd4525dd481a41e65f5fac1dd56fb71f7520fe230215357924d27795d80f4c",
+        "time": 3.5725
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\04_context.jpg",
+        "sha256": "37210785688617206c1cbc60e481649ad2d3a4ba72a4d434fed12e187c7c7a3e",
+        "time": 4.65
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\04_crop.jpg",
+        "sha256": "37210785688617206c1cbc60e481649ad2d3a4ba72a4d434fed12e187c7c7a3e",
+        "time": 4.65
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\motion.jpg",
+      "sha256": "6da34e98fc85c29b352417caa0c71e8c0a4ec756ce164800c547bf6ed4f0debf",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S03\\manual_603b0419c81fbe3105ce5fd8a7497cae\\frames.jpg",
+      "sha256": "b06d0ffb1c3913630d4f83f3fa4e168aa30166fe0d15f27cd819bdf250e79615"
+    },
+    "statistics": {
+      "luminance": 0.4979,
+      "temperature": 0.0411,
+      "clipped_white_fraction": 0.0001,
+      "lyric_region_contrast": 0.0756,
+      "lyric_edge_density": 0.0657,
+      "sampled_motion_difference": 0.0082
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "4b2c1a1f0ae91632e1dc57b4e3929e571f331360d25248708257ec3a22e4a3a9"
+  },
+  "review": {
+    "evidence_id": "4b2c1a1f0ae91632e1dc57b4e3929e571f331360d25248708257ec3a22e4a3a9",
+    "clip_sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+    "shot_fingerprint": "25ae2365d5e617a3210f12d57e66d4cf93c8af61094f43c44763585d6c9750ae",
+    "reviewer": "Codex actual context/crop/motion and phone composition inspection 2026-12-09",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 21,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Small continuous water ripples, slight shikara drift and stable clouds; coherent normal-speed real landscape across five pairs/18 motion frames.",
+      "reference_similarity": "Personal lake-edge viewpoint with imperfectly clipped foreground shikara, no drone or synthetic travel montage.",
+      "emotional_relevance": "Remembered evening and still water hold the grief line.",
+      "composition": "Original centre text crossed the sun; actual revised phone frame places same red/white typography at .24/.265 above sun, within dark blue/cloud sky. Boat/sun remain unobstructed.",
+      "framing_motion": "Native1080x1920 portrait, quiet genuine motion; source .3-4.7s. No accelerated cloud/sun movement."
+    },
+    "notes": "Actual inspected evidence, sparse-sample limits retained; no provenance certification or full playback claim."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 21,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

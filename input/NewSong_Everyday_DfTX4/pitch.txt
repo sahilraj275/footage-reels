@@ -1,0 +1,31 @@
+Saiyaara / Yaadon Ke Taare | full 23.151701s audio
+India-based everyday phone-like shortlist; shot 3 corrected to NATIVE PORTRAIT on 2026-12-09. Shots 1, 2 and 4 unchanged.
+All four current sources are native 9:16 portrait. Earlier landscape Chennai recommendation withdrawn after user feedback. Full source motion and text approval pending.
+
+S01 0.00-5.92s | Yaadon ke taare tootenge kaise
+Indian train ride alongside green fields
+https://www.pexels.com/video/railway-vibes-28212369/
+Native 2160 x 3840 | native9:16portrait per source page
+Clip page tags explicitly include Indian Train, Train India, Indian Railway and Indian Railways. Exact city/route unverified.
+Actual linked still: edge of a passenger coach, curved railway lines, green fields and cloudy sky. Grounded real passenger viewpoint; clear sky for lyrics. Initial opener candidate, actual motion pending.
+
+S02 5.92-11.28s | Mere hain jo woh roothenge kaise
+Painted wooden boats on the Ganges at Varanasi, pastel sky and birds
+https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/
+Native 2160 x 3840 | native9:16portrait per source page
+Clip title and description explicitly identify Ganges riverboats at Varanasi; page has Banaras, Varanasi, Uttar Pradesh and India Nature tags.
+Actual linked still inspected alongside two other Varanasi candidates: human viewpoint at the river edge, tied painted boats in foreground, birds crossing and open pastel sky over water. Chosen for quieter intimate nostalgia and useful sky lyric space. Full source movement/timebase, native-byte probing and final phone typography review pending download.
+
+S03 11.28-17.48s | Beete dinon ki kholi kitaabein
+Rain outside a Mumbai cafe, viewed from an ordinary table inside
+https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/
+Native 2160 x 3840 | native 9:16 portrait per source page; no landscape crop
+Clip title and description explicitly identify a rainy view from a cafe window in Mumbai. Clip-specific location evidence, not creator nationality.
+Actual linked native portrait still inspected: casual seated viewpoint, table/plates in foreground, window and parked scooter outside on wet street. Intimate everyday rainy-day memory. Preferred over the alternate Kolkata street candidate, which has a broad modern road and passing van. Full source motion, downloaded-byte probe and phone typography/sequence review pending.
+
+S04 17.48-23.15s | Guzre palon ko kaise bhula dein
+Chai being poured at an Indian street stall
+https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/
+Native 1080 x 1920 | native9:16portrait per source page
+Clip title explicitly says India and description identifies authentic Indian chai at a local street tea stall. Exact city unverified; creator Mumbai base is not used as location evidence.
+Actual linked still: tea stream poured into a metal pot, real counter, warm steam/light. Everyday chai memory and action rather than a generic foreign ferry cup. Source is listed100fps; actual playback/motion and full lyric readability remain unverified until download.

@@ -1,0 +1,478 @@
+[
+  [
+    0,
+    9.48,
+    [
+      {
+        "kind": "urp",
+        "text": "ہے کیا تڑپ ہے یہ کیسی سزا",
+        "cx": 0.5,
+        "cy": 0.31,
+        "size": 58,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "HAI",
+        "cx": 0.5,
+        "cy": 0.335,
+        "size": 230,
+        "on": 0,
+        "end": 1.18,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "KYA",
+        "cx": 0.5,
+        "cy": 0.335,
+        "size": 230,
+        "on": 1.18,
+        "end": 2.2,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "TADAP",
+        "cx": 0.5,
+        "cy": 0.335,
+        "size": 230,
+        "on": 2.2,
+        "end": 3.5,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "HAI",
+        "cx": 0.5,
+        "cy": 0.335,
+        "size": 230,
+        "on": 3.5,
+        "end": 4.52,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "YEH",
+        "cx": 0.5,
+        "cy": 0.335,
+        "size": 230,
+        "on": 4.52,
+        "end": 4.94,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "KAISI",
+        "cx": 0.5,
+        "cy": 0.335,
+        "size": 230,
+        "on": 4.94,
+        "end": 6.86,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "SAZA",
+        "cx": 0.5,
+        "cy": 0.335,
+        "size": 230,
+        "on": 6.86,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    9.48,
+    18.78,
+    [
+      {
+        "kind": "urp",
+        "text": "تو کیوں مجھے آج یاد آ گیا",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 58,
+        "on": 9.48,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TU",
+        "cx": 0.5,
+        "cy": 0.34500000000000003,
+        "size": 230,
+        "on": 9.48,
+        "end": 10.74,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "KYUN",
+        "cx": 0.5,
+        "cy": 0.34500000000000003,
+        "size": 230,
+        "on": 10.74,
+        "end": 11.54,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "MUJHE",
+        "cx": 0.5,
+        "cy": 0.34500000000000003,
+        "size": 230,
+        "on": 11.54,
+        "end": 13.4,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "AAJ",
+        "cx": 0.5,
+        "cy": 0.34500000000000003,
+        "size": 230,
+        "on": 13.4,
+        "end": 14.28,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "YAAD",
+        "cx": 0.5,
+        "cy": 0.34500000000000003,
+        "size": 230,
+        "on": 14.28,
+        "end": 15.8,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "AA GAYA",
+        "cx": 0.5,
+        "cy": 0.34500000000000003,
+        "size": 230,
+        "on": 15.8,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    18.78,
+    23.68,
+    [
+      {
+        "kind": "urp",
+        "text": "بے چین دن میرے بے چین رات ہے",
+        "cx": 0.5,
+        "cy": 0.17,
+        "size": 58,
+        "on": 18.78,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "BECHAIN",
+        "cx": 0.5,
+        "cy": 0.195,
+        "size": 230,
+        "on": 18.78,
+        "end": 19.72,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "DIN",
+        "cx": 0.5,
+        "cy": 0.195,
+        "size": 230,
+        "on": 19.72,
+        "end": 20.4,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "MERE",
+        "cx": 0.5,
+        "cy": 0.195,
+        "size": 230,
+        "on": 20.4,
+        "end": 21.32,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BECHAIN",
+        "cx": 0.5,
+        "cy": 0.195,
+        "size": 230,
+        "on": 21.32,
+        "end": 22.12,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "RAAT",
+        "cx": 0.5,
+        "cy": 0.195,
+        "size": 230,
+        "on": 22.12,
+        "end": 22.9,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "HAI",
+        "cx": 0.5,
+        "cy": 0.195,
+        "size": 230,
+        "on": 22.9,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    23.68,
+    28.32,
+    [
+      {
+        "kind": "urp",
+        "text": "کیا میں کروں کچھ بتا",
+        "cx": 0.5,
+        "cy": 0.18,
+        "size": 58,
+        "on": 23.68,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "KYA",
+        "cx": 0.5,
+        "cy": 0.205,
+        "size": 230,
+        "on": 23.68,
+        "end": 24.06,
+        "force": "dark",
+        "rgb": [
+          88,
+          86,
+          82
+        ],
+        "a": 0.72
+      },
+      {
+        "kind": "en",
+        "text": "MAIN",
+        "cx": 0.5,
+        "cy": 0.205,
+        "size": 230,
+        "on": 24.06,
+        "end": 24.2,
+        "force": "dark",
+        "rgb": [
+          88,
+          86,
+          82
+        ],
+        "a": 0.72
+      },
+      {
+        "kind": "en",
+        "text": "KARUN",
+        "cx": 0.5,
+        "cy": 0.205,
+        "size": 230,
+        "on": 24.2,
+        "end": 25.14,
+        "force": "dark",
+        "rgb": [
+          88,
+          86,
+          82
+        ],
+        "a": 0.72
+      },
+      {
+        "kind": "en",
+        "text": "KUCH",
+        "cx": 0.5,
+        "cy": 0.205,
+        "size": 230,
+        "on": 25.14,
+        "end": 25.66,
+        "force": "dark",
+        "rgb": [
+          88,
+          86,
+          82
+        ],
+        "a": 0.72
+      },
+      {
+        "kind": "en",
+        "text": "BATA",
+        "cx": 0.5,
+        "cy": 0.205,
+        "size": 230,
+        "on": 25.66,
+        "end": null,
+        "force": "dark",
+        "rgb": [
+          88,
+          86,
+          82
+        ],
+        "a": 0.72
+      }
+    ]
+  ],
+  [
+    28.32,
+    33.32,
+    [
+      {
+        "kind": "urp",
+        "text": "ہیں میرے پاؤں ہی خود میری بیڑیاں",
+        "cx": 0.5,
+        "cy": 0.29,
+        "size": 58,
+        "on": 28.32,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "HAIN",
+        "cx": 0.5,
+        "cy": 0.315,
+        "size": 230,
+        "on": 28.32,
+        "end": 28.68,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "MERE",
+        "cx": 0.5,
+        "cy": 0.315,
+        "size": 230,
+        "on": 28.68,
+        "end": 29.38,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "PAON",
+        "cx": 0.5,
+        "cy": 0.315,
+        "size": 230,
+        "on": 29.38,
+        "end": 30.06,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "HI",
+        "cx": 0.5,
+        "cy": 0.315,
+        "size": 230,
+        "on": 30.06,
+        "end": 30.64,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "KHUD",
+        "cx": 0.5,
+        "cy": 0.315,
+        "size": 230,
+        "on": 30.64,
+        "end": 31.06,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "MERI",
+        "cx": 0.5,
+        "cy": 0.315,
+        "size": 230,
+        "on": 31.06,
+        "end": 31.64,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BEDIYAAN",
+        "cx": 0.5,
+        "cy": 0.315,
+        "size": 230,
+        "on": 31.64,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    33.32,
+    null,
+    [
+      {
+        "kind": "urp",
+        "text": "مجھ سے مجھے تو چھڑا",
+        "cx": 0.5,
+        "cy": 0.3,
+        "size": 58,
+        "on": 33.32,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MUJH SE",
+        "cx": 0.5,
+        "cy": 0.325,
+        "size": 230,
+        "on": 33.32,
+        "end": 33.66,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "MUJHE",
+        "cx": 0.5,
+        "cy": 0.325,
+        "size": 230,
+        "on": 33.66,
+        "end": 34.62,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "TU",
+        "cx": 0.5,
+        "cy": 0.325,
+        "size": 230,
+        "on": 34.62,
+        "end": 35.06,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "CHHUDA",
+        "cx": 0.5,
+        "cy": 0.325,
+        "size": 230,
+        "on": 35.06,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ]
+]

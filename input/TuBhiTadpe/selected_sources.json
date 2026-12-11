@@ -1,0 +1,80 @@
+[
+  {
+    "shot_id": "S01",
+    "file": "01_tadpe_bonfire-sparks-night.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\13763597_1080_1920_30fps.mp4",
+    "source_url": "https://www.pexels.com/video/vibrant-outdoor-bonfire-under-night-sky-32271707/",
+    "source_id": "pexels:32271707",
+    "creator": "",
+    "what": "bonfire with flying sparks at night",
+    "country": "unverified",
+    "native": "1080x1920 portrait",
+    "sha256": "ff92717d360312aa941621dd5b7fa58d8004b9e619308e77567c32e4b04d460e",
+    "identity_evidence": "Actual downloaded frames compared with the shortlisted Pexels page preview still (same scene/objects); filename number is a Pexels file id, not the page id."
+  },
+  {
+    "shot_id": "S02",
+    "file": "02_tadpan_streetlamp-heavy-rain-balcony.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\15118312_1080_1920_30fps.mp4",
+    "source_url": "https://www.pexels.com/video/heavy-rainfall-on-city-street-at-night-35675329/",
+    "source_id": "pexels:35675329",
+    "creator": "Alena Evseenko (search snippet)",
+    "what": "street lamp in heavy night rain seen from a balcony; camera pans to a parking sign after ~5 s (not used)",
+    "country": "unverified (European signage)",
+    "native": "1080x1920 portrait",
+    "sha256": "1939b448fc56c6b9bb53f5e6ff7d62c6bc1638ddcdd185832cdd26a5749ca14a",
+    "identity_evidence": "Actual downloaded frames compared with the shortlisted Pexels page preview still (same scene/objects); filename number is a Pexels file id, not the page id."
+  },
+  {
+    "shot_id": "S03",
+    "file": "03_dil_lamp-behind-orange-leaves-night.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\191441-890098915.mp4",
+    "source_url": "https://pixabay.com/videos/id-191441/",
+    "source_id": "pixabay:191441",
+    "creator": "NickyPe",
+    "what": "glowing lantern behind orange leaves at night, light snow",
+    "country": "unverified",
+    "native": "1080x1920 portrait",
+    "sha256": "d45a379d211ec67515fb123070818524cfc055493d465378a231426c347a7345",
+    "identity_evidence": "Pixabay filename id + API metadata (1080x1920, 18 s)."
+  },
+  {
+    "shot_id": "S04",
+    "file": "04_bacheya_palm-trees-fairy-lights-dusk.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\14690584_1080_1920_60fps.mp4",
+    "source_url": "https://www.pexels.com/video/palm-trees-decorated-with-twinkling-lights-at-dusk-34658520/",
+    "source_id": "pexels:34658520",
+    "creator": "",
+    "what": "palm trees wrapped in fairy lights against a blue dusk sky",
+    "country": "unverified",
+    "native": "1080x1920 portrait",
+    "sha256": "4984a8ab0079d24000c3cca45b59456932765ac36a88e1cdfd5cb7ff39fc7771",
+    "identity_evidence": "Actual downloaded frames compared with the shortlisted Pexels page preview still (same scene/objects); filename number is a Pexels file id, not the page id."
+  },
+  {
+    "shot_id": "S05",
+    "file": "05_kuch_india-night-street-autorickshaws.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\14736145_1080_1920_30fps.mp4",
+    "source_url": "https://www.pexels.com/video/bustling-night-street-in-urban-india-34759747/",
+    "source_id": "pexels:34759747",
+    "creator": "Raaj Ugar (search snippet)",
+    "what": "night street with auto-rickshaws, scooters and street trees, moving forward",
+    "country": "India (page title/description)",
+    "native": "1080x1920 portrait",
+    "sha256": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+    "identity_evidence": "Actual downloaded frames compared with the shortlisted Pexels page preview still (same scene/objects); filename number is a Pexels file id, not the page id. Same MD5 as library night_road_city_night-street_pexels14744463.mp4 (AashiqDil): library reuse 1 of max 3; its recorded page id 14744463 appears to be wrong."
+  },
+  {
+    "shot_id": "S06",
+    "file": "06_dil_lone-boat-sunset-lake.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\14999896_1080_1920_30fps.mp4",
+    "source_url": "https://www.pexels.com/video/tranquil-lake-boat-at-sunset-35403119/",
+    "source_id": "pexels:35403119",
+    "creator": "Ozan Çelik (search snippet)",
+    "what": "lone rowboat on a still lake under an orange sunset",
+    "country": "unverified",
+    "native": "1080x1920 portrait",
+    "sha256": "1a72179d22e703870cff4db775f45260247b16de29ce0a0533193faaf15c214e",
+    "identity_evidence": "Actual downloaded frames compared with the shortlisted Pexels page preview still (same scene/objects); filename number is a Pexels file id, not the page id."
+  }
+]

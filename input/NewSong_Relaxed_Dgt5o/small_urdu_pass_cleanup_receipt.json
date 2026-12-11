@@ -1,0 +1,36 @@
+{
+    "date":  "2026-12-10",
+    "file_count":  4,
+    "recycle_bin_emptied":  false,
+    "files":  [
+                  {
+                      "file":  "C:\\footage-reels\\output\\NewSong_Relaxed_Dgt5o\\typography_red_small_urdu_final\\upload_2pass-0.log",
+                      "bytes":  109233,
+                      "sha256":  "b157e3828e2c6e4902d988eee422225b3765917219911863207de9a96acea30e",
+                      "status":  "RECYCLED_ABSENCE_VERIFIED",
+                      "reason":  "Completed SmallUrdu or stopped rejected-wine encoding statistics; verified finals retained"
+                  },
+                  {
+                      "file":  "C:\\footage-reels\\output\\NewSong_Relaxed_Dgt5o\\typography_red_small_urdu_final\\upload_2pass-0.log.mbtree",
+                      "bytes":  10527045,
+                      "sha256":  "f147790e92ca8dc506e3bd81d48913cc1cd5e6af0e509d117a665229ce4b43d2",
+                      "status":  "RECYCLED_ABSENCE_VERIFIED",
+                      "reason":  "Completed SmallUrdu or stopped rejected-wine encoding statistics; verified finals retained"
+                  },
+                  {
+                      "file":  "C:\\footage-reels\\output\\NewSong_Relaxed_Dgt5o\\typography_wine_v2\\upload_2pass-0.log.mbtree.temp",
+                      "bytes":  602112,
+                      "sha256":  "47a6b747863c6a8a148e8514b3f018da5bd139cf5f6467a8857ab2882f5031ce",
+                      "status":  "RECYCLED_ABSENCE_VERIFIED",
+                      "reason":  "Completed SmallUrdu or stopped rejected-wine encoding statistics; verified finals retained"
+                  },
+                  {
+                      "file":  "C:\\footage-reels\\output\\NewSong_Relaxed_Dgt5o\\typography_wine_v2\\upload_2pass-0.log.temp",
+                      "bytes":  4096,
+                      "sha256":  "551cbaf7d29a2e36f2e197f97b541951517ef0f04bc1a20d2d58aa86863927ce",
+                      "status":  "RECYCLED_ABSENCE_VERIFIED",
+                      "reason":  "Completed SmallUrdu or stopped rejected-wine encoding statistics; verified finals retained"
+                  }
+              ],
+    "original_and_new_final_preserved":  true
+}

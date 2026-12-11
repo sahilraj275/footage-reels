@@ -1,0 +1,10 @@
+# Source: on-screen lyrics of the user's reference reel; audio identical to song.mp3.
+# Song title/singer NOT verified (audio filename: Instagram 'track on loop' clip).
+ 2.900  تو بھی تڑپے  |  TU BHI TADPE
+ 4.700  جیویں میں تڑپاں  |  JIVE MAIN TADPAN
+ 6.600  تیرا دل نا لگے  |  TERA DIL NA LAGE
+ 8.333  لگے زہن وی نا  |  LAGE ZEHAN VI NA
+10.000  بچیا کی ہُن  |  BACHEYA KI HUN
+11.533  کچھ کہن نو ہاں  |  KUCH KEHN NU HAAN
+13.433  دل دھڑکے نا تے  |  DIL DHADKE NA TE
+15.233  میں مر جاں  |  MAIN MAR JAA

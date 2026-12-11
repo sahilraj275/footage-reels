@@ -1,0 +1,16 @@
+{
+  "source": "C:\\Users\\shahi\\Downloads\\what-a-beautiful-song-it-is-nnsome-songs-dont-ju-DgYxnRVy45c.mp3",
+  "working_title": "Tere Badle Main Ro Leta",
+  "song_key": "TereBadleMainRoLeta",
+  "source_sha256": "d5fb30bfeea31fe68ba03d63fa8554b34c9dec69e9fe32bb0dcb1bbaf74840bf",
+  "duration_ffprobe_seconds": 41.170385,
+  "audio_policy": "untouched: complete source, no trim or fade",
+  "intake_date": "2026-12-05",
+  "reference_used": null,
+  "downloads_reference_check": "20.85 s reel opens with KIS / TARHA; different lyric from this song, excluded from this pitch",
+  "title_research": {
+    "likely_original_song": "Mujhe Teri Mohabbat Ka",
+    "supporting_url": "https://lyricsmint.com/lata-mangeshkar/mujhe-teri-mohabbat-ka",
+    "recording_singer": "unknown: do not apply original-song credits to this download"
+  }
+}

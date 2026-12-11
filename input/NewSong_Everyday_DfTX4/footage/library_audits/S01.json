@@ -1,0 +1,55 @@
+{
+  "shot_id": "S01",
+  "shot_fingerprint": "8763f7e97875674edea78e1fc75391bd8424f2174d0ebebca3e15f8ea416ab56",
+  "catalog_sha256": "86bdab472e759fe32cafc95f48fe7f6a39a10bf98e33ba5e844f01fba3a98e3f",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual six library contact sheets; shortlist screening only",
+  "approved_index_fingerprint": "37c31a572063b25bba67933c5e3f4a90875b7deecd8cea7a58767a545c78f429",
+  "inspected_sheets": [
+    "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05",
+    "f28b1e33dfc1714dff0263da2c515d4ac9fa1bda6464fd4f22963e1cea4a8f75",
+    "da5d85d1a0f706174bca1ab5c628203099fb763f01e4def703cad24fa951591f",
+    "eccaedda8852286681ad5d6b781054309ae167c0ba4e9d189b69ad7fd9d47899"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "f28b1e33dfc1714dff0263da2c515d4ac9fa1bda6464fd4f22963e1cea4a8f75"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "da5d85d1a0f706174bca1ab5c628203099fb763f01e4def703cad24fa951591f"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\trees_nature.jpg",
+      "sha256": "eccaedda8852286681ad5d6b781054309ae167c0ba4e9d189b69ad7fd9d47899"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:367164": "Actual contact-sheet screening: Pastel sky and a bridge across water; repeats recent sky themes, not the selected travelling train or cafe/chai moment.",
+    "pixabay:197828": "Actual contact-sheet screening: People walking on railway platform; broader commuter scene rather than selected personal train-side fields.",
+    "pixabay:205561": "Actual contact-sheet screening: Close isolated moon against black sky; repeats moon motif and lacks everyday journey context.",
+    "pixabay:222630": "Actual contact-sheet screening: Dramatic mountain ridge and cloud scenery; glossy broad travel view rather than this selected everyday Indian day.",
+    "pixabay:317868": "Actual contact-sheet screening: Moonlit sea below a dark cloud field; old sky/water theme rather than selected place.",
+    "pixabay:137617": "Actual contact-sheet screening: Stars above hill horizon; different night mood and repeats prior sky family.",
+    "pixabay:212726": "Actual contact-sheet screening: Rain on an Indian tree-lined park path; credible everyday option but current slot explicitly requires a fresh user-selected cafe/chai source.",
+    "pixabay:216997": "Actual contact-sheet screening: Night lighthouse against stars; not the requested ordinary Indian viewpoint."
+  },
+  "required_candidate_ids": [
+    "pixabay:367164",
+    "pixabay:197828",
+    "pixabay:205561",
+    "pixabay:222630",
+    "pixabay:317868",
+    "pixabay:137617",
+    "pixabay:212726",
+    "pixabay:216997"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "All current slots allocated fresh online footage under user request for unique Indian shots. User downloaded the final four choices and requested build; retain choices. These library contacts were screened, no new full-interval library approval claimed.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

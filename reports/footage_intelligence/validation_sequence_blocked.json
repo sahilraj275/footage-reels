@@ -1,0 +1,55 @@
+{
+  "sequence_id": "753e7d95e6f8f5a45b7d202a8c20d6a6862db8f4ba527ff83f8f38d352f80ffa",
+  "status": "blocked",
+  "errors": [
+    "exactly_one_reviewed_candidate_required:R02",
+    "exactly_one_reviewed_candidate_required:R03",
+    "exactly_one_reviewed_candidate_required:R04",
+    "exactly_one_reviewed_candidate_required:R06",
+    "current_sequence_editorial_review_required",
+    "sequence_check_missing_or_failed:atmosphere",
+    "sequence_check_missing_or_failed:colour_temperature",
+    "sequence_check_missing_or_failed:emotional_progression",
+    "sequence_check_missing_or_failed:scene_connections",
+    "sequence_check_missing_or_failed:quality",
+    "sequence_check_missing_or_failed:repetition",
+    "sequence_check_missing_or_failed:lyric_framing"
+  ],
+  "warnings": [],
+  "selected": [
+    {
+      "shot_id": "R01",
+      "candidate_id": "pexels:6316944",
+      "score": 91
+    },
+    {
+      "shot_id": "R05",
+      "candidate_id": "pixabay:215086",
+      "score": 88
+    }
+  ],
+  "editorial_review_template": {
+    "sequence_id": "753e7d95e6f8f5a45b7d202a8c20d6a6862db8f4ba527ff83f8f38d352f80ffa",
+    "reviewer": "",
+    "checks": {
+      "atmosphere": null,
+      "colour_temperature": null,
+      "emotional_progression": null,
+      "scene_connections": null,
+      "quality": null,
+      "repetition": null,
+      "lyric_framing": null
+    },
+    "notes": {
+      "atmosphere": "",
+      "colour_temperature": "",
+      "emotional_progression": "",
+      "scene_connections": "",
+      "quality": "",
+      "repetition": "",
+      "lyric_framing": ""
+    },
+    "warning_resolutions": {}
+  },
+  "note": "Selection report only. Does not modify picks, render, deliver, or imply user approval."
+}

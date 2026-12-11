@@ -1,0 +1,240 @@
+{
+  "candidate_id": "manual:526b3e16537cd25bbd4d9ed65616d783",
+  "source_id": "manual:526b3e16537cd25bbd4d9ed65616d783",
+  "shot_id": "S01",
+  "shot_fingerprint": "1db507981b490dd7929c208de03ebe5d2a846fcfa765fbf7fb1e27ed1da7f232",
+  "candidate": {
+    "candidate_id": "manual:526b3e16537cd25bbd4d9ed65616d783",
+    "source_id": "manual:526b3e16537cd25bbd4d9ed65616d783",
+    "provider": "manual",
+    "footage_id": "526b3e16537cd25bbd4d9ed65616d783",
+    "title": "Hand reaching into warm sunlight and tree shadows",
+    "description": "Hand reaching into warm sunlight and tree shadows",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/a-person-holding-a-hand-with-a-shadow-on-it-14436328/",
+    "duration": 6.84,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "",
+    "creator": {
+      "name": ""
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": ""
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_01.mp4",
+    "md5": "526b3e16537cd25bbd4d9ed65616d783",
+    "sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "hand",
+      "shadows",
+      "sunlight",
+      "tree"
+    ],
+    "personal_context": [
+      "hand"
+    ],
+    "retrieval_priority": 19.0,
+    "visual_score": null
+  },
+  "score": 93,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_01.mp4",
+    "clip_sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+    "shot_id": "S01",
+    "shot_fingerprint": "1db507981b490dd7929c208de03ebe5d2a846fcfa765fbf7fb1e27ed1da7f232",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 6.84,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.15,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 4.6,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\00_context.jpg",
+        "sha256": "afb1597d9a31353838d979135b1ad4336e22462a332ed31b7e0de09a6d67e0ea",
+        "time": 0.19
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\00_crop.jpg",
+        "sha256": "afb1597d9a31353838d979135b1ad4336e22462a332ed31b7e0de09a6d67e0ea",
+        "time": 0.19
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\01_context.jpg",
+        "sha256": "d12a19670a30ba55ec86b288d3bd0189eecef36ab7d446e7ffbdd4b13e9843a8",
+        "time": 1.3175
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\01_crop.jpg",
+        "sha256": "d12a19670a30ba55ec86b288d3bd0189eecef36ab7d446e7ffbdd4b13e9843a8",
+        "time": 1.3175
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\02_context.jpg",
+        "sha256": "557687c6f8f325a648d26adf1edf8d778c58dcad39ffc20542b44fe190a422e2",
+        "time": 2.445
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\02_crop.jpg",
+        "sha256": "557687c6f8f325a648d26adf1edf8d778c58dcad39ffc20542b44fe190a422e2",
+        "time": 2.445
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\03_context.jpg",
+        "sha256": "0c6209e9e6b406423a2258e2aed4487b73b172ab751cad5ab8416cf6bab4b612",
+        "time": 3.5725
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\03_crop.jpg",
+        "sha256": "0c6209e9e6b406423a2258e2aed4487b73b172ab751cad5ab8416cf6bab4b612",
+        "time": 3.5725
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\04_context.jpg",
+        "sha256": "4c656fd615cb6627a2f645161e2365df713bda3cb80ebd96305717196d612bc0",
+        "time": 4.7
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\04_crop.jpg",
+        "sha256": "4c656fd615cb6627a2f645161e2365df713bda3cb80ebd96305717196d612bc0",
+        "time": 4.7
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\motion.jpg",
+      "sha256": "ba511dcae55519b5c644eeeceb9fe5ea3eeaefd53992dec9008fe9fbf50c5fb8",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S01\\manual_526b3e16537cd25bbd4d9ed65616d783\\frames.jpg",
+      "sha256": "9ee5b092ca447a92109ff16e5ef4e749c2246bf9f861dfe5861dcf13c680e92f"
+    },
+    "statistics": {
+      "luminance": 0.5118,
+      "temperature": 0.2173,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.171,
+      "lyric_edge_density": 0.0295,
+      "sampled_motion_difference": 0.0347
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "7c0cb96a5064a4f350c35a8f5ba8f55de68f2b62ac35d8b5576967e2f16b8383"
+  },
+  "review": {
+    "evidence_id": "7c0cb96a5064a4f350c35a8f5ba8f55de68f2b62ac35d8b5576967e2f16b8383",
+    "clip_sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+    "shot_fingerprint": "1db507981b490dd7929c208de03ebe5d2a846fcfa765fbf7fb1e27ed1da7f232",
+    "reviewer": "Codex actual5context/crop pairs+18ordered motion samples and final phone-size text previews",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Natural sleeve, ring and hand against warm wall with tree shadows. Fingers open, curl and withdraw smoothly across sampled sequence; no object melting or implausible scale. Clear personal viewpoint.",
+      "reference_similarity": "Human eye-level/personal home/passenger framing, everyday physical context and natural light. Same intimacy principles as reference; fresh subjects rather than sky/roof repeats.",
+      "emotional_relevance": "Tender devotion and small details of an ordinary day, matching the Ishq bhi tu verse. All six actual sources chosen/downloaded by user.",
+      "composition": "Upper warm wall keeps text above hand gesture. Final positions in lyrics_layout.json/text_placement_review.json supersede initial proposed lyric-region estimate. Fine white Urdu over pinned dark Roman, watermark fixed at1470; actual21phone stills plus revised11samples checked.",
+      "framing_motion": "Actual1080x1920first video stream, sourcein.15/speed1, no loop or missing duration. Five source/crop pairs plus three six-frame motion bursts actually inspected."
+    },
+    "notes": "No exception to hard gates. Samples do not certify recording device or exhaustive provenance. Gentle real camera motion retained, no artificial shake added. Initial aa retained with full hook visible at0; full supplied audio unchanged."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  }
+}

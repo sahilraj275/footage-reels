@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-08",
+  "title": "Tera Mera Rishta Purana ? Cloud and Memory Shotlist",
+  "duration": 37.780272,
+  "previous_reel": "NewSong_NameSoftly",
+  "analysis": {
+    "meaning": "Unexpected memory of a loved one brings longing, restlessness and a wish to be freed from the self.",
+    "story": "Heavy clouds open into solitary dusk, restless water and a final open horizon.",
+    "recording_artist_version": "Unverified; filename Hanan is not recording verification",
+    "lyric_method": "Prompt-free faster-whisper medium Hindi+Urdu, cross-check Tera Mera Rishta lyrics; final sung cut energy/onset refinement pending."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 4.94,
+      "lyrics": "Hai kya tadap",
+      "scene": "Cloud-wrapped mountain under large sculpted white clouds",
+      "source_url": "https://www.pexels.com/video/dramatic-clouds-over-scenic-mountain-landscape-40891258/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "previews/pexels_40891258.jpg",
+      "evidence_note": "Source-page dimensions; actual linked still inspected. Provisional strongest opener for scale/cloud depth; motion and time-compression not yet verified.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    },
+    {
+      "id": "S02",
+      "start": 4.94,
+      "end": 9.32,
+      "lyrics": "Hai yeh kaisi saza",
+      "scene": "Cloud spilling along a rocky mountain cliff",
+      "source_url": "https://www.pexels.com/video/a-video-of-clouds-on-the-side-of-a-mountain-cliff-4434270/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "previews/pexels_4434270.jpg",
+      "evidence_note": "Search-source page dimensions1080x1920; actual still inspected; hand-held tag. Motion/interval approval pending.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    },
+    {
+      "id": "S03",
+      "start": 9.32,
+      "end": 18.78,
+      "lyrics": "Tu kyun mujhe aaj yaad aa gaya",
+      "scene": "A person walking beneath peach sunset clouds and bare trees",
+      "source_url": "https://pixabay.com/videos/id-210786/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "previews/pixabay_210786.jpg",
+      "evidence_note": "Actual API native dimensions and thumbnail inspected; person occupies left foreground, clear cloud field above. Need actual interval without obstructing text.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    },
+    {
+      "id": "S04",
+      "start": 18.78,
+      "end": 23.44,
+      "lyrics": "Bechain din mere, bechain raat hai",
+      "scene": "Cloudy forested valley with a rushing mountain stream",
+      "source_url": "https://pixabay.com/videos/id-175977/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "previews/pixabay_175977.jpg",
+      "evidence_note": "Actual API native4Kportrait and thumbnail inspected. Moving stream supports restless lyric; camera vantage/full motion pending.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    },
+    {
+      "id": "S05",
+      "start": 23.44,
+      "end": 28,
+      "lyrics": "Kya main karun, kuch bata",
+      "scene": "Pink dusk sky over palms and an ordinary neighbourhood",
+      "source_url": "https://pixabay.com/videos/id-371211/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait",
+      "source_preference": "library",
+      "preview": "previews/371211.jpg",
+      "evidence_note": "Actual library file ffprobe4Kportrait19.966667s and2sframe inspected. Current catalogue title verified by actual pixels.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    },
+    {
+      "id": "S06",
+      "start": 28,
+      "end": 33.12,
+      "lyrics": "Hain mere paon hi khud meri bediyaan",
+      "scene": "Cloud reflections broken by ripples in water",
+      "source_url": "https://www.pexels.com/video/reflective-water-with-moving-clouds-36413324/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "previews/pexels_36413324.jpg",
+      "evidence_note": "Source page4Kportrait7s; actual still inspected. Enough nominal duration for5.12s; actual file/duration/motion verification pending.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    },
+    {
+      "id": "S07",
+      "start": 33.12,
+      "end": 37.780272,
+      "lyrics": "Mujhse mujhe tu chhuda",
+      "scene": "Open pink-blue sky over a quiet river and distant bridge",
+      "source_url": "https://pixabay.com/videos/id-367164/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait",
+      "source_preference": "library",
+      "preview": "previews/367164.jpg",
+      "evidence_note": "Actual library file ffprobe4Kportrait19.516667s and2sframe inspected. Broad empty sky suitable for dark Roman and fine Urdu.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    }
+  ],
+  "source_mix": {
+    "library": 2,
+    "fresh": 5
+  },
+  "typography": "typography_reference.json",
+  "status": "Await user website choices; no production render or source approval",
+  "opening_hook": "Provisional S01 strongest still composition; compare actual motion/first-second after original downloads",
+  "rejected": [
+    {
+      "id": "pexels:37337367",
+      "reason": "Actual source-page still is grey textured/fogged-looking surface; metadata fluffy cloud description did not establish desired sky."
+    },
+    {
+      "provider": "coverr",
+      "reason": "Portrait results NYC and castle did not fit the requested real clouds/solitude direction."
+    }
+  ],
+  "limitations": "Fresh candidates assessed at metadata/source-page still stage only. Do not claim full motion review, natural cloud speed or authenticity certification. Reject drone/time-compressed motion if discovered. All cuts approximate; full audio retained."
+}

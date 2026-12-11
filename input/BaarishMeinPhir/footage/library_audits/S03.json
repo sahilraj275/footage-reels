@@ -1,0 +1,62 @@
+{
+  "shot_id": "S03",
+  "shot_fingerprint": "8fa99f19d12594a2a8a98161b01c8cfa1e13140488be41ab1c9823a0293a46b8",
+  "catalog_sha256": "3325a446ed5125692e61e9fac47ad79f68e511dc30e9b735165795903f4ae855",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "OpenAI Codex, actual library sheets plus selected interval evidence, 2026-12-06",
+  "approved_index_fingerprint": "absent",
+  "inspected_sheets": [
+    "fc6e8ffe8fa87f872f8602bb55d4286aeb9f296ad23537fbc776cf3b42d2634a",
+    "eaf90038f9127b628ea591625d4722f4769fa75f27539f05aa2781da5d255aaf",
+    "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec",
+    "3c76612c31eb6c30e0e8c0d2cf32a2b569758ef233461554098a059cb660b08f",
+    "89d0a01f086810f1bb7177e4869e254c301e367bced6ec9be21cb1cef56644a5"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\home_window.jpg",
+      "sha256": "fc6e8ffe8fa87f872f8602bb55d4286aeb9f296ad23537fbc776cf3b42d2634a"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "eaf90038f9127b628ea591625d4722f4769fa75f27539f05aa2781da5d255aaf"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "3c76612c31eb6c30e0e8c0d2cf32a2b569758ef233461554098a059cb660b08f"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\sunset_sun.jpg",
+      "sha256": "89d0a01f086810f1bb7177e4869e254c301e367bced6ec9be21cb1cef56644a5"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:122354": "Contact sheet: bright white daylight curtains; weaker continuity with this evening room/light story.",
+    "pixabay:254617": "Contact sheet: high city overview with traffic; fails the close domestic ground-level direction.",
+    "pixabay:84910": "Contact sheet: blue glass close-up with little home context; not a night drive despite the old query name.",
+    "pixabay:86625": "Contact sheet: pale close-up rain/puddle texture, not a street-lamp setting despite the old query name.",
+    "pixabay:126924": "Contact sheet: artificial-looking arched moon-window scene; reject for the real-footage direction.",
+    "pixabay:233390": "Contact sheet: posed commercial-looking woman/phone/candle setup; not the quiet unoccupied room/table viewpoint sought.",
+    "pixabay:250395": "Contact sheet: illuminated monumental building under a crescent; not an ordinary home practical-light scene.",
+    "pixabay:189189": "Contact sheet: isolated purple-lit glass drops with little everyday context; not preferred to the contextual evening window."
+  },
+  "required_candidate_ids": [
+    "pixabay:122354",
+    "pixabay:254617",
+    "pixabay:84910",
+    "pixabay:86625",
+    "pixabay:126924",
+    "pixabay:233390",
+    "pixabay:250395",
+    "pixabay:189189"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit.",
+  "coverage_reason": "Selected local candidate passes the separate actual interval/crop/motion review. No online search or false remaining-gap audit is needed. Notes explicitly distinguish contact-sheet triage from interval approval.",
+  "selected_interval_reviews": "input\\BaarishMeinPhir\\footage\\reviews\\S03"
+}

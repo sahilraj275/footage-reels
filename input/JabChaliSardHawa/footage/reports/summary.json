@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "total_required_shots": 4,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 4,
+    "library": 0,
+    "approved": 4,
+    "rejected_candidates": 12,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "FINISHED_QA_REQUIRED",
+    "render_inputs_id": "491a5dca1c65f280a0fdfe4506576fccb8bd33d66d4f6bc15c62e0e1a3fda5bf",
+    "selection_id": "9f6a0e3a6b894427c3189f5bc1c72751c340e79f350bf03c8688899b6bc78959",
+    "output": "C:\\footage-reels\\output\\JabChaliSardHawa\\JabChaliSardHawa_render.mp4",
+    "pid": 7784
+  }
+}

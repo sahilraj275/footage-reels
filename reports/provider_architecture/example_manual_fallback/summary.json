@@ -1,0 +1,226 @@
+{
+  "summary": {
+    "total_required_shots": 6,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 0,
+    "library": 0,
+    "approved": 0,
+    "rejected_candidates": 0,
+    "missing_shots": 6,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "completion_percentage": 0.0
+  },
+  "missing": [
+    {
+      "shot_number": 1,
+      "shot_id": "R01",
+      "status": "MISSING_FOOTAGE",
+      "start": 0,
+      "end": 3.5,
+      "lyrics": "Kis tarah",
+      "required_duration": 3.5,
+      "emotional_intent": "quiet admiration",
+      "scene": "moon behind electrical wires",
+      "lighting": "night",
+      "palette": "muted charcoal sky and warm moon",
+      "perspective": "looking up from street",
+      "movement": "stationary slight human drift",
+      "requirements": "Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.",
+      "searches": [
+        {
+          "query": "moon power lines",
+          "url": "https://www.pexels.com/search/videos/moon%20power%20lines/"
+        },
+        {
+          "query": "moon residential wires",
+          "url": "https://www.pexels.com/search/videos/moon%20residential%20wires/"
+        },
+        {
+          "query": "moon rooftop night",
+          "url": "https://www.pexels.com/search/videos/moon%20rooftop%20night/"
+        }
+      ],
+      "expected_filename": "shot_01.mp4",
+      "place_in": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual",
+      "source_manifest": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual\\sources.csv",
+      "reason": "pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches"
+    },
+    {
+      "shot_number": 2,
+      "shot_id": "R02",
+      "status": "MISSING_FOOTAGE",
+      "start": 3.5,
+      "end": 5.9,
+      "lyrics": "Ishq muhabbat tumse hui",
+      "required_duration": 2.4,
+      "emotional_intent": "affection and warmth",
+      "scene": "sunset behind trees",
+      "lighting": "sunset",
+      "palette": "dusty orange and dark foliage",
+      "perspective": "ground level looking up",
+      "movement": "stationary",
+      "requirements": "Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.",
+      "searches": [
+        {
+          "query": "sunset tree branches",
+          "url": "https://www.pexels.com/search/videos/sunset%20tree%20branches/"
+        },
+        {
+          "query": "evening sun trees",
+          "url": "https://www.pexels.com/search/videos/evening%20sun%20trees/"
+        },
+        {
+          "query": "sunset residential garden",
+          "url": "https://www.pexels.com/search/videos/sunset%20residential%20garden/"
+        }
+      ],
+      "expected_filename": "shot_02.mp4",
+      "place_in": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual",
+      "source_manifest": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual\\sources.csv",
+      "reason": "pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches"
+    },
+    {
+      "shot_number": 3,
+      "shot_id": "R03",
+      "status": "MISSING_FOOTAGE",
+      "start": 5.9,
+      "end": 8.2,
+      "lyrics": "Dil ka khasara mera hua (visible text label)",
+      "required_duration": 2.3,
+      "emotional_intent": "an open moment becoming uncertain",
+      "scene": "clouds above streetlight",
+      "lighting": "late afternoon",
+      "palette": "natural blue grey and soft sunlight",
+      "perspective": "looking up from roadside",
+      "movement": "gentle handheld",
+      "requirements": "Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.",
+      "searches": [
+        {
+          "query": "clouds streetlight",
+          "url": "https://www.pexels.com/search/videos/clouds%20streetlight/"
+        },
+        {
+          "query": "sun behind clouds",
+          "url": "https://www.pexels.com/search/videos/sun%20behind%20clouds/"
+        },
+        {
+          "query": "sky residential trees",
+          "url": "https://www.pexels.com/search/videos/sky%20residential%20trees/"
+        }
+      ],
+      "expected_filename": "shot_03.mp4",
+      "place_in": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual",
+      "source_manifest": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual\\sources.csv",
+      "reason": "pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches"
+    },
+    {
+      "shot_number": 4,
+      "shot_id": "R04",
+      "status": "MISSING_FOOTAGE",
+      "start": 8.2,
+      "end": 10.1666666667,
+      "lyrics": "Ek tarfa tha pyaar mera (visible text label)",
+      "required_duration": 1.966667,
+      "emotional_intent": "distance and solitude",
+      "scene": "small moon above residential roof",
+      "lighting": "dusk",
+      "palette": "quiet grey sky and dark roof",
+      "perspective": "looking up beside house",
+      "movement": "stationary",
+      "requirements": "Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.",
+      "searches": [
+        {
+          "query": "moon residential rooftop",
+          "url": "https://www.pexels.com/search/videos/moon%20residential%20rooftop/"
+        },
+        {
+          "query": "moon house roof",
+          "url": "https://www.pexels.com/search/videos/moon%20house%20roof/"
+        },
+        {
+          "query": "evening moon building",
+          "url": "https://www.pexels.com/search/videos/evening%20moon%20building/"
+        }
+      ],
+      "expected_filename": "shot_04.mp4",
+      "place_in": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual",
+      "source_manifest": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual\\sources.csv",
+      "reason": "pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches"
+    },
+    {
+      "shot_number": 5,
+      "shot_id": "R05",
+      "status": "MISSING_FOOTAGE",
+      "start": 10.1666666667,
+      "end": 16.3,
+      "lyrics": "Tune kabhi socha na tha",
+      "required_duration": 6.133333,
+      "emotional_intent": "waiting and reflection",
+      "scene": "lamp under courtyard roof",
+      "lighting": "night",
+      "palette": "warm practical lamp in natural darkness",
+      "perspective": "eye level from courtyard",
+      "movement": "near stationary",
+      "requirements": "Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.",
+      "searches": [
+        {
+          "query": "courtyard lamp night",
+          "url": "https://www.pexels.com/search/videos/courtyard%20lamp%20night/"
+        },
+        {
+          "query": "outdoor lamp roof",
+          "url": "https://www.pexels.com/search/videos/outdoor%20lamp%20roof/"
+        },
+        {
+          "query": "warm garden light",
+          "url": "https://www.pexels.com/search/videos/warm%20garden%20light/"
+        }
+      ],
+      "expected_filename": "shot_05.mp4",
+      "place_in": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual",
+      "source_manifest": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual\\sources.csv",
+      "reason": "pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches"
+    },
+    {
+      "shot_number": 6,
+      "shot_id": "R06",
+      "status": "MISSING_FOOTAGE",
+      "start": 16.3,
+      "end": 20.7333333333,
+      "lyrics": "Toote ga dil har dafa",
+      "required_duration": 4.433333,
+      "emotional_intent": "moving on while the feeling remains",
+      "scene": "night road through windshield",
+      "lighting": "night",
+      "palette": "dark road with sparse warm lights and blue dashboard",
+      "perspective": "inside passenger seat",
+      "movement": "smooth vehicle motion",
+      "requirements": "Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.",
+      "searches": [
+        {
+          "query": "night drive windshield",
+          "url": "https://www.pexels.com/search/videos/night%20drive%20windshield/"
+        },
+        {
+          "query": "car interior night road",
+          "url": "https://www.pexels.com/search/videos/car%20interior%20night%20road/"
+        },
+        {
+          "query": "passenger view night",
+          "url": "https://www.pexels.com/search/videos/passenger%20view%20night/"
+        }
+      ],
+      "expected_filename": "shot_06.mp4",
+      "place_in": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual",
+      "source_manifest": "C:\\footage-reels\\input\\ExampleSong\\footage\\manual\\sources.csv",
+      "reason": "pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches"
+    }
+  ],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "BLOCKED_MISSING_APPROVALS"
+  }
+}

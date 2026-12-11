@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+  "source_id": "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+  "provider": "manual",
+  "footage_id": "ba1ee9bfe8bdf66fc88254f8c11d47bb",
+  "title": "Sunlight crossing a quiet staircase",
+  "description": "Sunlight crossing a quiet staircase",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/elegant-vintage-staircase-with-sunlit-shadows-37410234/",
+  "duration": 10.01,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_05.mp4",
+  "md5": "ba1ee9bfe8bdf66fc88254f8c11d47bb",
+  "sha256": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

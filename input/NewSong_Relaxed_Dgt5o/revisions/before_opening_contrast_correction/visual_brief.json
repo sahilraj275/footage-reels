@@ -1,0 +1,112 @@
+{
+  "title": "Phir Na Aisi Raat Aayegi - Kya Yeh Mumkin Hai",
+  "duration": 29.653288,
+  "previous_reel": "JabChaliSardHawa",
+  "analysis": {
+    "meaning": "Hope that the beloved may return the same affection, accept an embrace and look back with love.",
+    "lyrical_context": "Offline medium Hindi and Urdu agree on the four complete sung lines; eight shorter Urdu phrases retain readable size. Original composition identified from published lyric and official T-Series credits; downloaded recording version unverified.",
+    "emotional_progression": "Warm birds and reflection, quiet passenger view, glimmering shore, still open sea.",
+    "musical_intensity": "Phrase onsets supported by Hindi/Urdu word timestamps; no claim of independent auditory performance review. Preserve all29.653288s.",
+    "nostalgia": "A personal remembered journey and water at the end of day.",
+    "romantic_melancholic_atmosphere": "Tender yearning with hope rather than forced darkness.",
+    "story": "A hopeful look across water becomes a quiet journey and returns to the evening horizon."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 7.5,
+      "lyrics": "Kya yeh mumkin hai kabhi tum mere ho paaoge",
+      "emotional_intent": "Tender hope that affection will be reciprocated",
+      "scene": "Small birds around a boat, warm sun and its reflection on a hazy river",
+      "lighting": "Natural warm hazy sunset or dawn",
+      "palette": "Restrained peach sky and warm reflections over natural water",
+      "perspective": "Personally observed river, passenger railing and ground-level shore",
+      "movement": "Natural birds and water movement, restrained handheld or genuine passenger travel",
+      "lyric_region": [
+        0.12,
+        0.36,
+        0.88,
+        0.55
+      ],
+      "search_queries": [
+        "india sunset birds river",
+        "mumbai sunset passenger railing",
+        "india warm sea reflection"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S02",
+      "start": 7.5,
+      "end": 15.08,
+      "lyrics": "Main yeh baahein khol doonga tum gale lag jaaoge",
+      "emotional_intent": "Tender hope that affection will be reciprocated",
+      "scene": "Soft peach sky and water behind silhouetted train-side railing",
+      "lighting": "Natural warm hazy sunset or dawn",
+      "palette": "Restrained peach sky and warm reflections over natural water",
+      "perspective": "Personally observed river, passenger railing and ground-level shore",
+      "movement": "Natural birds and water movement, restrained handheld or genuine passenger travel",
+      "lyric_region": [
+        0.12,
+        0.36,
+        0.88,
+        0.55
+      ],
+      "search_queries": [
+        "india sunset birds river",
+        "mumbai sunset passenger railing",
+        "india warm sea reflection"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S03",
+      "start": 15.08,
+      "end": 22.64,
+      "lyrics": "Jis tarah ummeed se dekhta hoon main tumhe",
+      "emotional_intent": "Tender hope that affection will be reciprocated",
+      "scene": "Sun and a shimmering path of light on gentle shore waves",
+      "lighting": "Natural warm hazy sunset or dawn",
+      "palette": "Restrained peach sky and warm reflections over natural water",
+      "perspective": "Personally observed river, passenger railing and ground-level shore",
+      "movement": "Natural birds and water movement, restrained handheld or genuine passenger travel",
+      "lyric_region": [
+        0.12,
+        0.12,
+        0.88,
+        0.27
+      ],
+      "search_queries": [
+        "india sunset birds river",
+        "mumbai sunset passenger railing",
+        "india warm sea reflection"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S04",
+      "start": 22.64,
+      "end": 29.653288,
+      "lyrics": "Tum mujhe bhi us nazar se dekhne lag jaaoge",
+      "emotional_intent": "Tender hope that affection will be reciprocated",
+      "scene": "Small low sun above calm sea and a distant shoreline",
+      "lighting": "Natural warm hazy sunset or dawn",
+      "palette": "Restrained peach sky and warm reflections over natural water",
+      "perspective": "Personally observed river, passenger railing and ground-level shore",
+      "movement": "Natural birds and water movement, restrained handheld or genuine passenger travel",
+      "lyric_region": [
+        0.12,
+        0.12,
+        0.88,
+        0.27
+      ],
+      "search_queries": [
+        "india sunset birds river",
+        "mumbai sunset passenger railing",
+        "india warm sea reflection"
+      ],
+      "source_preference": "library"
+    }
+  ]
+}

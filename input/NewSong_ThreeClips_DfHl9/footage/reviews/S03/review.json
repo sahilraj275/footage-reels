@@ -1,0 +1,51 @@
+{
+  "evidence_id": "6ef3dfb974422a5bd0f4bfa6134bf2e230a22f19c86f5f4d1b8ec15407d7e165",
+  "clip_sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+  "shot_fingerprint": "f867bc4de739565f81777dc78d8a9678e0d992498e585a656fa8cf16825d2cc1",
+  "reviewer": "Codex actual5context/crop pairs and18ordered temporal samples per source, plus9composed phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 5
+  },
+  "observations": {
+    "authenticity": "Small moon behind clouds above green trees, ordinary upward viewpoint. Natural leaves and coherent handheld drift; no detached fantasy moon or observed synthetic signs. Compressed576pdetail explicitly disclosed and approved.",
+    "reference_similarity": "Personal night-time sky and garden views reflect intimate user screenshot composition; exact supplied files requested.",
+    "emotional_relevance": "Calm devotion in the sung phrase, intimate upward night scene.",
+    "composition": "All10context/crop frames and finalphone layout checked, central subjects retained; upper clear lyric band avoids moon and fixed watermark.",
+    "framing_motion": "Native576x1024, genuine sampled gentle movement. Native1080rule fails, separately authorized exact-byte upscaling; lower motion/detail score retained."
+  },
+  "notes": "Original URL/country/device/licence not established. Sparse sampled review does not establish provenance or prove all frames free of brief defects. No audio from video sources enters output."
+}

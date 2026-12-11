@@ -1,0 +1,42 @@
+{
+  "shot_id": "S01",
+  "shot_fingerprint": "a5c198d78f6083d449343cb5de24b0f78af2f1c2951761efa54c206029fb09ed",
+  "catalog_sha256": "5f9d1df57667d9cd7e70f62bab17abae072ed239a5108b0eff569a00372093bb",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual library contact-sheet inspection",
+  "approved_index_fingerprint": "2b7e9f9dde9eee290e653f9879fab572c75ac805e7e98907f28d5a2810b4e3c9",
+  "inspected_sheets": [
+    "56600595c529a7277d41f7e6c1d31e53604b4f6b7e228f0a6e95364bde84a521",
+    "d9870d302611a6f14932c00cb00abda725a90ada532596e247ca651a9a94bd64",
+    "da096a764ec00f34fab9df5ea4a763362e1c9d510d4f10963cb68ebb86b3214b"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\flowers.jpg",
+      "sha256": "56600595c529a7277d41f7e6c1d31e53604b4f6b7e228f0a6e95364bde84a521"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\home_window.jpg",
+      "sha256": "d9870d302611a6f14932c00cb00abda725a90ada532596e247ca651a9a94bd64"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "da096a764ec00f34fab9df5ea4a763362e1c9d510d4f10963cb68ebb86b3214b"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:122354": "Home/window sheet: indoor white curtain, not outdoor seed heads or meadow grasses.",
+    "pixabay:168313": "Rain/water sheet: rain drops on glass, wrong texture/weather for soft sunlit grass.",
+    "pixabay:163869": "Flower sheet: pink lotus over pond, does not match the supplied grass/reference scene.",
+    "pixabay:137702": "Trees/nature sheet: foggy park bench and leaves, wrong main subject/composition for the close grass concept."
+  },
+  "required_candidate_ids": [
+    "pixabay:122354",
+    "pixabay:168313",
+    "pixabay:163869",
+    "pixabay:137702"
+  ],
+  "library_sufficient": false,
+  "gap_reason": "Library sheets have no matching gently moving sunlit meadow/foxtail grass shot. Trees, flowers and sunset sheets also inspected; none matches this reference scene. No candidate is promoted from metadata alone.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

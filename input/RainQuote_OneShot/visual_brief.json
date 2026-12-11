@@ -1,0 +1,31 @@
+{
+  "title": "Rain quote — Give it your all",
+  "duration": 11.681043,
+  "previous_reel": "KisHaqSe",
+  "analysis": {
+    "meaning": "The user's exact English quote asks the viewer to try wholeheartedly, then release the outcome.",
+    "lyrical_context": "Quote-only reel. Hindi/Urdu ASR of the supplied recording is unreliable; no sung lyric or singer is asserted and none will be displayed.",
+    "emotional_progression": "The full quote remains fixed. Unbroken heavy rain creates a quiet release without a literal acted gesture.",
+    "musical_intensity": "Source identity and detailed vocal meaning unverified. Preserve the complete11.681043-second file and use no beat-dependent cuts.",
+    "nostalgia": "Looking out from shelter into a real neighbourhood rainstorm at night.",
+    "romantic_melancholic_atmosphere": "Quiet acceptance, darkness, silver rain and fine warm-gold handwriting, as in the user reference.",
+    "story": "A person watches heavy rain outside while the quote stays still; one continuous shot, no people or montage."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 11.681043,
+      "lyrics": "Give it your all,\nAnd then let it go.",
+      "emotional_intent": "Letting go after giving your best; on-screen words are the supplied English quote only.",
+      "scene": "Heavy rain falling through open air at night, lit by a real exterior light, with a small roof edge or ordinary neighbourhood context; no roof-drip closeup.",
+      "lighting": "Dark night with backlit silver rain streaks and natural exposure, large dark negative space around the quote.",
+      "palette": "Near-black night and pale silver rain; muted gold English quote as supplied in reference.",
+      "perspective": "Stationary sheltered eye-level or look-up camera looking outside into rain.",
+      "movement": "Dense naturally falling rain, with possible gentle wind gust; no synthetic rain overlay, time-lapse, conspicuous camera move or cuts.",
+      "lyric_region": [0.29, 0.37, 0.71, 0.46],
+      "source_preference": "online",
+      "search_queries": ["heavy rain night", "rain streetlight night", "night rain rooftop"]
+    }
+  ]
+}

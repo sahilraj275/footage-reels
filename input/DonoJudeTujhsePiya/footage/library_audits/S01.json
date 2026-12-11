@@ -1,0 +1,65 @@
+{
+  "shot_id": "S01",
+  "shot_fingerprint": "f6605b3c4f3f6445261004a4770af6ddd9bad10b608033a996571ed33fd19abe",
+  "catalog_sha256": "e34be08f3bef09f3bbf99b4c56459a964ed1dc0ef60b10961443ab5ed66af28e",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual seven library contact-sheet inspection",
+  "approved_index_fingerprint": "a2b135d6a7c86ba2b33e67aeabdefe945a01607978127fbba640a153965c4955",
+  "inspected_sheets": [
+    "d9870d302611a6f14932c00cb00abda725a90ada532596e247ca651a9a94bd64",
+    "1f27bb1328b647711977c13e2c4e5b50fab30c745a1a55156474cc5ec10707b5",
+    "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05",
+    "193808afe1d887982f8c37e5e53a37c5248ac47d8ea58c0abeb397309d07ac56",
+    "da096a764ec00f34fab9df5ea4a763362e1c9d510d4f10963cb68ebb86b3214b",
+    "86784c033e2d125ee543137a9abbfd49ab4c1df1f20f7319d82da4bb016b03ee"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\home_window.jpg",
+      "sha256": "d9870d302611a6f14932c00cb00abda725a90ada532596e247ca651a9a94bd64"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "1f27bb1328b647711977c13e2c4e5b50fab30c745a1a55156474cc5ec10707b5"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "193808afe1d887982f8c37e5e53a37c5248ac47d8ea58c0abeb397309d07ac56"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "da096a764ec00f34fab9df5ea4a763362e1c9d510d4f10963cb68ebb86b3214b"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\sunset_sun.jpg",
+      "sha256": "86784c033e2d125ee543137a9abbfd49ab4c1df1f20f7319d82da4bb016b03ee"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:227907": "Contact sheet: sun behind leafy canopy; visually relevant but planned online slot calls for fresh equivalent.",
+    "pixabay:64930": "Contact sheet: close foreground leaves against bright sky; potential nature texture, different framing from opener.",
+    "pixabay:172759": "Contact sheet: bright rain-wet balcony leaves, not the warm sunbeam/flowered balcony/path/lake view required.",
+    "pixabay:317868": "Contact sheet: moonlit sea and cloudy sky, wrong scene for these green nature slots.",
+    "pixabay:345986": "Contact sheet: dry leaf litter on the ground, no forest footpath or clearing visible.",
+    "pixabay:128321": "Contact sheet: indoor curtain shadows on a pale wall; not outdoor canopy.",
+    "pixabay:221787": "Contact sheet: drooping willow against pale evening sky; no warm sunbeam opening.",
+    "pixabay:227567": "Contact sheet: small wave washing sunlit sand; no leafy canopy or lake birds."
+  },
+  "required_candidate_ids": [
+    "pixabay:227907",
+    "pixabay:64930",
+    "pixabay:172759",
+    "pixabay:317868",
+    "pixabay:345986",
+    "pixabay:128321",
+    "pixabay:221787",
+    "pixabay:227567"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "Planned four fresh online slots and two library slots; keep this slot fresh. Sheet observations recorded without claiming full clip review.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

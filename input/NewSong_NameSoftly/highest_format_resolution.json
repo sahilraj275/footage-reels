@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-08",
+  "user_clarification": "I have downloaded the highest format available there",
+  "actual_couple_probe": {
+    "width": 720,
+    "height": 1280,
+    "duration": "11.933333"
+  },
+  "actual_couple_sha256": "0ceb6130ee8ded7a10095d0a67be993dea1041ce24bc9d6491507ff144e11b25",
+  "repeat_download_requested": false,
+  "source_floor_changed": false,
+  "final_audio_duration": 15.024717,
+  "proposed_sources": [
+    "pixabay:216199",
+    "pexels:35625491",
+    "pixabay:227567"
+  ],
+  "media_rendered": false,
+  "media_synced": false,
+  "existing_source_bytes_preserved": true,
+  "note": "A three-source proposal using existing sharp footage resolves the source limitation; it is not final sequence or video approval."
+}

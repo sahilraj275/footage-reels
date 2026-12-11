@@ -1,0 +1,33 @@
+{
+  "operation": "Lossless H264 VUI/container metadata correction",
+  "input_sha256": "ab387464d1396682d19f4aa0b5facc257bd568b65106ffcd874f54c76cdd2749",
+  "output_sha256": "f6ded4fa861a2b24ab2da9eb8fab35c972b00e9c5ad7bd62d959ad647df38ff8",
+  "backup": "C:\\footage-reels\\output\\MohabbatKiRaahon\\MohabbatKiRaahon_before_metadata_ab387464d1.mp4",
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-threads",
+    "2",
+    "-i",
+    "C:\\footage-reels\\output\\MohabbatKiRaahon\\MohabbatKiRaahon_render.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c",
+    "copy",
+    "-bsf:v",
+    "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "C:\\footage-reels\\output\\MohabbatKiRaahon\\MohabbatKiRaahon_metadata_fixed.mp4"
+  ]
+}

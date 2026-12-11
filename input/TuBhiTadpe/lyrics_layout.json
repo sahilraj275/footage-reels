@@ -1,0 +1,410 @@
+[
+  [
+    0,
+    4.7,
+    [
+      {
+        "kind": "urp",
+        "text": "تو بھی تڑپے",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TU",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 2.9,
+        "end": 3.233,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "BHI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 3.233,
+        "end": 3.6,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TADPE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 3.6,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    4.7,
+    6.6,
+    [
+      {
+        "kind": "urp",
+        "text": "جیویں میں تڑپاں",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 4.7,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "JIVE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 4.7,
+        "end": 5.133,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MAIN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 5.133,
+        "end": 5.433,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TADPAN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 5.433,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    6.6,
+    8.333,
+    [
+      {
+        "kind": "urp",
+        "text": "تیرا دل نا لگے",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 6.6,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TERA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 6.6,
+        "end": 7.0,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DIL",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 7.0,
+        "end": 7.333,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "NA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 7.333,
+        "end": 7.433,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "LAGE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 7.433,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    8.333,
+    10.0,
+    [
+      {
+        "kind": "urp",
+        "text": "لگے زہن وی نا",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 8.333,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "LAGE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 8.333,
+        "end": 8.633,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "ZEHAN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 8.633,
+        "end": 9.133,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "VI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 9.133,
+        "end": 9.4,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "NA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 9.4,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    10.0,
+    11.533,
+    [
+      {
+        "kind": "urp",
+        "text": "بچیا کی ہُن",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 10.0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "BACHEYA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 10.0,
+        "end": 10.833,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 10.833,
+        "end": 11.033,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HUN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 11.033,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    11.533,
+    13.433,
+    [
+      {
+        "kind": "urp",
+        "text": "کچھ کہن نو ہاں",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 11.533,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "KUCH",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 11.533,
+        "end": 12.033,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KEHN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 12.033,
+        "end": 12.533,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "NU",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 12.533,
+        "end": 12.833,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HAAN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 12.833,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    13.433,
+    15.233,
+    [
+      {
+        "kind": "urp",
+        "text": "دل دھڑکے نا تے",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 13.433,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "DIL",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 13.433,
+        "end": 13.833,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DHADKE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 13.833,
+        "end": 14.433,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "NA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 14.433,
+        "end": 14.933,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 14.933,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    15.233,
+    null,
+    [
+      {
+        "kind": "urp",
+        "text": "میں مر جاں",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 15.233,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MAIN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 15.233,
+        "end": 15.633,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MAR",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 15.633,
+        "end": 16.0,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "JAA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 16.0,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ]
+]

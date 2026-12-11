@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-08",
+  "completed_at_utc": "2026-12-08T05:32:22.875943+00:00",
+  "reels": 11,
+  "files": 22,
+  "drive_folder_copy_verified": true,
+  "cloud_upload_independently_confirmed": false,
+  "media_changed": false,
+  "rows": [
+    {
+      "folder": "IshqMohabbat_SunsetToNight",
+      "title": "Alvida Alvida Lyrics | Ishq Mohabbat Tumse Hui | Dar-e-Nijaat OST",
+      "validation": {
+        "title_characters": 65,
+        "caption_characters": 481,
+        "description_characters": 508,
+        "tag_characters": 161,
+        "primary_keyword": "Ishq Mohabbat Tumse Hui",
+        "ig_keyword_position": 47
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1314,
+          "sha256": "5d9ff3824ff0c0e8f93a6d99a72b56385458a3b55630e372ab164acb45614a79",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1450,
+          "sha256": "2dba00a62da9746f186f8d11f98e3640b1e8507563f41d4e26fa40f1aead05ad",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    },
+    {
+      "folder": "TereLayiGulab_RosesToStars",
+      "title": "Alfaaz Lyrics | Tere Layi Gulab Ve | Punjabi Love Song",
+      "validation": {
+        "title_characters": 54,
+        "caption_characters": 419,
+        "description_characters": 465,
+        "tag_characters": 157,
+        "primary_keyword": "Tere Layi Gulab Ve",
+        "ig_keyword_position": 49
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1267,
+          "sha256": "aa3d3965724562c8a1dfc118bb90c1943fab036b88e5667a00afe3f29f59adbf",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1402,
+          "sha256": "9fd74778597982bfdb55cfe1bc714d99f4e3d3e02687497906724e380f874ff1",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    },
+    {
+      "folder": "AashiqDil_LookingUp",
+      "title": "Mann Mera Lyrics | Aashiq Dil Tera Purana Hai Yeh | Night Walk Edit",
+      "validation": {
+        "title_characters": 67,
+        "caption_characters": 427,
+        "description_characters": 476,
+        "tag_characters": 172,
+        "primary_keyword": "Aashiq Dil Tera Purana",
+        "ig_keyword_position": 43
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1234,
+          "sha256": "477e5a3de7b4dd70127af579af60e5b2124b4edbb28a69dbbe7a757bd8918f12",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1409,
+          "sha256": "b80adfa59d1121b0390925cd83d01cc61d4e784c6e3090717798c286afeef80b",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    },
+    {
+      "folder": "PhirSe_RainToNight",
+      "title": "Phir Se Aansu Aankh Mein Aaye Lyrics | Jaane Wala Hai | Urdu Edit",
+      "validation": {
+        "title_characters": 65,
+        "caption_characters": 426,
+        "description_characters": 452,
+        "tag_characters": 191,
+        "primary_keyword": "Phir Se Aansu Aankh Mein Aaye",
+        "ig_keyword_position": 47
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1295,
+          "sha256": "efd8d87c62f10e64b2804a58407c5d93cab27994b16445d93ed1ea8af304a65b",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1478,
+          "sha256": "58ba33221dd720491dd1a841e564bd9c01365562cb70955368148cdba1100c59",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    },
+    {
+      "folder": "TereBadle_RainAndWarmth",
+      "title": "Tere Badle Mein Ro Leta Lyrics | Mujhe Teri Mohabbat Ka Sahara",
+      "validation": {
+        "title_characters": 62,
+        "caption_characters": 572,
+        "description_characters": 603,
+        "tag_characters": 175,
+        "primary_keyword": "Tere Badle Mein Ro Leta",
+        "ig_keyword_position": 46
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1433,
+          "sha256": "9c74bc601378d2aa9a55da4b1e475c1c4f25a9772efec45b951593026539eb5f",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1576,
+          "sha256": "fc54992d46a48efa7098031f6130de30ba767cb3342df382b200c2cc15b3fecc",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    },
+    {
+      "folder": "WohBaharein_NightsWeShared",
+      "title": "Woh Baharein Woh Chandni Raatein Lyrics | Tum Mujhe Yun Bhula Na Paoge",
+      "validation": {
+        "title_characters": 70,
+        "caption_characters": 574,
+        "description_characters": 596,
+        "tag_characters": 201,
+        "primary_keyword": "Woh Baharein Woh Chandni Raatein",
+        "ig_keyword_position": 45
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1413,
+          "sha256": "2b97e7f046573bfdcae9fb14c49c9735c7b54d6b78a6f2a8351aaafafb636529",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1580,
+          "sha256": "1290d8ee551cb993585e2fa2a2fb0dd7a89bb53a6fc65b68cdf05fdfd3ed4513",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    },
+    {
+      "folder": "BaarishMeinPhir_AWishInTheRain",
+      "title": "Baarish Mein Phir Lyrics | Thehro Na Palkon Pe | Saahel Song Edit",
+      "validation": {
+        "title_characters": 65,
+        "caption_characters": 477,
+        "description_characters": 516,
+        "tag_characters": 179,
+        "primary_keyword": "Baarish Mein Phir",
+        "ig_keyword_position": 49
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1415,
+          "sha256": "7d12362ce22637d5132894be8bc93702e1e8149903a4efd7ed7ef6405185eecb",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1564,
+          "sha256": "46c943e53cf296d475ea4292d6a574404de7f46a3ed34fa7c9c6f320830ecd13",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    },
+    {
+      "folder": "KisHaqSe_AGentleGoodbye",
+      "title": "Tumhein Rokun To Kis Haq Se Lyrics | A Gentle Goodbye | Urdu Edit",
+      "validation": {
+        "title_characters": 65,
+        "caption_characters": 361,
+        "description_characters": 409,
+        "tag_characters": 166,
+        "primary_keyword": "Tumhein Rokun To Kis Haq Se",
+        "ig_keyword_position": 44
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1251,
+          "sha256": "ec0e7a6694dd36a2c3f8b5b6995c2a9cfd2ba3f5d4ecc04229f4b401587b5a25",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1352,
+          "sha256": "7b00a5bd6fa337798a4d26f2f5c93511ebc2a34f99cf0059d57d2d06f3c04ee3",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    },
+    {
+      "folder": "GiveItYourAll_HeavyRain",
+      "title": "Give It Your All, And Then Let It Go | Letting Go Quote",
+      "validation": {
+        "title_characters": 55,
+        "caption_characters": 395,
+        "description_characters": 417,
+        "tag_characters": 164,
+        "primary_keyword": "Give It Your All",
+        "ig_keyword_position": 45
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1246,
+          "sha256": "28637fa8e10d81e4fea45659aa841d48ee10cef909c9d9775106d5f7f4c9568e",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1381,
+          "sha256": "85bac82ae94b7eb92e095876e3703da3ac5b64b36c7eeb59b9ca72546c2cbb9e",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    },
+    {
+      "folder": "YourPath_StopStressing",
+      "title": "Your Path Is Already Planned, Stop Stressing | Trust the Journey",
+      "validation": {
+        "title_characters": 64,
+        "caption_characters": 410,
+        "description_characters": 422,
+        "tag_characters": 170,
+        "primary_keyword": "Your Path Is Already Planned",
+        "ig_keyword_position": 50
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1304,
+          "sha256": "3e48fad74ef4fd2cdb5e3a9de48c7f91f37f149c7f92f21694e1d41f9e6cb448",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1429,
+          "sha256": "f19656322f276f5f6ac878651fc4674b1f0bb82cfaea6bb20eec07e1b265bbe3",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    },
+    {
+      "folder": "DonoJudeTujhsePiya_WideTravel",
+      "title": "Tera Mera Hai Pyar Amar Lyrics | Dono Jude Tujhse Piya | Ishq Murshid",
+      "validation": {
+        "title_characters": 69,
+        "caption_characters": 542,
+        "description_characters": 585,
+        "tag_characters": 183,
+        "primary_keyword": "Tera Mera Hai Pyar Amar",
+        "ig_keyword_position": 50
+      },
+      "files": [
+        {
+          "file": "Instagram_Reels.txt",
+          "bytes": 1474,
+          "sha256": "657e338c32845ec7ce163b838f96dee70674ec81954fa0fadead6d42cf5c71c2",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        },
+        {
+          "file": "YouTube_Shorts.txt",
+          "bytes": 1592,
+          "sha256": "369f12f9bddf41870ad10649ceddc38715da32f2f8e52ee26c07b9ac1c9504f0",
+          "desktop_verified": true,
+          "drive_folder_verified": true
+        }
+      ]
+    }
+  ],
+  "catalog_sha256": "53043add15c18d71a898a7b0d33f6e55b37bb72ac1e122fca72a532699e0507d"
+}

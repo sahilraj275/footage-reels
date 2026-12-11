@@ -1,0 +1,12 @@
+{
+  "status": "REJECTED_SOURCE_RESOLUTION",
+  "probe": {
+    "width": 720,
+    "height": 1280,
+    "duration": 11.933333,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "sha256": "0ceb6130ee8ded7a10095d0a67be993dea1041ce24bc9d6491507ff144e11b25",
+  "reason": "Actual720x1280, below native1080x1920; do not upscale to pass the source gate."
+}

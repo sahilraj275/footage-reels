@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:decbd5da5a89fc84d4057b25e39bca55",
+  "source_id": "manual:decbd5da5a89fc84d4057b25e39bca55",
+  "provider": "manual",
+  "footage_id": "decbd5da5a89fc84d4057b25e39bca55",
+  "title": "Sunset Over Mumbai's Iconic Coastline",
+  "description": "Sunset Over Mumbai's Iconic Coastline",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/sunset-over-mumbai-s-iconic-coastline-28955423/",
+  "duration": 24.3,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Deepti Parmar",
+  "creator": {
+    "name": "Deepti Parmar"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Deepti Parmar"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_04.mp4",
+  "md5": "decbd5da5a89fc84d4057b25e39bca55",
+  "sha256": "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

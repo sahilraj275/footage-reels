@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "configuration_snapshot_id": "57b07624ca3c431c786df6f6819999e4feafd005d3bc5b1e812f258844f97bfd",
+  "configuration_version": "2026-12-09.1",
+  "plan_fingerprint": "2a5dafc50516c998c309f6d14531192aaaa1388a357eae0b952ce40a78f45d4b",
+  "renderer": "C:\\footage-reels\\engine\\render_jab_chali_sard_hawa.py",
+  "renderer_sha256": "e6594ed056fa4c8566a3a21b45b962af73541fda11b477105847bcd16e6c6fd6",
+  "audio_sha256": "8e9ec32eaca49d1d6e61ecb82f0f0810bdbcf1e8fbe7c2902fd087275c6a2899",
+  "audio_duration_seconds": 26.495374,
+  "frame_count": 795,
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "count_rule": "ceil(audio_duration_seconds * fps)"
+  },
+  "random_seed": 7,
+  "parameters": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "look": "moody_cinema",
+    "seeds": [
+      7
+    ],
+    "flags": {
+      "-v": [
+        "error",
+        "error",
+        "error",
+        "error"
+      ],
+      "-threads": [
+        "2",
+        "2"
+      ],
+      "-filter_threads": [
+        "1"
+      ],
+      "-map": [
+        "0:v:0",
+        "0:v",
+        "1:a"
+      ],
+      "-an": [
+        "-sn"
+      ],
+      "-sn": [
+        "-dn"
+      ],
+      "-dn": [
+        "-vf"
+      ],
+      "-f": [
+        "rawvideo",
+        "rawvideo"
+      ],
+      "-pix_fmt": [
+        "rgb24",
+        "rgb24",
+        "yuv420p"
+      ],
+      "-show_entries": [
+        "format=duration",
+        "stream=width,height"
+      ],
+      "-of": [
+        "csv=p=0",
+        "csv=p=0"
+      ],
+      "-y": [
+        "-threads"
+      ],
+      "-i": [
+        "-"
+      ],
+      "-": [
+        "-i"
+      ],
+      "-vf": [
+        "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+      ],
+      "-c:v": [
+        "libx264"
+      ],
+      "-crf": [
+        "15"
+      ],
+      "-preset": [
+        "slow"
+      ],
+      "-colorspace": [
+        "bt709"
+      ],
+      "-color_primaries": [
+        "bt709"
+      ],
+      "-color_trc": [
+        "bt709"
+      ],
+      "-c:a": [
+        "aac"
+      ],
+      "-b:a": [
+        "256k"
+      ],
+      "-threads:v": [
+        "2"
+      ],
+      "-select_streams": [
+        "v:0"
+      ]
+    },
+    "saved_effects": {
+      "PUSH": 0.07,
+      "SAT": {},
+      "LOOP_OUT": 0.36,
+      "LOOP_IN": 0.2
+    }
+  },
+  "runtime": {
+    "python": "3.10.7",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "Pillow": "11.1.0",
+      "opencv-python": null,
+      "opencv-python-headless": "5.0.0.93",
+      "faster-whisper": "1.2.1"
+    },
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "fonts": {
+      "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+      "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+    },
+    "text_browser": {
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+      "installed_version_directories": [
+        "158.0.4370.61"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 9.0,
+      "candidate_id": "manual:c42f366fefad06e220e9a9738c7cc1fe",
+      "source_id": "manual:c42f366fefad06e220e9a9738c7cc1fe",
+      "source_path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_01.mp4",
+      "source_sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+      "in_point": 0.2,
+      "source_end": 9.2,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "7b54e6d1fd2b442e944d8f7a4e90a1fa64e8fad09c5403b416dc711414f7307c",
+      "score": 91
+    },
+    {
+      "id": "S02",
+      "start": 9.0,
+      "end": 14.62,
+      "candidate_id": "manual:e9bf85e5eed5a38adefbd78feff79126",
+      "source_id": "manual:e9bf85e5eed5a38adefbd78feff79126",
+      "source_path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_02.mp4",
+      "source_sha256": "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+      "in_point": 0.2,
+      "source_end": 5.82,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "c71b4f9f7e649b5eaf349f5840c531fa76981c45dcb06afd513f8eb861cb5fa4",
+      "score": 88
+    },
+    {
+      "id": "S03",
+      "start": 14.62,
+      "end": 19.02,
+      "candidate_id": "manual:603b0419c81fbe3105ce5fd8a7497cae",
+      "source_id": "manual:603b0419c81fbe3105ce5fd8a7497cae",
+      "source_path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_03.mp4",
+      "source_sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+      "in_point": 0.3,
+      "source_end": 4.7,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "4b2c1a1f0ae91632e1dc57b4e3929e571f331360d25248708257ec3a22e4a3a9",
+      "score": 89
+    },
+    {
+      "id": "S04",
+      "start": 19.02,
+      "end": 26.495374,
+      "candidate_id": "manual:ea6da072fa5e695842304e2e20f37c49",
+      "source_id": "manual:ea6da072fa5e695842304e2e20f37c49",
+      "source_path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_04.mp4",
+      "source_sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+      "in_point": 1.0,
+      "source_end": 8.475374,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "f3b3e5f15796be7d3e8b6626e4713567f2509c85d9cebbed46e65f94a0eb12d6",
+      "score": 90
+    }
+  ],
+  "render_inputs_id": "491a5dca1c65f280a0fdfe4506576fccb8bd33d66d4f6bc15c62e0e1a3fda5bf"
+}

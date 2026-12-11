@@ -1,0 +1,18 @@
+{
+  "user_approval": "give me the final video with lyrics on the screen and sync to the drive",
+  "date": "2026-12-07",
+  "files": {
+    "song.mp3": "d0a8691d38efded6e97b376642737942416b1790678833b5fa26b8b6cdb52187",
+    "lyrics_layout.json": "56eb94fe255c275752ca754e687b297cc5e441cfc1157390a17159542d75d5d2",
+    "verified_lyrics.txt": "e3bf509f2bf7caa629102a3a5d1d93113d927e42a01f08be74105e14224b6714",
+    "picks/01_mountains.mp4": "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b",
+    "picks/02_valley.mp4": "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b",
+    "picks/03_boat.mp4": "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+    "picks/04_sky.mp4": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+    "C:\\footage-reels\\input\\fonts\\BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+    "C:\\footage-reels\\input\\fonts\\NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd"
+  },
+  "preserve_preview_sources": true,
+  "audio_untouched": true,
+  "layout_refinement": "Mohabbat Urdu moved into clear sky after actual phone review; same established style."
+}

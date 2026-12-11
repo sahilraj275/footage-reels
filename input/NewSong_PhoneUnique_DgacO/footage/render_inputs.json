@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "configuration_snapshot_id": "2d9a391e3980d46e3940ed454ae031a00480af20a5c9870428f142f1b5f5aea0",
+  "configuration_version": "2026-12-08.3",
+  "plan_fingerprint": "7e5cd4b2633eec7911bf906bc70bafd88af9fda05e0ca98d81c7000a3c2ca559",
+  "renderer": "C:\\footage-reels\\engine\\render_ishqbhitu.py",
+  "renderer_sha256": "5ddddb70eb6411908afcbeb7c85c6768e248b8c8bb8cb17fa3053c423248f5d9",
+  "audio_sha256": "4c180047956bcc3b46ff0cdd3a730a5f682752276994b6030712eec17624f334",
+  "audio_duration_seconds": 26.123855,
+  "frame_count": 784,
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "count_rule": "ceil(audio_duration_seconds * fps)"
+  },
+  "random_seed": 7,
+  "parameters": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "look": "moody_cinema",
+    "seeds": [
+      7
+    ],
+    "flags": {
+      "-v": [
+        "error",
+        "error",
+        "error",
+        "error"
+      ],
+      "-threads": [
+        "2",
+        "2"
+      ],
+      "-filter_threads": [
+        "1"
+      ],
+      "-map": [
+        "0:v:0",
+        "0:v",
+        "1:a"
+      ],
+      "-an": [
+        "-sn"
+      ],
+      "-sn": [
+        "-dn"
+      ],
+      "-dn": [
+        "-vf"
+      ],
+      "-f": [
+        "rawvideo",
+        "rawvideo"
+      ],
+      "-pix_fmt": [
+        "rgb24",
+        "rgb24",
+        "yuv420p"
+      ],
+      "-show_entries": [
+        "format=duration",
+        "stream=width,height"
+      ],
+      "-of": [
+        "csv=p=0",
+        "csv=p=0"
+      ],
+      "-y": [
+        "-threads"
+      ],
+      "-i": [
+        "-"
+      ],
+      "-": [
+        "-i"
+      ],
+      "-vf": [
+        "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+      ],
+      "-c:v": [
+        "libx264"
+      ],
+      "-crf": [
+        "15"
+      ],
+      "-preset": [
+        "slow"
+      ],
+      "-colorspace": [
+        "bt709"
+      ],
+      "-color_primaries": [
+        "bt709"
+      ],
+      "-color_trc": [
+        "bt709"
+      ],
+      "-c:a": [
+        "aac"
+      ],
+      "-b:a": [
+        "256k"
+      ],
+      "-threads:v": [
+        "2"
+      ],
+      "-select_streams": [
+        "v:0"
+      ]
+    },
+    "saved_effects": {
+      "PUSH": 0.07,
+      "SAT": {},
+      "LOOP_OUT": 0.36,
+      "LOOP_IN": 0.2
+    }
+  },
+  "runtime": {
+    "python": "3.10.7",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "Pillow": "11.1.0",
+      "opencv-python": null,
+      "opencv-python-headless": "5.0.0.93",
+      "faster-whisper": "1.2.1"
+    },
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "fonts": {
+      "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+      "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+    },
+    "text_browser": {
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+      "installed_version_directories": [
+        "158.0.4370.61"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 4.6,
+      "candidate_id": "manual:526b3e16537cd25bbd4d9ed65616d783",
+      "source_id": "manual:526b3e16537cd25bbd4d9ed65616d783",
+      "source_path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_01.mp4",
+      "source_sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+      "in_point": 0.15,
+      "source_end": 4.75,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "7c0cb96a5064a4f350c35a8f5ba8f55de68f2b62ac35d8b5576967e2f16b8383",
+      "score": 93
+    },
+    {
+      "id": "S02",
+      "start": 4.6,
+      "end": 7.02,
+      "candidate_id": "manual:9e70358702605cfc6bac316c922222e5",
+      "source_id": "manual:9e70358702605cfc6bac316c922222e5",
+      "source_path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_02.mp4",
+      "source_sha256": "b70e45525fe9996b66ef3ca9efd16ce92fb440b3420f2d5ec28aa65f0bc96c4f",
+      "in_point": 0.15,
+      "source_end": 2.57,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "c6bb33b937d584763b015b8ce62dd9fc3d0aace40de187cc65bbe30e309ad80f",
+      "score": 93
+    },
+    {
+      "id": "S03",
+      "start": 7.02,
+      "end": 11.94,
+      "candidate_id": "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+      "source_id": "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+      "source_path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_03.mp4",
+      "source_sha256": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+      "in_point": 0.15,
+      "source_end": 5.07,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "682ae4025880fad24c57145ceec42320007a3b5f022d512f72dca6a19205bb88",
+      "score": 92
+    },
+    {
+      "id": "S04",
+      "start": 11.94,
+      "end": 16.8,
+      "candidate_id": "manual:c8e9411c0b528a82313b74da1f47d48c",
+      "source_id": "manual:c8e9411c0b528a82313b74da1f47d48c",
+      "source_path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_04.mp4",
+      "source_sha256": "4d21ec3c187b18f2f0e6aff6a027b247d0de0424fdd041e4d9ccf50eb01a728a",
+      "in_point": 0.15,
+      "source_end": 5.010000000000001,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "e41c02f8e87b0a1189034e971db23df6eb0295056ea04b4c22e7597b54520310",
+      "score": 92
+    },
+    {
+      "id": "S05",
+      "start": 16.8,
+      "end": 19.28,
+      "candidate_id": "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+      "source_id": "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+      "source_path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_05.mp4",
+      "source_sha256": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+      "in_point": 0.15,
+      "source_end": 2.63,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "231ab678d8b2b0c29c86968f26b453fe24d9525d0595e138683a25fbe5908255",
+      "score": 93
+    },
+    {
+      "id": "S06",
+      "start": 19.28,
+      "end": 26.123855,
+      "candidate_id": "manual:2e6058d40379eef6af5ea4d3725c112d",
+      "source_id": "manual:2e6058d40379eef6af5ea4d3725c112d",
+      "source_path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_06.mp4",
+      "source_sha256": "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d",
+      "in_point": 0.15,
+      "source_end": 6.993855,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "30b5d570dc4c8a7e1e68a47ace75ed2cd7534e2429c2f2d5937362dc9c83693c",
+      "score": 92
+    }
+  ],
+  "render_inputs_id": "a95b44713a0f3de730bb8b06c651147e71f5602eb13ab1b163c9db077c09afec"
+}

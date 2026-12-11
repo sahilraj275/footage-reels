@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:309761",
+  "source_id": "pixabay:309761",
+  "provider": "pixabay",
+  "footage_id": "309761",
+  "title": "Pixabay video 309761",
+  "description": "",
+  "tags": "duck, nature, october, water, lake, sky, reeds, season",
+  "preview_url": "https://cdn.pixabay.com/video/2025/10/14/309761_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2025/10/14/309761_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-309761/",
+  "duration": 23.933333,
+  "width": 2160,
+  "height": 3840,
+  "orientation": "vertical",
+  "author": "ValeriyPet-ko",
+  "creator": {
+    "name": "ValeriyPet-ko",
+    "id": 39318546
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya\\footage\\pixabay\\pixabay_309761.mp4",
+  "md5": "10b45097f84e7e11e1716fa237675d3b",
+  "sha256": "acf9e415a8e81be234400ce1bdf31a02d7fe64d9a7fe11d196ba7a1cfb59a53d"
+}

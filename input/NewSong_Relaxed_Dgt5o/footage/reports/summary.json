@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "total_required_shots": 4,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 4,
+    "library": 0,
+    "approved": 4,
+    "rejected_candidates": 0,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "FINISHED_QA_REQUIRED",
+    "render_inputs_id": "d7e14852a5ba65bf44736e38e43cf92440c9d2e327f747655c86c1e0af7d1903",
+    "selection_id": "66910b4235cbee12f8143e86e2f1c9c378c5d1b9549a98d1669a6a861d2b6dfb",
+    "output": "C:\\footage-reels\\output\\NewSong_Relaxed_Dgt5o\\typography_red_small_urdu_final\\KyaYehMumkinHai_RedSmallUrdu_UPLOAD.mp4",
+    "pid": 24284
+  }
+}

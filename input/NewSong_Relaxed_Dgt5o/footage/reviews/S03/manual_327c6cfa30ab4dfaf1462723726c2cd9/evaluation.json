@@ -1,0 +1,236 @@
+{
+  "candidate_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+  "source_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+  "shot_id": "S03",
+  "shot_fingerprint": "db6de1384bd13e17283701740734a44bc7d229420d5ff7df1124fb725fc1ccad",
+  "candidate": {
+    "candidate_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+    "source_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+    "provider": "manual",
+    "footage_id": "327c6cfa30ab4dfaf1462723726c2cd9",
+    "title": "Sun and a shimmering path of light on gentle shore waves",
+    "description": "Sun and a shimmering path of light on gentle shore waves",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/serene-sunset-over-gentle-ocean-waves-35462024/",
+    "duration": 12.266667,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "Loveena Lopes",
+    "creator": {
+      "name": "Loveena Lopes"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Loveena Lopes"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_03.mp4",
+    "md5": "327c6cfa30ab4dfaf1462723726c2cd9",
+    "sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "no_physical_scene_metadata_match; inspect content before considering",
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [],
+    "personal_context": [
+      "shore"
+    ],
+    "retrieval_priority": 3.0,
+    "visual_score": null
+  },
+  "score": 91,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_03.mp4",
+    "clip_sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+    "shot_id": "S03",
+    "shot_fingerprint": "db6de1384bd13e17283701740734a44bc7d229420d5ff7df1124fb725fc1ccad",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 12.266667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 7.56,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\00_context.jpg",
+        "sha256": "46b226104221927ef3ffc55555c3b535bec987994f9f78c8bf3e2d2775eda9bd",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\00_crop.jpg",
+        "sha256": "46b226104221927ef3ffc55555c3b535bec987994f9f78c8bf3e2d2775eda9bd",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\01_context.jpg",
+        "sha256": "481dd69ae0037a9b211040afac17859f64156201caf1074c0b8d01b748da68e5",
+        "time": 2.1075
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\01_crop.jpg",
+        "sha256": "481dd69ae0037a9b211040afac17859f64156201caf1074c0b8d01b748da68e5",
+        "time": 2.1075
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\02_context.jpg",
+        "sha256": "bf64b65691542f068807594e4036eb09d54002d2d65e890920efd0b9b83b5b5e",
+        "time": 3.975
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\02_crop.jpg",
+        "sha256": "bf64b65691542f068807594e4036eb09d54002d2d65e890920efd0b9b83b5b5e",
+        "time": 3.975
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\03_context.jpg",
+        "sha256": "587012624544fc91f1be12f48019dd5f735e495a6d82702fa03d4c31e71fbfed",
+        "time": 5.8425
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\03_crop.jpg",
+        "sha256": "587012624544fc91f1be12f48019dd5f735e495a6d82702fa03d4c31e71fbfed",
+        "time": 5.8425
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\04_context.jpg",
+        "sha256": "2900bb8eb7c3674bcb54562cb906910ba6f058aef9cdc686f8a430a19949a9c9",
+        "time": 7.71
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\04_crop.jpg",
+        "sha256": "2900bb8eb7c3674bcb54562cb906910ba6f058aef9cdc686f8a430a19949a9c9",
+        "time": 7.71
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\motion.jpg",
+      "sha256": "da9a73a8ec3f2ed65de3737c4fbd2f7c16c26f1d43752c568e422386a21161d0",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S03\\manual_327c6cfa30ab4dfaf1462723726c2cd9\\frames.jpg",
+      "sha256": "32accbaa8eb6eb5e32d78cdfe4d68918920a09b3f4a890d7ed4cc75ba6185f25"
+    },
+    "statistics": {
+      "luminance": 0.5683,
+      "temperature": 0.1024,
+      "clipped_white_fraction": 0.0018,
+      "lyric_region_contrast": 0.0359,
+      "lyric_edge_density": 0.0,
+      "sampled_motion_difference": 0.04
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "176ba7bf4743cf55bd0955b99ad4a63bc6f4c456fdc221ba726aff4800f945c1"
+  },
+  "review": {
+    "evidence_id": "176ba7bf4743cf55bd0955b99ad4a63bc6f4c456fdc221ba726aff4800f945c1",
+    "clip_sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+    "shot_fingerprint": "db6de1384bd13e17283701740734a44bc7d229420d5ff7df1124fb725fc1ccad",
+    "reviewer": "Codex actual5context/crop pairs and18ordered motion samples per shot plus25composed phone stills2026-12-10",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 22,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Advancing/receding waves, reflected light, floating boats and a brief running child are temporally coherent across five pairs and eighteen burst frames. Local sun/reflection highlights are small; surrounding exposure retains detail.",
+      "reference_similarity": "Human shore-level view with small boats and personal framing; sunlight on waves relates to reference water scene.",
+      "emotional_relevance": "Shimmering light and real shore life give the hopeful gaze a warm emotional lift.",
+      "composition": "Words at.15/.175 remain above the sun throughout inspected samples; child stays in lower frame and leaves, away from lyrics. Full phone stills show fine white Urdu and red words separate from glare.",
+      "framing_motion": "1080x1920 source.2-7.76s speed1. Gentle natural handheld tilt and normal waves; no timelapse, loop or freeze in samples."
+    },
+    "notes": "Actual sampled evidence inspection, not a continuous-playback/device/provenance certification. Preserve sparse-sample limits; encoded visual and technical QA required."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

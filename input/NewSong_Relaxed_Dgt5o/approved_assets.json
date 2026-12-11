@@ -1,0 +1,14 @@
+{
+  "authorization": "User downloaded shortlisted sources and requested final plus scoped cleanup; source/sequence review pending.",
+  "files": {
+    "song.mp3": "3b0e882e3ae1741599cd7fbebcb981d613fbd8c45a563bc24d8457c7d0dd4d2f",
+    "lyrics_layout.json": "edce0d115474a4d1828829c723e59c39a7c8e98b0a86327fec4fb161f73fb874",
+    "verified_lyrics.txt": "d099f755c9199175c4360b97d4c5b441764e3ac3ad6f48afed656de8ced99332",
+    "typography_override.json": "eb4fd6f5a6ec85fc69ba144a3dc8f68a6d8012afb9b35c59ba0a479400af1518",
+    "picks/shot_01.mp4": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+    "picks/shot_02.mp4": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+    "picks/shot_03.mp4": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+    "picks/shot_04.mp4": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3"
+  },
+  "visual_qa": "PASSED actual source/motion and25phone composition review"
+}

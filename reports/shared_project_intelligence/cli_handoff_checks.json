@@ -1,0 +1,36 @@
+[
+  {
+    "name": "initialize",
+    "passed": true,
+    "exit_code": 0,
+    "expected_exit": 0,
+    "output": "Initialized. Inspect the library reports and fill actual gap audits under C:\\Users\\shahi\\AppData\\Local\\Temp\\shared_cli_test_45kmlgcc\\input\\Demo\\footage\\library_audits"
+  },
+  {
+    "name": "resume_does_not_invent_library_review",
+    "passed": true,
+    "exit_code": 2,
+    "expected_exit": 2,
+    "output": "Shots 0/6 approved (0.0%). Pixabay 0, Coverr 0, manual 0, library 0.\nRejected candidates 0; missing 0; awaiting visual review 0.\nLibrary review required: C:\\Users\\shahi\\AppData\\Local\\Temp\\shared_cli_test_45kmlgcc\\input\\Demo\\footage\\library_audits\nRender: BLOCKED_MISSING_APPROVALS"
+  },
+  {
+    "name": "status_without_replanning",
+    "passed": true,
+    "exit_code": 0,
+    "expected_exit": 0,
+    "output": "R01 PENDING\nR02 PENDING\nR03 PENDING\nR04 PENDING\nR05 PENDING\nR06 PENDING\nRender: BLOCKED_MISSING_APPROVALS"
+  },
+  {
+    "name": "all_five_configuration_sources_frozen",
+    "passed": true,
+    "snapshot_id": "3f6bc3ff44adcef8d8a37d544077211e998d0e9288a86658953885337e6b8fdd"
+  },
+  {
+    "name": "original_plan_bytes_preserved",
+    "passed": true
+  },
+  {
+    "name": "state_pins_shared_snapshot",
+    "passed": true
+  }
+]

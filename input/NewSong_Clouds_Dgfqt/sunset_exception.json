@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-08",
+  "approved": true,
+  "user_answer": "Keep all six, including this sunset",
+  "question_context": "Orange rooftop sunset appears sped up; saved VISUAL_STYLE excludes time-lapses; user explicitly authorizes keeping it as a one-reel exception.",
+  "shot_id": "S01",
+  "shot_fingerprint": "ecac475b29a0c03b1d782922681efa9c98da9f0df0e23f9925c544115a9d388e",
+  "source_sha256": "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+  "source_url": "https://www.pexels.com/video/stunning-urban-sunset-silhouette-video-36744509/",
+  "waived_check": "no_drone_timelapse for source_time_compression only; no other rejection/quality/source/configuration exception",
+  "resume_entrypoint": "input/NewSong_Clouds_Dgfqt/resume_authorized.py"
+}

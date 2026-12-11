@@ -1,0 +1,51 @@
+{
+  "evidence_id": "903369b790cf5ebbff303ce764f5cbc17edf9cba746c4c161d265e5b1e15f67e",
+  "clip_sha256": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+  "shot_fingerprint": "e52dd20d118809618924d9fb0c3f50ecba439a29ba5d25276ae9bd60e0d9d36a",
+  "reviewer": "Codex actual5context/crop pairs and18ordered motion samples per shot plus25composed phone stills2026-12-10",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 15,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Sun, water reflection, birds, distant treeline and boat edges remain coherent across five context/crop pairs and eighteen ordered motion samples. Bird wings and positions vary continuously. No synthetic signs seen.",
+    "reference_similarity": "Warm sky and small birds over reflective water closely match the reference subject and personal viewpoint. Actual capture device not verified.",
+    "emotional_relevance": "Open sky and birds carry hopeful longing without staged actors or literal lyric illustration.",
+    "composition": "Source4.6s starts after readable boat lettering has moved away. Upper-middle dark grey sky holds red Roman and white Urdu at.43/.455; sun above and birds/reflection below. All25composed phone stills checked.",
+    "framing_motion": "1080x1920 native; source4.6-12.1 at speed1. Immediate bird flight and gently rippling water, restrained real camera drift; no time-compression signs in samples."
+  },
+  "notes": "Actual sampled evidence inspection, not a continuous-playback/device/provenance certification. Preserve sparse-sample limits; encoded visual and technical QA required."
+}

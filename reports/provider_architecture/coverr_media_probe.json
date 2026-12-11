@@ -1,0 +1,101 @@
+[
+  {
+    "kind": "preview_url",
+    "requested": {
+      "host": "cdn.coverr.co",
+      "path": "/videos/coverr-a-city-at-night-8720/360p.mp4",
+      "query_parameter_names": []
+    },
+    "final": {
+      "host": "cdn.coverr.co",
+      "path": "/videos/coverr-a-city-at-night-8720/360p.mp4",
+      "query_parameter_names": []
+    },
+    "status": 206,
+    "content_type": "video/mp4",
+    "mp4_signature": true,
+    "bytes_read": 1024
+  },
+  {
+    "kind": "download_url",
+    "requested": {
+      "host": "cdn.coverr.co",
+      "path": "/videos/coverr-a-city-at-night-8720/1080p.mp4",
+      "query_parameter_names": [
+        "download"
+      ]
+    },
+    "final": {
+      "host": "cdn.coverr.co",
+      "path": "/videos/coverr-a-city-at-night-8720/1080p.mp4",
+      "query_parameter_names": [
+        "download"
+      ]
+    },
+    "status": 206,
+    "content_type": "video/mp4",
+    "mp4_signature": true,
+    "bytes_read": 1024
+  },
+  {
+    "kind": "detail",
+    "keys": [
+      "aspect_ratio",
+      "base_filename",
+      "blur_hash",
+      "contributor_id",
+      "created_at",
+      "d2v_ratio",
+      "default_variant",
+      "description",
+      "downloads",
+      "downloads_last_month",
+      "duration",
+      "fps",
+      "id",
+      "is_ai_generated",
+      "is_premium",
+      "is_vertical",
+      "keywords",
+      "likes",
+      "max_height",
+      "max_width",
+      "objectID",
+      "playback_id",
+      "poster",
+      "published_at",
+      "published_at_timestamp",
+      "scene",
+      "slug",
+      "state",
+      "tags",
+      "thumbnail",
+      "title",
+      "updated_at",
+      "urls",
+      "video_id",
+      "views"
+    ],
+    "urls": {
+      "mp4": {
+        "host": "cdn.coverr.co",
+        "path": "/videos/coverr-a-city-at-night-8720/1080p.mp4",
+        "query_parameter_names": []
+      },
+      "mp4_preview": {
+        "host": "cdn.coverr.co",
+        "path": "/videos/coverr-a-city-at-night-8720/360p.mp4",
+        "query_parameter_names": []
+      },
+      "mp4_download": {
+        "host": "cdn.coverr.co",
+        "path": "/videos/coverr-a-city-at-night-8720/1080p.mp4",
+        "query_parameter_names": [
+          "download"
+        ]
+      }
+    },
+    "premium": false,
+    "ai": false
+  }
+]

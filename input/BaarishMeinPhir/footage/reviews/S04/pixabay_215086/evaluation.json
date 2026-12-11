@@ -1,0 +1,221 @@
+{
+  "candidate_id": "pixabay:215086",
+  "source_id": "pixabay:215086",
+  "shot_id": "S04",
+  "shot_fingerprint": "7ed00d5e5605b6cb0a88e3e25021b2ec34af63c9edace03eb2b780a9c019d311",
+  "candidate": {
+    "candidate_id": "pixabay:215086",
+    "source_id": "pixabay:215086",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_candle-on-table_pixabay215086.mp4",
+    "md5": "57ded516762e578ccf0400fe65be4ecf",
+    "width": 1440,
+    "height": 2732,
+    "duration": 11.733333,
+    "tags": "table, candle, table setting, outdoors, lights, night",
+    "description": "candle on table",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://pixabay.com/videos/id-215086/",
+    "author": "u_mv4esujzr4",
+    "licence": "Pixabay Content License",
+    "prior_reels": [],
+    "catalog_status": "shortlisted",
+    "legacy_search": "candle table night",
+    "source_provider": "library",
+    "sha256": "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f",
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1440.0,
+    "query_matches": [
+      "candle",
+      "night",
+      "table"
+    ],
+    "personal_context": [
+      "table"
+    ],
+    "retrieval_priority": 15.333,
+    "visual_score": null
+  },
+  "score": 91,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_candle-on-table_pixabay215086.mp4",
+    "clip_sha256": "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f",
+    "shot_id": "S04",
+    "shot_fingerprint": "7ed00d5e5605b6cb0a88e3e25021b2ec34af63c9edace03eb2b780a9c019d311",
+    "source_info": {
+      "width": 1440,
+      "height": 2732,
+      "duration": 11.733333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 2.3,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      0.937042459736457
+    ],
+    "required_duration": 3.57,
+    "native_crop_width": 1440.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\00_context.jpg",
+        "sha256": "2c15dc21a8f1e5098c58bcca133f55b424437e4bc7d20037fbcfa704bab869ff",
+        "time": 2.34
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\00_crop.jpg",
+        "sha256": "73a49805486d78ab623a866e3db17cb4fcefcd42ae93abf1bbfb5317086423ba",
+        "time": 2.34
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\01_context.jpg",
+        "sha256": "a658c56626f18996221daf1ec855bb782a8042fabae26883ad0c42e3022d2f06",
+        "time": 3.21
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\01_crop.jpg",
+        "sha256": "ee8ab3fa47f403c776a150d6a9401927002017fc96ef1cd6ffcf8dc7a9adea7d",
+        "time": 3.21
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\02_context.jpg",
+        "sha256": "e88b9d79365167a30dde242bf65d516b47a8488de50538d75b5db48c2dfc8a8b",
+        "time": 4.08
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\02_crop.jpg",
+        "sha256": "5b33417eae0acba0c516334066ae47e8ce39d701304d86d12f17d1c80ae5f976",
+        "time": 4.08
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\03_context.jpg",
+        "sha256": "ac5ccb964936db1d4748de96219aca9612a4eb19dcc5090fbe50bd635bc2ea25",
+        "time": 4.95
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\03_crop.jpg",
+        "sha256": "34ae29000f1693386c0758c7edd2fc97b16315e0d68e2ccd14adab7f999f41c7",
+        "time": 4.95
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\04_context.jpg",
+        "sha256": "5a9f11291cb14f91d4d11cae7b84a1e229cfe67bb2acb709cd7dfc4d0e539114",
+        "time": 5.82
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\04_crop.jpg",
+        "sha256": "43225eef2c6075f0c136e7eb809734ace60aa34e5b71a10027279091cfa05251",
+        "time": 5.82
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\motion.jpg",
+      "sha256": "41bd0ef90dfa7bef9df15eed6bc3d8618f483627a8117c3e2a197d4340af4487",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\frames.jpg",
+      "sha256": "d1b0abba1bc57481663c681a9fb2174430c79f401d988453211eb8acf75133b8"
+    },
+    "statistics": {
+      "luminance": 0.0628,
+      "temperature": 0.0579,
+      "clipped_white_fraction": 0.0004,
+      "lyric_region_contrast": 0.1088,
+      "lyric_edge_density": 0.0913,
+      "sampled_motion_difference": 0.0028
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "ccce91950e45d11f795b27e5fa0ee092c2bb3c10bd292b85344cb4b286f6daf7"
+  },
+  "review": {
+    "evidence_id": "ccce91950e45d11f795b27e5fa0ee092c2bb3c10bd292b85344cb4b286f6daf7",
+    "clip_sha256": "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f",
+    "shot_fingerprint": "7ed00d5e5605b6cb0a88e3e25021b2ec34af63c9edace03eb2b780a9c019d311",
+    "reviewer": "OpenAI Codex visual review, 2026-12-06",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Full context shows a candle on a table with plates, a window, doorway and hanging foliage. Flame flicker is small and surrounding architecture stays coherent.",
+      "reference_similarity": "This is a lived-in courtyard/table scene, rather than an isolated candle on black. Its practical light and rough surroundings echo the reference courtyard lamp.",
+      "emotional_relevance": "The warmer small candle continues the room lamp and makes Keh Do feel like an invitation to answer.",
+      "composition": "The reviewed renderer crop is top-aligned 1440x2560 from 1440x2732. Dark middle wall allows the phrase; the candle remains lower and the watermark sits below it. No readable text or broad clipped highlight.",
+      "framing_motion": "Native 1440-pixel crop has ample detail. Three motion rows show restrained flame/light fluctuations with a steady camera, not a product turntable or time-lapse."
+    },
+    "notes": "Actually inspected every context/crop column in frames.jpg and all three ordered bursts in motion.jpg. Sparse frames are not full playback or proof of provenance. Encoded stills/QA still required; shot-specific framing limitations are recorded above."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

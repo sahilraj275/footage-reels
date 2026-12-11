@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_04.mp4",
+  "clip_sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+  "shot_id": "S04",
+  "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+  "source_info": {
+    "width": 1080,
+    "height": 1920,
+    "duration": 21.6,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.15,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 5.671701,
+  "native_crop_width": 1080.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\00_context.jpg",
+      "sha256": "d0267b0de84ef1687835c883787a209f25f23c667144a960d51fe2a1e212520e",
+      "time": 0.19
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\00_crop.jpg",
+      "sha256": "d0267b0de84ef1687835c883787a209f25f23c667144a960d51fe2a1e212520e",
+      "time": 0.19
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\01_context.jpg",
+      "sha256": "0d8eb67c95a32de76a5119b3f087506c53433c319a724b49a3d02fdaea78a1fc",
+      "time": 1.585425
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\01_crop.jpg",
+      "sha256": "0d8eb67c95a32de76a5119b3f087506c53433c319a724b49a3d02fdaea78a1fc",
+      "time": 1.585425
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\02_context.jpg",
+      "sha256": "6842f29dccb0dc20654c587b1a28e3d29d36be6f2832bf956194e3d0c1ca2692",
+      "time": 2.98085
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\02_crop.jpg",
+      "sha256": "6842f29dccb0dc20654c587b1a28e3d29d36be6f2832bf956194e3d0c1ca2692",
+      "time": 2.98085
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\03_context.jpg",
+      "sha256": "725c99c65c6f72b2244fa63913ed137f79e6690a4b2154ee20a86ccff092be6e",
+      "time": 4.376276
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\03_crop.jpg",
+      "sha256": "725c99c65c6f72b2244fa63913ed137f79e6690a4b2154ee20a86ccff092be6e",
+      "time": 4.376276
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\04_context.jpg",
+      "sha256": "6bd898ee59f74b2aa8fd665806552ab5321aa5a5b3aabb41bc5296294fb2d8e8",
+      "time": 5.771701
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\04_crop.jpg",
+      "sha256": "6bd898ee59f74b2aa8fd665806552ab5321aa5a5b3aabb41bc5296294fb2d8e8",
+      "time": 5.771701
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\motion.jpg",
+    "sha256": "b1797881eb7410bb157376a61c08646920126c5c01fc991032c4a2b1b2462a31",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\frames.jpg",
+    "sha256": "732b1988779d235189657db15eb2835feabbd4b56b8791135443eebfb59b1304"
+  },
+  "statistics": {
+    "luminance": 0.1652,
+    "temperature": 0.1128,
+    "clipped_white_fraction": 0.0038,
+    "lyric_region_contrast": 0.0958,
+    "lyric_edge_density": 0.064,
+    "sampled_motion_difference": 0.0653
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "adfcb0c74db953442d412eeb65bb5c61026576677c4f4ca00cc9fb2efcfa4729"
+}

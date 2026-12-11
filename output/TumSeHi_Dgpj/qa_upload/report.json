@@ -1,0 +1,51 @@
+{
+  "video": "C:\\footage-reels\\output\\TumSeHi_Dgpj\\TumSeHi_Dgpj_UPLOAD.mp4",
+  "sha256": "4d616cb349784374d227709342fb1c065ae92589ecd1e8940abc6275c8a0e8b3",
+  "bytes": 42325228,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "no_black_cut_or_loop_samples": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 1717602,
+    "output_samples_48k": 1717602,
+    "delay_samples": 0,
+    "correlation": 0.9997092879328434,
+    "gain_db": -0.018953087448506926
+  },
+  "frame_count": 1074,
+  "first_frame_mean_rgb_difference": 1.9412913130144034,
+  "ending_background_mean_rgb_difference": 7.472693121693122,
+  "loop_note": "Intentional shore-to-street hard cut; opening words return during final.20s, full source audio uninterrupted.",
+  "hook_exit_code": 1,
+  "hook_output": "TumSeHi_Dgpj_UPLOAD\n  frame0: brightness 22, contrast 19, colourfulness 34\n  motion: first 1 s 7.1%  |  first 3 s 6.1%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is flat (contrast 19 < 30): reads as an empty screen\n  sheet: C:\\footage-reels\\output\\TumSeHi_Dgpj\\qa_upload\\TumSeHi_Dgpj_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_review": {
+    "date": "2026-12-10",
+    "reviewer": "Codex actual encoded4phone sheets and ordered24frame motion sheet",
+    "observations": "Red Roman and fine white shaped Urdu match checked style. S02text clear of overhead ornaments at lower-left pavement; water words above small sun and skyline. Source motion/cut samples coherent, watermark fixed, loop returns opening phrase with no black frame. Full audio/technical checks passed. Dark opening visually legible but low global contrast remains a separate FAILED numeric hook gate.",
+    "inspected": [
+      "encoded_phone_sheet_1.jpg",
+      "encoded_phone_sheet_2.jpg",
+      "encoded_phone_sheet_3.jpg",
+      "encoded_phone_sheet_4.jpg",
+      "encoded_motion_sheet.jpg"
+    ],
+    "delivery_approved": false,
+    "unresolved": "Only frame0contrast19<30; do not bypass delivery gate or infer a waiver."
+  }
+}

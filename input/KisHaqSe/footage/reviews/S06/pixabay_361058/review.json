@@ -1,0 +1,51 @@
+{
+  "evidence_id": "49915b63dfb8f4607999126c4225ba929629a86196d9bc302a59f403bb959891",
+  "clip_sha256": "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4",
+  "shot_fingerprint": "1c94acaa337ecaf4ef20bbcd8e9c18b156d2ca5836acdddcbfc37d811773dd9c",
+  "reviewer": "OpenAI Codex, actual vision review, 2026-12-07",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 12,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Fine leaves and branches retain plausible shapes as the camera/light shifts; warm sky and small solar highlight are natural in the sampled interval.",
+    "reference_similarity": "Personal close foliage and imperfect handheld drift resemble the branch/sunset reference without studio polish.",
+    "emotional_relevance": "Warm light marks the fond memory in Magar kitna suhana tha.",
+    "composition": "Keep phrase in the dark upper branches, use a light ghost there; the small bright sun/sky region lower left is outside lyric placement. No large clipped white field.",
+    "framing_motion": "Three ordered one-second bursts show continuous gentle drift and leaf motion without time-compressed sunset changes. Native 1215px crop."
+  },
+  "notes": "Actually inspected all five context/crop columns and all three ordered six-frame motion bursts. Compared to shared reference overview. This is editorial evidence, not proof of provenance or an external AI detector. Final encoded typography and cuts still require QA."
+}

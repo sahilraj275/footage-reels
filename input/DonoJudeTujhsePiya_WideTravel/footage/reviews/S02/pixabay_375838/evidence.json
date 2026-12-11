@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_375838.mp4",
+  "clip_sha256": "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b",
+  "shot_id": "S02",
+  "shot_fingerprint": "581305961c8aea309b806fa1efb7685c90a05835fcf0c7b2b12daad2648042e6",
+  "source_info": {
+    "width": 2160,
+    "height": 3840,
+    "duration": 41.174467,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.0,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 4.46,
+  "native_crop_width": 2160.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\00_context.jpg",
+      "sha256": "254cb7489570557f1a7ecac4f1e32e92c2862346986543f674a0e9b70b6d36f2",
+      "time": 0.04
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\00_crop.jpg",
+      "sha256": "254cb7489570557f1a7ecac4f1e32e92c2862346986543f674a0e9b70b6d36f2",
+      "time": 0.04
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\01_context.jpg",
+      "sha256": "c5aa5792eb0fe8899230729ea152441a98fa355682f0c9bc7098876a4eec2e2c",
+      "time": 1.1325
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\01_crop.jpg",
+      "sha256": "c5aa5792eb0fe8899230729ea152441a98fa355682f0c9bc7098876a4eec2e2c",
+      "time": 1.1325
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\02_context.jpg",
+      "sha256": "e3e52afb5e75fa5c7a92a27c14d4b2a641aab0963e8ffd8508e936103ea0e468",
+      "time": 2.225
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\02_crop.jpg",
+      "sha256": "e3e52afb5e75fa5c7a92a27c14d4b2a641aab0963e8ffd8508e936103ea0e468",
+      "time": 2.225
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\03_context.jpg",
+      "sha256": "221dfa02e6cf636678e66b186a13a42f6ea45759f7f6460c84f74bd659db9cc0",
+      "time": 3.3175
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\03_crop.jpg",
+      "sha256": "221dfa02e6cf636678e66b186a13a42f6ea45759f7f6460c84f74bd659db9cc0",
+      "time": 3.3175
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\04_context.jpg",
+      "sha256": "f38f4c5f87603381f2f42165f9cb322767f4e6e895598386b5c1c1b02f7cb139",
+      "time": 4.41
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\04_crop.jpg",
+      "sha256": "f38f4c5f87603381f2f42165f9cb322767f4e6e895598386b5c1c1b02f7cb139",
+      "time": 4.41
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\motion.jpg",
+    "sha256": "9d0b4eb3c4404384ed4d913827d6183ce4673cf03549d1343ddbc6c81afd4e66",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S02\\pixabay_375838\\frames.jpg",
+    "sha256": "31499778f510139366016e861ce471c51efd206305b9b5f61fc35a5b8123e80f"
+  },
+  "statistics": {
+    "luminance": 0.5004,
+    "temperature": -0.0459,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.1305,
+    "lyric_edge_density": 0.111,
+    "sampled_motion_difference": 0.0172
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "5ce689b4670811aed4fa16bf3667140ce10af0657f8fdc3a983656b9391f2dba"
+}

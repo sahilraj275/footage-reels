@@ -1,0 +1,51 @@
+{
+  "evidence_id": "b890d449849f4b0beee194179d9caa49ef22e2fca90811ba293ab07af333df0a",
+  "clip_sha256": "f5302429efeb8ae34597770f377915f88af611799ae1f6a043f42ca816d4dfc7",
+  "shot_fingerprint": "2c3aa68c2a59d865c7d5e787c6fad18790538e4d05db8efb06133f4bfb9721aa",
+  "reviewer": "OpenAI Codex, actual vision review, 2026-12-07",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 13,
+    "composition": 12,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Tree trunks, fallen leaves, mist and bench/table have coherent natural texture and depth.",
+    "reference_similarity": "Human-height slow camera drift in an ordinary park supports the benchmark, though it is a foggy daylight alternative.",
+    "emotional_relevance": "An empty shared seat conveys acceptance without hostile acting; user requested final from the disclosed alternatives.",
+    "composition": "Upper tree/mist region can hold pairs; fallen-leaf ground is too busy. Daylight is preserved rather than mislabelled as night.",
+    "framing_motion": "Three ordered bursts show slow continuous pan with subtle leaves; no sudden shake/time compression. Native 1215px portrait crop."
+  },
+  "notes": "Actually inspected all five context/crop columns and all three ordered six-frame motion bursts. Compared to shared reference overview. This is editorial evidence, not proof of provenance or an external AI detector. Final encoded typography and cuts still require QA."
+}

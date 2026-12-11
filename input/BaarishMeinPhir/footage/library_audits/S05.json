@@ -1,0 +1,47 @@
+{
+  "shot_id": "S05",
+  "shot_fingerprint": "9ae316f433c9dfa133c2cf4c51d2bbd45cf0bf3b20ce7375ff428f4057dfa6fd",
+  "catalog_sha256": "3325a446ed5125692e61e9fac47ad79f68e511dc30e9b735165795903f4ae855",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "OpenAI Codex, actual library sheets plus selected interval evidence, 2026-12-06",
+  "approved_index_fingerprint": "absent",
+  "inspected_sheets": [
+    "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec",
+    "3c76612c31eb6c30e0e8c0d2cf32a2b569758ef233461554098a059cb660b08f"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "3c76612c31eb6c30e0e8c0d2cf32a2b569758ef233461554098a059cb660b08f"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:190805": "Actually inspected S05 exact context/crop frames and ordered motion; selected wet pedestrian street with upper sky reserved for text.",
+    "pixabay:86625": "Contact sheet: pale close-up rain/puddle texture, not a street-lamp setting despite the old query name.",
+    "pixabay:217605": "Contact sheet: prominent large illuminated building/reflection; weaker everyday home-neighbourhood connection. Motion not approved.",
+    "pixabay:149927": "Contact sheet: branded shopfront/signs dominate; not preferred for the no-readable-signs direction.",
+    "pixabay:154401": "Contact sheet: warm narrow wet lane is plausible, but the selected street offers open upper sky and rain/leaf movement. No interval approval claimed.",
+    "pixabay:190482": "Contact sheet: high city/traffic light-trail view; not the quiet pedestrian or domestic scene required.",
+    "pixabay:19627": "Contact sheet: busy traffic/large building with a prominent sign; weaker lyric space and intimate context.",
+    "pixabay:254617": "Contact sheet: high city overview with traffic; fails the close domestic ground-level direction."
+  },
+  "required_candidate_ids": [
+    "pixabay:190805",
+    "pixabay:86625",
+    "pixabay:217605",
+    "pixabay:149927",
+    "pixabay:154401",
+    "pixabay:190482",
+    "pixabay:19627",
+    "pixabay:254617"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit.",
+  "coverage_reason": "Selected local candidate passes the separate actual interval/crop/motion review. No online search or false remaining-gap audit is needed. Notes explicitly distinguish contact-sheet triage from interval approval.",
+  "selected_interval_reviews": "input\\BaarishMeinPhir\\footage\\reviews\\S05"
+}

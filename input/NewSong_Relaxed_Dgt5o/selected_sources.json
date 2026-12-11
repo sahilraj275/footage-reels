@@ -1,0 +1,62 @@
+[
+  {
+    "shot_id": "S01",
+    "file": "shot_02.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\18294277-hd_1080_1920_30fps.mp4",
+    "source_id": "pexels:18294277",
+    "source_url": "https://www.pexels.com/video/sunset-captured-from-train-in-mumbai-18294277/",
+    "creator": "Shrey Vartak",
+    "what": "Soft peach sky and water behind silhouetted train-side railing",
+    "country": "Page title explicitly Mumbai; Marine Drive Mumbai tags",
+    "native": "1080x1920 first video stream",
+    "duration": 30.763333,
+    "sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+    "source_preference": "online",
+    "identity_evidence": "Actual downloaded contact sheet visually matched to saved official page preview; source identity confirmed from scene, not file-number order."
+  },
+  {
+    "shot_id": "S02",
+    "file": "shot_01.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\14738679_1080_1920_60fps.mp4",
+    "source_id": "pexels:34765509",
+    "source_url": "https://www.pexels.com/video/tranquil-boat-ride-at-sunrise-on-river-34765509/",
+    "creator": "Shubh Agrawal",
+    "what": "Small birds around a boat, warm sun and its reflection on a hazy river",
+    "country": "Clip page tags Ganga/Banaras/Varanasi/Ganges River; exact stretch unverified",
+    "native": "1080x1920 first video stream",
+    "duration": 21.933333,
+    "sha256": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+    "source_preference": "online",
+    "identity_evidence": "Actual downloaded contact sheet visually matched to saved official page preview; source identity confirmed from scene, not file-number order."
+  },
+  {
+    "shot_id": "S03",
+    "file": "shot_03.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\15024059_1080_1920_30fps.mp4",
+    "source_id": "pexels:35462024",
+    "source_url": "https://www.pexels.com/video/serene-sunset-over-gentle-ocean-waves-35462024/",
+    "creator": "Loveena Lopes",
+    "what": "Sun and a shimmering path of light on gentle shore waves",
+    "country": "Clip page Goa Beach and Goa Beaches tags (not creator residence); exact beach unverified",
+    "native": "1080x1920 first video stream",
+    "duration": 12.266667,
+    "sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+    "source_preference": "online",
+    "identity_evidence": "Actual downloaded contact sheet visually matched to saved official page preview; source identity confirmed from scene, not file-number order."
+  },
+  {
+    "shot_id": "S04",
+    "file": "shot_04.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\20700988-hd_1080_1920_60fps (1).mp4",
+    "source_id": "pexels:20700988",
+    "source_url": "https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/",
+    "creator": "Sphotoedit",
+    "what": "Small low sun above calm sea and a distant shoreline",
+    "country": "Page title Mumbai and description Mumbai coast",
+    "native": "1080x1920 first video stream",
+    "duration": 11.526667,
+    "sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+    "source_preference": "library",
+    "identity_evidence": "Actual downloaded contact sheet visually matched to saved official page preview; source identity confirmed from scene, not file-number order."
+  }
+]

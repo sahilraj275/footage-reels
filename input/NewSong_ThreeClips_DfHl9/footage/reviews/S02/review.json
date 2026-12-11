@@ -1,0 +1,51 @@
+{
+  "evidence_id": "307e149b82eac8a5229e41236d09e4d01ca8f9e6f66adbb5f5a5d7690e0a38ad",
+  "clip_sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+  "shot_fingerprint": "afdc74502c96abeba1c8e41f4f0f15cbcb476b5f9d48e361048456e7d185f5bb",
+  "reviewer": "Codex actual5context/crop pairs and18ordered temporal samples per source, plus9composed phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Warm small hanging lights illuminate a flowering tree from a personal garden viewpoint. Continuous gentle handheld pan, no time compression or polished studio appearance in inspected interval. Avoid later unused exposure flare.",
+    "reference_similarity": "Personal night-time sky and garden views reflect intimate user screenshot composition; exact supplied files requested.",
+    "emotional_relevance": "Calm devotion in the sung phrase, intimate upward night scene.",
+    "composition": "All10context/crop frames and finalphone layout checked, central subjects retained; upper clear lyric band avoids moon and fixed watermark.",
+    "framing_motion": "Native720x1280, genuine sampled gentle movement. Native1080rule fails, separately authorized exact-byte upscaling; lower motion/detail score retained."
+  },
+  "notes": "Original URL/country/device/licence not established. Sparse sampled review does not establish provenance or prove all frames free of brief defects. No audio from video sources enters output."
+}

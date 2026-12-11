@@ -1,0 +1,3455 @@
+[
+  {
+    "provider": "pixabay",
+    "query": "india book pages",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:185096",
+        "source_id": "pixabay:185096",
+        "provider": "pixabay",
+        "footage_id": "185096",
+        "title": "Pixabay video 185096",
+        "description": "",
+        "tags": "book, pages, literature, beach, ocean, education, reading, study, school, learning, poet, writer",
+        "preview_url": "https://cdn.pixabay.com/video/2023/10/15/185096-874643413_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/10/15/185096-874643413_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-185096/",
+        "duration": 13.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:4878",
+        "source_id": "pixabay:4878",
+        "provider": "pixabay",
+        "footage_id": "4878",
+        "title": "Pixabay video 4878",
+        "description": "Close-up of hands turning the pages of a book during a quiet reading moment.",
+        "tags": "book, paperback, reading, page-turning, page, hand, literature, education, study, text, printed-page, paper, close-up, reader, knowledge, learning, leisure, indoors, sweater, novel, turning-pages, book-reading",
+        "preview_url": "https://cdn.pixabay.com/video/2016/09/02/4878-181170845_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/09/02/4878-181170845_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-4878/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "klimkin",
+        "creator": {
+          "name": "klimkin",
+          "id": 1298145
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:43238",
+        "source_id": "pixabay:43238",
+        "provider": "pixabay",
+        "footage_id": "43238",
+        "title": "Pixabay video 43238",
+        "description": "A man in a traditional robe reads a book beside a clay teapot at a tea table.",
+        "tags": "man, reading, book, page-turning, traditional-robe, Chinese-culture, tea-culture, tea, teapot, clay-teapot, teacup, tea-table, bamboo-screen, hand, close-up, literature, contemplation, burgundy, traditional-clothing, Chinese-characters, calm",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/27/43238-435970498_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/27/43238-435970498_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-43238/",
+        "duration": 46.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "supercreat",
+        "creator": {
+          "name": "supercreat",
+          "id": 9828314
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:141519",
+        "source_id": "pixabay:141519",
+        "provider": "pixabay",
+        "footage_id": "141519",
+        "title": "Pixabay video 141519",
+        "description": "",
+        "tags": "book, reading, page, literature, education, read, nature, viewpoint, sea, seaside, wind, cloudy",
+        "preview_url": "https://cdn.pixabay.com/video/2022/12/03/141519-777930387_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/12/03/141519-777930387_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-141519/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:23879",
+        "source_id": "pixabay:23879",
+        "provider": "pixabay",
+        "footage_id": "23879",
+        "title": "Pixabay video 23879",
+        "description": "Hands turn the pages of an open Bible on a wooden table during personal study.",
+        "tags": "Bible, book, reading, page-turning, hand, scripture, Christianity, faith, religion, Bible study, devotion, prayer, wooden table, open book, text, close-up, indoors, learning, worship, spirituality",
+        "preview_url": "https://cdn.pixabay.com/video/2019/05/22/23879-337972820_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/05/22/23879-337972820_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-23879/",
+        "duration": 30.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "LionPhoto7",
+        "creator": {
+          "name": "LionPhoto7",
+          "id": 12285954
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:27444",
+        "source_id": "pixabay:27444",
+        "provider": "pixabay",
+        "footage_id": "27444",
+        "title": "Pixabay video 27444",
+        "description": "A stack of books and textbooks in warm sunlight indoors.",
+        "tags": "book, book-stack, textbook, reference-book, encyclopedia, novel, paperback, hardcover, paper, page, bookshelf, library, education, study, knowledge, literature, reading, sunlight, indoor, panning",
+        "preview_url": "https://cdn.pixabay.com/video/2019/10/01/27444-363961136_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/10/01/27444-363961136_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-27444/",
+        "duration": 9.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:4953",
+        "source_id": "pixabay:4953",
+        "provider": "pixabay",
+        "footage_id": "4953",
+        "title": "Pixabay video 4953",
+        "description": "Woman in glasses reads an open book beside a stack of books.",
+        "tags": "reading, book, woman, eyeglasses, studying, education, literature, student, knowledge, concentration, close-up, paperback, page, book-stack, learning, indoors, reader, leisure, focus, warm light, bookbinding",
+        "preview_url": "https://cdn.pixabay.com/video/2016/09/05/4953-181545195_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/09/05/4953-181545195_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-4953/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "klimkin",
+        "creator": {
+          "name": "klimkin",
+          "id": 1298145
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:685",
+        "source_id": "pixabay:685",
+        "provider": "pixabay",
+        "footage_id": "685",
+        "title": "Pixabay video 685",
+        "description": "Woman reads a book outdoors while listening to music with an earbud.",
+        "tags": "woman, hand, book, reading, page, page-turning, earbud, music, listening, outdoors, park, nature, sitting, leisure, literature, education, study, red-nail-polish, close-up, relaxation",
+        "preview_url": "https://cdn.pixabay.com/video/2015/09/04/685-138357242_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/09/04/685-138357242_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-685/",
+        "duration": 12.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "Vimeo-Free-Videos",
+        "creator": {
+          "name": "Vimeo-Free-Videos",
+          "id": 1283884
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:135877",
+        "source_id": "pixabay:135877",
+        "provider": "pixabay",
+        "footage_id": "135877",
+        "title": "Pixabay video 135877",
+        "description": "",
+        "tags": "book, pages, wind, viewpoint, sunset, literature, poet, literat",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/21/135877-764362178_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/21/135877-764362178_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-135877/",
+        "duration": 12.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:185092",
+        "source_id": "pixabay:185092",
+        "provider": "pixabay",
+        "footage_id": "185092",
+        "title": "Pixabay video 185092",
+        "description": "",
+        "tags": "book, wind, literature, education, writing, reading, poetry, novel, author",
+        "preview_url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-185092/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:9085",
+        "source_id": "pixabay:9085",
+        "provider": "pixabay",
+        "footage_id": "9085",
+        "title": "Pixabay video 9085",
+        "description": "A hand writes \u201cSave the date\u201d in a planner and circles the reminder.",
+        "tags": "date, notebook, agenda, book, day, week, month, hand, to write, feather, ballpoint, business, leaf, page, annotate, organizer",
+        "preview_url": "https://cdn.pixabay.com/video/2017/05/10/9085-217588573_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/05/10/9085-217588573_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-9085/",
+        "duration": 15.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "padrinan",
+        "creator": {
+          "name": "padrinan",
+          "id": 1694659
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:27230",
+        "source_id": "pixabay:27230",
+        "provider": "pixabay",
+        "footage_id": "27230",
+        "title": "Pixabay video 27230",
+        "description": "A warm cup of coffee rests on an open book beside a cozy blanket.",
+        "tags": "coffee, mug, cup, book, reading, open-book, blanket, cozy, morning, warm-light, relaxation, home, still-life, beverage, caffeine, table, close-up, soft-focus, sunlight, comfort, tranquility",
+        "preview_url": "https://cdn.pixabay.com/video/2019/09/25/27230-362518559_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/09/25/27230-362518559_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-27230/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "jeffjacobs1990",
+        "creator": {
+          "name": "jeffjacobs1990",
+          "id": 7438739
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:34473",
+        "source_id": "pixabay:34473",
+        "provider": "pixabay",
+        "footage_id": "34473",
+        "title": "Pixabay video 34473",
+        "description": "A woman relaxes on her bed and reads a book in a cozy bedroom.",
+        "tags": "woman, reading, book, bed, bedroom, lying down, relaxation, leisure, home, indoors, turning page, literature, concentration, pillow, white bedding, bracelet, brunette, casual clothing, rest, comfort",
+        "preview_url": "https://cdn.pixabay.com/video/2020/03/28/34473-402606909_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/03/28/34473-402606909_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-34473/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "amuns99",
+        "creator": {
+          "name": "amuns99",
+          "id": 15787145
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:199958",
+        "source_id": "pixabay:199958",
+        "provider": "pixabay",
+        "footage_id": "199958",
+        "title": "Pixabay video 199958",
+        "description": "",
+        "tags": "mountain, himalayas, himachal, shiva, manali, travel, india, falls, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-199958/",
+        "duration": 23.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "HarshitAggarwal",
+        "creator": {
+          "name": "HarshitAggarwal",
+          "id": 42294966
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:207982",
+        "source_id": "pixabay:207982",
+        "provider": "pixabay",
+        "footage_id": "207982",
+        "title": "Pixabay video 207982",
+        "description": "",
+        "tags": "book, paper, old, pages, antique, vintage, wood, retro, bible, literature, leather, object, civilization",
+        "preview_url": "https://cdn.pixabay.com/video/2024/04/14/207982_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/04/14/207982_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-207982/",
+        "duration": 7.0,
+        "width": 3412,
+        "height": 1439,
+        "orientation": "horizontal",
+        "author": "TungArt7",
+        "creator": {
+          "name": "TungArt7",
+          "id": 38741244
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:34474",
+        "source_id": "pixabay:34474",
+        "provider": "pixabay",
+        "footage_id": "34474",
+        "title": "Pixabay video 34474",
+        "description": "Woman relaxes on her bed while reading a book in a cozy bedroom.",
+        "tags": "woman, reading, book, bed, bedroom, lying, relaxation, leisure, home, indoors, lifestyle, page-turning, casual clothing, pillow, comfort, rest, solitude, ponytail, cozy, domestic, literature",
+        "preview_url": "https://cdn.pixabay.com/video/2020/03/28/34474-402606890_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/03/28/34474-402606890_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-34474/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "amuns99",
+        "creator": {
+          "name": "amuns99",
+          "id": 15787145
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:84005",
+        "source_id": "pixabay:84005",
+        "provider": "pixabay",
+        "footage_id": "84005",
+        "title": "Pixabay video 84005",
+        "description": "",
+        "tags": "book, read, novel, literature, learning, pages, knowledge, information, bible, culture, stories, history, reading, vintage",
+        "preview_url": "https://cdn.pixabay.com/video/2021/08/05/84005-584870917_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/08/05/84005-584870917_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-84005/",
+        "duration": 18.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Oliver_GR",
+        "creator": {
+          "name": "Oliver_GR",
+          "id": 21840953
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:21941",
+        "source_id": "pixabay:21941",
+        "provider": "pixabay",
+        "footage_id": "21941",
+        "title": "Pixabay video 21941",
+        "description": "An old dictionary lies open as its pages turn in a gentle breeze.",
+        "tags": "dictionary, wind, pages, words, book, learning, knowledge, information, studying, text",
+        "preview_url": "https://cdn.pixabay.com/video/2019/03/11/21941-323198485_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/03/11/21941-323198485_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21941/",
+        "duration": 26.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "ElenLackner",
+        "creator": {
+          "name": "ElenLackner",
+          "id": 6149479
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:15629",
+        "source_id": "pixabay:15629",
+        "provider": "pixabay",
+        "footage_id": "15629",
+        "title": "Pixabay video 15629",
+        "description": "A retro analog alarm clock sits on books against a yellow background.",
+        "tags": "alarm clock, desk clock, time, vintage, retro, analog, clock face, clock hand, book, book stack, still life, close-up, interior, yellow background, green, white, time passing, punctuality, numeral, decoration",
+        "preview_url": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-15629/",
+        "duration": 11.0,
+        "width": 4096,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "wastedgeneration",
+        "creator": {
+          "name": "wastedgeneration",
+          "id": 3184449
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:22592",
+        "source_id": "pixabay:22592",
+        "provider": "pixabay",
+        "footage_id": "22592",
+        "title": "Pixabay video 22592",
+        "description": "Woman browses a photo album by the window in soft daylight.",
+        "tags": "woman, photo album, book, reading, browsing, window, reflection, mirror, curtain, daylight, interior, home, lifestyle, yellow dress, portrait, cityscape, natural light, smile, page-turning, relaxation",
+        "preview_url": "https://cdn.pixabay.com/video/2019/04/05/22592-328624838_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/04/05/22592-328624838_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-22592/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "serrats_ana",
+        "creator": {
+          "name": "serrats_ana",
+          "id": 6783983
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:38916",
+        "source_id": "pixabay:38916",
+        "provider": "pixabay",
+        "footage_id": "38916",
+        "title": "Pixabay video 38916",
+        "description": "A reader browses an illustrated children's book at a desk.",
+        "tags": "book, reading, reader, page-turning, illustration, children's-book, storybook, education, literature, learning, hand, desk, pencil, colorful, close-up, over-shoulder, indoors, leisure, study, printed-text, animal-character, green, story",
+        "preview_url": "https://cdn.pixabay.com/video/2020/05/12/38916-418897615_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/05/12/38916-418897615_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-38916/",
+        "duration": 11.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AlexKopeykin",
+        "creator": {
+          "name": "AlexKopeykin",
+          "id": 6178059
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:387491",
+        "source_id": "pixabay:387491",
+        "provider": "pixabay",
+        "footage_id": "387491",
+        "title": "Pixabay video 387491",
+        "description": "",
+        "tags": "india, varanasi, festival, shiva, music, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2026/11/06/387491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-387491/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "u_x477jyb5tc",
+        "creator": {
+          "name": "u_x477jyb5tc",
+          "id": 58450520
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:143683",
+        "source_id": "pixabay:143683",
+        "provider": "pixabay",
+        "footage_id": "143683",
+        "title": "Pixabay video 143683",
+        "description": "",
+        "tags": "novel, flip, page, flipping, chapter, education, book, turning, letters, writing, dictionary, tale, medicine, inspiration, storytelling, stack, literature, learning, material, human hand, paper, reading, text",
+        "preview_url": "https://cdn.pixabay.com/video/2022/12/20/143683-784129669_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/12/20/143683-784129669_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-143683/",
+        "duration": 16.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AttilaPergel",
+        "creator": {
+          "name": "AttilaPergel",
+          "id": 17025299
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:111279",
+        "source_id": "pixabay:111279",
+        "provider": "pixabay",
+        "footage_id": "111279",
+        "title": "Pixabay video 111279",
+        "description": "",
+        "tags": "antique bible, antique books, candles, compass, dark, gold ring, light, page flipping, read, religious, rhinestones, spirituality, young",
+        "preview_url": "https://cdn.pixabay.com/video/2022/03/19/111279-690770674_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/03/19/111279-690770674_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-111279/",
+        "duration": 21.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AttilaPergel",
+        "creator": {
+          "name": "AttilaPergel",
+          "id": 17025299
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:138",
+        "source_id": "pixabay:138",
+        "provider": "pixabay",
+        "footage_id": "138",
+        "title": "Pixabay video 138",
+        "description": "A man in jeans browses a large photo book indoors.",
+        "tags": "book, pages, slideshow, browse, scroll, read, look, pictures, picture book, sitting, man, boy, jeans, casual",
+        "preview_url": "https://cdn.pixabay.com/video/2015/08/08/138-135737086_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/08/08/138-135737086_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-138/",
+        "duration": 13.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:84006",
+        "source_id": "pixabay:84006",
+        "provider": "pixabay",
+        "footage_id": "84006",
+        "title": "Pixabay video 84006",
+        "description": "",
+        "tags": "book, read, novel, literature, learning, pages, knowledge, information, bible, culture, stories, history, reading, vintage",
+        "preview_url": "https://cdn.pixabay.com/video/2021/08/05/84006-584870923_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/08/05/84006-584870923_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-84006/",
+        "duration": 18.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Oliver_GR",
+        "creator": {
+          "name": "Oliver_GR",
+          "id": 21840953
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:111280",
+        "source_id": "pixabay:111280",
+        "provider": "pixabay",
+        "footage_id": "111280",
+        "title": "Pixabay video 111280",
+        "description": "",
+        "tags": "antique book, book opening, book scrolling, books, candlelight, compass, gold ring in hand",
+        "preview_url": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-111280/",
+        "duration": 12.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AttilaPergel",
+        "creator": {
+          "name": "AttilaPergel",
+          "id": 17025299
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:84007",
+        "source_id": "pixabay:84007",
+        "provider": "pixabay",
+        "footage_id": "84007",
+        "title": "Pixabay video 84007",
+        "description": "",
+        "tags": "book, read, novel, literature, learning, pages, knowledge, information, bible, culture, stories, history, reading, vintage",
+        "preview_url": "https://cdn.pixabay.com/video/2021/08/05/84007-584870927_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/08/05/84007-584870927_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-84007/",
+        "duration": 9.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Oliver_GR",
+        "creator": {
+          "name": "Oliver_GR",
+          "id": 21840953
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:141525",
+        "source_id": "pixabay:141525",
+        "provider": "pixabay",
+        "footage_id": "141525",
+        "title": "Pixabay video 141525",
+        "description": "",
+        "tags": "book, reading, literature, poetry, prose, novel, wind, pages, writing, seaside, by the sea, shoreline, coastal, coast",
+        "preview_url": "https://cdn.pixabay.com/video/2022/12/03/141525-777930401_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/12/03/141525-777930401_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-141525/",
+        "duration": 24.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:261978",
+        "source_id": "pixabay:261978",
+        "provider": "pixabay",
+        "footage_id": "261978",
+        "title": "Pixabay video 261978",
+        "description": "",
+        "tags": "holy quran reading, quran, book reading, islam, girl, woman, arabic book, muslim, islamic, book arabic, islamic book, mosque, islamic quran book",
+        "preview_url": "https://cdn.pixabay.com/video/2025/03/02/261978_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/03/02/261978_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-261978/",
+        "duration": 27.0,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "AbdulWahab_092",
+        "creator": {
+          "name": "AbdulWahab_092",
+          "id": 42320648
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "kolkata book market",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:185092",
+        "source_id": "pixabay:185092",
+        "provider": "pixabay",
+        "footage_id": "185092",
+        "title": "Pixabay video 185092",
+        "description": "",
+        "tags": "book, wind, literature, education, writing, reading, poetry, novel, author",
+        "preview_url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/10/15/185092-874643408_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-185092/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1643",
+        "source_id": "pixabay:1643",
+        "provider": "pixabay",
+        "footage_id": "1643",
+        "title": "Pixabay video 1643",
+        "description": "People walk through a busy street market in a narrow Indian city lane.",
+        "tags": "India, street market, narrow street, pedestrian, crowd, shopping, storefront, shop, vendor, vegetable cart, produce, bicycle, motorcycle, urban, alley, market stall, awning, street sign, city life, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1643/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:27230",
+        "source_id": "pixabay:27230",
+        "provider": "pixabay",
+        "footage_id": "27230",
+        "title": "Pixabay video 27230",
+        "description": "A warm cup of coffee rests on an open book beside a cozy blanket.",
+        "tags": "coffee, mug, cup, book, reading, open-book, blanket, cozy, morning, warm-light, relaxation, home, still-life, beverage, caffeine, table, close-up, soft-focus, sunlight, comfort, tranquility",
+        "preview_url": "https://cdn.pixabay.com/video/2019/09/25/27230-362518559_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/09/25/27230-362518559_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-27230/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "jeffjacobs1990",
+        "creator": {
+          "name": "jeffjacobs1990",
+          "id": 7438739
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:185096",
+        "source_id": "pixabay:185096",
+        "provider": "pixabay",
+        "footage_id": "185096",
+        "title": "Pixabay video 185096",
+        "description": "",
+        "tags": "book, pages, literature, beach, ocean, education, reading, study, school, learning, poet, writer",
+        "preview_url": "https://cdn.pixabay.com/video/2023/10/15/185096-874643413_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/10/15/185096-874643413_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-185096/",
+        "duration": 13.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:15629",
+        "source_id": "pixabay:15629",
+        "provider": "pixabay",
+        "footage_id": "15629",
+        "title": "Pixabay video 15629",
+        "description": "A retro analog alarm clock sits on books against a yellow background.",
+        "tags": "alarm clock, desk clock, time, vintage, retro, analog, clock face, clock hand, book, book stack, still life, close-up, interior, yellow background, green, white, time passing, punctuality, numeral, decoration",
+        "preview_url": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-15629/",
+        "duration": 11.0,
+        "width": 4096,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "wastedgeneration",
+        "creator": {
+          "name": "wastedgeneration",
+          "id": 3184449
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:111280",
+        "source_id": "pixabay:111280",
+        "provider": "pixabay",
+        "footage_id": "111280",
+        "title": "Pixabay video 111280",
+        "description": "",
+        "tags": "antique book, book opening, book scrolling, books, candlelight, compass, gold ring in hand",
+        "preview_url": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/03/19/111280-690770681_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-111280/",
+        "duration": 12.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AttilaPergel",
+        "creator": {
+          "name": "AttilaPergel",
+          "id": 17025299
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:261978",
+        "source_id": "pixabay:261978",
+        "provider": "pixabay",
+        "footage_id": "261978",
+        "title": "Pixabay video 261978",
+        "description": "",
+        "tags": "holy quran reading, quran, book reading, islam, girl, woman, arabic book, muslim, islamic, book arabic, islamic book, mosque, islamic quran book",
+        "preview_url": "https://cdn.pixabay.com/video/2025/03/02/261978_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/03/02/261978_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-261978/",
+        "duration": 27.0,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "AbdulWahab_092",
+        "creator": {
+          "name": "AbdulWahab_092",
+          "id": 42320648
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:42932",
+        "source_id": "pixabay:42932",
+        "provider": "pixabay",
+        "footage_id": "42932",
+        "title": "Pixabay video 42932",
+        "description": "A bustling outdoor market filled with vendors and fresh fruit and vegetables.",
+        "tags": "market, outdoor market, produce market, vegetable, fruit, vendor, shopper, crowd, commerce, basket, conical hat, stall, food, traditional market, rural life, daily life, high angle, bustling, daylight, fresh produce, local market, Asian market",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/23/42932-434316667_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/23/42932-434316667_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-42932/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "MingMedia",
+        "creator": {
+          "name": "MingMedia",
+          "id": 16274552
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:136081",
+        "source_id": "pixabay:136081",
+        "provider": "pixabay",
+        "footage_id": "136081",
+        "title": "Pixabay video 136081",
+        "description": "",
+        "tags": "read, book, read book, tea, candlelight, 4k video, flat lay",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/22/136081-764371377_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/22/136081-764371377_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-136081/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Ylanite",
+        "creator": {
+          "name": "Ylanite",
+          "id": 2218222
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:145428",
+        "source_id": "pixabay:145428",
+        "provider": "pixabay",
+        "footage_id": "145428",
+        "title": "Pixabay video 145428",
+        "description": "",
+        "tags": "student, read, write, library, book, read a book",
+        "preview_url": "https://cdn.pixabay.com/video/2023/01/05/145428-787039445_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/01/05/145428-787039445_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-145428/",
+        "duration": 13.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Sang_Soi",
+        "creator": {
+          "name": "Sang_Soi",
+          "id": 27735871
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:111281",
+        "source_id": "pixabay:111281",
+        "provider": "pixabay",
+        "footage_id": "111281",
+        "title": "Pixabay video 111281",
+        "description": "",
+        "tags": "century 17th, antique book, bible, book, candle, compass, dark, dark mode, light, vintage",
+        "preview_url": "https://cdn.pixabay.com/video/2022/03/19/111281-690770684_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/03/19/111281-690770684_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-111281/",
+        "duration": 20.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AttilaPergel",
+        "creator": {
+          "name": "AttilaPergel",
+          "id": 17025299
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3627",
+        "source_id": "pixabay:3627",
+        "provider": "pixabay",
+        "footage_id": "3627",
+        "title": "Pixabay video 3627",
+        "description": "People walk along a busy city street, filmed at pavement level with a focus on feet and shoes.",
+        "tags": "shoe, sneaker, sandal, foot, leg, pedestrian, crowd, walking, street, sidewalk, pavement, city, urban, stroller, wheel, market, shopping, low-angle, close-up, movement, everyday-life",
+        "preview_url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3627/",
+        "duration": 16.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:4730",
+        "source_id": "pixabay:4730",
+        "provider": "pixabay",
+        "footage_id": "4730",
+        "title": "Pixabay video 4730",
+        "description": "Shoppers walk through a softly blurred indoor market lined with fresh produce.",
+        "tags": "indoor market, food market, vegetable, fruit, produce, grocery, shopping, shopper, customer, walking, market stall, aisle, retail, fresh food, local market, crowd, motion blur, defocused, candid, commerce",
+        "preview_url": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-4730/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:846",
+        "source_id": "pixabay:846",
+        "provider": "pixabay",
+        "footage_id": "846",
+        "title": "Pixabay video 846",
+        "description": "A quiet modern library aisle with bookshelves, tall windows and natural light.",
+        "tags": "library, book, bookshelf, aisle, corridor, window, interior, architecture, education, knowledge, reading, study, literature, shelf, daylight, modern, quiet, empty, perspective, ceiling light",
+        "preview_url": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-846/",
+        "duration": 13.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "klimkin",
+        "creator": {
+          "name": "klimkin",
+          "id": 1298145
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:43459",
+        "source_id": "pixabay:43459",
+        "provider": "pixabay",
+        "footage_id": "43459",
+        "title": "Pixabay video 43459",
+        "description": "A woman sits by a bright window, reading and writing in a notebook at home.",
+        "tags": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, window, curtain, daylight, home, education, learning, concentration, relaxation, indoor, natural-light",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/30/43459-436106182_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/30/43459-436106182_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-43459/",
+        "duration": 9.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Nicolas_Garay",
+        "creator": {
+          "name": "Nicolas_Garay",
+          "id": 17267912
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:23258",
+        "source_id": "pixabay:23258",
+        "provider": "pixabay",
+        "footage_id": "23258",
+        "title": "Pixabay video 23258",
+        "description": "Crowds stream through Seoul's brightly lit Myeongdong shopping street at night.",
+        "tags": "Seoul, South Korea, Myeongdong, shopping street, pedestrian, crowd, night, evening, city, urban, storefront, neon sign, illuminated, street food, market, tourism, walking, motion blur, timelapse, Korean sign",
+        "preview_url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-23258/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:39888",
+        "source_id": "pixabay:39888",
+        "provider": "pixabay",
+        "footage_id": "39888",
+        "title": "Pixabay video 39888",
+        "description": "People browse books at a book fair.",
+        "tags": "book, bookstore, book-fair, bookshelf, book-stack, book-browsing, customer, bookseller, shopping, literature, publishing, education, knowledge, reading, trade-show, exhibition, paper, indoor, conversation, retail",
+        "preview_url": "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-39888/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "AlexKopeykin",
+        "creator": {
+          "name": "AlexKopeykin",
+          "id": 6178059
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:123514",
+        "source_id": "pixabay:123514",
+        "provider": "pixabay",
+        "footage_id": "123514",
+        "title": "Pixabay video 123514",
+        "description": "Donate me a cup of coffee. Thank you very much!",
+        "tags": "read a book, library, book, man, the student, read, learn, youth",
+        "preview_url": "https://cdn.pixabay.com/video/2022/07/08/123514-728292574_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/07/08/123514-728292574_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-123514/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Sang_Soi",
+        "creator": {
+          "name": "Sang_Soi",
+          "id": 27735871
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:122235",
+        "source_id": "pixabay:122235",
+        "provider": "pixabay",
+        "footage_id": "122235",
+        "title": "Pixabay video 122235",
+        "description": "Donate me a cup of coffee. Thank you very much!",
+        "tags": "read a book, library, book, man, young, literary, read the book, read, learn, the student",
+        "preview_url": "https://cdn.pixabay.com/video/2022/06/27/122235-724743717_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/06/27/122235-724743717_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-122235/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Sang_Soi",
+        "creator": {
+          "name": "Sang_Soi",
+          "id": 27735871
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:122234",
+        "source_id": "pixabay:122234",
+        "provider": "pixabay",
+        "footage_id": "122234",
+        "title": "Pixabay video 122234",
+        "description": "Donate me a cup of coffee. Thank you very much!",
+        "tags": "read a book, library, book, man, young, literary, read the book, read, learn, the student",
+        "preview_url": "https://cdn.pixabay.com/video/2022/06/27/122234-724743714_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/06/27/122234-724743714_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-122234/",
+        "duration": 7.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Sang_Soi",
+        "creator": {
+          "name": "Sang_Soi",
+          "id": 27735871
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:263881",
+        "source_id": "pixabay:263881",
+        "provider": "pixabay",
+        "footage_id": "263881",
+        "title": "Pixabay video 263881",
+        "description": "",
+        "tags": "market, colorful, overhead",
+        "preview_url": "https://cdn.pixabay.com/video/2025/03/11/263881_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/03/11/263881_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-263881/",
+        "duration": 12.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "conghuynh8",
+        "creator": {
+          "name": "conghuynh8",
+          "id": 17203262
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:27444",
+        "source_id": "pixabay:27444",
+        "provider": "pixabay",
+        "footage_id": "27444",
+        "title": "Pixabay video 27444",
+        "description": "A stack of books and textbooks in warm sunlight indoors.",
+        "tags": "book, book-stack, textbook, reference-book, encyclopedia, novel, paperback, hardcover, paper, page, bookshelf, library, education, study, knowledge, literature, reading, sunlight, indoor, panning",
+        "preview_url": "https://cdn.pixabay.com/video/2019/10/01/27444-363961136_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/10/01/27444-363961136_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-27444/",
+        "duration": 9.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:277042",
+        "source_id": "pixabay:277042",
+        "provider": "pixabay",
+        "footage_id": "277042",
+        "title": "Pixabay video 277042",
+        "description": "Lilac and Novel",
+        "tags": "spring, book, lilac, garden, literature, education, reading, wisdom, story, study, relax, romantic, paper, novel, nature, comfort, write, writing, writer, author, inspiration, silence, idea, creativity, poetry",
+        "preview_url": "https://cdn.pixabay.com/video/2025/05/06/277042_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/05/06/277042_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-277042/",
+        "duration": 6.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:215471",
+        "source_id": "pixabay:215471",
+        "provider": "pixabay",
+        "footage_id": "215471",
+        "title": "Pixabay video 215471",
+        "description": "",
+        "tags": "students, classroom, education, school, learning, children, books",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/06/215471_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/06/215471_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-215471/",
+        "duration": 9.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Vacampbe",
+        "creator": {
+          "name": "Vacampbe",
+          "id": 44247746
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:140587",
+        "source_id": "pixabay:140587",
+        "provider": "pixabay",
+        "footage_id": "140587",
+        "title": "Pixabay video 140587",
+        "description": "",
+        "tags": "books, book store, library, reading, knowledge, education, learning, berkley",
+        "preview_url": "https://cdn.pixabay.com/video/2022/11/26/140587-775389277_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/11/26/140587-775389277_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-140587/",
+        "duration": 30.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "jadeallencook",
+        "creator": {
+          "name": "jadeallencook",
+          "id": 29759068
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:44927",
+        "source_id": "pixabay:44927",
+        "provider": "pixabay",
+        "footage_id": "44927",
+        "title": "Pixabay video 44927",
+        "description": "Aerial drone view of vendors trading fish from boats on a flooded river in Vietnam.",
+        "tags": "floating market, fish, fish market, boat, fisherman, vendor, river, flood, floodwater, water, aerial, drone, overhead, trade, basket, canopy, tree, Vietnam, blue, rural, navigation, market, person",
+        "preview_url": "https://cdn.pixabay.com/video/2020/07/18/44927-441206491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/07/18/44927-441206491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-44927/",
+        "duration": 23.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "MingMedia",
+        "creator": {
+          "name": "MingMedia",
+          "id": 16274552
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:140593",
+        "source_id": "pixabay:140593",
+        "provider": "pixabay",
+        "footage_id": "140593",
+        "title": "Pixabay video 140593",
+        "description": "",
+        "tags": "books, book store, library, reading, knowledge, education, learning, berkley",
+        "preview_url": "https://cdn.pixabay.com/video/2022/11/26/140593-775389291_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/11/26/140593-775389291_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-140593/",
+        "duration": 7.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "jadeallencook",
+        "creator": {
+          "name": "jadeallencook",
+          "id": 29759068
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:135877",
+        "source_id": "pixabay:135877",
+        "provider": "pixabay",
+        "footage_id": "135877",
+        "title": "Pixabay video 135877",
+        "description": "",
+        "tags": "book, pages, wind, viewpoint, sunset, literature, poet, literat",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/21/135877-764362178_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/21/135877-764362178_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-135877/",
+        "duration": 12.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:263962",
+        "source_id": "pixabay:263962",
+        "provider": "pixabay",
+        "footage_id": "263962",
+        "title": "Pixabay video 263962",
+        "description": "",
+        "tags": "quran, muslim, holy quran, islam, book reading, book, reading, knowledge, mosque, islamic, wisdom, learning, focus, girl",
+        "preview_url": "https://cdn.pixabay.com/video/2025/03/11/263962_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/03/11/263962_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-263962/",
+        "duration": 18.0,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "AbdulWahab_092",
+        "creator": {
+          "name": "AbdulWahab_092",
+          "id": 42320648
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:198888",
+        "source_id": "pixabay:198888",
+        "provider": "pixabay",
+        "footage_id": "198888",
+        "title": "Pixabay video 198888",
+        "description": "",
+        "tags": "business, real estate, home, department, attorney, legal, balance, sale, market",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-198888/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Roque_dg",
+        "creator": {
+          "name": "Roque_dg",
+          "id": 2650631
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "india rainy lane",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:181916",
+        "source_id": "pixabay:181916",
+        "provider": "pixabay",
+        "footage_id": "181916",
+        "title": "Pixabay video 181916",
+        "description": "",
+        "tags": "raindrop, rain, water, lake, rainy weather, drops, wet, raindrops jump, slow motion, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/09/23/181916-867576005_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/09/23/181916-867576005_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-181916/",
+        "duration": 45.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:352006",
+        "source_id": "pixabay:352006",
+        "provider": "pixabay",
+        "footage_id": "352006",
+        "title": "Pixabay video 352006",
+        "description": "Nebel, Wald, Gr\u00fcn, Wiesen, Nebelbildung, Regentag",
+        "tags": "fog, forest, green, grasslands, fogging, rainy day, rainy, rainy weather, landscape, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2026/05/11/352006_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/05/11/352006_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-352006/",
+        "duration": 53.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:122873",
+        "source_id": "pixabay:122873",
+        "provider": "pixabay",
+        "footage_id": "122873",
+        "title": "Pixabay video 122873",
+        "description": "",
+        "tags": "raindrop, rainy day, plant in the rain, rainy",
+        "preview_url": "https://cdn.pixabay.com/video/2022/07/02/122873-726391982_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/07/02/122873-726391982_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-122873/",
+        "duration": 55.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:215347",
+        "source_id": "pixabay:215347",
+        "provider": "pixabay",
+        "footage_id": "215347",
+        "title": "Pixabay video 215347",
+        "description": "",
+        "tags": "rain, rainy day, rain clouds, rainy, precipitation, weather, rainy weather, raindrops, nature, landscape, timelapse",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/04/215347_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/04/215347_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-215347/",
+        "duration": 23.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2165",
+        "source_id": "pixabay:2165",
+        "provider": "pixabay",
+        "footage_id": "2165",
+        "title": "Pixabay video 2165",
+        "description": "Cars and trucks travel along a highway in a tilt-shift miniature effect.",
+        "tags": "car, highway, traffic, vehicle, driving, road, truck, bus, commuting, motion, time-lapse, tilt-shift, miniature-effect, telephoto, elevated-view, lane, asphalt, transport, blur, daylight",
+        "preview_url": "https://cdn.pixabay.com/video/2016/02/14/2165-155327596_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/02/14/2165-155327596_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2165/",
+        "duration": 60.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "VariousPhotography",
+        "creator": {
+          "name": "VariousPhotography",
+          "id": 1860391
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:94680",
+        "source_id": "pixabay:94680",
+        "provider": "pixabay",
+        "footage_id": "94680",
+        "title": "Pixabay video 94680",
+        "description": "Regen, Regen, Regen \ud83d\ude20\ud83c\udf27\ufe0f\u2602\ufe0f\u2614",
+        "tags": "rain, glass, window glass, water, raindrop, rainy weather, wet, drops, drips, rainy",
+        "preview_url": "https://cdn.pixabay.com/video/2021/11/05/94680-643084362_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/11/05/94680-643084362_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-94680/",
+        "duration": 25.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:199958",
+        "source_id": "pixabay:199958",
+        "provider": "pixabay",
+        "footage_id": "199958",
+        "title": "Pixabay video 199958",
+        "description": "",
+        "tags": "mountain, himalayas, himachal, shiva, manali, travel, india, falls, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-199958/",
+        "duration": 23.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "HarshitAggarwal",
+        "creator": {
+          "name": "HarshitAggarwal",
+          "id": 42294966
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:16160",
+        "source_id": "pixabay:16160",
+        "provider": "pixabay",
+        "footage_id": "16160",
+        "title": "Pixabay video 16160",
+        "description": "Lightning flashes over rough ocean waves beneath dark storm clouds at night.",
+        "tags": "storm, ocean, sky, rain, the waves, wind, dark clouds, rolling sea, anger, a strong wind, clouds, sea, night, darkness, rainy, cloudy, water, lightning",
+        "preview_url": "https://cdn.pixabay.com/video/2018/05/11/16160-269534741_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/05/11/16160-269534741_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-16160/",
+        "duration": 40.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Macb3t",
+        "creator": {
+          "name": "Macb3t",
+          "id": 8900437
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:141700",
+        "source_id": "pixabay:141700",
+        "provider": "pixabay",
+        "footage_id": "141700",
+        "title": "Pixabay video 141700",
+        "description": "",
+        "tags": "plants, succulents, rainy day, raindrop, rainy weather, water",
+        "preview_url": "https://cdn.pixabay.com/video/2022/12/05/141700-778335047_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/12/05/141700-778335047_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-141700/",
+        "duration": 59.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:5278",
+        "source_id": "pixabay:5278",
+        "provider": "pixabay",
+        "footage_id": "5278",
+        "title": "Pixabay video 5278",
+        "description": "A couple with umbrellas walks along a rainy night street glowing with colorful neon reflections.",
+        "tags": "rain, rainy night, street, wet pavement, reflection, puddle, umbrella, silhouette, pedestrian, couple, walking, city, night, neon light, colorful, car, urban, rainfall, backlight, gesture",
+        "preview_url": "https://cdn.pixabay.com/video/2016/09/14/5278-182817488_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/09/14/5278-182817488_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-5278/",
+        "duration": 61.0,
+        "width": 1840,
+        "height": 1034,
+        "orientation": "horizontal",
+        "author": "waiguobox",
+        "creator": {
+          "name": "waiguobox",
+          "id": 2405726
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:135124",
+        "source_id": "pixabay:135124",
+        "provider": "pixabay",
+        "footage_id": "135124",
+        "title": "Pixabay video 135124",
+        "description": "",
+        "tags": "rainy day, raindrop, wet, rainy, wet plant",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/16/135124-761273418_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/16/135124-761273418_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-135124/",
+        "duration": 59.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:174996",
+        "source_id": "pixabay:174996",
+        "provider": "pixabay",
+        "footage_id": "174996",
+        "title": "Pixabay video 174996",
+        "description": "",
+        "tags": "clouds, weather, rainy day, rainy weather, thunderclouds, the atmosphere, nature, cloudy",
+        "preview_url": "https://cdn.pixabay.com/video/2023/08/07/174996-852559033_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/08/07/174996-852559033_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-174996/",
+        "duration": 40.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:163258",
+        "source_id": "pixabay:163258",
+        "provider": "pixabay",
+        "footage_id": "163258",
+        "title": "Pixabay video 163258",
+        "description": "",
+        "tags": "umbrella, rain, meadow, grass, forest, raindrop, wet, rainy day, rainy weather, weather, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/05/16/163258-827461367_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/05/16/163258-827461367_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-163258/",
+        "duration": 20.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:387491",
+        "source_id": "pixabay:387491",
+        "provider": "pixabay",
+        "footage_id": "387491",
+        "title": "Pixabay video 387491",
+        "description": "",
+        "tags": "india, varanasi, festival, shiva, music, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2026/11/06/387491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-387491/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "u_x477jyb5tc",
+        "creator": {
+          "name": "u_x477jyb5tc",
+          "id": 58450520
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:135126",
+        "source_id": "pixabay:135126",
+        "provider": "pixabay",
+        "footage_id": "135126",
+        "title": "Pixabay video 135126",
+        "description": "",
+        "tags": "rain, raindrops, rainy",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/16/135126-761273426_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/16/135126-761273426_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-135126/",
+        "duration": 59.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:118894",
+        "source_id": "pixabay:118894",
+        "provider": "pixabay",
+        "footage_id": "118894",
+        "title": "Pixabay video 118894",
+        "description": "",
+        "tags": "grass, rain, rainy day, rainy weather, wet",
+        "preview_url": "https://cdn.pixabay.com/video/2022/06/01/118894-716230883_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/06/01/118894-716230883_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-118894/",
+        "duration": 34.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:118524",
+        "source_id": "pixabay:118524",
+        "provider": "pixabay",
+        "footage_id": "118524",
+        "title": "Pixabay video 118524",
+        "description": "",
+        "tags": "flower, rhododendron, rainy weather, rainy day, blossom, bloom",
+        "preview_url": "https://cdn.pixabay.com/video/2022/05/29/118524-715426700_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/05/29/118524-715426700_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-118524/",
+        "duration": 23.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:223334",
+        "source_id": "pixabay:223334",
+        "provider": "pixabay",
+        "footage_id": "223334",
+        "title": "Pixabay video 223334",
+        "description": "",
+        "tags": "tomatoes, rainy weather, weather, rain, vegetables",
+        "preview_url": "https://cdn.pixabay.com/video/2024/07/26/223334_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/07/26/223334_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-223334/",
+        "duration": 22.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:133967",
+        "source_id": "pixabay:133967",
+        "provider": "pixabay",
+        "footage_id": "133967",
+        "title": "Pixabay video 133967",
+        "description": "",
+        "tags": "grass, rainy day, rain",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/07/133967-758552206_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/07/133967-758552206_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-133967/",
+        "duration": 29.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:42420",
+        "source_id": "pixabay:42420",
+        "provider": "pixabay",
+        "footage_id": "42420",
+        "title": "Pixabay video 42420",
+        "description": "A green pothos cutting in a glass jar sits by a rain-streaked window.",
+        "tags": "rain, raindrop, window, condensation, houseplant, pothos, plant-cutting, propagation, root, glass-jar, windowsill, indoor, greenery, water, still-life, rainy-day, close-up, nature, calm, home-decor, plant",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/17/42420-431511648_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/17/42420-431511648_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-42420/",
+        "duration": 26.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "wonderlandwoo",
+        "creator": {
+          "name": "wonderlandwoo",
+          "id": 16854939
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:361187",
+        "source_id": "pixabay:361187",
+        "provider": "pixabay",
+        "footage_id": "361187",
+        "title": "Pixabay video 361187",
+        "description": "",
+        "tags": "landscape, mountain stream, forest, plant, rainy weather",
+        "preview_url": "https://cdn.pixabay.com/video/2026/06/29/361187_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/06/29/361187_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-361187/",
+        "duration": 29.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:132791",
+        "source_id": "pixabay:132791",
+        "provider": "pixabay",
+        "footage_id": "132791",
+        "title": "Pixabay video 132791",
+        "description": "",
+        "tags": "rain clouds, clouds, cloudy, rainy, rainy day, precipitation",
+        "preview_url": "https://cdn.pixabay.com/video/2022/09/27/132791-754897663_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/09/27/132791-754897663_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-132791/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:179362",
+        "source_id": "pixabay:179362",
+        "provider": "pixabay",
+        "footage_id": "179362",
+        "title": "Pixabay video 179362",
+        "description": "",
+        "tags": "plants, heavy rain, rain, rainy, green, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/09/06/179362-861795872_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/09/06/179362-861795872_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-179362/",
+        "duration": 29.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "GeunGoh",
+        "creator": {
+          "name": "GeunGoh",
+          "id": 35931636
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:216551",
+        "source_id": "pixabay:216551",
+        "provider": "pixabay",
+        "footage_id": "216551",
+        "title": "Pixabay video 216551",
+        "description": "",
+        "tags": "rain, ground, rainy day, garden, summer",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/13/216551_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/13/216551_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-216551/",
+        "duration": 73.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Johanna84",
+        "creator": {
+          "name": "Johanna84",
+          "id": 31220
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:172759",
+        "source_id": "pixabay:172759",
+        "provider": "pixabay",
+        "footage_id": "172759",
+        "title": "Pixabay video 172759",
+        "description": "",
+        "tags": "tree, leaves, rain, rain water, rainy season, forest, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/07/22/172759-847869814_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/07/22/172759-847869814_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-172759/",
+        "duration": 10.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "TravelGardenB",
+        "creator": {
+          "name": "TravelGardenB",
+          "id": 28183234
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:134080",
+        "source_id": "pixabay:134080",
+        "provider": "pixabay",
+        "footage_id": "134080",
+        "title": "Pixabay video 134080",
+        "description": "Sep.&#x27;22 // Thanks for Likes and comments: @Ralph @Andreas @Heribert @Enrique @Mariya @Georg @Freddy @Iris @Erwin @Else @Manfred @Molly @Annette @sharkolot @Elsemargriet @Rosy ----",
+        "tags": "rain, rainy day, downpour, weather, wet, water drops",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/08/134080-758543970_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/08/134080-758543970_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-134080/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "MabelAmber",
+        "creator": {
+          "name": "MabelAmber",
+          "id": 1377835
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:205925",
+        "source_id": "pixabay:205925",
+        "provider": "pixabay",
+        "footage_id": "205925",
+        "title": "Pixabay video 205925",
+        "description": "",
+        "tags": "bike, bike lane, sport, park, leisure, spring, walk, city, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2024/03/28/205925_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/03/28/205925_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-205925/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "useche360",
+        "creator": {
+          "name": "useche360",
+          "id": 11527325
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:361186",
+        "source_id": "pixabay:361186",
+        "provider": "pixabay",
+        "footage_id": "361186",
+        "title": "Pixabay video 361186",
+        "description": "",
+        "tags": "plant, flowers, hydrangea, rain, rainy season, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2026/06/29/361186_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/06/29/361186_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-361186/",
+        "duration": 19.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:310872",
+        "source_id": "pixabay:310872",
+        "provider": "pixabay",
+        "footage_id": "310872",
+        "title": "Pixabay video 310872",
+        "description": "",
+        "tags": "lake, drone, spring, china, hangzhou, lane, road, car",
+        "preview_url": "https://cdn.pixabay.com/video/2025/10/19/310872_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/10/19/310872_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-310872/",
+        "duration": 11.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "acresoffilm",
+        "creator": {
+          "name": "acresoffilm",
+          "id": 52818331
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:118275",
+        "source_id": "pixabay:118275",
+        "provider": "pixabay",
+        "footage_id": "118275",
+        "title": "Pixabay video 118275",
+        "description": "",
+        "tags": "broom, rain, rainy day, blossoms",
+        "preview_url": "https://cdn.pixabay.com/video/2022/05/27/118275-714645581_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/05/27/118275-714645581_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-118275/",
+        "duration": 30.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "coverr",
+    "query": "india book pages",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "kolkata book market",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "india rainy lane",
+    "candidates": []
+  }
+]

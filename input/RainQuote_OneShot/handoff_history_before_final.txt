@@ -1,0 +1,66 @@
+- FINAL AUTHORISED 2026-12-07 RainQuote_OneShot: user approved review02 with
+  "great make the final video". Exact source/overlay/font/audio/review hashes are
+  frozen in approved_assets.json. Manual source actual interval0.3-11.981043s,
+  native crop1460/0/1080/1920, five context/crop pairs and18 motion tiles reviewed,
+  91/100; production workflow now selects it, exact sequence review passes.
+  New quote-only renderer engine/render_rainquote.py adapts bounded streaming,
+  unchanged looks.grade(moody_cinema), seed7,1080x1920/30/351frames, CRF15 slow
+  AAC256k and standing fixed watermark. Approved quote PNG remains fixed; no
+  new digital zoom, retyping, generated rain or cuts. Project-only override in
+  generation_override.json; no shared template/threshold/generation changes.
+  Renderer is bound/frozen and background render launched through the standard
+  handoff. Output output/RainQuote_OneShot/RainQuote_OneShot_render.mp4.
+  NEXT: wait for render completion, run encoded technical/audio/colour QA via
+  qa_rainquote.py, inspect actual encoded frames, then prepare the requested final
+  local video. No Drive sync specifically requested. Do not deliver a partial
+  MP4 or claim the numeric hook check passed before it runs.
+
+- REVISION 2026-12-07 RainQuote_OneShot: first roof/La Belle Aurore sheet REJECTED.
+  User: "no select some other shot in which the rain is heavy and also in this the font is not matched like it was in the reference".
+  Replacement IMAGE REVIEW02 is pending user approval; no final video permitted yet.
+  Source: Pexels5765474, Phil Desforges, actual street lamps in wind-driven rain.
+  Original3840x1920/24000:1001fps/13.780s acquired by Codex manually through native
+  Edge page UI (not an API or scraper); accurate acquisition provenance is saved,
+  not described as a user download. Source page and supplied creator copied into
+  footage/manual/sources.csv; unchanged bytes at footage/manual/shot_01.mp4.
+  Native crop [1460,0,1080,1920], source in0.3s/speed1, full11.681043s audio.
+  Source0-.2s is a dark lead-in; exclude that STOCK lead-in, never trim the audio.
+  Source focus naturally softens toward the end; three review stills show it.
+  Fine monoline Freehand Signature by MJType (included Read Me permits commercial
+  use), low-profile/right-slanted treatment, gold229/185/97, widths347/414 and
+  tops742/809. It is a closer style match, NOT an identified exact reference font.
+  New build/state: build_sheet_v2.py, review_state_v2.json, approval_v2/.
+  Five context/crop pairs and three ordered motion bursts were actually inspected
+  in footage/reviews/S01/pexels_5765474; generated initial evidence starts at0,
+  so regenerate at chosen in0.3 before the final review can be bound to the reel.
+  No APPROVED selection or final video exists. Existing online plan/config snapshot
+  is intact. Pixabay3+Coverr3 bounded searches exhausted; two downloaded candidates
+  (abstract snow-like flakes143404, staged apple45551) visually rejected with actual
+  observations. Further search pages are not claimed as licensed production sources.
+  NEXT: await user shot/lettering approval, then resume the manual candidate with
+  exact crop/in-point, finish actual interval/sequence review, bind a quote-only
+  renderer and keep all11.681043s audio. User source-specific type/layout override
+  does not alter protected shared renderers/configuration or Babel/Nastaliq defaults.
+
+- NEW 2026-12-07: RainQuote_OneShot is at IMAGE REVIEW, NOT APPROVED FOR VIDEO.
+  User supplied a real-night-rain screenshot and explicitly requested one heavy
+  rain shot with the exact quote "Give it your all, / And then let it go." in the
+  reference's thin gold handwriting, image sheet first, final video after approval.
+  This is a reel-specific typography/one-shot override, not a change to the shared
+  Bebas/Nastaliq templates. No image generation was used; the candidate is real
+  library footage Pixabay 188929, a rain-lashed corrugated roof and warm lamp.
+  Reviewed library rain/night sheets, full roof context and three proposed crops;
+  actual full-interval motion/evidence review remains pending before video.
+  Proposed native crop x2458,y0,w1215,h2160, source in3.0s/speed1.0, existing
+  moody_cinema grade. No source selected/approved in a production progress manifest.
+  New audio appeared after first Downloads check: and-then-let-them-go-for-thier-peace-at-zohhhfil-Dfpo7-4zKlb.mp3,
+  11.681043s, MD5 c3b5cd07aabd1cecc78a6b526547e41a, copied unchanged to
+  input/RainQuote_OneShot/song.mp3. No prior input/song.mp3 hash match.
+  Prompt-free medium hi/ur transcripts exist but disagree/mishear the line;
+  title/singer/lyrics remain unverified and must not be invented. On-screen text
+  is the user's English quote only. No final video, audio alteration or Drive sync.
+  Sheet/build script/state/fonts+OFLs: input/RainQuote_OneShot/.
+  NEXT: await explicit user approval of shot and gold script; then complete audio
+  identification/editorial plan and exact-interval footage/motion review, freeze
+  the user override in the project settings, and render full unchanged11.681043s.
+

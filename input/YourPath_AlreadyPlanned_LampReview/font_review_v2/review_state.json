@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "status": "FONT_REVISION_PENDING_USER_APPROVAL",
+  "source_id": "pexels:19765526",
+  "source_url": "https://www.pexels.com/video/19765526/",
+  "creator": "unknown; existing user-downloaded library source",
+  "source": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_moth-lamp_pexels19765526.mp4",
+  "source_sha256": "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+  "audio_duration": 21.108345,
+  "audio_identity": "unverified; quote supplied by user is the only display text",
+  "quote": "Your path is already planned\nStop stressing",
+  "font": "Segoe Print Regular, natural letter proportions, no compression or artificial slant",
+  "gold_rgb": [
+    244,
+    210,
+    142
+  ],
+  "line_top_y": [
+    470,
+    582,
+    726
+  ],
+  "source_in": 0.0,
+  "speed": 0.85,
+  "crop_command": "scale=1080:1920:flags=lanczos",
+  "visual_review": "Actually inspected five context/crop pairs and18 ordered motion tiles; real coherent lamp and natural moth movement, slight framing drift, no visible watermark/text. Phone preview and three-time quote sheet actually inspected; gold text reads clearly in dark sky, separated from lamp.",
+  "video_rendered": false,
+  "background_only": true,
+  "next": "User review of revised typography before final video",
+  "production_gate": "Existing metadata duration prefilter rejects native18.266667s against21.108345s before applying speed0.85. Direct standard make_evidence validates17.942093s source interval. No production approval/override or renderer bound. Resolve slowed-source production handoff honestly after user image approval without lowering shared thresholds.",
+  "shot_user_feedback": "it is good",
+  "font_feedback": "quote is hard to read improve the font style",
+  "font_path": "C:\\Windows\\Fonts\\segoepr.ttf",
+  "font_sha256": "91046862e08fbade0bdd648e81c4efbe6a963947f8b6e32b64a28fe39073c468",
+  "font_size": 72,
+  "display_lines": [
+    "Your path is",
+    "already planned",
+    "Stop stressing"
+  ]
+}

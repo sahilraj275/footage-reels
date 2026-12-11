@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "reel": "GiveItYourAll_HeavyRain",
+  "user_request": "one real heavy-rain outside shot and exact English quote in reference-style thin gold signature handwriting",
+  "approval": "great make the final video",
+  "review01": "REJECTED roof runoff188929 and rounded La Belle Aurore",
+  "approved_assets": {
+    "date": "2026-12-07",
+    "user_approval": "great make the final video",
+    "approved_review_sha256": "eb129a8b2d2b2304e992a3e28ea5760772c9028f99932ad42f0490cb59bdb7e9",
+    "files": {
+      "song.mp3": "756769950c1855351fe5ac86b17c37d70b8ee5523b607eaf6ffb9653f90d8c81",
+      "footage/manual/shot_01.mp4": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+      "approval_v2/quote_overlay_v2.png": "9c1f30236143f34ebfbd6d01bf9b035dcda0b0b567baa8eba32a4e1e60019c58",
+      "approval_v2/Rain_Quote_Shot_Image_Sheet_v2.jpg": "eb129a8b2d2b2304e992a3e28ea5760772c9028f99932ad42f0490cb59bdb7e9",
+      "fonts/Freehand_MJType/Freehand Signature.otf": "31386b45ef8d79d17ccbdfbc4a96b6014e3411df82bb0f4a8485ddabcc5efc22"
+    },
+    "source_in": 0.3,
+    "source_speed": 1.0,
+    "source_crop": [
+      1460,
+      0,
+      1080,
+      1920
+    ],
+    "quote": "Give it your all,\nAnd then let it go.",
+    "quote_animation": "fixed and fully visible throughout",
+    "camera": "approved static framing; natural rain motion only",
+    "watermark": "existing fixed scenebysahil watermark",
+    "audio": "full11.681043s without trim/fade/delay"
+  },
+  "renderer": "engine/render_rainquote.py",
+  "render_binding": "footage/render.json",
+  "render_inputs": "footage/render_inputs.json",
+  "project_override": "generation_override.json",
+  "post_render_metadata_step": "python engine/fix_rainquote_colour_tags.py; preserves all picture/audio packets and avoids FFmpeg9 unspecified primaries/transfer tags",
+  "master": "output/RainQuote_OneShot/RainQuote_OneShot_render.mp4",
+  "master_sha256": "d7b88f95629dcc902caeeea12b032882f26f657bf8989263a8356445d5e79a53",
+  "upload": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\GiveItYourAll_HeavyRain\\GiveItYourAll_HeavyRain_UPLOAD.mp4",
+  "upload_sha256": "065ce6d3b48cbca145457cd52b0b40f3cb9d0a3414d0603f54911560b0d6da25",
+  "export": "two-pass x2649Mbps,max12M,buf18M,GOP60,slow,film,high4.2,yuv420p,BT709,faststart; checkedAAC packets copied",
+  "frame_count": 351,
+  "fps": 30,
+  "audio_verification": {
+    "source_samples_48k": 560691,
+    "output_samples_48k": 560691,
+    "source_decoded_seconds": 11.6810625,
+    "output_decoded_seconds": 11.6810625,
+    "delay_samples": 0,
+    "correlation": 0.999729443632202,
+    "gain_db": -0.0239718028546624,
+    "extra_tail_samples": 0
+  },
+  "manual_review": "Actual encoded six phone-size frames and18 ordered motion tiles inspected for master and upload. Stable quote, watermark and framing; no added synthetic rain or warps.",
+  "hook_verdict": "User explicitly approved this exact dark rain/colour treatment; generic contrast14 and colourfulness17 warnings remain recorded, motion3.9percent passes. No numerical threshold or grade changed and no numbers OK claim.",
+  "source_credit_file": "SOURCE_CREDIT.txt",
+  "cleanup": "none authorised; all masters/rejected studies/Downloads preserved",
+  "drive_sync": {
+    "authorization": "sync to thr drive",
+    "status": "VERIFIED_ONLINE",
+    "folder_url": "https://drive.google.com/drive/folders/1LA0hmLlTqAjS4KNoid-viZx8sM1T_i8p",
+    "destination": "H:\\My Drive\\Footage Reels\\GiveItYourAll_HeavyRain",
+    "files_sha256_verified": 3
+  },
+  "library_preservation": {
+    "original_files_checked": 207,
+    "current_catalog_count": 210,
+    "original_path_size_mtime_catalog_md5_changes": [],
+    "new_files": [
+      "rain_water/rain_water_heavy-rain-exterior-lamp_pexels5765474.mp4",
+      "rain_water/rain_water_pixabay-video-143404_pixabay143404.mp4",
+      "rain_water/rain_water_pixabay-video-45551_pixabay45551.mp4"
+    ]
+  },
+  "library_update_status": "COMPLETE; nine sheets refreshed and local delivery use recorded"
+}

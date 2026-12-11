@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-08",
+  "title": "Saiyaara - Yaadon Ke Taare - Everyday Memories",
+  "duration": 23.151701,
+  "previous_reel": "NewSong_PhoneUnique_DgacO",
+  "analysis": {
+    "song_identification": "Saiyaara, verse Yaadon ke taare tootenge kaise; both medium hi and ur transcripts identify four lines, with ASR spelling corrections from published lyrics.",
+    "recording_artist_version": "Unverified; original composition identified, not the downloaded recording version.",
+    "lyric_source": "https://www.lyricswiz.com/saiyaara-title-song-lyrics-hindi-translation-tanishk-bagchi-faheem-abdullah/",
+    "meaning": "The singer holds on to shared memories and cannot forget the days that have passed.",
+    "story": "Familiar Indian journeys, street life and a chai stop bring shared memories back to mind.",
+    "mood": "Tender, nostalgic longing; four calm observations rather than a new sky montage."
+  },
+  "novelty": "All current four source IDs have no prior selected-source/catalog reuse. S03 corrected to native portrait after user rejected landscape; S01, S02 and S04 unchanged.",
+  "opening_review": {
+    "selected_candidate": "pexels:28212369",
+    "status": "PROVISIONAL_STILL_COMPARISON_FULL_MOTION_PENDING",
+    "reason": "Ordinary Indian train passenger perspective with foreground coach, green fields and clear upper lyric area. Compare actual downloaded openings before final order."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 5.92,
+      "lyrics": "Yaadon ke taare tootenge kaise",
+      "scene": "Indian train ride alongside green fields",
+      "source_url": "https://www.pexels.com/video/railway-vibes-28212369/",
+      "source_id": "pexels:28212369",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait per source page",
+      "source_duration_page_or_api_seconds": 19,
+      "source_preference": "online",
+      "preview": "search/pexels_28212369.jpg",
+      "observations": "Actual linked still: edge of a passenger coach, curved railway lines, green fields and cloudy sky. Grounded real passenger viewpoint; clear sky for lyrics. Initial opener candidate, actual motion pending.",
+      "status": "WEBSITE_STILL_REVIEWED_COUNTRY_SUPPORTED_FULL_MOTION_UNVERIFIED",
+      "country": "India",
+      "country_evidence": "Clip page tags explicitly include Indian Train, Train India, Indian Railway and Indian Railways. Exact city/route unverified.",
+      "country_evidence_url": "https://www.pexels.com/video/railway-vibes-28212369/"
+    },
+    {
+      "id": "S02",
+      "start": 5.92,
+      "end": 11.28,
+      "lyrics": "Mere hain jo woh roothenge kaise",
+      "scene": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+      "source_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+      "source_id": "pexels:37298724",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait per source page",
+      "source_duration_page_or_api_seconds": 13,
+      "source_preference": "online",
+      "preview": "search/pexels_37298724.jpg",
+      "observations": "Actual linked still inspected alongside two other Varanasi candidates: human viewpoint at the river edge, tied painted boats in foreground, birds crossing and open pastel sky over water. Chosen for quieter intimate nostalgia and useful sky lyric space. Full source movement/timebase, native-byte probing and final phone typography review pending download.",
+      "status": "WEBSITE_STILL_REVIEWED_COUNTRY_SUPPORTED_FULL_MOTION_UNVERIFIED",
+      "country": "India",
+      "country_evidence": "Clip title and description explicitly identify Ganges riverboats at Varanasi; page has Banaras, Varanasi, Uttar Pradesh and India Nature tags.",
+      "country_evidence_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+      "creator": "Arto Suraj",
+      "creator_credit_note": "Creator requests attribution in bio. If used, preserve source and add appropriate Arto Suraj footage credit in captions; page lists Pexels free licence."
+    },
+    {
+      "id": "S03",
+      "start": 11.28,
+      "end": 17.48,
+      "lyrics": "Beete dinon ki kholi kitaabein",
+      "scene": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+      "source_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+      "source_id": "pexels:33741230",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native 9:16 portrait per source page; no landscape crop",
+      "source_duration_page_or_api_seconds": 19,
+      "source_preference": "online",
+      "preview": "search/pexels_33741230.jpg",
+      "observations": "Actual linked native portrait still inspected: casual seated viewpoint, table/plates in foreground, window and parked scooter outside on wet street. Intimate everyday rainy-day memory. Preferred over the alternate Kolkata street candidate, which has a broad modern road and passing van. Full source motion, downloaded-byte probe and phone typography/sequence review pending.",
+      "status": "WEBSITE_STILL_REVIEWED_NATIVE_PORTRAIT_COUNTRY_SUPPORTED_FULL_MOTION_UNVERIFIED",
+      "country": "India",
+      "country_evidence": "Clip title and description explicitly identify a rainy view from a cafe window in Mumbai. Clip-specific location evidence, not creator nationality.",
+      "country_evidence_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+      "creator": "Surya Selvi"
+    },
+    {
+      "id": "S04",
+      "start": 17.48,
+      "end": 23.151701,
+      "lyrics": "Guzre palon ko kaise bhula dein",
+      "scene": "Chai being poured at an Indian street stall",
+      "source_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/",
+      "source_id": "pexels:40764758",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait per source page",
+      "source_duration_page_or_api_seconds": 21,
+      "source_preference": "online",
+      "preview": "search/pexels_40764758.jpg",
+      "observations": "Actual linked still: tea stream poured into a metal pot, real counter, warm steam/light. Everyday chai memory and action rather than a generic foreign ferry cup. Source is listed100fps; actual playback/motion and full lyric readability remain unverified until download.",
+      "status": "WEBSITE_STILL_REVIEWED_COUNTRY_SUPPORTED_FULL_MOTION_UNVERIFIED",
+      "country": "India",
+      "country_evidence": "Clip title explicitly says India and description identifies authentic Indian chai at a local street tea stall. Exact city unverified; creator Mumbai base is not used as location evidence.",
+      "country_evidence_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/"
+    }
+  ],
+  "location_correction": {
+    "date": "2026-12-08",
+    "user": "the shots should be indian",
+    "requirement": "India-based everyday shots with concrete clip-level source evidence; creator nationality alone is insufficient.",
+    "withdrawn_sources": [
+      "pexels:37771386",
+      "pixabay:250847",
+      "pexels:19231459",
+      "pexels:14017665"
+    ],
+    "archive": "revisions/before_india_correction",
+    "existing_approved_projects": "unchanged"
+  },
+  "shot2_replacement": {
+    "date": "2026-12-09",
+    "user": "search good one for shot 2",
+    "replaced_source": "pexels:35112180",
+    "replacement_source": "pexels:37298724",
+    "preserved_shots": [
+      "S01",
+      "S03",
+      "S04"
+    ],
+    "selection_reason": "Editorial choice of calm human river-edge scene that better supports nostalgic longing; user did not state a blanket ban on crowds.",
+    "novelty": "No matches in prior selected-source manifests or233-entry catalog.",
+    "comparison": [
+      "37298724: selected, boats/ordinary river-edge viewpoint and clear sky",
+      "35572992: person on platform, more composed and less everyday than selected view",
+      "31958709: large flags dominate, busier than selected view"
+    ],
+    "archive": "revisions/before_shot2_replacement_20261209",
+    "source_review": "Linked stills only; full motion remains unverified."
+  },
+  "shot3_replacement": {
+    "date": "2026-12-09",
+    "user": "third shot needed to be changed",
+    "replaced_source": "pexels:34728475",
+    "replacement_source": "pexels:18293121",
+    "preserved_shots": [
+      "S01",
+      "S02",
+      "S04"
+    ],
+    "archive": "revisions/before_shot3_replacement_20261209",
+    "native_orientation_disclosure": "This replacement is3840x2160landscape, not native portrait. Proposed9:16crop retains approximately1215native pixels in width and is above1080minimum. Download4Ksource.",
+    "novelty": "No prior selected-source/catalog matches.",
+    "rejected_candidates": [
+      "Pexels36875656 garden reading: India only in creator bio, source country unverified; do not present as confirmed India.",
+      "Pexels35282438 roof rain:1920x1080landscape and page6s, insufficient native portrait crop detail; not selected.",
+      "Pexels19072635 Kerala rain road: already used in earlier reel, not fresh."
+    ],
+    "review": "Actual linked Chennai still and proposed portrait crop inspected. Native-byte and full-motion approval remains pending."
+  },
+  "current_orientation_requirement": {
+    "date": "2026-12-09",
+    "user": "it is not potrait a landscape video",
+    "scope": "Current Saiyaara shortlist uses native 9:16 portrait source videos; do not substitute landscape with a proposed crop."
+  },
+  "shot3_portrait_correction": {
+    "date": "2026-12-09",
+    "user": "it is not potrait a landscape video",
+    "rejected_source": "pexels:18293121",
+    "reason": "User requires portrait source, so the earlier landscape recommendation is withdrawn.",
+    "replacement_source": "pexels:33741230",
+    "native_dimensions": [
+      2160,
+      3840
+    ],
+    "source_page_duration_seconds": 19,
+    "source_page_fps": 30,
+    "country": "Mumbai, India, explicitly identified by clip title/description",
+    "novelty": "No matches in input/*/selected_sources.json or library/catalog.csv",
+    "preserved_shots": [
+      "S01",
+      "S02",
+      "S04"
+    ],
+    "archive": "revisions/before_shot3_portrait_correction_20261209",
+    "comparison_preview": "search/shot3_native_portrait_comparison.jpg",
+    "provider_audit": "search/shot3_native_portrait_provider_search.json",
+    "review": "Actual linked still inspected; source bytes, full motion and typography approval pending.",
+    "alternatives": "Kolkata 35168043 verified native portrait but less intimate. Pixabay portrait results foreign or no India evidence; Coverr returned zero for the three saved queries."
+  }
+}

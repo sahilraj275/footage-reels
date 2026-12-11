@@ -1,0 +1,51 @@
+{
+  "evidence_id": "528632a32e9a26a92827ce150969f4cf5404c9c73c65c11b401acdbed07288b8",
+  "clip_sha256": "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+  "shot_fingerprint": "64977f51072cba6f66d7b4e47628fe95a45bec3ad3cdfffb8ceb1ef48ef0d897",
+  "reviewer": "Codex actual context/crop/ordered-motion review plus13 rendered phone-size lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 34,
+    "reference_similarity": 24,
+    "emotional_relevance": 15,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Real boat-passenger viewpoint; boatman rowing with coherent boat/house/water parallax. Full9.18s context/motion reviewed.",
+    "reference_similarity": "Natural human travel, light and setting; exact source from user-approved moving preview.",
+    "emotional_relevance": "Wide mountain/cloud/travel world supports warm devotion and explicit user feedback.",
+    "composition": "Actual10.4/12.6/14.8/17.3s phone stills: pair rows in large sky clear of boatman/houses.",
+    "framing_motion": "Full reviewed duration, native vertical crop, speed1; no added zoom/loop/artificial movers or close-ups."
+  },
+  "notes": "Final+sync authorized after four-source preview. Actually inspected five context/crop pairs and18 ordered temporal samples per source,13 lyric phone stills; corrected Mohabbat position rechecked. Full27.609932s source audio retained. No unverified Kashmir location claim."
+}

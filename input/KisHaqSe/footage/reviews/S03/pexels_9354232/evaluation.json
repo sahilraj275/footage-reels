@@ -1,0 +1,222 @@
+{
+  "candidate_id": "pexels:9354232",
+  "source_id": "pexels:9354232",
+  "shot_id": "S03",
+  "shot_fingerprint": "b30591afd420d8e160652bab9ad37ab1be1cd67d3945d17eff87c3b62f0d33f7",
+  "candidate": {
+    "candidate_id": "pexels:9354232",
+    "source_id": "pexels:9354232",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\flowers\\flowers_dried-flowers-window_pexels9354232.mp4",
+    "md5": "397d1942832b90d239b369fdeb135f10",
+    "width": 1080,
+    "height": 1920,
+    "duration": 13.213806,
+    "tags": "",
+    "description": "dried flowers window",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://www.pexels.com/video/9354232/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "prior_reels": [
+      "PhirSeJaaneWala"
+    ],
+    "catalog_status": "USED",
+    "legacy_search": "",
+    "sha256": "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "dried",
+      "flowers",
+      "window"
+    ],
+    "personal_context": [
+      "window"
+    ],
+    "retrieval_priority": 15.0,
+    "visual_score": null
+  },
+  "score": 93,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\library\\flowers\\flowers_dried-flowers-window_pexels9354232.mp4",
+    "clip_sha256": "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+    "shot_id": "S03",
+    "shot_fingerprint": "b30591afd420d8e160652bab9ad37ab1be1cd67d3945d17eff87c3b62f0d33f7",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 13.213806,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 1.0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 6.26,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\00_context.jpg",
+        "sha256": "1eb8a2a0a7336d2673cd4f6617a9e9bf25bd5b4c4904af2816fda92a040937b3",
+        "time": 1.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\00_crop.jpg",
+        "sha256": "1eb8a2a0a7336d2673cd4f6617a9e9bf25bd5b4c4904af2816fda92a040937b3",
+        "time": 1.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\01_context.jpg",
+        "sha256": "02bdc849d6939af4e3ab837543435b0e5168a7bd56dca887eafad3361f8249e2",
+        "time": 2.5825
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\01_crop.jpg",
+        "sha256": "02bdc849d6939af4e3ab837543435b0e5168a7bd56dca887eafad3361f8249e2",
+        "time": 2.5825
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\02_context.jpg",
+        "sha256": "b5b04f69c68b874fa04e2d03d34c89abd68122b83633353e656968770adfbc2d",
+        "time": 4.125
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\02_crop.jpg",
+        "sha256": "b5b04f69c68b874fa04e2d03d34c89abd68122b83633353e656968770adfbc2d",
+        "time": 4.125
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\03_context.jpg",
+        "sha256": "8543027b487f39949b741d614de48b228d7f055d3c5588ce4a4dc781ebc53855",
+        "time": 5.6675
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\03_crop.jpg",
+        "sha256": "8543027b487f39949b741d614de48b228d7f055d3c5588ce4a4dc781ebc53855",
+        "time": 5.6675
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\04_context.jpg",
+        "sha256": "32d59345da2235eebe99d980b9adf7ac148c45a969c33912a7a109c43b6b1875",
+        "time": 7.21
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\04_crop.jpg",
+        "sha256": "32d59345da2235eebe99d980b9adf7ac148c45a969c33912a7a109c43b6b1875",
+        "time": 7.21
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\motion.jpg",
+      "sha256": "a473905d17210a931eeff2b082a824a6be087d9ae1f486a5de2e4824195bcd3d",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\frames.jpg",
+      "sha256": "6bf5de6091089502bb6ab4d85f3287c329a92b027b09d6effa026accadd2797c"
+    },
+    "statistics": {
+      "luminance": 0.1421,
+      "temperature": 0.0136,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1508,
+      "lyric_edge_density": 0.0419,
+      "sampled_motion_difference": 0.0047
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "a4d14c7ba997e7cc56f7b85634c8ccb6305c40cbc0fc138c43e2db9ebf2ad8e3"
+  },
+  "review": {
+    "evidence_id": "a4d14c7ba997e7cc56f7b85634c8ccb6305c40cbc0fc138c43e2db9ebf2ad8e3",
+    "clip_sha256": "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+    "shot_fingerprint": "b30591afd420d8e160652bab9ad37ab1be1cd67d3945d17eff87c3b62f0d33f7",
+    "reviewer": "OpenAI Codex, actual vision review, 2026-12-07",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 34,
+      "reference_similarity": 24,
+      "emotional_relevance": 14,
+      "composition": 12,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Stable domestic window frame, vase, table, outdoor trees and rainfall remain coherent across all samples.",
+      "reference_similarity": "Dark home interior and damp exterior give the intimate lived-in reference perspective.",
+      "emotional_relevance": "Dried flowers beside the wet window connect a relationship that cannot remain to a personal memory.",
+      "composition": "Use upper glazing for pairs; retain vase and chair context below without covering the fixed watermark.",
+      "framing_motion": "Small rain/foliage changes and calm framing across three bursts; no jumps, motion effects or timelapse signs. Native 1080x1920."
+    },
+    "notes": "Actually inspected all five context/crop columns and all three ordered six-frame motion bursts. Compared to shared reference overview. This is editorial evidence, not proof of provenance or an external AI detector. Final encoded typography and cuts still require QA."
+  },
+  "scores": {
+    "authenticity": 34,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 12,
+    "framing_motion": 9
+  }
+}

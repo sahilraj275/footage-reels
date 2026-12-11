@@ -1,0 +1,6 @@
+NewSong_Relaxed_Dgt5o_UPLOAD
+  frame0: brightness 81, contrast 57, colourfulness 51
+  motion: first 1 s 5.3%  |  first 3 s 6.7%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  numbers OK
+  sheet: C:\footage-reels\output\NewSong_Relaxed_Dgt5o\qa_upload\NewSong_Relaxed_Dgt5o_UPLOAD_hook.jpg

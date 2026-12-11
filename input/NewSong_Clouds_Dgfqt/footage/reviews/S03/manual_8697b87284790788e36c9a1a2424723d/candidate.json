@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:8697b87284790788e36c9a1a2424723d",
+  "source_id": "manual:8697b87284790788e36c9a1a2424723d",
+  "provider": "manual",
+  "footage_id": "8697b87284790788e36c9a1a2424723d",
+  "title": "Looking up at grey clouds, wires and birds from a street",
+  "description": "Looking up at grey clouds, wires and birds from a street",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/dramatic-skyline-with-power-lines-and-birds-36688669/",
+  "duration": 10.333333,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_03.mp4",
+  "md5": "8697b87284790788e36c9a1a2424723d",
+  "sha256": "7c16668fe3de2cb58b0eb79f672985e06c6008e0c580be54c30c7a449ac417f1",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

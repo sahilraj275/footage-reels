@@ -1,0 +1,30 @@
+{
+  "shot_01.mp4": {
+    "source": "https://www.pexels.com/video/bustling-night-street-in-urban-india-34759747/",
+    "author": "Raaj Ugar",
+    "licence": "Pexels License",
+    "query": "Bustling Night Street in Urban India",
+    "tags": "India; clip-page country evidence in shotlist.json"
+  },
+  "shot_02.mp4": {
+    "source": "https://www.pexels.com/video/enchanting-christmas-lights-on-kolkata-streets-35314761/",
+    "author": "Souhityo Das",
+    "licence": "Pexels License",
+    "query": "Enchanting Christmas Lights on Kolkata Streets",
+    "tags": "India; clip-page country evidence in shotlist.json"
+  },
+  "shot_03.mp4": {
+    "source": "https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/",
+    "author": "Sphotoedit",
+    "licence": "Pexels License",
+    "query": "Sunset Sea View | Mumbai",
+    "tags": "India; clip-page country evidence in shotlist.json"
+  },
+  "shot_04.mp4": {
+    "source": "https://www.pexels.com/video/sunset-over-mumbai-s-iconic-coastline-28955423/",
+    "author": "Deepti Parmar",
+    "licence": "Pexels License",
+    "query": "Sunset Over Mumbai's Iconic Coastline",
+    "tags": "India; clip-page country evidence in shotlist.json"
+  }
+}

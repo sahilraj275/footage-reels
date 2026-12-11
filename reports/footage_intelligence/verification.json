@@ -1,0 +1,17 @@
+{
+  "unit_tests_exit": 0,
+  "syntax_exit": 0,
+  "protected_files_checked": 27,
+  "changed_protected_files": [],
+  "library_files_before": 200,
+  "library_files_after": 200,
+  "missing_library_files": [],
+  "changed_library_stats": [],
+  "library_check_method": "All saved paths, byte sizes and nanosecond mtimes matched; library was never written by this upgrade. Not a full rehash of every video.",
+  "instructions_identical": true,
+  "instructions_utf8_without_bom": true,
+  "live_api_requests": 0,
+  "new_paid_services": 0,
+  "passed": true,
+  "cli_smoke_checks_passed": true
+}

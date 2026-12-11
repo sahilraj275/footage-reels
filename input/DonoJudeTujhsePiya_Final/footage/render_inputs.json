@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "configuration_snapshot_id": "d654e3e04f3e800e8158db4b00d8b5f23784094021b342ae6033390b45668faf",
+  "configuration_version": "2026-12-06.2",
+  "plan_fingerprint": "9538ab346727f838ae55320c7d880bc2cb2eac1926713e8408daf8c1db0178c9",
+  "renderer": "C:\\footage-reels\\engine\\render_donojude.py",
+  "renderer_sha256": "4a8730305aa73cef32b26b52507ce8cf5a179d8b04c4af3cadec43701bc34704",
+  "audio_sha256": "d0a8691d38efded6e97b376642737942416b1790678833b5fa26b8b6cdb52187",
+  "audio_duration_seconds": 27.609932,
+  "frame_count": 829,
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "count_rule": "ceil(audio_duration_seconds * fps)"
+  },
+  "random_seed": 7,
+  "parameters": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "look": "moody_cinema",
+    "seeds": [
+      7
+    ],
+    "flags": {
+      "-v": [
+        "error",
+        "error",
+        "error",
+        "error"
+      ],
+      "-threads": [
+        "2",
+        "2"
+      ],
+      "-filter_threads": [
+        "1"
+      ],
+      "-map": [
+        "0:v:0",
+        "0:v",
+        "1:a"
+      ],
+      "-an": [
+        "-sn"
+      ],
+      "-sn": [
+        "-dn"
+      ],
+      "-dn": [
+        "-vf"
+      ],
+      "-f": [
+        "rawvideo",
+        "rawvideo"
+      ],
+      "-pix_fmt": [
+        "rgb24",
+        "rgb24",
+        "yuv420p"
+      ],
+      "-show_entries": [
+        "format=duration",
+        "stream=width,height"
+      ],
+      "-of": [
+        "csv=p=0",
+        "csv=p=0"
+      ],
+      "-y": [
+        "-threads"
+      ],
+      "-i": [
+        "-"
+      ],
+      "-": [
+        "-i"
+      ],
+      "-vf": [
+        "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+      ],
+      "-c:v": [
+        "libx264"
+      ],
+      "-crf": [
+        "15"
+      ],
+      "-preset": [
+        "slow"
+      ],
+      "-colorspace": [
+        "bt709"
+      ],
+      "-color_primaries": [
+        "bt709"
+      ],
+      "-color_trc": [
+        "bt709"
+      ],
+      "-c:a": [
+        "aac"
+      ],
+      "-b:a": [
+        "256k"
+      ],
+      "-threads:v": [
+        "2"
+      ],
+      "-select_streams": [
+        "v:0"
+      ]
+    },
+    "saved_effects": {
+      "PUSH": 0.0,
+      "SAT": {},
+      "LOOP_OUT": 0.36,
+      "LOOP_IN": 0.2
+    }
+  },
+  "runtime": {
+    "python": "3.10.7",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "Pillow": "11.1.0",
+      "opencv-python": null,
+      "opencv-python-headless": "5.0.0.93",
+      "faster-whisper": "1.2.1"
+    },
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "fonts": {
+      "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+      "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+    },
+    "text_browser": {
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+      "installed_version_directories": [
+        "158.0.4370.61"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 4.85,
+      "candidate_id": "pixabay:370552",
+      "source_id": "pixabay:370552",
+      "source_path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_370552.mp4",
+      "source_sha256": "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b",
+      "in_point": 0.0,
+      "source_end": 4.85,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "evidence_id": "d3ae36df115267cbaf32bf0ece35262f1b10960b529d85e4b666ef35aeab9eb5",
+      "score": 93
+    },
+    {
+      "id": "S02",
+      "start": 4.85,
+      "end": 9.4,
+      "candidate_id": "pixabay:375838",
+      "source_id": "pixabay:375838",
+      "source_path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_375838.mp4",
+      "source_sha256": "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b",
+      "in_point": 0.0,
+      "source_end": 4.55,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "09a6dc2a977a23fc35442322ad794c27707d7459fd7a4fafbc8d6c997d766e7d",
+      "score": 88
+    },
+    {
+      "id": "S03",
+      "start": 9.4,
+      "end": 18.58,
+      "candidate_id": "pexels:15232112",
+      "source_id": "pexels:15232112",
+      "source_path": "C:\\footage-reels\\library\\rain_water\\rain_water_boat-on-a-lake-between-old-houses-cloudy-sky-day_pexels15232112.mp4",
+      "source_sha256": "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+      "in_point": 0.0,
+      "source_end": 9.18,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "528632a32e9a26a92827ce150969f4cf5404c9c73c65c11b401acdbed07288b8",
+      "score": 96
+    },
+    {
+      "id": "S04",
+      "start": 18.58,
+      "end": 27.609932,
+      "candidate_id": "pixabay:153976",
+      "source_id": "pixabay:153976",
+      "source_path": "C:\\footage-reels\\library\\rain_water\\rain_water_sun-setting-horizon-sea_pixabay153976.mp4",
+      "source_sha256": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+      "in_point": 0.0,
+      "source_end": 9.029932,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "evidence_id": "10eaa9e74f4afb9f8176af95d1f7016689c924174e775bd008dfd864c0ac4217",
+      "score": 92
+    }
+  ],
+  "render_inputs_id": "216f9bcd385f7eecbe97ec5846731ad0c658b066b52b569cec3ef2f6f7fec2a2"
+}

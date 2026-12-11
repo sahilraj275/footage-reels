@@ -1,0 +1,23 @@
+FOOTAGE REELS #2 - Tere Layi Gulab Ve (vocals-only clip, 42.89 s, audio untouched)
+Singer / credits: NOT confirmed (autocomplete links it to Zain Zohaib / Nusrat; no listing found). Ask the user.
+STORY: "ROSES TO STARS" - golden-hour roses -> petals -> stars -> one moon -> candle -> his footsteps -> one rose in rain.
+LOOK: moody_cinema (house look). TYPE B (search) + A (send: "tu taareyan ton vi sohna ae").
+SEARCH: "tere layi gulab ve" / "baagan vich main te tode tere layi gulab ve" / "tu te taareyan ton vi sohna ae" / "tere warga koi na hona hai".
+
+ time         line (Punjabi)                                  meaning                                   clip
+ 0.00- 6.02   Baagan vichon main te tode tere layi gulaab ve  I plucked roses from the gardens for you  red roses, golden hour
+ 6.02-11.64   Main te bas kehnda rehnda "aap janaab" ve       I just keep calling you "aap janaab"     rose petals falling slow-mo
+11.64-14.80   Tu te taareyan ton vi sohna ae                  You are lovelier than the stars          starry night sky
+14.80-23.42   Tere warga koi na hona ae (x2)                  There will never be anyone like you      one full moon in the dark
+23.42-29.62   Jinna dassi mainu pyaar karna ji / main te      As much as you told me to love,          candle flame in the dark
+              tere naal kar leya ae                           I have loved you that much
+29.62-37.10   Main te chumm lawan raahvan nu / jithon ikk     I would kiss the paths you once          footprints in sand
+              vaari kadi langhe tusi (to verify)              walked on
+37.10-42.89   Hor koi vi nahi, ya te tusi... (to verify)      No one else, only you                    one red rose in rain -> loops to roses
+
+PICKS (input/TereLayiGulab/picks, Pixabay ids):
+ 1  0.00- 6.02 red roses cluster 119964     5 20.62-23.42 big moon dark 205561
+ 2  6.02-11.64 pink rose blooming 43874     6 23.42-29.62 red candle + bokeh 57326
+ 3 11.64-14.80 milky way over clouds 232408 7 29.62-37.10 walker + footprints on dune 284566
+ 4 14.80-20.62 orange moon over sea 305322  8 37.10-42.89 red rose with raindrops 111412
+ ("tere warga koi na hona" sung twice = two moon shots, cut on the repeat at 20.62)

@@ -1,0 +1,86 @@
+[
+  {
+    "filename": "14646358_1080_1920_60fps.mp4",
+    "original": "C:\\Users\\shahi\\Downloads\\14646358_1080_1920_60fps.mp4",
+    "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\14646358_1080_1920_60fps.mp4",
+    "sha256": "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d",
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 9.542867,
+      "fps": "60000/1001",
+      "codec": "h264",
+      "stream_index": 0
+    }
+  },
+  {
+    "filename": "15420164_1080_1920_30fps.mp4",
+    "original": "C:\\Users\\shahi\\Downloads\\15420164_1080_1920_30fps.mp4",
+    "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\15420164_1080_1920_30fps.mp4",
+    "sha256": "4d21ec3c187b18f2f0e6aff6a027b247d0de0424fdd041e4d9ccf50eb01a728a",
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 20.3,
+      "fps": "30/1",
+      "codec": "h264",
+      "stream_index": 0
+    }
+  },
+  {
+    "filename": "15844424_1080_1920_24fps.mp4",
+    "original": "C:\\Users\\shahi\\Downloads\\15844424_1080_1920_24fps.mp4",
+    "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\15844424_1080_1920_24fps.mp4",
+    "sha256": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 10.01,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "stream_index": 0
+    }
+  },
+  {
+    "filename": "14730552_1080_1920_60fps.mp4",
+    "original": "C:\\Users\\shahi\\Downloads\\14730552_1080_1920_60fps.mp4",
+    "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\14730552_1080_1920_60fps.mp4",
+    "sha256": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 13.383333,
+      "fps": "60/1",
+      "codec": "h264",
+      "stream_index": 0
+    }
+  },
+  {
+    "filename": "17392678_1080_1920_25fps.mp4",
+    "original": "C:\\Users\\shahi\\Downloads\\17392678_1080_1920_25fps.mp4",
+    "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\17392678_1080_1920_25fps.mp4",
+    "sha256": "b70e45525fe9996b66ef3ca9efd16ce92fb440b3420f2d5ec28aa65f0bc96c4f",
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 24.48,
+      "fps": "25/1",
+      "codec": "h264",
+      "stream_index": 0
+    }
+  },
+  {
+    "filename": "14436328-hd_1080_1920_30fps.mp4",
+    "original": "C:\\Users\\shahi\\Downloads\\14436328-hd_1080_1920_30fps.mp4",
+    "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\downloads\\14436328-hd_1080_1920_30fps.mp4",
+    "sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 6.84,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "stream_index": 0
+    }
+  }
+]

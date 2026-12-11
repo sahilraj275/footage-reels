@@ -1,0 +1,51 @@
+{
+  "evidence_id": "adfcb0c74db953442d412eeb65bb5c61026576677c4f4ca00cc9fb2efcfa4729",
+  "clip_sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+  "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+  "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Hands lift and squeeze a cloth tea filter over a metal pot; tea stream and steam behave naturally.",
+    "reference_similarity": "Available-light chai stall with working counter and ordinary patrons.",
+    "emotional_relevance": "Warm chai preparation closes the sequence with a familiar remembered moment.",
+    "composition": "Red Roman and white Urdu remain separated from watermark at1470. Text crosses central action but leaves pot, pouring stream and hand gestures visible above/below.",
+    "framing_motion": "Continuous coherent lifting, pouring and squeezing in native100fps file played at its actual timebase, speed1. No invented slow-motion or acceleration."
+  },
+  "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-10",
+  "status": "CANCELLED_BY_USER",
+  "instruction": "Delete the render and remove from sync too.",
+  "render_authorization_revoked": true,
+  "delivery_authorization_revoked": true,
+  "next": "Keep original audio, source footage and saved project evidence. Do not rerender or deliver this project without a new explicit user request.",
+  "removal_receipt": "render_removal_receipt.json"
+}

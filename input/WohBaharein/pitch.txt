@@ -1,0 +1,101 @@
+FOOTAGE REELS #6 - Woh Baharein, Woh Chandni Raatein (working reel title)
+FINAL RENDER - all six picks approved by the user on 2026-12-06: make the final video.
+Export complete; encoded video, audio, hook, cuts and loop QA passed. Delivered on 2026-12-06 to Desktop and Drive: Footage Reels/WohBaharein_NightsWeShared. Upload and two covers SHA256-verified.
+Source: some-songs-dont-just-play-they-make-you-feel-som-DeTqMq6yCaX.mp3 (Downloads).
+Full audio: 30.535646 s (ffprobe); 917 frames = ceil(T x 30), 1080x1920, 30 fps. No trim, fade or level adjustment.
+User direction: clouds and dark night shots are welcome. Existing library FIRST, Pixabay only for the gap.
+
+UNDERSTANDING
+The singer remembers shared seasons, moonlit nights and conversations about love, then promises that those sights will bring his presence back in the listener's thoughts. The feeling is affectionate nostalgia with an ache. Keep the cloud movement gentle and the remembered light warm; avoid horror-like lightning or a violent storm.
+Both Hindi and Urdu passes hear the final word as PAAOGE in this recording. Keep the downloaded version's wording.
+
+STORY: "You'll find me in the nights we shared."
+One person's familiar night walk brings back little fragments of a shared past: leaves in lamplight -> the moon above the trees -> the warm place where they talked -> clouds passing over the neighbourhood -> an empty lane -> the moon glimpsed again through branches.
+Warm remembered evenings gradually give way to a quieter, cooler night; the final moon suggests that the memory is still there.
+
+LYRIC TABLE - estimated cuts refined against vocal rises; confirm in final timing QA
+Time          Lyric                                      Meaning                         Shot
+00.00-02.93   woh bahaarein                              those lovely seasons            Night leaves in warm lamplight, faint drizzle / breeze moving through the frame. Existing library, Pexels 11964603.
+02.93-07.83   woh chaandni raatein                        those moonlit nights            A small moon above a neighbourhood tree; phone-like upward view, no telescope close-up. Existing library, Pexels 6316944.
+07.83-14.77   humne ki thi jo pyaar ki baatein            the conversations about love    Hanging warm bulbs and plants, looking up at an ordinary lived-in night setting; let this longer shot breathe. Existing library, Pexels 16516145.
+14.77-17.87   un nazaaron ki                             those familiar sights           Soft dark clouds moving above a real rooftop or treetop; a little local foreground, calm camera. ONE GAP: search Pixabay after the pitch is accepted.
+17.87-23.03   yaad aayegi                                you will remember them          A quiet empty lane beneath a single warm lamp, a slow walk forward; the place remains familiar while the frame has no companion. Existing library, Pixabay 94978.
+23.03-30.54   jab khayaalon mein mujhko paaoge            when you find me in your mind   The moon glimpsed through a tree, small buildings below. Quiet, partly obscured; hold through PAAOGE. Existing library, Pexels 14590791.
+
+These six shots follow six sung phrases within four main lyric lines. The cut on YAAD is a meaningful sung onset; no arbitrary cuts inside held syllables.
+The first audible vocal rise is about 0.13 s; picture and a readable opening line still start on frame 0.
+
+TEXT / LOOK
+- moody_cinema on every clip. Amber light for the remembered warmth, deep blue / teal night shadows, matte blacks, gentle bloom and grain.
+- WORD PAIRS, 0-14.77 s: WOH / BAHAAREIN, CHAANDNI / RAATEIN, HUMNE / PYAAR / BAATEIN. Large grey Bebas Neue words with the corresponding white Nastaliq word at a diagonal corner.
+- PHRASE MODE, 14.77-end: fixed Urdu line for UN NAZAARON KI YAAD AAYEGI across shots 4-5, then the final KHAYAALON / MUJHKO / PAAOGE line. Roman word changes on its onset, Urdu drawn last through its middle.
+- Frame 0 hook: the full Urdu opening line, woh bahaarein woh chaandni raatein, alongside the first word pair.
+- Use empty sky / dark wall areas: below the lamp in shot 1, above the tree in shot 2, the dark upper area in shot 3, sky in shot 4, upper wall / sky in shot 5, between branches / above the buildings in shot 6.
+- Apply the template's opacity pop and slight scale. Last ~0.36 s brings the opening words back over the final night frame.
+- No watermark. Recording singer/version, caption and posting page remain unconfirmed.
+
+URDU DRAFT
+وہ بہاریں
+وہ چاندنی راتیں
+ہم نے کی تھی جو پیار کی باتیں
+اُن نظاروں کی
+یاد آئے گی
+جب خیالوں میں مجھ کو پاؤ گے
+
+LIBRARY FIRST - work already done
+198 entries checked by catalog; inspected moon_stars, sunset_sun, night_road_city and rain_water sheets. Nine promising existing clips were checked at three times each; the chosen five were ffprobed. All five have a real >=1080-wide vertical crop and none were used in reel #5, the immediately preceding reel.
+Library proposals and exact source credits / dimensions / suggested in-points: library_shortlist.json.
+The five reused clips and new cloud pick are approved. No library clips have been removed or renamed.
+
+The five best fitting existing files:
+1: library\rain_water\rain_water_lamp-rain_pexels11964603.mp4 | in ~1.0s
+   https://www.pexels.com/video/11964603/ | (user download) | Pexels License | previously: TereLayiGulab #6 PYAAR
+2: library\moon_stars\moon_stars_moon-tree_pexels6316944.mp4 | in ~0.6s
+   https://www.pexels.com/video/6316944/ | (user download) | Pexels License | previously: AashiqDil #1 JAAN
+3: library\lamps_lights\lamps_lights_bulbs_pexels16516145.mp4 | in ~2.0s
+   https://www.pexels.com/video/16516145/ | (user download) | Pexels License | previously: AashiqDil #7 DEEWANA
+5: library\night_road_city\night_road_city_india-street-night_pixabay94978.mp4 | in ~1.0s
+   https://pixabay.com/videos/id-94978/ | Kmeel_com | Pixabay Content License | previously: unused candidate
+6: library\moon_stars\moon_stars_moon-tree_pexels14590791.mp4 | in ~0.5s
+   https://www.pexels.com/video/14590791/ | (user download) | Pexels License | previously: PhirSeJaaneWala #5 FITRAT
+
+LIBRARY CLOUD CANDIDATES NOT CHOSEN
+- moon clouds 227185: the actual frames reveal a large telescopic moon; unsuitable for the personal phone look.
+- moon clouds / boat 153559: polished, staged / CGI-like composition; reject for this reel's everyday look.
+- moon clouds night 317868: highly stylised cloud-and-sea composition with a bright foreground; not a confident fit for this neighbourhood sequence. Keep it safe in the library.
+- sunset clouds 204006: elevated / aerial-looking bright cloudscape, outside this night concept.
+- rooftop storm clouds Pexels 16854451: only 720x1280 in the catalog, below the required final quality. Preserve it but do not force it into the reel.
+- All six clips from reel #5 are excluded here to avoid consecutive reuse.
+
+PIXABAY GAP - SEARCH ONLY AFTER THE PITCH
+Shot 4: actual clouds at night, seen from the ground with a real roof or tree edge in frame; 3.1 s needed, preferably >=6 s usable for a calm in-point.
+SEARCH: "night clouds" / "clouds rooftop" / "moon clouds trees".
+Use film results, reject isAiGenerated=true and AI / 3D tags, then inspect the actual clip. No drone, time-lapse, telescope framing, glossy CGI, readable signs or large clipped lights. Vertical >=1080 wide or landscape 4K.
+Check IDs / MD5s against the library before downloading. Request manual Pexels only if this exact gap remains after Pixabay.
+
+LYRIC / CREDIT NOTES
+- Raw passes are saved in whisper.json/. Urdu ASR's mazaron is normalised to NAZAARON (views), supported by the Hindi pass and the published verse. Bahaarein and chaandni spellings are also normalised.
+- Both raw passes hear PAAOGE (~27.4-30.5 s). Published versions often print LAOGE; do not replace the downloaded cover's apparent wording with that version. Recheck the short onset before final text lock if needed.
+- The composition matches Tum Mujhe Yun Bhula Na Paoge. This does not establish who sings the downloaded file.
+Original title listing: https://sr.saregama.com/resources/pdf/carvaanmobile/Saregama_CarvaanMobile_Songlist_bhojpuri.pdf (entry 255).
+Original lyric reference: https://www.youtube.com/watch?v=K8pC5XS_CX8
+Comparison text: https://www.allthelyrics.com/es/lyrics/mohammad_rafi/tum_mujhe_yun_bhula_na_paoge-lyrics-1218449.html
+- Recording singer / mix: unknown; no singer name added. No caption or posting page invented.
+- Search spellings added to engine/seo_suggest.py as WohBaharein; reports/seo/suggest_2026-12-06.json.
+- Current: final export complete and QA passed. User can review output/WohBaharein/WohBaharein_render.mp4. Delivery requested and completed on 2026-12-06. Cleanup not requested.
+
+PIXABAY SEARCH COMPLETED - 2026-12-06
+Selected shot 4: Pixabay 156279 by RuslanSikunov, 3840x2160 at 50 fps, 16.681667 s. An open-sky view of clouds and a small crescent; no rooftop in frame. Source https://pixabay.com/videos/id-156279/ . Graded portrait checked at 2, 4 and 6 s.
+Backup original 225775 retained in clips/. Six source-to-pick MD5 checks passed; five are library reuse and one is newly sourced. See final_picks.jpg, selection.json and shot_review.txt for the approved selection. Final render settings are in render_notes.json.
+
+FINAL QA - 2026-12-06
+917 frames, 1080x1920 at 30 fps; complete H.264 decode passed. Audio decoded lengths exactly match (30.5356875 s), zero delay, correlation 0.99999295, gain -0.0037 dB. No trim / fade / level changes.
+Hook passed: brightness 42, contrast 31, colourfulness 29, first-second motion 3.5%. Encoded cut and loop contact sheets visually passed.
+Final master: output/WohBaharein/WohBaharein_render.mp4
+Opening refined to in-point 3.5 s, gamma .62, saturation 1.8. Full settings and SHA256: render_notes.json.
+
+DELIVERY - 2026-12-06
+User: Sync it to the drive on the same folder.
+Desktop and H:/My Drive/Footage Reels/WohBaharein_NightsWeShared contain the 9 Mbps upload and two 1080x1920 covers. All three SHA256 checks match.
+Upload: 917 frames at 30 fps, full decode and hook passed; AAC stream packet SHA256 identical to the checked master.
+Shot library updated to 200 clips: both new cloud originals saved, all 198 existing clip identities / sizes / timestamps preserved, all six uses recorded, contact sheets refreshed. No cleanup performed.

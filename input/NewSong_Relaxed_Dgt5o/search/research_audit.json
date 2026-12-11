@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-10",
+  "library_total": 257,
+  "actually_inspected": [
+    "library/sheets/sunset_sun.jpg",
+    "library actual20700988 frame at2s",
+    "primary overview",
+    "latest relaxed reference overview and ordered motion from earlier review"
+  ],
+  "reuse": 1,
+  "reason": "No second supported-India reference-fit match established; no unsuitable footage forced.",
+  "provider_summary": "6 Pixabay queries then6 Coverr queries using shared clients/cache/quota. Portrait results lacked concrete India evidence or were irrelevant/foreign; Coverr empty.",
+  "workflow_deviation": "Provider search dispatched before library sheet inspection in this turn; do not describe this as a fully library-first execution. Library assessed before final shortlist.",
+  "rejected_or_held": {
+    "28440656": "Beautiful bird silhouette, but clip country unverified; not shortlisted",
+    "16702782": "Short4s, clip country unverified; not shortlisted",
+    "36603823": "Native3840x2160 landscape; not a nativeportrait option",
+    "30647817": "Native1920x1080 landscape, insufficient 1080 crop",
+    "31145456": "Nativeportrait but rocky coast less aligned with reference; not shortlisted",
+    "36424095": "Timelapse description; reject",
+    "36744509": "Existing reel-specific sunset time-compression exception does not authorize new reuse",
+    "36819326": "Busy crowd description; not shortlisted"
+  }
+}

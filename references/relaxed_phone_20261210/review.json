@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "reviewer": "Codex visual inspection",
+  "scope": "User-approved shot-type reference, not production media or a typography/grade change",
+  "source_file": "Newest Downloads SnapReels.Net_AQNTsfu...mp4",
+  "sha256": "e5f99e0717f77d99af30ca4e29aa562a8547550fcab9b3190a10cb68563b79c3",
+  "duration_seconds": 29.741905,
+  "dimensions": [
+    720,
+    1280
+  ],
+  "inspected": [
+    "overview.jpg: 24 ordered frames at duration/24 spacing",
+    "motion.jpg: nine ordered 8-frame bursts, 0.12s spacing, starts 0/3.5/7.5/12.2/16/19.5/23/24.8/27.2 seconds"
+  ],
+  "observations": [
+    "Orange glowing cloud sky with a small flying bird opens the reference.",
+    "Muted pink sky with two birds; sun over water behind a foreground railing; flock across pale gold sky.",
+    "Layered orange clouds over treeline, sun rays through dark clouds over water, red sky behind bare tree silhouette.",
+    "Low sun above trees, roofs and utility poles, reflective field/water foreground; birds perched in fine branches close the reel.",
+    "Motion bursts show bird flight and restrained framing drift; water surface varies. Some shots have very little visible movement.",
+    "Warm palette and broad simple sky areas connect the shots; subjects are small within the environment. Embedded small white lyrics sometimes cross bright sky."
+  ],
+  "limits": [
+    "Sampled ordered frames reviewed, not continuous playback.",
+    "Original device, country, licensing, source authenticity and playback speed not verified from a repost.",
+    "Warm appearance is a source-selection reference; no authorization to change protected grade, typography, cuts, animation or export.",
+    "Reference pixels/embedded text are not production footage; source replacements still require actual interval review and India evidence."
+  ],
+  "next_action": "Apply relaxed sunset/sky/bird/water shot preference to future authorized sourcing. No rebuild or sync of cancelled TumSeHi project."
+}

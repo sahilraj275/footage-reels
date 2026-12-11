@@ -1,0 +1,511 @@
+[
+  {
+    "provider": "pixabay",
+    "query": "beach sunset waves",
+    "total": 30,
+    "portrait_hits": [
+      {
+        "id": 217457,
+        "pageURL": "https://pixabay.com/videos/id-217457/",
+        "type": "film",
+        "tags": "wave, water, pool, sea, summer, beach, sunset, nature",
+        "duration": 10,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/06/20/217457_large.mp4",
+            "width": 2160,
+            "height": 3840,
+            "size": 54797254,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/20/217457_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/06/20/217457_medium.mp4",
+            "width": 1440,
+            "height": 2560,
+            "size": 13602294,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/20/217457_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/06/20/217457_small.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 8202543,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/20/217457_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/06/20/217457_tiny.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 3014956,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/20/217457_tiny.jpg"
+          }
+        },
+        "views": 14090,
+        "downloads": 4874,
+        "likes": 96,
+        "comments": 1,
+        "user_id": 42172810,
+        "user": "Im_kamma",
+        "userImageURL": "https://cdn.pixabay.com/user/2025/08/15/09-39-22-601_250x250.jpeg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/42172810/",
+        "name": "wave, water, pool",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 216199,
+        "pageURL": "https://pixabay.com/videos/id-216199/",
+        "type": "film",
+        "tags": "beach, sea, waves, sunset, dusk, sky, twilight, horizon, clouds, nature",
+        "duration": 7,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/06/11/216199_large.mp4",
+            "width": 2160,
+            "height": 3840,
+            "size": 57220620,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/11/216199_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/06/11/216199_medium.mp4",
+            "width": 1440,
+            "height": 2560,
+            "size": 29700843,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/11/216199_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/06/11/216199_small.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 17999660,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/11/216199_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/06/11/216199_tiny.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 5763489,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/11/216199_tiny.jpg"
+          }
+        },
+        "views": 148110,
+        "downloads": 87191,
+        "likes": 933,
+        "comments": 103,
+        "user_id": 32086124,
+        "user": "suniljoseph",
+        "userImageURL": "",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/32086124/",
+        "name": "beach, sea, waves",
+        "heading": "",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "shore waves dusk",
+    "total": 30,
+    "portrait_hits": [
+      {
+        "id": 377587,
+        "pageURL": "https://pixabay.com/videos/id-377587/",
+        "type": "film",
+        "tags": "beach, sea, nature, ocean, sand, seascape, water, seashore, sunset, maldives, coast, shore, horizon, dusk, summer, island, clouds, coastline, waves, travel",
+        "duration": 15,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2026/09/19/377587_large.mp4",
+            "width": 2160,
+            "height": 3840,
+            "size": 42848940,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/09/19/377587_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2026/09/19/377587_medium.mp4",
+            "width": 1440,
+            "height": 2560,
+            "size": 27724535,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/09/19/377587_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2026/09/19/377587_small.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 17819843,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/09/19/377587_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2026/09/19/377587_tiny.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 7171268,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/09/19/377587_tiny.jpg"
+          }
+        },
+        "views": 459,
+        "downloads": 373,
+        "likes": 5,
+        "comments": 0,
+        "user_id": 46165548,
+        "user": "MuhammadAhmad10",
+        "userImageURL": "https://cdn.pixabay.com/user/2026/09/25/19-41-32-497_250x250.png",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/46165548/",
+        "name": "beach, sea, nature",
+        "heading": "",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "sea wet sand sunset",
+    "total": 30,
+    "portrait_hits": [
+      {
+        "id": 383544,
+        "pageURL": "https://pixabay.com/videos/id-383544/",
+        "type": "film",
+        "tags": "sunset, golden hour, golden light, reflection, sun glint, ocean, sea, water, beach, sand, wet sand, ripples, shoreline, coast, coastline, evening, twilight, horizon, scenic, landscape, nature, marine, outdoors, bokeh, natural",
+        "duration": 20,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2026/10/19/383544_large.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 7406708,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/10/19/383544_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2026/10/19/383544_medium.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 2497039,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/10/19/383544_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2026/10/19/383544_small.mp4",
+            "width": 540,
+            "height": 960,
+            "size": 1501041,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/10/19/383544_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2026/10/19/383544_tiny.mp4",
+            "width": 360,
+            "height": 640,
+            "size": 715893,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/10/19/383544_tiny.jpg"
+          }
+        },
+        "views": 545,
+        "downloads": 318,
+        "likes": 6,
+        "comments": 0,
+        "user_id": 34815979,
+        "user": "Mario_Krimer",
+        "userImageURL": "https://cdn.pixabay.com/user/2026/11/25/17-45-59-288_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/34815979/",
+        "name": "sunset, golden hour, golden light",
+        "heading": "",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "seaside promenade evening",
+    "total": 30,
+    "portrait_hits": [
+      {
+        "id": 227567,
+        "pageURL": "https://pixabay.com/videos/id-227567/",
+        "type": "film",
+        "tags": "beach, sea, waves, sunrise, reflections, light, sand, light breeze, summer, holiday, dawn, dor\u00e9, luminous, mousse, foam, movement, twinkle, morning, promenade, ballad, contemplate, fire, the water, to flow",
+        "duration": 18,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/08/20/227567_large.mp4",
+            "width": 2160,
+            "height": 3840,
+            "size": 350327356,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/08/20/227567_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/08/20/227567_medium.mp4",
+            "width": 1440,
+            "height": 2560,
+            "size": 215856120,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/08/20/227567_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/08/20/227567_small.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 143277682,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/08/20/227567_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/08/20/227567_tiny.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 63847334,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/08/20/227567_tiny.jpg"
+          }
+        },
+        "views": 278603,
+        "downloads": 143927,
+        "likes": 1805,
+        "comments": 240,
+        "user_id": 42337274,
+        "user": "TatianaTz",
+        "userImageURL": "https://cdn.pixabay.com/user/2024/03/06/13-32-21-327_250x250.jpeg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/42337274/",
+        "name": "beach, sea, waves",
+        "heading": "",
+        "description": "Les rayons du soleil levant illuminent la mer l\u00e9g\u00e8rement agit\u00e9e par la brise matinale."
+      },
+      {
+        "id": 221921,
+        "pageURL": "https://pixabay.com/videos/id-221921/",
+        "type": "film",
+        "tags": "camogli, liguria, italy, seaside, aerial view, drone footage, mediterranean town, beach, coastal buildings, sea, clear water, summer tourism, harbor, coastal promenade, waterfront city, italian coast, urban beach, colorful houses, scenic coastline, fishing village, hillside houses",
+        "duration": 17,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/07/18/221921_large.mp4",
+            "width": 2160,
+            "height": 3840,
+            "size": 44506154,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/07/18/221921_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/07/18/221921_medium.mp4",
+            "width": 1440,
+            "height": 2560,
+            "size": 20279164,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/07/18/221921_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/07/18/221921_small.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 13048562,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/07/18/221921_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/07/18/221921_tiny.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 4855598,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/07/18/221921_tiny.jpg"
+          }
+        },
+        "views": 8284,
+        "downloads": 4709,
+        "likes": 64,
+        "comments": 9,
+        "user_id": 17025299,
+        "user": "AttilaPergel",
+        "userImageURL": "https://cdn.pixabay.com/user/2021/09/27/20-06-43-108_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/17025299/",
+        "name": "camogli, liguria, italy",
+        "heading": "",
+        "description": "Camogli is a picturesque seaside town in Liguria"
+      },
+      {
+        "id": 367164,
+        "pageURL": "https://pixabay.com/videos/id-367164/",
+        "type": "film",
+        "tags": "landscape, evening, river, railway bridge, osaka suburbs, train, bats, japan",
+        "duration": 19,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2026/07/29/367164_large.mp4",
+            "width": 2160,
+            "height": 3840,
+            "size": 77685223,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/07/29/367164_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2026/07/29/367164_medium.mp4",
+            "width": 1440,
+            "height": 2560,
+            "size": 22306317,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/07/29/367164_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2026/07/29/367164_small.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 11515523,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/07/29/367164_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2026/07/29/367164_tiny.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 2506707,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/07/29/367164_tiny.jpg"
+          }
+        },
+        "views": 36206,
+        "downloads": 32909,
+        "likes": 204,
+        "comments": 35,
+        "user_id": 4749850,
+        "user": "Kanenori",
+        "userImageURL": "https://cdn.pixabay.com/user/2023/03/30/07-49-26-304_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/4749850/",
+        "name": "landscape, evening, river",
+        "heading": "",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "couple walking beach sunset",
+    "total": 30,
+    "portrait_hits": []
+  },
+  {
+    "provider": "pixabay",
+    "query": "seafront walking dusk",
+    "total": 30,
+    "portrait_hits": [
+      {
+        "id": 202753,
+        "pageURL": "https://pixabay.com/videos/id-202753/",
+        "type": "film",
+        "tags": "man, path, walking, sunrise, netherlands, drenthe, alone",
+        "duration": 26,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_large.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 8892143,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_medium.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 4966521,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_small.mp4",
+            "width": 540,
+            "height": 960,
+            "size": 3240698,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_tiny.mp4",
+            "width": 360,
+            "height": 640,
+            "size": 1826859,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_tiny.jpg"
+          }
+        },
+        "views": 164589,
+        "downloads": 99215,
+        "likes": 817,
+        "comments": 115,
+        "user_id": 4535957,
+        "user": "Matthias_Groeneveld",
+        "userImageURL": "https://cdn.pixabay.com/user/2025/01/04/15-54-05-617_250x250.jpg",
+        "noAiTraining": true,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/4535957/",
+        "name": "man, path, walking",
+        "heading": "",
+        "description": "Consider donating at buy me a coffee (https://buymeacoffee.com/mpsgroenevk) to help me grown and get access to all of my premium content."
+      },
+      {
+        "id": 210786,
+        "pageURL": "https://pixabay.com/videos/id-210786/",
+        "type": "film",
+        "tags": "trees, evening, clouds, sunset, sky, nature, man, walking, alone, landscape",
+        "duration": 20,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/05/05/210786_large.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 11190521,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/05/05/210786_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/05/05/210786_medium.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 3536144,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/05/05/210786_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/05/05/210786_small.mp4",
+            "width": 540,
+            "height": 960,
+            "size": 2161249,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/05/05/210786_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/05/05/210786_tiny.mp4",
+            "width": 360,
+            "height": 640,
+            "size": 1005383,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/05/05/210786_tiny.jpg"
+          }
+        },
+        "views": 67710,
+        "downloads": 30496,
+        "likes": 239,
+        "comments": 35,
+        "user_id": 4535957,
+        "user": "Matthias_Groeneveld",
+        "userImageURL": "https://cdn.pixabay.com/user/2025/01/04/15-54-05-617_250x250.jpg",
+        "noAiTraining": true,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/4535957/",
+        "name": "trees, evening, clouds",
+        "heading": "",
+        "description": ""
+      }
+    ]
+  }
+]

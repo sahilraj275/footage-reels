@@ -1,0 +1,241 @@
+{
+  "candidate_id": "manual:c42f366fefad06e220e9a9738c7cc1fe",
+  "source_id": "manual:c42f366fefad06e220e9a9738c7cc1fe",
+  "shot_id": "S01",
+  "shot_fingerprint": "1dd79e3f30a4ca0428a9ca484bfe6dffb1c6c716da990d42bb1e25d8e6281de9",
+  "candidate": {
+    "candidate_id": "manual:c42f366fefad06e220e9a9738c7cc1fe",
+    "source_id": "manual:c42f366fefad06e220e9a9738c7cc1fe",
+    "provider": "manual",
+    "footage_id": "c42f366fefad06e220e9a9738c7cc1fe",
+    "title": "Quiet night street with soft lamplight",
+    "description": "Quiet night street with soft lamplight",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/quiet-night-street-with-soft-lamplight-35010963/",
+    "duration": 10.266667,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "Raaj Ugar",
+    "creator": {
+      "name": "Raaj Ugar"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Raaj Ugar"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_01.mp4",
+    "md5": "c42f366fefad06e220e9a9738c7cc1fe",
+    "sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "lamplight",
+      "night",
+      "quiet",
+      "soft",
+      "street"
+    ],
+    "personal_context": [
+      "street"
+    ],
+    "retrieval_priority": 23.0,
+    "visual_score": null
+  },
+  "score": 91,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_01.mp4",
+    "clip_sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+    "shot_id": "S01",
+    "shot_fingerprint": "1dd79e3f30a4ca0428a9ca484bfe6dffb1c6c716da990d42bb1e25d8e6281de9",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 10.266667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 9.0,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\00_context.jpg",
+        "sha256": "4375cd9354d43a8f356a9ce85790a61000771d51b6d35515170d1f952445ee39",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\00_crop.jpg",
+        "sha256": "4375cd9354d43a8f356a9ce85790a61000771d51b6d35515170d1f952445ee39",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\01_context.jpg",
+        "sha256": "0daa8e9b78da28d2f6e7aa29fa3a46514c6075289078cae66a62b48ca15c870f",
+        "time": 2.4675
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\01_crop.jpg",
+        "sha256": "0daa8e9b78da28d2f6e7aa29fa3a46514c6075289078cae66a62b48ca15c870f",
+        "time": 2.4675
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\02_context.jpg",
+        "sha256": "6ef2651a2fad9e573f82e84328aa8a4a232496f4248d28525e218467167af381",
+        "time": 4.695
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\02_crop.jpg",
+        "sha256": "6ef2651a2fad9e573f82e84328aa8a4a232496f4248d28525e218467167af381",
+        "time": 4.695
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\03_context.jpg",
+        "sha256": "aea0429c4953988b25aaa0703d177c82e7fae40194379a82b4373804b173b717",
+        "time": 6.9225
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\03_crop.jpg",
+        "sha256": "aea0429c4953988b25aaa0703d177c82e7fae40194379a82b4373804b173b717",
+        "time": 6.9225
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\04_context.jpg",
+        "sha256": "eafb7d5d34348b134792248022a240ef4664104cede25fc7b40a929d07051ab9",
+        "time": 9.15
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\04_crop.jpg",
+        "sha256": "eafb7d5d34348b134792248022a240ef4664104cede25fc7b40a929d07051ab9",
+        "time": 9.15
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\motion.jpg",
+      "sha256": "beecd10eca79619ad6f7295ac1217097e2972a62b3ea22cf158db4ac12941d5a",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S01\\manual_c42f366fefad06e220e9a9738c7cc1fe\\frames.jpg",
+      "sha256": "5efd9eed63ef861dc12bb551f3cc6561739f1a160fcd952e3313b74363b1b29b"
+    },
+    "statistics": {
+      "luminance": 0.1876,
+      "temperature": 0.0599,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1364,
+      "lyric_edge_density": 0.1418,
+      "sampled_motion_difference": 0.0195
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "7b54e6d1fd2b442e944d8f7a4e90a1fa64e8fad09c5403b416dc711414f7307c"
+  },
+  "review": {
+    "evidence_id": "7b54e6d1fd2b442e944d8f7a4e90a1fa64e8fad09c5403b416dc711414f7307c",
+    "clip_sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+    "shot_fingerprint": "1dd79e3f30a4ca0428a9ca484bfe6dffb1c6c716da990d42bb1e25d8e6281de9",
+    "reviewer": "Codex actual context/crop/motion and phone composition inspection 2026-12-09",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Coherent approaching motorcycles, leaf edges, shadows and practical lamps across all five context/crop pairs and three motion bursts. Genuine gentle camera drift; no synthetic objects.",
+      "reference_similarity": "Eye-level neighbourhood pavement, tree canopy and imperfect low-light exposure closely follow ordinary observer reference principles.",
+      "emotional_relevance": "Night breeze, waiting and passing traffic support remembering a person.",
+      "composition": "Dark central band below lamps holds red/white text in actual phone stills. Lamp globes stay mostly above lettering; small distant headlights do not dominate.",
+      "framing_motion": "Native 1080x1920, stable slow drift, real-time approaching traffic. Reviewed source .2-9.2 seconds."
+    },
+    "notes": "Actual inspected evidence, sparse-sample limits retained; no provenance certification or full playback claim."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

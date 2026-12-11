@@ -1,0 +1,51 @@
+{
+  "evidence_id": "176ba7bf4743cf55bd0955b99ad4a63bc6f4c456fdc221ba726aff4800f945c1",
+  "clip_sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+  "shot_fingerprint": "db6de1384bd13e17283701740734a44bc7d229420d5ff7df1124fb725fc1ccad",
+  "reviewer": "Codex actual5context/crop pairs and18ordered motion samples per shot plus25composed phone stills2026-12-10",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Advancing/receding waves, reflected light, floating boats and a brief running child are temporally coherent across five pairs and eighteen burst frames. Local sun/reflection highlights are small; surrounding exposure retains detail.",
+    "reference_similarity": "Human shore-level view with small boats and personal framing; sunlight on waves relates to reference water scene.",
+    "emotional_relevance": "Shimmering light and real shore life give the hopeful gaze a warm emotional lift.",
+    "composition": "Words at.15/.175 remain above the sun throughout inspected samples; child stays in lower frame and leaves, away from lyrics. Full phone stills show fine white Urdu and red words separate from glare.",
+    "framing_motion": "1080x1920 source.2-7.76s speed1. Gentle natural handheld tilt and normal waves; no timelapse, loop or freeze in samples."
+  },
+  "notes": "Actual sampled evidence inspection, not a continuous-playback/device/provenance certification. Preserve sparse-sample limits; encoded visual and technical QA required."
+}

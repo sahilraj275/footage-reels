@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:45551",
+  "source_id": "pixabay:45551",
+  "provider": "pixabay",
+  "footage_id": "45551",
+  "title": "Pixabay video 45551",
+  "description": "",
+  "tags": "apple, rain, water, wind, noisy, heavy rain, wet, raindrop, fruit, vitamins, food",
+  "preview_url": "https://cdn.pixabay.com/video/2020/07/25/45551-443134303_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2020/07/25/45551-443134303_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-45551/",
+  "duration": 18.44,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "NickyPe",
+  "creator": {
+    "name": "NickyPe",
+    "id": 10327513
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\pixabay\\pixabay_45551.mp4",
+  "md5": "176987742dd204db7561ea2645d29147",
+  "sha256": "f39264bd67b57f69a386dedc085f4c82117055acf6aee0a5ade54ef768a95ff3"
+}

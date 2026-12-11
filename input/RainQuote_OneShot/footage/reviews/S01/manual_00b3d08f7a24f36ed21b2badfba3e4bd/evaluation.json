@@ -1,0 +1,239 @@
+{
+  "candidate_id": "manual:00b3d08f7a24f36ed21b2badfba3e4bd",
+  "source_id": "manual:00b3d08f7a24f36ed21b2badfba3e4bd",
+  "shot_id": "S01",
+  "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+  "candidate": {
+    "candidate_id": "manual:00b3d08f7a24f36ed21b2badfba3e4bd",
+    "source_id": "manual:00b3d08f7a24f36ed21b2badfba3e4bd",
+    "provider": "manual",
+    "footage_id": "00b3d08f7a24f36ed21b2badfba3e4bd",
+    "title": "Heavy rain falling through open air at night, lit by a real exterior light, with a small roof edge or ordinary neighbourhood context; no roof-drip closeup.",
+    "description": "Heavy rain falling through open air at night, lit by a real exterior light, with a small roof edge or ordinary neighbourhood context; no roof-drip closeup.",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/street-lamps-on-rainy-evening-5765474/",
+    "duration": 13.763333,
+    "width": 3840,
+    "height": 1920,
+    "orientation": "horizontal",
+    "author": "Phil Desforges",
+    "creator": {
+      "name": "Phil Desforges"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Phil Desforges"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\manual\\shot_01.mp4",
+    "md5": "00b3d08f7a24f36ed21b2badfba3e4bd",
+    "sha256": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "heavy",
+      "night",
+      "rain"
+    ],
+    "personal_context": [
+      "roof"
+    ],
+    "retrieval_priority": 15.0,
+    "visual_score": null
+  },
+  "score": 91,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\manual\\shot_01.mp4",
+    "clip_sha256": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+    "shot_id": "S01",
+    "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+    "source_info": {
+      "width": 3840,
+      "height": 1920,
+      "duration": 13.763333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.3,
+    "speed": 1.0,
+    "crop": [
+      0.3802083333333333,
+      0,
+      0.6614583333333334,
+      1
+    ],
+    "required_duration": 11.681043,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\00_context.jpg",
+        "sha256": "177950ab247119dfba32a667793762ac475c2b2dce7302b8c7032996e5cf5d93",
+        "time": 0.34
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\00_crop.jpg",
+        "sha256": "045f21931ef6bcf823ec24a2e9241013b6df571a6b0457dba448277a3627042c",
+        "time": 0.34
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\01_context.jpg",
+        "sha256": "1790f1e39ea9f25cfd8898827950b58a0bf17629ca5d2b695de93180819a8509",
+        "time": 3.237761
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\01_crop.jpg",
+        "sha256": "3afbbeddb62d721db53e4e58aba399e2bab4969f84c850c656a9834c8da956d8",
+        "time": 3.237761
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\02_context.jpg",
+        "sha256": "96461ded798de1a63187c1e3c93a1d16198dd11b6136d54bcd38e4f131da700c",
+        "time": 6.135522
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\02_crop.jpg",
+        "sha256": "a0126afe65ff32248f258b6fb2c66e8bdb2a8feafbb7f205871803e69973bcff",
+        "time": 6.135522
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\03_context.jpg",
+        "sha256": "88a7861c6181d07d7dd9de861db0cfdcdbf8c26fe0f36cd02e4a0bd41ad9acbd",
+        "time": 9.033282
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\03_crop.jpg",
+        "sha256": "571167617efde7bf17faa8d16b81a64252fe2c1e486ea58d4d6d449cc21c40b5",
+        "time": 9.033282
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\04_context.jpg",
+        "sha256": "d85605745fdac81c0e5c0221bb22133ec2607afdde0960fa221f24f5524d0022",
+        "time": 11.931043
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\04_crop.jpg",
+        "sha256": "74b99e8d8551a822cf9b7eed044adda2905edda532d7a662b1c4612156e4bf0e",
+        "time": 11.931043
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\motion.jpg",
+      "sha256": "5026aae4d9df16a8d90f4c88e0083dfbca2d2dedf5d15d331c2f51ad09fa7362",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\manual_00b3d08f7a24f36ed21b2badfba3e4bd\\frames.jpg",
+      "sha256": "b735e55ef185927e97d8b10a3829ca5cf8ead85511d9a9f762725dc19f5337f7"
+    },
+    "statistics": {
+      "luminance": 0.1026,
+      "temperature": -0.0388,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0269,
+      "lyric_edge_density": 0.029,
+      "sampled_motion_difference": 0.0166
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "2430a48ffeda33352f1af3bb1baaa8f7174b4bd6cdc5d3fbe60060cd65e8bdcc"
+  },
+  "review": {
+    "evidence_id": "2430a48ffeda33352f1af3bb1baaa8f7174b4bd6cdc5d3fbe60060cd65e8bdcc",
+    "clip_sha256": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+    "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+    "reviewer": "Codex actual visual inspection; user approved image review02",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 22,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "All five full/crop pairs show coherent curved metal lamps and trees. Three ordered bursts show natural wind-driven water streaks and lens wetness, without observed synthetic geometry or repeated particle patterns.",
+      "reference_similarity": "Grounded look-up exterior rain/lamp viewpoint, dark negative space, natural low-light imperfections. User selected this different scene after rejecting roof runoff.",
+      "emotional_relevance": "Continuous outside rain supports the supplied letting-go quote; no invented acted plot or lyric interpretation.",
+      "composition": "Native1080x1920 crop keeps main lamp below the two-line gold quote. Trees remain behind the lettering, and bottom watermark region is clear of signs.",
+      "framing_motion": "Stationary camera and evolving rain gusts. Source focus softens near end as disclosed on approved sheet; stable lamp framing remains readable. Inpoint0.3 excludes source dark lead-in."
+    },
+    "notes": "Actually inspected five context/crop pairs and all18 motion tiles for0.3-11.981043s. Source13.780s covers interval. User explicitly approved exact sheet and lettering with great make the final video."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  }
+}

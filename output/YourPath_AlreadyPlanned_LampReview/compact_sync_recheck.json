@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "request": "sync it",
+  "file": "YourPath_StopStressing_SMALL.mp4",
+  "bytes": 11289351,
+  "sha256": "e9a57606d1af987beda9dfbbea2840f9d62a5ad0b40f3f4e8e4fd186ac52a19a",
+  "source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\YourPath_StopStressing\\YourPath_StopStressing_SMALL.mp4",
+  "destination": "H:\\My Drive\\Footage Reels\\YourPath_StopStressing\\YourPath_StopStressing_SMALL.mp4",
+  "robocopy_exit": 0,
+  "elapsed_seconds": 0.172,
+  "drive_folder_copy": "VERIFIED",
+  "cloud_upload_completion": "NOT_INDEPENDENTLY_CONFIRMED",
+  "background_only": true
+}

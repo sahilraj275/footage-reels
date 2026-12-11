@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "total_required_shots": 7,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 0,
+    "library": 7,
+    "approved": 7,
+    "rejected_candidates": 0,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "FINISHED_QA_REQUIRED",
+    "render_inputs_id": "053caccd2ffeca1a0d7619b72ada417254e926a3a3f88a1d37889d22b4b62476",
+    "selection_id": "25e6cf165cbec49c50b303eaf0a8889c386593aa34c70192f81bee8929e46410",
+    "output": "C:\\footage-reels\\output\\BaarishMeinPhir\\BaarishMeinPhir_render.mp4",
+    "pid": 21588,
+    "qa": {
+      "status": "PASSED",
+      "receipt": "reports\\BaarishMeinPhir\\qa.json",
+      "master_sha256": "fa08cbf9f252e6703118cb0461c03b1582cf83dda677c106c3f0cfe9c07428f7"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "status": "DELIVERED_DESKTOP_AND_DRIVE_FOLDER_VERIFIED",
+  "date": "2026-12-11",
+  "video_sha256": "b85259178f998bed51e5ffa13c9a3f5ea83d6ad1d7b7367f54ef4eeb0698fc06",
+  "delivery": {
+    "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+    "date": "2026-12-11",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\DilIbaadat_MujheDhoonde",
+    "drive": "H:\\My Drive\\Footage Reels\\DilIbaadat_MujheDhoonde",
+    "files": [
+      {
+        "file": "DilIbaadat_UPLOAD.mp4",
+        "bytes": 14733133,
+        "sha256": "b85259178f998bed51e5ffa13c9a3f5ea83d6ad1d7b7367f54ef4eeb0698fc06"
+      },
+      {
+        "file": "DilIbaadat_cover1_moon.jpg",
+        "bytes": 250571,
+        "sha256": "e50b21e381105b6dd72b092de884ce3454f6d229212fadaa56a51d65472ce658"
+      },
+      {
+        "file": "DilIbaadat_cover2_lights.jpg",
+        "bytes": 164997,
+        "sha256": "016e577aef38244eb6a25aaf3fa5cb77c175fcca0b36f638cc0c5209696b7957"
+      },
+      {
+        "file": "Captions/Instagram_Reels.txt",
+        "bytes": 1144,
+        "sha256": "6e31075a4e225e25065d85064215ce9280d0e96b462e9dc2ecc9be243979473a"
+      },
+      {
+        "file": "Captions/YouTube_Shorts.txt",
+        "bytes": 1179,
+        "sha256": "a73ef052f855442280bc71350d11cf09e7d310a3f071a8deaedc33917d7b6b46"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "cloud_upload_confirmed": false,
+    "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+    "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+  },
+  "source_library_verification": {
+    "old_catalog_paths_sizes_mtimes_md5_preserved": 260,
+    "catalog_entries": 263,
+    "selected_sources_md5_sha256_verified": [
+      {
+        "shot_id": "S01",
+        "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_b6f35692242c091f8276_b6f3569224.mp4",
+        "md5": "7a2595c8f532a327edcf41aafd34e35e",
+        "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+        "note": "Lower native resolution retained; approval applies to recorded user-waived shot only, not future universal eligibility."
+      },
+      {
+        "shot_id": "S02",
+        "library_path": "C:\\footage-reels\\library\\approved\\rooftops\\user_supplied_d288fc59ac35c2718199_d288fc59ac.mp4",
+        "md5": "432ca6247389d8be2ad614df6de4df81",
+        "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+        "note": "Lower native resolution retained; approval applies to recorded user-waived shot only, not future universal eligibility."
+      },
+      {
+        "shot_id": "S03",
+        "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_a4a42ae5e8d9dd7039d1_a4a42ae5e8.mp4",
+        "md5": "3420b59a1901a2bd7e348937cd6db747",
+        "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+        "note": "Lower native resolution retained; approval applies to recorded user-waived shot only, not future universal eligibility."
+      }
+    ],
+    "delivery_files_verified": 5
+  },
+  "cleanup": {
+    "method": "SendToRecycleBin",
+    "files": [
+      {
+        "archive": "C:\\footage-reels\\library\\approved\\rooftops\\user_supplied_d288fc59ac35c2718199_d288fc59ac.mp4",
+        "path": "C:\\Users\\shahi\\Downloads\\73c5a521494eb8f9150b4d529ff657e4.mp4",
+        "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_a4a42ae5e8d9dd7039d1_a4a42ae5e8.mp4",
+        "path": "C:\\Users\\shahi\\Downloads\\99aba749375c4d9719be880601671f85.mp4",
+        "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_b6f35692242c091f8276_b6f3569224.mp4",
+        "path": "C:\\Users\\shahi\\Downloads\\46b73718caff2eb346791778fae56aa9_720w.mp4",
+        "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": "C:\\footage-reels\\input\\NewSong_ThreeClips_DfHl9\\song.mp3",
+        "path": "C:\\Users\\shahi\\Downloads\\thank-you-so-much-for-35-million-nnkk-and-sunset-DfHl9xvSciJ.mp3",
+        "sha256": "ce47ce91b08421c9853dfd273784fd9c97025a15390cdd4adecf5d18d7003149",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\NewSong_ThreeClips_DfHl9\\upload_2pass-0.log",
+        "sha256": "206e48d69ab79ba7ff46107724f05d7b97d82e36f23d0aab0b4da785cf0fdc39",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\NewSong_ThreeClips_DfHl9\\upload_2pass-0.log.mbtree",
+        "sha256": "0e3aa7c9a6d91bdf8037b0528f04f9848fdddc7070f0901f9a79183a9be9de63",
+        "status": "RECYCLED"
+      }
+    ],
+    "bin_emptied": false
+  },
+  "cloud_upload_confirmed": false,
+  "social_publication": false
+}

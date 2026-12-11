@@ -1,0 +1,55 @@
+{
+  "shot_id": "S04",
+  "shot_fingerprint": "2c3aa68c2a59d865c7d5e787c6fad18790538e4d05db8efb06133f4bfb9721aa",
+  "catalog_sha256": "5e2d1fa3699bbb016b18d4067c26ec133382565cb94da73ed9db9f0ad1e9cb70",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "OpenAI Codex actual library-sheet triage and two sampled candidate intervals, 2026-12-07",
+  "approved_index_fingerprint": "71a73eb1695ae188ba72ef57987b0ffcd0ff28c7583aa46bbbe8a0b5b868b60b",
+  "inspected_sheets": [
+    "44bd744f4422f50361b4b13ac74feb987e1a5449592b6ba8867b19f9eef19db2",
+    "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05",
+    "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec",
+    "c8a9ac5fd833bf4d335549a1c1d085497981c02451453574a374f8419078f04f"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "44bd744f4422f50361b4b13ac74feb987e1a5449592b6ba8867b19f9eef19db2"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "c8a9ac5fd833bf4d335549a1c1d085497981c02451453574a374f8419078f04f"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:317868": "Sheet shows dark ocean/horizon/clouds; no porch or bench context. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:232937": "Sheet shows a single hanging wicker lamp against blue-hour sky. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:338627": "Sheet is a wide hillside/city dusk view, not a small practical porch light. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:367164": "Actual sheet is a river/railway bridge at dusk, not rain-window footage despite its old name. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:390565": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: night windshield. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:156279": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: night clouds. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:190482": "Sheet shows high-view traffic light trails; wrong intimate pedestrian viewpoint. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:19627": "Sheet shows urban traffic and a prominent tall signed building. Existing holding is outside this shot's fresh-source allocation."
+  },
+  "required_candidate_ids": [
+    "pixabay:317868",
+    "pixabay:232937",
+    "pixabay:338627",
+    "pixabay:367164",
+    "pixabay:390565",
+    "pixabay:156279",
+    "pixabay:190482",
+    "pixabay:19627"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "This shot is allocated fresh online footage under the user-approved 2-library/6-new source mix; existing holdings may fit but are deliberately excluded.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

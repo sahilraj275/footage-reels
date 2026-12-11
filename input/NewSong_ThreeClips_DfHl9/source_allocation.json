@@ -1,0 +1,8 @@
+{
+  "mode": "explicit_user_supplied_exact_three",
+  "authorization": "User: make video using the three already downloaded videos; mute their audio and add downloaded audio.",
+  "search_required": false,
+  "library_inventory_count": 260,
+  "exact_md5_matches": [],
+  "source_mix_exception": "All three exact user-selected local files take precedence over automatic library/provider sourcing. Country/original URL/creator/licence remain unverified; no invented provider provenance."
+}

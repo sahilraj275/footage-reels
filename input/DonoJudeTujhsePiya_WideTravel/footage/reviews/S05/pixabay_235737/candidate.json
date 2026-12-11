@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:235737",
+  "source_id": "pixabay:235737",
+  "provider": "pixabay",
+  "footage_id": "235737",
+  "title": "Pixabay video 235737",
+  "description": "Houses in top of mountain covered in heavy fog in Nuwara Eliya, Sri Lanka",
+  "tags": "mountains, peak, forest, trees, summit, lake, exploration, hiking, environment, hill, sri lanka, cold, house, road, jungle, green, nuwara eliya, ceylon, farm, nature, landscape",
+  "preview_url": "https://cdn.pixabay.com/video/2024/10/10/235737_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2024/10/10/235737_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-235737/",
+  "duration": 18.833333,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "nuwaus",
+  "creator": {
+    "name": "nuwaus",
+    "id": 2323355
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_235737.mp4",
+  "md5": "c671fd276ca9804eb1f66b6b67bd62cc",
+  "sha256": "cc995b5c26314927282215695e3a0854df28d799fb3ef696bc611765ea176d0f"
+}

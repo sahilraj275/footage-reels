@@ -1,0 +1,128 @@
+[
+  {
+    "slot": 1,
+    "id": 188929,
+    "file": "input\\TereBadleMainRoLeta\\clips\\rain_roof_night_188929.mp4",
+    "lyric": "khushi se apni aankhon ko",
+    "provisional_time": [
+      0.0,
+      6.6
+    ],
+    "crop_center_x": 0.84,
+    "preview_time": 3.0,
+    "source": "https://pixabay.com/videos/id-188929/",
+    "author": "bambooart2030",
+    "licence": "Pixabay Content License",
+    "size": "3840x2160",
+    "seconds": 60.0,
+    "note": "Close match; crop removes writing",
+    "approval": "approved by user 2026-12-06: good make the final video",
+    "is_ai_generated_api_flag": false,
+    "pick": "input\\TereBadleMainRoLeta\\picks\\1_khushi_roof rain.mp4"
+  },
+  {
+    "slot": 2,
+    "id": 179544,
+    "file": "input\\TereBadleMainRoLeta\\clips\\hands_catching_rain_179544.mp4",
+    "lyric": "main ashkon mein bhigo leta",
+    "provisional_time": [
+      6.6,
+      12.2
+    ],
+    "crop_center_x": 0.55,
+    "preview_time": 4.0,
+    "source": "https://pixabay.com/videos/id-179544/",
+    "author": "MurrrPhoto",
+    "licence": "Pixabay Content License",
+    "size": "3840x2160",
+    "seconds": 10.858333,
+    "note": "Alternative: overcast daylight",
+    "approval": "approved by user 2026-12-06: good make the final video",
+    "is_ai_generated_api_flag": false,
+    "pick": "input\\TereBadleMainRoLeta\\picks\\2_ashkon_hands rain.mp4"
+  },
+  {
+    "slot": 3,
+    "id": 263333,
+    "file": "input\\TereBadleMainRoLeta\\clips\\rain_window_night_263333.mp4",
+    "lyric": "tere badle main ro leta",
+    "provisional_time": [
+      12.2,
+      24.2
+    ],
+    "crop_center_x": 0.58,
+    "preview_time": 4.0,
+    "source": "https://pixabay.com/videos/id-263333/",
+    "author": "mootlak",
+    "licence": "Pixabay Content License",
+    "size": "3840x2160",
+    "seconds": 16.12,
+    "note": "Close match; 16.1 seconds available",
+    "approval": "approved by user 2026-12-06: good make the final video",
+    "is_ai_generated_api_flag": false,
+    "pick": "input\\TereBadleMainRoLeta\\picks\\3_roleta_rain window.mp4"
+  },
+  {
+    "slot": 4,
+    "id": 232937,
+    "file": "input\\TereBadleMainRoLeta\\clips\\warm_hanging_lamp_232937.mp4",
+    "lyric": "mere badle tu hans leti",
+    "provisional_time": [
+      24.2,
+      30.4
+    ],
+    "crop_center_x": 0.53,
+    "preview_time": 4.0,
+    "source": "https://pixabay.com/videos/id-232937/",
+    "author": "Engin_Akyurt",
+    "licence": "Pixabay Content License",
+    "size": "3840x2160",
+    "seconds": 14.347667,
+    "note": "Alternative: single lamp at blue hour",
+    "approval": "approved by user 2026-12-06: good make the final video",
+    "is_ai_generated_api_flag": false,
+    "pick": "input\\TereBadleMainRoLeta\\picks\\4_hansleti_hanging lamp.mp4"
+  },
+  {
+    "slot": 5,
+    "id": 154401,
+    "file": "input\\TereBadleMainRoLeta\\clips\\wet_lane_night_154401.mp4",
+    "lyric": "mujhe ae kaash tera dard",
+    "provisional_time": [
+      30.4,
+      36.5
+    ],
+    "crop_center_x": 0.5,
+    "preview_time": 3.0,
+    "source": "https://pixabay.com/videos/id-154401/",
+    "author": "BINGIL",
+    "licence": "Pixabay Content License",
+    "size": "1080x1920",
+    "seconds": 19.3,
+    "note": "Alternative to the empty balcony chair",
+    "approval": "approved by user 2026-12-06: good make the final video",
+    "is_ai_generated_api_flag": false,
+    "pick": "input\\TereBadleMainRoLeta\\picks\\5_dard_wet lane.mp4"
+  },
+  {
+    "slot": 6,
+    "id": 217710,
+    "file": "input\\TereBadleMainRoLeta\\clips\\rain_puddle_dark_217710.mp4",
+    "lyric": "saara mil gaya hota",
+    "provisional_time": [
+      36.5,
+      41.170385
+    ],
+    "crop_center_x": 0.6,
+    "preview_time": 5.0,
+    "source": "https://pixabay.com/videos/id-217710/",
+    "author": "YanaHD",
+    "licence": "Pixabay Content License",
+    "size": "3840x2160",
+    "seconds": 36.102733,
+    "note": "Close match; neutral rather than amber",
+    "approval": "approved by user 2026-12-06: good make the final video",
+    "is_ai_generated_api_flag": false,
+    "pick": "input\\TereBadleMainRoLeta\\picks\\6_saara_rain puddle.mp4"
+  }
+]

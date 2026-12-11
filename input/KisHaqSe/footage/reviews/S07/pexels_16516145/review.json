@@ -1,0 +1,51 @@
+{
+  "evidence_id": "69fdcfc2a971c34cbf6ba5dc49a05b851504f11cfec536ddc55454822b59e41f",
+  "clip_sha256": "5ca2e128a9cd165c878882a3269c4691bce9a0ad893e9c67d906c94d84f62594",
+  "shot_fingerprint": "5a24bbaf7df6e969101f2dff4d507c185d797ba54262c90a518f527a3f2bc2a0",
+  "reviewer": "OpenAI Codex, actual vision review, 2026-12-07",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 34,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 12,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Courtyard foliage, suspended bulbs and hanging discs stay coherent; practical tungsten and blue accent lighting are disclosed and plausible.",
+    "reference_similarity": "The overhead lived-in lights echo the reference courtyard lamp with visible surrounding context.",
+    "emotional_relevance": "Warm hanging lights carry the togetherness memory in Tere sang jo bhi guzra.",
+    "composition": "Upper dark foliage provides phrase space above the bright bulbs; fixed watermark remains separate.",
+    "framing_motion": "Gentle natural swaying of hanging discs/foliage in three bursts; no CGI-like motion or commercial product isolation. Native 1080x1920."
+  },
+  "notes": "Actually inspected all five context/crop columns and all three ordered six-frame motion bursts. Compared to shared reference overview. This is editorial evidence, not proof of provenance or an external AI detector. Final encoded typography and cuts still require QA."
+}

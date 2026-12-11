@@ -1,0 +1,52 @@
+{
+  "sequence_id": "175e0597a0f2e75a935fb4aae2dc123fbeda4682335ef592dd5ab2dcdb2360ab",
+  "status": "ready_for_user_clip_approval",
+  "errors": [],
+  "warnings": [],
+  "selected": [
+    {
+      "shot_id": "S01",
+      "candidate_id": "manual:aa838fa1a677593804f25477f9bc908e",
+      "score": 95
+    },
+    {
+      "shot_id": "S02",
+      "candidate_id": "manual:7792edd5e7d8187f8e67a311e494bdf9",
+      "score": 92
+    },
+    {
+      "shot_id": "S03",
+      "candidate_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+      "score": 91
+    },
+    {
+      "shot_id": "S04",
+      "candidate_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+      "score": 92
+    }
+  ],
+  "editorial_review_template": {
+    "sequence_id": "175e0597a0f2e75a935fb4aae2dc123fbeda4682335ef592dd5ab2dcdb2360ab",
+    "reviewer": "",
+    "checks": {
+      "atmosphere": null,
+      "colour_temperature": null,
+      "emotional_progression": null,
+      "scene_connections": null,
+      "quality": null,
+      "repetition": null,
+      "lyric_framing": null
+    },
+    "notes": {
+      "atmosphere": "",
+      "colour_temperature": "",
+      "emotional_progression": "",
+      "scene_connections": "",
+      "quality": "",
+      "repetition": "",
+      "lyric_framing": ""
+    },
+    "warning_resolutions": {}
+  },
+  "note": "Selection report only. Does not modify picks, render, deliver, or imply user approval."
+}

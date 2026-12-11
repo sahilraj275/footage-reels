@@ -1,0 +1,23 @@
+{
+  "sequence_id": "f8e365dbdd7920a74af88c265763507d66cfcc0e76123f96ac3ed55b4889908a",
+  "reviewer": "Codex actual three-source context/motion and17-phone-still editorial sequence review",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Three real coastal evening shots retain warm invitation, familiar view and returning refrain.",
+    "colour_temperature": "Same moody_cinema house grade, seed7, no per-shot grade/SAT changes. Wide sunset to muted cloud-beach to warm reflected surf assessed in17phone stills.",
+    "emotional_progression": "Opening sunset is strongest composition; familiar footprints support everyday affection; warm surf closes on renewed love.",
+    "scene_connections": "One coherent shore-level seaside world. Hard cuts6.12/11.98derived from vocal rises; exact original source intervals preserved.",
+    "quality": "All3actual source reviews92or94/100, nativeportrait1080p/4K. Correct shaped Urdu checked in17phone stills, no source resizing exception.",
+    "repetition": "Three unique sources,2library+1fresh; no same-source loops or repeated shots. None from preceding DonoJude final.",
+    "lyric_framing": "Full two-line opening Urdu hook atframe0, large Bebas+Urdu word pairs first half, fixed Urdu phrases/changing Roman ghosts second half. Last0.36/0.20s standard text loop; watermark fixed at540/1470."
+  },
+  "warning_resolutions": {}
+}

@@ -1,0 +1,224 @@
+{
+  "candidate_id": "pixabay:157352",
+  "source_id": "pixabay:157352",
+  "shot_id": "R01",
+  "shot_fingerprint": "5385112dcb15d7fa30cbe2f8c763dc12204c3b9788542264db399042a9626b0a",
+  "candidate": {
+    "candidate_id": "pixabay:157352",
+    "source_id": "pixabay:157352",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\moon_stars\\moon_stars_moon-trees-night_pixabay157352.mp4",
+    "md5": "797f66aefa0945f0f46d4a9297051a31",
+    "width": 1080,
+    "height": 1920,
+    "duration": 8.4,
+    "tags": "moon, trees, stars, night",
+    "description": "moon trees night",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://pixabay.com/videos/id-157352/",
+    "author": "Abdul_basit07",
+    "licence": "Pixabay Content License",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "moon trees night"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "moon",
+      "night"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 9.0,
+    "visual_score": null
+  },
+  "score": 20,
+  "status": "rejected",
+  "reasons": [
+    "strict_visual_violation:suspected_synthetic_environment",
+    "strict_visual_violation:implausible_moon_scale_and_composition",
+    "strict_visual_violation:distracting_motion",
+    "authenticity_uncertain_or_rejected",
+    "visual_check_failed_or_missing:plausible_objects_scale",
+    "visual_check_failed_or_missing:no_synthetic_signs",
+    "visual_check_failed_or_missing:gentle_motion",
+    "visual_check_failed_or_missing:lyric_space_usable"
+  ],
+  "profile_fingerprint": "01c5d011a1b582f5ea0842266d6081ca2262d19d26a8981427c7bebd73babea9",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\library\\moon_stars\\moon_stars_moon-trees-night_pixabay157352.mp4",
+    "clip_sha256": "4fcb3d6eb6ac008d3b388a718ef6f390db871795ef73cd634a94478c6ab5fbbf",
+    "shot_id": "R01",
+    "shot_fingerprint": "5385112dcb15d7fa30cbe2f8c763dc12204c3b9788542264db399042a9626b0a",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 8.433333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.3,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 3.5,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\00_context.jpg",
+        "sha256": "23095de7b86b4cf5bbe35b602290c016e5fd6c7f2624c7defd4fc4351f3ccc06",
+        "time": 0.34
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\00_crop.jpg",
+        "sha256": "23095de7b86b4cf5bbe35b602290c016e5fd6c7f2624c7defd4fc4351f3ccc06",
+        "time": 0.34
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\01_context.jpg",
+        "sha256": "47f5194f51c9ff3d9de2d2fc08f5074d172075a8a5b2c20a66e9e963b0f62005",
+        "time": 1.1925
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\01_crop.jpg",
+        "sha256": "47f5194f51c9ff3d9de2d2fc08f5074d172075a8a5b2c20a66e9e963b0f62005",
+        "time": 1.1925
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\02_context.jpg",
+        "sha256": "7fcc7cf36637825b4505576cec5b8ec9553a327bddb1bf997f38bdc6d7fba559",
+        "time": 2.045
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\02_crop.jpg",
+        "sha256": "7fcc7cf36637825b4505576cec5b8ec9553a327bddb1bf997f38bdc6d7fba559",
+        "time": 2.045
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\03_context.jpg",
+        "sha256": "3f52bed12421d8705845d75c7a2816a9bf0e9afa8fc43ebb784818f900cf7722",
+        "time": 2.8975
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\03_crop.jpg",
+        "sha256": "3f52bed12421d8705845d75c7a2816a9bf0e9afa8fc43ebb784818f900cf7722",
+        "time": 2.8975
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\04_context.jpg",
+        "sha256": "7211aa98c9dabec155068c70c272dd161df60a58cbd989c4006fcb41907f0a36",
+        "time": 3.75
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\04_crop.jpg",
+        "sha256": "7211aa98c9dabec155068c70c272dd161df60a58cbd989c4006fcb41907f0a36",
+        "time": 3.75
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\motion.jpg",
+      "sha256": "cede08f06846b80ee6fcf54f2ad700b8eb7c91e29e35dea4b0a87bc73084bbe5",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\frames.jpg",
+      "sha256": "3a6f9f46fb832e8b293f40941420f8b9d29f53eac4e9f998dce4991f2c15c1af"
+    },
+    "statistics": {
+      "luminance": 0.2051,
+      "temperature": 0.0207,
+      "clipped_white_fraction": 0.0003,
+      "lyric_region_contrast": 0.0519,
+      "lyric_edge_density": 0.1159,
+      "sampled_motion_difference": 0.014
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "32f376632954c347ec4a9a7a990e6ca3084f6dc1f6637231a42a58299a1c6863"
+  },
+  "review": {
+    "evidence_id": "32f376632954c347ec4a9a7a990e6ca3084f6dc1f6637231a42a58299a1c6863",
+    "clip_sha256": "4fcb3d6eb6ac008d3b388a718ef6f390db871795ef73cd634a94478c6ab5fbbf",
+    "shot_fingerprint": "5385112dcb15d7fa30cbe2f8c763dc12204c3b9788542264db399042a9626b0a",
+    "reviewer": "Codex vision inspection, 2026-12-06",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "rejected",
+    "violations": [
+      "suspected_synthetic_environment",
+      "implausible_moon_scale_and_composition",
+      "distracting_motion"
+    ],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": false,
+      "no_synthetic_signs": false,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": false,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": false
+    },
+    "scores": {
+      "authenticity": 5,
+      "reference_similarity": 4,
+      "emotional_relevance": 6,
+      "composition": 3,
+      "framing_motion": 2
+    },
+    "observations": {
+      "authenticity": "The large detailed moon is fixed at the exact convergence of radially arranged trunks; their changing orientation around it appears composited/synthetic. Suspicion is sufficient to reject; generation provenance is unproven.",
+      "reference_similarity": "An engineered skyward vortex differs from the incidental wires and rooftops of the reference.",
+      "emotional_relevance": "Moon/night tokens overlap, but the conspicuous construction distracts from intimate affection.",
+      "composition": "Converging branches fill the crop and proposed upper lyric region rather than providing calm sky.",
+      "framing_motion": "Trunks rotate/change orientation around a fixed central moon across ordered samples, giving a distracting manufactured movement."
+    },
+    "notes": "Actually inspected five full-context/crop samples and all three ordered six-frame motion bursts through view_image. Sparse samples; no full playback or provenance certification. Validation only, not a user-approved pick."
+  },
+  "scores": {
+    "authenticity": 5,
+    "reference_similarity": 4,
+    "emotional_relevance": 6,
+    "composition": 3,
+    "framing_motion": 2
+  }
+}

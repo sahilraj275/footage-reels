@@ -1,0 +1,284 @@
+[
+  {
+    "file": "flowers/flowers_dried-flowers-window_pexels9354232.mp4",
+    "what": "dried_flowers_window",
+    "used_in": "KisHaqSe #3 RISHTA; PhirSeJaaneWala #3 DARD",
+    "source": "https://www.pexels.com/video/9354232/"
+  },
+  {
+    "file": "flowers/flowers_hand-rose_pexels8195684.mp4",
+    "what": "hand rose",
+    "used_in": "TereLayiGulab #2 AAP JANAAB",
+    "source": "https://www.pexels.com/video/8195684/"
+  },
+  {
+    "file": "flowers/flowers_jasmine_pexels15023424.mp4",
+    "what": "jasmine",
+    "used_in": "AashiqDil #3 KAHANI",
+    "source": "https://www.pexels.com/video/15023424/"
+  },
+  {
+    "file": "flowers/flowers_rose-bush_pexels8195635.mp4",
+    "what": "rose bush",
+    "used_in": "TereLayiGulab #1 BAAGAN",
+    "source": "https://www.pexels.com/video/8195635/"
+  },
+  {
+    "file": "home_window/home_window_dark-curtain_pexels10531277.mp4",
+    "what": "curtain",
+    "used_in": "BaarishMeinPhir #6 SAANSEIN; PhirSeJaaneWala #2 TADPAANE",
+    "source": "https://www.pexels.com/video/10531277/"
+  },
+  {
+    "file": "lamps_lights/lamps_lights_arches_pexels17286211.mp4",
+    "what": "arches",
+    "used_in": "AashiqDil #8 SAMJHE NA",
+    "source": "https://www.pexels.com/video/17286211/"
+  },
+  {
+    "file": "lamps_lights/lamps_lights_bulbs_pexels16516145.mp4",
+    "what": "bulbs",
+    "used_in": "AashiqDil #7 DEEWANA; KisHaqSe #7 TERE; WohBaharein #3 BAATEIN",
+    "source": "https://www.pexels.com/video/16516145/"
+  },
+  {
+    "file": "lamps_lights/lamps_lights_candle-on-table_pixabay215086.mp4",
+    "what": "candle_table",
+    "used_in": "BaarishMeinPhir #4 KEHDO",
+    "source": "https://pixabay.com/videos/id-215086/"
+  },
+  {
+    "file": "lamps_lights/lamps_lights_hanging-lamp_pixabay232937.mp4",
+    "what": "hanging lamp",
+    "used_in": "TereBadleMainRoLeta #4 HANSLETI",
+    "source": "https://pixabay.com/videos/id-232937/"
+  },
+  {
+    "file": "lamps_lights/lamps_lights_moth-lamp_pexels19765526.mp4",
+    "what": "moth lamp",
+    "used_in": "AashiqDil #5 AASHIQ",
+    "source": "https://www.pexels.com/video/19765526/"
+  },
+  {
+    "file": "lamps_lights/lamps_lights_pigeons-light_pexels14713587.mp4",
+    "what": "pigeons light",
+    "used_in": "AashiqDil #4 BAYAAN",
+    "source": "https://www.pexels.com/video/14713587/"
+  },
+  {
+    "file": "lamps_lights/lamps_lights_lamp-room_pexels19193293.mp4",
+    "what": "room_lamp",
+    "used_in": "BaarishMeinPhir #3 KHWAHISH; PhirSeJaaneWala #4 MUJRIM",
+    "source": "https://www.pexels.com/video/19193293/"
+  },
+  {
+    "file": "moon_stars/moon_stars_crescent-city_pixabay143565.mp4",
+    "what": "crescent_city",
+    "used_in": "TereLayiGulab #5 KOI NA HONA 2",
+    "source": "https://pixabay.com/videos/id-143565/"
+  },
+  {
+    "file": "moon_stars/moon_stars_moon-behind-fence_pixabay28860.mp4",
+    "what": "moon behind fence",
+    "used_in": "IshqMohabbat #4 EK TARFA PYAAR",
+    "source": "https://pixabay.com/videos/id-28860/"
+  },
+  {
+    "file": "moon_stars/moon_stars_moon-cart_pexels13378736.mp4",
+    "what": "moon cart",
+    "used_in": "TereLayiGulab #4 KOI NA HONA",
+    "source": "https://www.pexels.com/video/13378736/"
+  },
+  {
+    "file": "moon_stars/moon_stars_moon-tree_pexels6316944.mp4",
+    "what": "moon tree",
+    "used_in": "AashiqDil #1 JAAN; WohBaharein #2 CHANDNI",
+    "source": "https://www.pexels.com/video/6316944/"
+  },
+  {
+    "file": "moon_stars/moon_stars_moon-tree_pexels14590791.mp4",
+    "what": "moon tree",
+    "used_in": "PhirSeJaaneWala #5 FITRAT; WohBaharein #6 KHAYALON",
+    "source": "https://www.pexels.com/video/14590791/"
+  },
+  {
+    "file": "moon_stars/moon_stars_star-rooftops_pexels8035714.mp4",
+    "what": "star rooftops",
+    "used_in": "TereLayiGulab #3 TAAREYAN",
+    "source": "https://www.pexels.com/video/8035714/"
+  },
+  {
+    "file": "night_road_city/night_road_city_car-rain_pexels17888695.mp4",
+    "what": "car rain",
+    "used_in": "PhirSeJaaneWala #7 BEBAS",
+    "source": "https://www.pexels.com/video/17888695/"
+  },
+  {
+    "file": "night_road_city/night_road_city_india-street-night_pixabay94978.mp4",
+    "what": "empty lane",
+    "used_in": "WohBaharein #5 YAAD",
+    "source": "https://pixabay.com/videos/id-94978/"
+  },
+  {
+    "file": "night_road_city/night_road_city_night-clouds_pixabay156279.mp4",
+    "what": "night clouds",
+    "used_in": "WohBaharein #4 NAZAARON",
+    "source": "https://pixabay.com/videos/id-156279/"
+  },
+  {
+    "file": "night_road_city/night_road_city_night-highway_pixabay188017.mp4",
+    "what": "night highway",
+    "used_in": "IshqMohabbat #6 TOOTEGA DIL",
+    "source": "https://pixabay.com/videos/id-188017/"
+  },
+  {
+    "file": "night_road_city/night_road_city_night-road_pexels16716509.mp4",
+    "what": "night road",
+    "used_in": "TereLayiGulab #7 RAAHVAN",
+    "source": "https://www.pexels.com/video/16716509/"
+  },
+  {
+    "file": "night_road_city/night_road_city_night-street_pexels14744463.mp4",
+    "what": "night street",
+    "used_in": "AashiqDil #6 DEEWANA",
+    "source": "https://www.pexels.com/video/14744463/"
+  },
+  {
+    "file": "night_road_city/night_road_city_night-windshield_pixabay390565.mp4",
+    "what": "night windshield",
+    "used_in": "PhirSeJaaneWala #8 JAANE",
+    "source": "https://pixabay.com/videos/id-390565/"
+  },
+  {
+    "file": "night_road_city/night_road_city_night-path_pixabay367601.mp4",
+    "what": "night_path",
+    "used_in": "KisHaqSe #1 TUMHEIN",
+    "source": "https://pixabay.com/videos/id-367601/"
+  },
+  {
+    "file": "night_road_city/night_road_city_rain-road_pexels19072635.mp4",
+    "what": "rain road",
+    "used_in": "AashiqDil #2 BARSAAT",
+    "source": "https://www.pexels.com/video/19072635/"
+  },
+  {
+    "file": "night_road_city/night_road_city_rain-street-lamp_pexels16594582.mp4",
+    "what": "rain street lamp",
+    "used_in": "PhirSeJaaneWala #1 AANSU",
+    "source": "https://www.pexels.com/video/16594582/"
+  },
+  {
+    "file": "night_road_city/night_road_city_snowy-night-street_pixabay63970.mp4",
+    "what": "snowy_night_street",
+    "used_in": "KisHaqSe #8 ZAMANA",
+    "source": "https://pixabay.com/videos/id-63970/"
+  },
+  {
+    "file": "night_road_city/night_road_city_train-window_pixabay169826.mp4",
+    "what": "train_window",
+    "used_in": "KisHaqSe #5 SAFAR; PhirSeJaaneWala #6 JAANE",
+    "source": "https://pixabay.com/videos/id-169826/"
+  },
+  {
+    "file": "rain_water/rain_water_balcony-rain_pixabay134054.mp4",
+    "what": "balcony_rain",
+    "used_in": "BaarishMeinPhir #2 BOONDON",
+    "source": "https://pixabay.com/videos/id-134054/"
+  },
+  {
+    "file": "rain_water/rain_water_hands-rain_pixabay179544.mp4",
+    "what": "hands rain",
+    "used_in": "TereBadleMainRoLeta #2 ASHKON",
+    "source": "https://pixabay.com/videos/id-179544/"
+  },
+  {
+    "file": "rain_water/rain_water_heavy-rain-exterior-lamp_pexels5765474.mp4",
+    "what": "heavy-rain-exterior-lamp",
+    "used_in": "RainQuote_OneShot #1 QUOTE",
+    "source": "https://www.pexels.com/video/street-lamps-on-rainy-evening-5765474/"
+  },
+  {
+    "file": "rain_water/rain_water_lamp-rain_pexels11964603.mp4",
+    "what": "lamp rain",
+    "used_in": "TereLayiGulab #6 PYAAR; WohBaharein #1 BAHAREIN",
+    "source": "https://www.pexels.com/video/11964603/"
+  },
+  {
+    "file": "rain_water/rain_water_palms-storm_pexels16068362.mp4",
+    "what": "palms storm",
+    "used_in": "TereLayiGulab #8 HOR KOI NAHI",
+    "source": "https://www.pexels.com/video/16068362/"
+  },
+  {
+    "file": "rain_water/rain_water_rain-puddle_pixabay217710.mp4",
+    "what": "rain puddle",
+    "used_in": "TereBadleMainRoLeta #6 SAARA",
+    "source": "https://pixabay.com/videos/id-217710/"
+  },
+  {
+    "file": "rain_water/rain_water_rain-window_pixabay263333.mp4",
+    "what": "rain_window",
+    "used_in": "BaarishMeinPhir #1 THEHRO; BaarishMeinPhir #7 CHALEIN; TereBadleMainRoLeta #3 ROLETA",
+    "source": "https://pixabay.com/videos/id-263333/"
+  },
+  {
+    "file": "rain_water/rain_water_raindrops_pixabay189290.mp4",
+    "what": "raindrops",
+    "used_in": "IshqMohabbat #5 SOCHA NA THA",
+    "source": "https://pixabay.com/videos/id-189290/"
+  },
+  {
+    "file": "rain_water/rain_water_roof-rain_pixabay188929.mp4",
+    "what": "roof rain",
+    "used_in": "TereBadleMainRoLeta #1 KHUSHI",
+    "source": "https://pixabay.com/videos/id-188929/"
+  },
+  {
+    "file": "rain_water/rain_water_sunset-sea_pixabay140111.mp4",
+    "what": "sunset sea",
+    "used_in": "IshqMohabbat #1 KIS TARAH",
+    "source": "https://pixabay.com/videos/id-140111/"
+  },
+  {
+    "file": "rain_water/rain_water_wet-lane_pixabay154401.mp4",
+    "what": "wet lane",
+    "used_in": "TereBadleMainRoLeta #5 DARD",
+    "source": "https://pixabay.com/videos/id-154401/"
+  },
+  {
+    "file": "rain_water/rain_water_wet-leaves-night_pixabay190805.mp4",
+    "what": "wet_street",
+    "used_in": "BaarishMeinPhir #5 AANKHON",
+    "source": "https://pixabay.com/videos/id-190805/"
+  },
+  {
+    "file": "sunset_sun/sunset_sun_sun-sinking_pixabay329014.mp4",
+    "what": "sun sinking",
+    "used_in": "IshqMohabbat #3 DIL KA KHASAARA",
+    "source": "https://pixabay.com/videos/id-329014/"
+  },
+  {
+    "file": "sunset_sun/sunset_sun_sun-through-leaves_pixabay227907.mp4",
+    "what": "sun through leaves",
+    "used_in": "IshqMohabbat #2 ISHQ MOHABBAT",
+    "source": "https://pixabay.com/videos/id-227907/"
+  },
+  {
+    "file": "sunset_sun/sunset_sun_sunset-branches_pixabay361058.mp4",
+    "what": "sunset_branches",
+    "used_in": "KisHaqSe #6 SUHANA",
+    "source": "https://pixabay.com/videos/id-361058/"
+  },
+  {
+    "file": "sunset_sun/sunset_sun_willow-dusk_pixabay221787.mp4",
+    "what": "willow_dusk",
+    "used_in": "KisHaqSe #2 NARMI",
+    "source": "https://pixabay.com/videos/id-221787/"
+  },
+  {
+    "file": "trees_nature/trees_nature_foggy-park-bench_pixabay137702.mp4",
+    "what": "foggy_park_bench",
+    "used_in": "KisHaqSe #4 NAFRAT",
+    "source": "https://pixabay.com/videos/id-137702/"
+  }
+]

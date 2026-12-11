@@ -1,0 +1,3455 @@
+[
+  {
+    "provider": "pixabay",
+    "query": "railway crossing evening",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:367164",
+        "source_id": "pixabay:367164",
+        "provider": "pixabay",
+        "footage_id": "367164",
+        "title": "Pixabay video 367164",
+        "description": "",
+        "tags": "landscape, evening, river, railway bridge, osaka suburbs, train, bats, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2026/07/29/367164_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/07/29/367164_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-367164/",
+        "duration": 19.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:48588",
+        "source_id": "pixabay:48588",
+        "provider": "pixabay",
+        "footage_id": "48588",
+        "title": "Pixabay video 48588",
+        "description": "An electric commuter train passes a railway crossing in a Japanese residential neighborhood.",
+        "tags": "Japan, Train, Commuter train, Railway, Railway crossing, Level crossing, Crossing gate, Warning light, Rail signal, Railroad track, Electric train, Passenger train, Train passing, Overhead wire, Urban, Residential area, Street, Transportation, Travel, Daylight, Blue, White",
+        "preview_url": "https://cdn.pixabay.com/video/2020/08/30/48588-454825092_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/08/30/48588-454825092_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-48588/",
+        "duration": 15.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Heztherock",
+        "creator": {
+          "name": "Heztherock",
+          "id": 16534268
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:177314",
+        "source_id": "pixabay:177314",
+        "provider": "pixabay",
+        "footage_id": "177314",
+        "title": "Pixabay video 177314",
+        "description": "",
+        "tags": "train, railway bridge, local railway, sea, estuary, evening, japan, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/08/23/177314-857365374_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/08/23/177314-857365374_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-177314/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:267248",
+        "source_id": "pixabay:267248",
+        "provider": "pixabay",
+        "footage_id": "267248",
+        "title": "Pixabay video 267248",
+        "description": "An aerial view of a country single track railway crossing in Western Australia",
+        "tags": "railway, nature, transportation, perspective, rails, tracks, railway crossing, crossing, bush, outback, australia, aerial view",
+        "preview_url": "https://cdn.pixabay.com/video/2025/03/25/267248_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/03/25/267248_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-267248/",
+        "duration": 21.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Ian5152",
+        "creator": {
+          "name": "Ian5152",
+          "id": 21473427
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:373293",
+        "source_id": "pixabay:373293",
+        "provider": "pixabay",
+        "footage_id": "373293",
+        "title": "Pixabay video 373293",
+        "description": "I shoot this from a public area. It features trains/logos of Kyoto Tango Railway. As the videographer, I have NOT obtained a property release. To comply with Pixabay terms and avoid trademark issues, commercial use (ads, merchandise, etc.) is prohibited. Editorial use only.",
+        "tags": "landscape, estuary, railway bridge, private railways, kyoto tango railway, train, historic, evening, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2026/08/29/373293_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/08/29/373293_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-373293/",
+        "duration": 24.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2213",
+        "source_id": "pixabay:2213",
+        "provider": "pixabay",
+        "footage_id": "2213",
+        "title": "Pixabay video 2213",
+        "description": "A passenger train speeds along the tracks beside a brick building.",
+        "tags": "train, passenger train, railway, railway track, rail transport, locomotive, electric train, train carriage, passing, motion blur, speed, commute, travel, transportation, overhead wire, railway infrastructure, brick building, urban, trackside, red, gray",
+        "preview_url": "https://cdn.pixabay.com/video/2016/02/20/2213-156227801_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/02/20/2213-156227801_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2213/",
+        "duration": 13.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "VariousPhotography",
+        "creator": {
+          "name": "VariousPhotography",
+          "id": 1860391
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:9005",
+        "source_id": "pixabay:9005",
+        "provider": "pixabay",
+        "footage_id": "9005",
+        "title": "Pixabay video 9005",
+        "description": "A forward-facing ride speeds through illuminated underground metro tunnels along the tracks.",
+        "tags": "subway, tunnel, railway, track, rail, underground, transit, train, perspective, motion, travel, speed, infrastructure, urban, light, concrete, electric, commute, tunnel lighting, point-of-view, railway track",
+        "preview_url": "https://cdn.pixabay.com/video/2017/05/06/9005-216332135_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/05/06/9005-216332135_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-9005/",
+        "duration": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "tiburi",
+        "creator": {
+          "name": "tiburi",
+          "id": 2851152
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:252866",
+        "source_id": "pixabay:252866",
+        "provider": "pixabay",
+        "footage_id": "252866",
+        "title": "Pixabay video 252866",
+        "description": "",
+        "tags": "local railway, winter, snow scene, train, evening, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2025/01/16/252866_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/01/16/252866_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-252866/",
+        "duration": 32.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:318540",
+        "source_id": "pixabay:318540",
+        "provider": "pixabay",
+        "footage_id": "318540",
+        "title": "Pixabay video 318540",
+        "description": "Die Sonne geht, das Windrad dreht \ud83d\ude35\u200d\ud83d\udcab",
+        "tags": "sun, heaven, clouds, evening sky, evening atmosphere, windmill, wind energy, rotate, power generation",
+        "preview_url": "https://cdn.pixabay.com/video/2025/11/28/318540_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/11/28/318540_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-318540/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "19168820",
+        "creator": {
+          "name": "19168820",
+          "id": 19168820
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:153976",
+        "source_id": "pixabay:153976",
+        "provider": "pixabay",
+        "footage_id": "153976",
+        "title": "Pixabay video 153976",
+        "description": "Cinematic sunset time-lapse showing crepuscular rays breaking through a dramatic cloud layer. The glowing sun drops slowly behind distant mountains, casting long sunbeams across an orange and blue twilight sky over a vast valley. Scenic evening transition in nature.",
+        "tags": "sunset, sea, sun, evening atmosphere, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-153976/",
+        "duration": 21.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:148594",
+        "source_id": "pixabay:148594",
+        "provider": "pixabay",
+        "footage_id": "148594",
+        "title": "Pixabay video 148594",
+        "description": "",
+        "tags": "fire, evening, nature, forest, autumn, romance, love",
+        "preview_url": "https://cdn.pixabay.com/video/2023/01/30/148594-794221537_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/01/30/148594-794221537_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-148594/",
+        "duration": 20.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Domka_1611",
+        "creator": {
+          "name": "Domka_1611",
+          "id": 32991261
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:6962",
+        "source_id": "pixabay:6962",
+        "provider": "pixabay",
+        "footage_id": "6962",
+        "title": "Pixabay video 6962",
+        "description": "Starry night sky above a mountain ridge near Gurnigel in the Swiss Alps.",
+        "tags": "stars, long exposure, starry sky, heaven, evening sky, landscape, mountains, evening atmosphere, universe, nature, alps, switzerland, gurnigel, gantric, timelaps, earth day",
+        "preview_url": "https://cdn.pixabay.com/video/2016/12/31/6962-197634410_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/12/31/6962-197634410_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-6962/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "TeeFarm",
+        "creator": {
+          "name": "TeeFarm",
+          "id": 199315
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:132932",
+        "source_id": "pixabay:132932",
+        "provider": "pixabay",
+        "footage_id": "132932",
+        "title": "Pixabay video 132932",
+        "description": "",
+        "tags": "sunset, sea, boat, sun, evening, nature, night",
+        "preview_url": "https://cdn.pixabay.com/video/2022/09/29/132932-755272963_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/09/29/132932-755272963_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-132932/",
+        "duration": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "u_zwlh4zbli2",
+        "creator": {
+          "name": "u_zwlh4zbli2",
+          "id": 30068386
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:92376",
+        "source_id": "pixabay:92376",
+        "provider": "pixabay",
+        "footage_id": "92376",
+        "title": "Pixabay video 92376",
+        "description": "",
+        "tags": "railroad tracks, train track, crossing, car, wind, autumn",
+        "preview_url": "https://cdn.pixabay.com/video/2021/10/17/92376-636709479_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/10/17/92376-636709479_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-92376/",
+        "duration": 59.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:111397",
+        "source_id": "pixabay:111397",
+        "provider": "pixabay",
+        "footage_id": "111397",
+        "title": "Pixabay video 111397",
+        "description": "",
+        "tags": "train, bridge, cross, eiffel, switzerland, thurbo, rail, railway, architecture",
+        "preview_url": "https://cdn.pixabay.com/video/2022/03/20/111397-690743307_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/03/20/111397-690743307_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-111397/",
+        "duration": 9.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "xat-ch",
+        "creator": {
+          "name": "xat-ch",
+          "id": 12531001
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:177315",
+        "source_id": "pixabay:177315",
+        "provider": "pixabay",
+        "footage_id": "177315",
+        "title": "Pixabay video 177315",
+        "description": "",
+        "tags": "train, railway bridge, sea, estuary, local railway, rice, landscape, trip, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2023/08/23/177315-857365376_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/08/23/177315-857365376_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-177315/",
+        "duration": 9.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:21116",
+        "source_id": "pixabay:21116",
+        "provider": "pixabay",
+        "footage_id": "21116",
+        "title": "Pixabay video 21116",
+        "description": "A Seoul intersection glows at night with festive lights and traffic trails.",
+        "tags": "Seoul, South Korea, city, street, night, intersection, traffic, car, vehicle, light trail, neon, skyscraper, crosswalk, pedestrian crossing, urban, festive light, holiday decoration, billboard, long exposure, motion blur",
+        "preview_url": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21116/",
+        "duration": 7.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:23838",
+        "source_id": "pixabay:23838",
+        "provider": "pixabay",
+        "footage_id": "23838",
+        "title": "Pixabay video 23838",
+        "description": "A passenger boat crosses calm water with mountains and blue sky in the background.",
+        "tags": "boat, passenger boat, lake, mountain, mountain range, water, calm, ripple, travel, tourism, scenic, landscape, blue sky, sunlight, horizon, reflection, summer, daytime, crossing, wide shot, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2019/05/21/23838-337674789_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/05/21/23838-337674789_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-23838/",
+        "duration": 59.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Engin_Akyurt",
+        "creator": {
+          "name": "Engin_Akyurt",
+          "id": 3656355
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:173333",
+        "source_id": "pixabay:173333",
+        "provider": "pixabay",
+        "footage_id": "173333",
+        "title": "Pixabay video 173333",
+        "description": "",
+        "tags": "street, crosswalk, people, walking, crossing street, city",
+        "preview_url": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-173333/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "TahaImtiaz16",
+        "creator": {
+          "name": "TahaImtiaz16",
+          "id": 38189550
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:218402",
+        "source_id": "pixabay:218402",
+        "provider": "pixabay",
+        "footage_id": "218402",
+        "title": "Pixabay video 218402",
+        "description": "",
+        "tags": "bridge, elbe, lauenburg, elbe crossing, flow, northern germany, road transport, railroad",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/27/218402_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/27/218402_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-218402/",
+        "duration": 20.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "43485955",
+        "creator": {
+          "name": "43485955",
+          "id": 43485955
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:26790",
+        "source_id": "pixabay:26790",
+        "provider": "pixabay",
+        "footage_id": "26790",
+        "title": "Pixabay video 26790",
+        "description": "Soft foxtail grass plumes sway gently in the evening light.",
+        "tags": "grass, evening, gentle, wind, movement, nature, beauty, contrast, live wallpaper",
+        "preview_url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/09/12/26790-361092012_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-26790/",
+        "duration": 8.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "SamuelFJohanns",
+        "creator": {
+          "name": "SamuelFJohanns",
+          "id": 1207793
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2229",
+        "source_id": "pixabay:2229",
+        "provider": "pixabay",
+        "footage_id": "2229",
+        "title": "Pixabay video 2229",
+        "description": "Passenger train speeds along a single track through a leafy rural landscape.",
+        "tags": "train, railway, railway-track, passenger-train, locomotive, railway-carriage, rail-transport, travel, passing, motion, countryside, woodland, tree, gravel, railway-ballast, railway-line, outdoor, greenery, perspective, daylight",
+        "preview_url": "https://cdn.pixabay.com/video/2016/02/24/2229-156678294_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/02/24/2229-156678294_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2229/",
+        "duration": 29.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Jahhoo",
+        "creator": {
+          "name": "Jahhoo",
+          "id": 1418773
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:181114",
+        "source_id": "pixabay:181114",
+        "provider": "pixabay",
+        "footage_id": "181114",
+        "title": "Pixabay video 181114",
+        "description": "",
+        "tags": "traffic, crowd, crossing, crosswalk, japan, tokyo, shibuya, big city, skyscrapers",
+        "preview_url": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-181114/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "MagicTV",
+        "creator": {
+          "name": "MagicTV",
+          "id": 18171246
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:17610",
+        "source_id": "pixabay:17610",
+        "provider": "pixabay",
+        "footage_id": "17610",
+        "title": "Pixabay video 17610",
+        "description": "A train runs along the horizon of a coastal marsh at sunset.",
+        "tags": "wetland, marsh, train, railway, water, reed, grass, sunset, twilight, sky, cloud, coast, landscape, nature, reflection, silhouette, tree, branch, evening, estuary, tranquil",
+        "preview_url": "https://cdn.pixabay.com/video/2018/08/02/17610-283238202_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/08/02/17610-283238202_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-17610/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Thoxuan99",
+        "creator": {
+          "name": "Thoxuan99",
+          "id": 8757361
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:319751",
+        "source_id": "pixabay:319751",
+        "provider": "pixabay",
+        "footage_id": "319751",
+        "title": "Pixabay video 319751",
+        "description": "",
+        "tags": "landscape, mountains, japan's northern alps, sea of clouds, mt jonen, evening, natural",
+        "preview_url": "https://cdn.pixabay.com/video/2025/12/04/319751_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/12/04/319751_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-319751/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1003",
+        "source_id": "pixabay:1003",
+        "provider": "pixabay",
+        "footage_id": "1003",
+        "title": "Pixabay video 1003",
+        "description": "A black-and-white subway train passes a platform at an urban station.",
+        "tags": "subway, metro, train, station, platform, railway, transit, urban, underground, motion blur, black-and-white, monochrome, passing, transportation, public transport, bench, empty, city, travel, railcar",
+        "preview_url": "https://cdn.pixabay.com/video/2015/10/16/1003-142621162_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/10/16/1003-142621162_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-1003/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3639",
+        "source_id": "pixabay:3639",
+        "provider": "pixabay",
+        "footage_id": "3639",
+        "title": "Pixabay video 3639",
+        "description": "Railway tracks run through a green landscape beside a forest.",
+        "tags": "railway track, railway, rail, railway sleeper, concrete sleeper, ballast, gravel, trackside, perspective, vanishing point, outdoor, green vegetation, forest, transport infrastructure, railway line, track bed, empty track, daylight, rural landscape, rail transport",
+        "preview_url": "https://cdn.pixabay.com/video/2016/06/28/3639-172561652_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/06/28/3639-172561652_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3639/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "superanton",
+        "creator": {
+          "name": "superanton",
+          "id": 303885
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:18386",
+        "source_id": "pixabay:18386",
+        "provider": "pixabay",
+        "footage_id": "18386",
+        "title": "Pixabay video 18386",
+        "description": "An illuminated ferris wheel rises above the historic city center at dusk.",
+        "tags": "ferris wheel, architecture, cityscape, downtown, dusk, evening, landmark, tourism, travel, square, night, illumination, amusement ride, historic building, city, European city, urban, light, wheel, evening illumination",
+        "preview_url": "https://cdn.pixabay.com/video/2018/09/23/18386-291585298_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/09/23/18386-291585298_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-18386/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Nature-Stock-Footage",
+        "creator": {
+          "name": "Nature-Stock-Footage",
+          "id": 10096666
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:84973",
+        "source_id": "pixabay:84973",
+        "provider": "pixabay",
+        "footage_id": "84973",
+        "title": "Pixabay video 84973",
+        "description": "",
+        "tags": "people, sunset, stroll, moscow, glare, sky, culture park, evening, walk, park of culture, live wallpaper",
+        "preview_url": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-84973/",
+        "duration": 10.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "alexborodai",
+        "creator": {
+          "name": "alexborodai",
+          "id": 22916014
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3178",
+        "source_id": "pixabay:3178",
+        "provider": "pixabay",
+        "footage_id": "3178",
+        "title": "Pixabay video 3178",
+        "description": "Passenger trains and travelers at a railway station, viewed from above.",
+        "tags": "train, railway station, passenger train, platform, railway track, railcar, passenger, traveler, walking, commuting, public transport, travel, departure, railway, overhead view, station canopy, footbridge, sunlight, urban, railway network, commuter",
+        "preview_url": "https://cdn.pixabay.com/video/2016/05/12/3178-166339003_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/05/12/3178-166339003_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3178/",
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "old alley laundry",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:33429",
+        "source_id": "pixabay:33429",
+        "provider": "pixabay",
+        "footage_id": "33429",
+        "title": "Pixabay video 33429",
+        "description": "A narrow historic Barcelona alley decorated with colorful bunting, balconies and hanging laundry.",
+        "tags": "Barcelona, alley, narrow-street, old-town, historic-building, balcony, bunting, flag, laundry, hanging-laundry, bicycle, bicycle-rental, sign, tourism, travel, urban, architecture, pedestrian, street-view, Catalonia, Spain, European-city, colorful",
+        "preview_url": "https://cdn.pixabay.com/video/2020/03/09/33429-396631704_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/03/09/33429-396631704_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-33429/",
+        "duration": 28.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:49321",
+        "source_id": "pixabay:49321",
+        "provider": "pixabay",
+        "footage_id": "49321",
+        "title": "Pixabay video 49321",
+        "description": "Narrow historic alley in Barcelona with an archway, balconies and hanging laundry.",
+        "tags": "narrow alley, Barcelona, old town, archway, overhead bridge, balcony, flowerpot, hanging laundry, streetlamp, historic building, facade, stone wall, residential street, European city, architecture, urban, travel, tourism, pedestrian lane, potted plant",
+        "preview_url": "https://cdn.pixabay.com/video/2020/09/07/49321-459436681_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/09/07/49321-459436681_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-49321/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:29175",
+        "source_id": "pixabay:29175",
+        "provider": "pixabay",
+        "footage_id": "29175",
+        "title": "Pixabay video 29175",
+        "description": "Narrow historic alley in Barcelona decorated with colorful bunting and laundry hanging between buildings.",
+        "tags": "Barcelona, alley, street, bunting, pennant, laundry, building, facade, architecture, historic, urban, Spain, Catalonia, travel, tourism, Europe, balcony, lantern, narrow, old-town",
+        "preview_url": "https://cdn.pixabay.com/video/2019/11/18/29175-374013464_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/11/18/29175-374013464_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-29175/",
+        "duration": 23.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:29177",
+        "source_id": "pixabay:29177",
+        "provider": "pixabay",
+        "footage_id": "29177",
+        "title": "Pixabay video 29177",
+        "description": "A camera moves through a narrow historic Barcelona alley lined with balconies and colorful bunting.",
+        "tags": "Barcelona, Spain, alley, narrow street, historic center, architecture, old building, balcony, laundry, colorful bunting, pennant, bicycle, bicycle rental, tourism, travel, urban, pedestrian, forward tracking shot, daylight, Catalonia",
+        "preview_url": "https://cdn.pixabay.com/video/2019/11/18/29177-374013470_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/11/18/29177-374013470_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-29177/",
+        "duration": 28.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:275071",
+        "source_id": "pixabay:275071",
+        "provider": "pixabay",
+        "footage_id": "275071",
+        "title": "Pixabay video 275071",
+        "description": "Narrow Street And Laundry In Old Spanish Town In Europe",
+        "tags": "spain, spanish, village, town, buildings, alley, france, europe, laundry, wind, blowing, old fashioned, beautiful, quaint, rustic, cobble, cobblestone, cinematic, barcelona",
+        "preview_url": "https://cdn.pixabay.com/video/2025/04/27/275071_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/04/27/275071_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-275071/",
+        "duration": 17.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "JoshuaWoroniecki",
+        "creator": {
+          "name": "JoshuaWoroniecki",
+          "id": 12734309
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:165820",
+        "source_id": "pixabay:165820",
+        "provider": "pixabay",
+        "footage_id": "165820",
+        "title": "Pixabay video 165820",
+        "description": "",
+        "tags": "laundry, clothes line, dry, wind, material, to wash, household, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/06/05/165820-833522145_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/06/05/165820-833522145_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-165820/",
+        "duration": 20.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:33280",
+        "source_id": "pixabay:33280",
+        "provider": "pixabay",
+        "footage_id": "33280",
+        "title": "Pixabay video 33280",
+        "description": "Sunlit narrow street lined with colorful historic buildings in the old town of Nice, France.",
+        "tags": "Nice, France, alley, street, old town, building, facade, architecture, shutter, arcade, Mediterranean, sunlight, summer, travel, tourism, urban, historic, colorful, narrow, Europe",
+        "preview_url": "https://cdn.pixabay.com/video/2020/03/05/33280-396488085_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/03/05/33280-396488085_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-33280/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1643",
+        "source_id": "pixabay:1643",
+        "provider": "pixabay",
+        "footage_id": "1643",
+        "title": "Pixabay video 1643",
+        "description": "People walk through a busy street market in a narrow Indian city lane.",
+        "tags": "India, street market, narrow street, pedestrian, crowd, shopping, storefront, shop, vendor, vegetable cart, produce, bicycle, motorcycle, urban, alley, market stall, awning, street sign, city life, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1643/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:30704",
+        "source_id": "pixabay:30704",
+        "provider": "pixabay",
+        "footage_id": "30704",
+        "title": "Pixabay video 30704",
+        "description": "Clothes tumble with water and foam inside a front-loading washing machine.",
+        "tags": "laundry, washing machine, front-loading washer, wash cycle, clothing, fabric, water, foam, spinning, rotation, cleaning, household appliance, domestic chore, laundry drum, glass door, green, white, close-up, washing, suds",
+        "preview_url": "https://cdn.pixabay.com/video/2019/12/30/30704-383980332_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/12/30/30704-383980332_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-30704/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "iha31",
+        "creator": {
+          "name": "iha31",
+          "id": 560629
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:215093",
+        "source_id": "pixabay:215093",
+        "provider": "pixabay",
+        "footage_id": "215093",
+        "title": "Pixabay video 215093",
+        "description": "",
+        "tags": "woman, model, dance, alley, sea, ocean, black and white, monochrome",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/03/215093_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/03/215093_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-215093/",
+        "duration": 17.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "u_mv4esujzr4",
+        "creator": {
+          "name": "u_mv4esujzr4",
+          "id": 44200459
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:42891",
+        "source_id": "pixabay:42891",
+        "provider": "pixabay",
+        "footage_id": "42891",
+        "title": "Pixabay video 42891",
+        "description": "Camera moves through a historic Italian alley, climbing stone steps beneath a brick arch.",
+        "tags": "alley, staircase, cobblestone, brick arch, historic, city, Italy, urban, architecture, narrow, passageway, uphill, walking, point of view, old town, wall, graffiti, stone, travel, overcast, handheld camera",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/22/42891-432464718_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/22/42891-432464718_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-42891/",
+        "duration": 29.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Ambient_Nature_Atmosphere",
+        "creator": {
+          "name": "Ambient_Nature_Atmosphere",
+          "id": 12967658
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:48686",
+        "source_id": "pixabay:48686",
+        "provider": "pixabay",
+        "footage_id": "48686",
+        "title": "Pixabay video 48686",
+        "description": "Sunlit narrow street in Barcelona lined with historic buildings, balconies and shops.",
+        "tags": "Barcelona, Spain, street, alley, old town, architecture, building, facade, balcony, urban, narrow street, Catalonia, travel, tourism, shop, tobacco shop, red awning, streetlamp, sunlight, Tabacs",
+        "preview_url": "https://cdn.pixabay.com/video/2020/08/31/48686-454879693_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/08/31/48686-454879693_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-48686/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:203449",
+        "source_id": "pixabay:203449",
+        "provider": "pixabay",
+        "footage_id": "203449",
+        "title": "Pixabay video 203449",
+        "description": "",
+        "tags": "forest, trees, sunlight, old forest, dark, woods, moss, pacific northwest, light, shine, rays, old, dark forest, green, beautiful, 4k video, sun, morning, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-203449/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "JoshuaWoroniecki",
+        "creator": {
+          "name": "JoshuaWoroniecki",
+          "id": 12734309
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31663",
+        "source_id": "pixabay:31663",
+        "provider": "pixabay",
+        "footage_id": "31663",
+        "title": "Pixabay video 31663",
+        "description": "People walk through a narrow alley lined with colorful historic buildings in Monaco.",
+        "tags": "Monaco, alley, narrow-street, old-town, architecture, building, facade, orange, coral, pedestrian, walking, tourism, travel, Europe, Mediterranean, French-Riviera, arch, lantern, balcony, street",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/28/31663-387972268_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/28/31663-387972268_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31663/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:192138",
+        "source_id": "pixabay:192138",
+        "provider": "pixabay",
+        "footage_id": "192138",
+        "title": "Pixabay video 192138",
+        "description": "",
+        "tags": "ai generated, clothes, clothesline, laundry, country, countryside, field, wash, cabin, barn, dress, rural, farmer, western, house, summer, abandoned, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/12/05/192138-891702233_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/12/05/192138-891702233_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-192138/",
+        "duration": 8.0,
+        "width": 3840,
+        "height": 2134,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": true,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31665",
+        "source_id": "pixabay:31665",
+        "provider": "pixabay",
+        "footage_id": "31665",
+        "title": "Pixabay video 31665",
+        "description": "Camera tilts up along a narrow pedestrian street in Monaco, lined with historic buildings and caf\u00e9s.",
+        "tags": "Monaco, alley, pedestrian-street, old-town, architecture, terracotta, narrow-street, stone-pavement, cafe, outdoor-dining, pedestrian, walking, tourism, travel, Europe, Mediterranean, historic, balcony, street-scene, tilt-up",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/28/31665-387972289_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/28/31665-387972289_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31665/",
+        "duration": 23.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2351",
+        "source_id": "pixabay:2351",
+        "provider": "pixabay",
+        "footage_id": "2351",
+        "title": "Pixabay video 2351",
+        "description": "Blurred silhouettes walk along a promenade lined with glowing streetlights at dusk.",
+        "tags": "light poles, alley, people, walking, blur, bokeh, defocused, walkway",
+        "preview_url": "https://cdn.pixabay.com/video/2016/03/01/2351-157269998_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/03/01/2351-157269998_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2351/",
+        "duration": 32.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Life-Of-Vids",
+        "creator": {
+          "name": "Life-Of-Vids",
+          "id": 1282862
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31662",
+        "source_id": "pixabay:31662",
+        "provider": "pixabay",
+        "footage_id": "31662",
+        "title": "Pixabay video 31662",
+        "description": "Narrow historic street lined with pastel buildings in Monaco.",
+        "tags": "Monaco, old town, narrow street, alley, Mediterranean, French Riviera, architecture, historic-building, pastel-color, ochre, shutter, window, balcony, street-lamp, archway, pedestrian-street, urban, travel, tourism, Europe, summer, upward-view",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/28/31662-387972259_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/28/31662-387972259_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31662/",
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:187690",
+        "source_id": "pixabay:187690",
+        "provider": "pixabay",
+        "footage_id": "187690",
+        "title": "Pixabay video 187690",
+        "description": "",
+        "tags": "kids, friends, running, alley, alleyway, excited, nigeria, neighborhood houses, pathway, group",
+        "preview_url": "https://cdn.pixabay.com/video/2023/11/03/187690-881035356_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/11/03/187690-881035356_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-187690/",
+        "duration": 19.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "santosjesus90",
+        "creator": {
+          "name": "santosjesus90",
+          "id": 39838168
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31719",
+        "source_id": "pixabay:31719",
+        "provider": "pixabay",
+        "footage_id": "31719",
+        "title": "Pixabay video 31719",
+        "description": "Tourists walk along a narrow historic street in Monaco lined with colorful buildings.",
+        "tags": "Monaco, alley, narrow street, old town, street, pedestrian, architecture, historic, building, facade, pastel, orange, pink, archway, awning, shop, tourist, walking, travel, Europe, daylight, urban, orange building",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/29/31719-388997357_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/29/31719-388997357_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31719/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3974",
+        "source_id": "pixabay:3974",
+        "provider": "pixabay",
+        "footage_id": "3974",
+        "title": "Pixabay video 3974",
+        "description": "Couples walk through a historic alley in warm evening light, past stone walls.",
+        "tags": "couple, walking, hand-in-hand, romance, alley, cobblestone, old-town, historic, architecture, stone-wall, archway, evening, warm-light, street, travel, tourism, pedestrian, back-view, evening-walk, couple-walking, european-town, night-light, urban-scene",
+        "preview_url": "https://cdn.pixabay.com/video/2016/07/23/3974-176000794_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/07/23/3974-176000794_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3974/",
+        "duration": 25.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "sferrario1968",
+        "creator": {
+          "name": "sferrario1968",
+          "id": 214554
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:192139",
+        "source_id": "pixabay:192139",
+        "provider": "pixabay",
+        "footage_id": "192139",
+        "title": "Pixabay video 192139",
+        "description": "",
+        "tags": "ai generated, clothesline, dress, laundry, countryside, country, cabin, nature, rural, farm, western, house, home, peaceful, dreamy, summer, barn, lonely, clean, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/12/05/192139-892436352_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/12/05/192139-892436352_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-192139/",
+        "duration": 8.0,
+        "width": 3840,
+        "height": 2134,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": true,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:298643",
+        "source_id": "pixabay:298643",
+        "provider": "pixabay",
+        "footage_id": "298643",
+        "title": "Pixabay video 298643",
+        "description": "Landscape, old Capital Kyoto, Five Story Pagoda",
+        "tags": "landscape, five story pagoda, buddhist temple, sunset, cloud, old capital kyoto, japan",
+        "preview_url": "https://cdn.pixabay.com/video/2025/08/20/298643_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/08/20/298643_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-298643/",
+        "duration": 20.0,
+        "width": 2160,
+        "height": 3840,
+        "orientation": "vertical",
+        "author": "Kanenori",
+        "creator": {
+          "name": "Kanenori",
+          "id": 4749850
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:123",
+        "source_id": "pixabay:123",
+        "provider": "pixabay",
+        "footage_id": "123",
+        "title": "Pixabay video 123",
+        "description": "A person walks through a tree-lined park at sunset.",
+        "tags": "alley, trees, strolling, woman, walking, evening, setting sun, summer, walk, hike, alone, travel, pedestrian, street, road, countryside, green",
+        "preview_url": "https://cdn.pixabay.com/video/2015/08/08/123-135736590_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/08/08/123-135736590_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-123/",
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:65390",
+        "source_id": "pixabay:65390",
+        "provider": "pixabay",
+        "footage_id": "65390",
+        "title": "Pixabay video 65390",
+        "description": "Consider donating at buy me a coffee (https://buymeacoffee.com/mpsgroenevk) to help me grown and get access to all of my premium content.",
+        "tags": "record, record player, vinyl, turntable, retro, spinning, disco, playing, equipment, play, old, live wallpaper",
+        "preview_url": "https://cdn.pixabay.com/video/2021/02/16/65390-514139029_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/02/16/65390-514139029_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-65390/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:250847",
+        "source_id": "pixabay:250847",
+        "provider": "pixabay",
+        "footage_id": "250847",
+        "title": "Pixabay video 250847",
+        "description": "",
+        "tags": "greece, kefalonia, island, summer, daylight, city, alley, pidgeon, bird, nature, animal, outdoor, scooter",
+        "preview_url": "https://cdn.pixabay.com/video/2025/01/05/250847_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/01/05/250847_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-250847/",
+        "duration": 54.0,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:192140",
+        "source_id": "pixabay:192140",
+        "provider": "pixabay",
+        "footage_id": "192140",
+        "title": "Pixabay video 192140",
+        "description": "",
+        "tags": "ai generated, clothesline, dress, clothes, laundry, countryside, country, cabin, nature, rural, farm, western, house, home, peaceful, dreamy, summer, barn, lonely, clean, field, abandonded, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/12/05/192140-892436357_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/12/05/192140-892436357_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-192140/",
+        "duration": 8.0,
+        "width": 3840,
+        "height": 2134,
+        "orientation": "horizontal",
+        "author": "stefaniejockschat",
+        "creator": {
+          "name": "stefaniejockschat",
+          "id": 20675156
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": true,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:47086",
+        "source_id": "pixabay:47086",
+        "provider": "pixabay",
+        "footage_id": "47086",
+        "title": "Pixabay video 47086",
+        "description": "Sunlit narrow street lined with colorful historic buildings in a European old town.",
+        "tags": "europe, street, city, architecture, building, travel, tourism, walk, road, alley",
+        "preview_url": "https://cdn.pixabay.com/video/2020/08/13/47086-450120544_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/08/13/47086-450120544_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-47086/",
+        "duration": 6.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:136916",
+        "source_id": "pixabay:136916",
+        "provider": "pixabay",
+        "footage_id": "136916",
+        "title": "Pixabay video 136916",
+        "description": "",
+        "tags": "child, alley, historic center, play, stairs, historical, flower, plant pot, summer, italy",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/29/136916-765457791_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/29/136916-765457791_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-136916/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "GIUSEPPE-DE-BERGOLIS",
+        "creator": {
+          "name": "GIUSEPPE-DE-BERGOLIS",
+          "id": 20666828
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:136915",
+        "source_id": "pixabay:136915",
+        "provider": "pixabay",
+        "footage_id": "136915",
+        "title": "Pixabay video 136915",
+        "description": "",
+        "tags": "historical, historic center, alley, village, mountains, nature, stones, tree, summer, italy",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/29/136915-765457789_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/29/136915-765457789_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-136915/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "GIUSEPPE-DE-BERGOLIS",
+        "creator": {
+          "name": "GIUSEPPE-DE-BERGOLIS",
+          "id": 20666828
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "quiet bookshop aisle",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:846",
+        "source_id": "pixabay:846",
+        "provider": "pixabay",
+        "footage_id": "846",
+        "title": "Pixabay video 846",
+        "description": "A quiet modern library aisle with bookshelves, tall windows and natural light.",
+        "tags": "library, book, bookshelf, aisle, corridor, window, interior, architecture, education, knowledge, reading, study, literature, shelf, daylight, modern, quiet, empty, perspective, ceiling light",
+        "preview_url": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-846/",
+        "duration": 13.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "klimkin",
+        "creator": {
+          "name": "klimkin",
+          "id": 1298145
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1310",
+        "source_id": "pixabay:1310",
+        "provider": "pixabay",
+        "footage_id": "1310",
+        "title": "Pixabay video 1310",
+        "description": "Camera moves through a quiet library aisle lined with bookshelves.",
+        "tags": "library, book, bookshelf, aisle, interior, reading, education, learning, literature, knowledge, public-library, library-collection, wooden-floor, parquet, perspective, forward-motion, shelf, catalog, quiet, empty",
+        "preview_url": "https://cdn.pixabay.com/video/2015/11/11/1310-145386665_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/11/11/1310-145386665_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-1310/",
+        "duration": 17.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "klimkin",
+        "creator": {
+          "name": "klimkin",
+          "id": 1298145
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:258799",
+        "source_id": "pixabay:258799",
+        "provider": "pixabay",
+        "footage_id": "258799",
+        "title": "Pixabay video 258799",
+        "description": "Consider donating at buy me a coffee (https://buymeacoffee.com/mpsgroenevk) to help me grown and get access to all of my premium content.",
+        "tags": "morning, fog, winter, forest, netherlands, grass, trees, drenthe, sun, quiet, silence, calm",
+        "preview_url": "https://cdn.pixabay.com/video/2025/02/17/258799_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/02/17/258799_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-258799/",
+        "duration": 54.0,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:42472",
+        "source_id": "pixabay:42472",
+        "provider": "pixabay",
+        "footage_id": "42472",
+        "title": "Pixabay video 42472",
+        "description": "Camera tilts upward from the nave to ornate Baroque vaults lit by sunlight.",
+        "tags": "church, interior, nave, altar, pew, aisle, baroque, architecture, catholic, christianity, religion, dome, vault, column, sculpture, ornament, ceiling, sunlight, light-beam, tilt-up",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/18/42472-431738787_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/18/42472-431738787_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-42472/",
+        "duration": 29.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:42852",
+        "source_id": "pixabay:42852",
+        "provider": "pixabay",
+        "footage_id": "42852",
+        "title": "Pixabay video 42852",
+        "description": "Visitors walk through an ornate baroque church interior toward the main altar.",
+        "tags": "church, interior, altar, pew, aisle, visitor, baroque, architecture, organ, statue, sculpture, painting, column, nave, Catholic, Christian, worship, sacred, tourist, ornate, marble, relief, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/22/42852-431802243_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/22/42852-431802243_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-42852/",
+        "duration": 37.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "caelan",
+        "creator": {
+          "name": "caelan",
+          "id": 12802865
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:12431",
+        "source_id": "pixabay:12431",
+        "provider": "pixabay",
+        "footage_id": "12431",
+        "title": "Pixabay video 12431",
+        "description": "Bride and groom share tender kisses and celebrate a romantic wedding in church and garden.",
+        "tags": "wedding, bride, groom, couple, kiss, wedding-dress, veil, suit, bouquet, ring, ceremony, church, altar, aisle, lavender, garden, romance, embrace, confetti, staircase",
+        "preview_url": "https://cdn.pixabay.com/video/2017/10/11/12431-238795760_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/10/11/12431-238795760_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-12431/",
+        "duration": 67.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "fotofantasystudio",
+        "creator": {
+          "name": "fotofantasystudio",
+          "id": 6669465
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:38918",
+        "source_id": "pixabay:38918",
+        "provider": "pixabay",
+        "footage_id": "38918",
+        "title": "Pixabay video 38918",
+        "description": "Close-up view of books arranged on shelves in a library.",
+        "tags": "library, book, bookshelf, bookcase, literature, reading, education, knowledge, study, archive, collection, shelf, book-spine, hardcover, paperback, aisle, interior, bookstore, close-up, shallow-depth-of-field",
+        "preview_url": "https://cdn.pixabay.com/video/2020/05/12/38918-418897629_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/05/12/38918-418897629_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-38918/",
+        "duration": 7.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AlexKopeykin",
+        "creator": {
+          "name": "AlexKopeykin",
+          "id": 6178059
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:44534",
+        "source_id": "pixabay:44534",
+        "provider": "pixabay",
+        "footage_id": "44534",
+        "title": "Pixabay video 44534",
+        "description": "",
+        "tags": "fishing, fish, fisherman, water, animal, angler, blue, salmon, lake, boat, nature, mountain lake, switzerland, fishing rod, quiet, relaxation, rowing, food",
+        "preview_url": "https://cdn.pixabay.com/video/2020/07/12/44534-439384681_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/07/12/44534-439384681_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-44534/",
+        "duration": 10.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Josh_Malic",
+        "creator": {
+          "name": "Josh_Malic",
+          "id": 16268690
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:7676",
+        "source_id": "pixabay:7676",
+        "provider": "pixabay",
+        "footage_id": "7676",
+        "title": "Pixabay video 7676",
+        "description": "Busy indoor flea market with secondhand clothing in Barcelona.",
+        "tags": "flea market, secondhand clothing, vintage clothing, clothing rack, shopper, crowd, indoor market, shopping, fashion, garment, retail, commerce, aisle, overhead view, bustling, Barcelona, Spain, marketplace, secondhand, busy crowd",
+        "preview_url": "https://cdn.pixabay.com/video/2017/02/05/7676-202716543_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/02/05/7676-202716543_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-7676/",
+        "duration": 11.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "tiburi",
+        "creator": {
+          "name": "tiburi",
+          "id": 2851152
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:4730",
+        "source_id": "pixabay:4730",
+        "provider": "pixabay",
+        "footage_id": "4730",
+        "title": "Pixabay video 4730",
+        "description": "Shoppers walk through a softly blurred indoor market lined with fresh produce.",
+        "tags": "indoor market, food market, vegetable, fruit, produce, grocery, shopping, shopper, customer, walking, market stall, aisle, retail, fresh food, local market, crowd, motion blur, defocused, candid, commerce",
+        "preview_url": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-4730/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2402",
+        "source_id": "pixabay:2402",
+        "provider": "pixabay",
+        "footage_id": "2402",
+        "title": "Pixabay video 2402",
+        "description": "Visitors walk through a busy indoor fairground filled with brightly lit rides.",
+        "tags": "fairground, amusement-park, carnival, crowd, visitor, ride, amusement-ride, entertainment, exhibition-hall, indoor, walking, elevated-view, booth, tent, light, colorful, festival, family, aisle, movement",
+        "preview_url": "https://cdn.pixabay.com/video/2016/03/07/2402-158039828_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/03/07/2402-158039828_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-2402/",
+        "duration": 40.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "tmeier1964",
+        "creator": {
+          "name": "tmeier1964",
+          "id": 2034229
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:25949",
+        "source_id": "pixabay:25949",
+        "provider": "pixabay",
+        "footage_id": "25949",
+        "title": "Pixabay video 25949",
+        "description": "Clear river water cascades over smooth rocks in a tranquil natural landscape.",
+        "tags": "water, rock, flow, river, quiet",
+        "preview_url": "https://cdn.pixabay.com/video/2019/08/11/25949-353764151_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/08/11/25949-353764151_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-25949/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1101",
+        "source_id": "pixabay:1101",
+        "provider": "pixabay",
+        "footage_id": "1101",
+        "title": "Pixabay video 1101",
+        "description": "A highway drive through mountain scenery beneath a bright blue sky.",
+        "tags": "highway, road, driving, point-of-view, road-trip, travel, asphalt, guardrail, mountain, countryside, landscape, blue-sky, cloud, daylight, forward-motion, car, traffic, road-marking, scenic-route, quiet-road",
+        "preview_url": "https://cdn.pixabay.com/video/2015/10/19/1101-143052492_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/10/19/1101-143052492_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1101/",
+        "duration": 8.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "Vimeo-Free-Videos",
+        "creator": {
+          "name": "Vimeo-Free-Videos",
+          "id": 1283884
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:37417",
+        "source_id": "pixabay:37417",
+        "provider": "pixabay",
+        "footage_id": "37417",
+        "title": "Pixabay video 37417",
+        "description": "An empty playground swing moves gently in a quiet outdoor setting.",
+        "tags": "swing, empty, playground, lonely, abandoned, rocking chair, emotional, rest, quiet",
+        "preview_url": "https://cdn.pixabay.com/video/2020/04/28/37417-414024531_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/04/28/37417-414024531_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-37417/",
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Josh_Malic",
+        "creator": {
+          "name": "Josh_Malic",
+          "id": 16268690
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:168742",
+        "source_id": "pixabay:168742",
+        "provider": "pixabay",
+        "footage_id": "168742",
+        "title": "Pixabay video 168742",
+        "description": "",
+        "tags": "lake, fog, wave, quiet, morning",
+        "preview_url": "https://cdn.pixabay.com/video/2023/06/25/168742-839542549_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/06/25/168742-839542549_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-168742/",
+        "duration": 37.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "KIMDAEJEUNG",
+        "creator": {
+          "name": "KIMDAEJEUNG",
+          "id": 7703165
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:38917",
+        "source_id": "pixabay:38917",
+        "provider": "pixabay",
+        "footage_id": "38917",
+        "title": "Pixabay video 38917",
+        "description": "Close-up of library shelves filled with books and marked with Cyrillic letters.",
+        "tags": "book, bookshelf, library, literature, reading, education, knowledge, study, book-collection, shelf, book-spine, aisle, alphabetical, catalog, Cyrillic, letter, interior, close-up, bokeh, shallow-depth-of-field, reference-book, research, organization, colorful",
+        "preview_url": "https://cdn.pixabay.com/video/2020/05/12/38917-418897621_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/05/12/38917-418897621_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-38917/",
+        "duration": 17.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "AlexKopeykin",
+        "creator": {
+          "name": "AlexKopeykin",
+          "id": 6178059
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:147075",
+        "source_id": "pixabay:147075",
+        "provider": "pixabay",
+        "footage_id": "147075",
+        "title": "Pixabay video 147075",
+        "description": "",
+        "tags": "water tap, waterdrop, fountain, water, drought, waste, quiet, drops",
+        "preview_url": "https://cdn.pixabay.com/video/2023/01/18/147075-790648914_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/01/18/147075-790648914_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-147075/",
+        "duration": 31.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "mariya_m",
+        "creator": {
+          "name": "mariya_m",
+          "id": 12752456
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:122244",
+        "source_id": "pixabay:122244",
+        "provider": "pixabay",
+        "footage_id": "122244",
+        "title": "Pixabay video 122244",
+        "description": "",
+        "tags": "trees, forest, sunset, countryside, nature, livestock, still, quiet, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2022/06/27/122244-724743760_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/06/27/122244-724743760_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-122244/",
+        "duration": 79.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:67045",
+        "source_id": "pixabay:67045",
+        "provider": "pixabay",
+        "footage_id": "67045",
+        "title": "Pixabay video 67045",
+        "description": "A clip like this costs money to create. If you could miss a few dollars to cover the cost I would highly appreciate it so I can keep on creating free clips by keeping my own cost low which does not make it easier due to the current situation in the world. Thank you!",
+        "tags": "grave, tombstone, graveyard, cemetery, funeral, fog, trees, quiet, eerie, peaceful, scary",
+        "preview_url": "https://cdn.pixabay.com/video/2021/03/05/67045-521238899_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/03/05/67045-521238899_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-67045/",
+        "duration": 36.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:119399",
+        "source_id": "pixabay:119399",
+        "provider": "pixabay",
+        "footage_id": "119399",
+        "title": "Pixabay video 119399",
+        "description": "Den Stress des Alltags entfliehen und die Stille genie\u00dfen ... \ud83d\ude0a",
+        "tags": "landscape, pond, water, trees, wind, idyllic, quiet, relaxing, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2022/06/06/119399-717695272_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/06/06/119399-717695272_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-119399/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:122250",
+        "source_id": "pixabay:122250",
+        "provider": "pixabay",
+        "footage_id": "122250",
+        "title": "Pixabay video 122250",
+        "description": "",
+        "tags": "trees, sunset, forest, nature, countryside, still, quiet, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2022/06/27/122250-724743784_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/06/27/122250-724743784_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-122250/",
+        "duration": 50.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:67033",
+        "source_id": "pixabay:67033",
+        "provider": "pixabay",
+        "footage_id": "67033",
+        "title": "Pixabay video 67033",
+        "description": "If you want to thank or support me please check out my socials and subscribe and leave a comment. It will really help me grow. Thanks! Youtube: https://www.youtube.com/matthiasg Instagram: https://www.instagram.com/matthias_groeneveld/",
+        "tags": "horror, funeral, grave, tombstone, graveyard, cemetery, halloween, fog, trees, quiet, eerie, peaceful, scary",
+        "preview_url": "https://cdn.pixabay.com/video/2021/03/05/67033-521238846_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/03/05/67033-521238846_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-67033/",
+        "duration": 29.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:67047",
+        "source_id": "pixabay:67047",
+        "provider": "pixabay",
+        "footage_id": "67047",
+        "title": "Pixabay video 67047",
+        "description": "A clip like this costs money to create. If you could miss a few dollars to cover the cost I would highly appreciate it so I can keep on creating free clips by keeping my own cost low which does not make it easier due to the current situation in the world. Thank you!",
+        "tags": "grave, tombstone, graveyard, cemetery, funeral, fog, trees, quiet, eerie, peaceful, scary",
+        "preview_url": "https://cdn.pixabay.com/video/2021/03/05/67047-521238893_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/03/05/67047-521238893_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-67047/",
+        "duration": 46.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:179470",
+        "source_id": "pixabay:179470",
+        "provider": "pixabay",
+        "footage_id": "179470",
+        "title": "Pixabay video 179470",
+        "description": "",
+        "tags": "lake, rowboat, rowing, quiet, water, backlighting, sunlight, glitter, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/09/07/179470-862151967_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/09/07/179470-862151967_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-179470/",
+        "duration": 17.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:149574",
+        "source_id": "pixabay:149574",
+        "provider": "pixabay",
+        "footage_id": "149574",
+        "title": "Pixabay video 149574",
+        "description": "",
+        "tags": "bank, fog, outlook, quiet, wooden bench, clouds, nature, landscape, bench",
+        "preview_url": "https://cdn.pixabay.com/video/2023/02/06/149574-796481241_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/02/06/149574-796481241_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-149574/",
+        "duration": 12.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:264",
+        "source_id": "pixabay:264",
+        "provider": "pixabay",
+        "footage_id": "264",
+        "title": "Pixabay video 264",
+        "description": "A peaceful autumn creek cascades over rocks beneath colorful foliage.",
+        "tags": "creek, stream, autumn, maple, foliage, fall, nature, outdoors, forest, quiet, calm, zen",
+        "preview_url": "https://cdn.pixabay.com/video/2015/08/10/264-135875252_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/08/10/264-135875252_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-264/",
+        "duration": 29.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Life-Of-Vids",
+        "creator": {
+          "name": "Life-Of-Vids",
+          "id": 1282862
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:67035",
+        "source_id": "pixabay:67035",
+        "provider": "pixabay",
+        "footage_id": "67035",
+        "title": "Pixabay video 67035",
+        "description": "A clip like this costs money to create. If you could miss a few dollars to cover the cost I would highly appreciate it so I can keep on creating free clips by keeping my own cost low which does not make it easier due to the current situation in the world. Thank you!",
+        "tags": "grave, tombstone, graveyard, cemetery, funeral, fog, trees, quiet, eerie, peaceful, scary",
+        "preview_url": "https://cdn.pixabay.com/video/2021/03/05/67035-521238879_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/03/05/67035-521238879_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-67035/",
+        "duration": 38.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:63970",
+        "source_id": "pixabay:63970",
+        "provider": "pixabay",
+        "footage_id": "63970",
+        "title": "Pixabay video 63970",
+        "description": "A donation is appreciated to cover the costs of making these free videos.",
+        "tags": "snow, cold, winter, dark, night, 4k, evening, snowing, city, urban, shops, street, empty, quiet, peaceful",
+        "preview_url": "https://cdn.pixabay.com/video/2021/02/03/63970-509068415_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/02/03/63970-509068415_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-63970/",
+        "duration": 31.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:161",
+        "source_id": "pixabay:161",
+        "provider": "pixabay",
+        "footage_id": "161",
+        "title": "Pixabay video 161",
+        "description": "A tranquil lake at sunrise, bordered by forest and a rocky shore.",
+        "tags": "lake, calm, quiet, sunrise, morning, meditative, water, rising sun, waves, nature, landscape, quietness, wilderness, freedom, oakandrumble",
+        "preview_url": "https://cdn.pixabay.com/video/2015/08/09/161-135787704_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/08/09/161-135787704_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-161/",
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Vimeo-Free-Videos",
+        "creator": {
+          "name": "Vimeo-Free-Videos",
+          "id": 1283884
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:147074",
+        "source_id": "pixabay:147074",
+        "provider": "pixabay",
+        "footage_id": "147074",
+        "title": "Pixabay video 147074",
+        "description": "",
+        "tags": "water tap, fountain, waterdrop, water, drops, drought, waste, quiet",
+        "preview_url": "https://cdn.pixabay.com/video/2023/01/18/147074-790648913_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/01/18/147074-790648913_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-147074/",
+        "duration": 33.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "mariya_m",
+        "creator": {
+          "name": "mariya_m",
+          "id": 12752456
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "coverr",
+    "query": "railway crossing evening",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "old alley laundry",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "quiet bookshop aisle",
+    "candidates": []
+  }
+]

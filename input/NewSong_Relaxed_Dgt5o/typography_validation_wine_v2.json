@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "authorization": "User requested muted wine Roman and smaller thinner Urdu2026-12-10",
+  "layout_changes_only": "Urdu92to64px; allother layout values/onsets unchanged",
+  "renderer_changes_only": "Wine RGB155,65,85 at.90; Urdu alpha.35base+.65eroded; revision input/output bindings",
+  "source_shots_unchanged": true,
+  "audio_sha256": "3b0e882e3ae1741599cd7fbebcb981d613fbd8c45a563bc24d8457c7d0dd4d2f",
+  "configuration_snapshot_unchanged": "b964e83a58239533c1a069862bd8b53bdd557bd763b58971cfd18842e9b879f3",
+  "source_reviews": "Existing4APPROVED sources/intervals retained",
+  "phone_review": "Actual8stills plus before_after inspected; no continuous-playback claim",
+  "files": {
+    "typography_override_wine_v2.json": "24cd82323d94d42c6daea8be6c525d1132479e9d90781f83631bf7ba672b1be3",
+    "lyrics_layout_wine_v2.json": "2cd6c5f22df3b7427370a952bc7582e4e5dbc101f00bb7d09b7bb4d7329c8faf"
+  }
+}

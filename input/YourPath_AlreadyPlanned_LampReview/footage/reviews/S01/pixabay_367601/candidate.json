@@ -1,0 +1,45 @@
+{
+  "candidate_id": "pixabay:367601",
+  "source_id": "pixabay:367601",
+  "provider": "library",
+  "footage_id": "367601",
+  "title": "Pixabay video 367601",
+  "description": "",
+  "tags": "night, walk, walking, road, forest, city, trail, garden, outdoors, rest, park, trees, outside, street, sidewalk, spring, summer, nature",
+  "source_url": "https://pixabay.com/videos/id-367601/",
+  "duration": 22.42,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "Cviri",
+  "creator": {
+    "name": "Cviri",
+    "id": 56931880
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [
+    "KisHaqSe"
+  ],
+  "path": "C:\\footage-reels\\library\\approved\\warm_lights\\pixabay_367601_3b455cf657.mp4",
+  "md5": "a7c6ad039848f7f444a28ffd31527da6",
+  "sha256": "3b455cf6572a41faab34856c0b57c5a7647a8f77f1d785574641df87d63d4dec",
+  "source_provider": "pixabay",
+  "approved_library": true,
+  "prior_quality_score": 91,
+  "published_use_count": 1
+}

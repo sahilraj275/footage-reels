@@ -1,0 +1,21 @@
+{
+  "project": "NewSong_Relaxed_Dgt5o",
+  "status": "DELIVERED_AND_SCOPED_CLEANUP_COMPLETE",
+  "audio": "song.mp3 full29.653288s",
+  "sources": "selected_sources.json is current ordered source/hash authority; picks original names unchanged, manual canonical names aligned with revised order",
+  "order": "18294277rail first;34765509birds second;35462024shore third;20700988sea fourth",
+  "timing": "cuts0/7.5/15.08/22.64; in.2/4.6/.2/.2 speed1",
+  "style": "Established Roman210red180/8/8@.90, whiteUrdu92; gamma1.7,moody_cinema,push.07",
+  "renderer": "engine/render_kya_yeh_mumkin.py; direct2pass soleUPLOAD",
+  "next": "No render, delivery or cleanup work remains; retain the final and source library.",
+  "cleanup": "28 verified redundant files recycled, 1308227071 logical bytes; all targets absent, Recycle Bin not emptied. Final package, library and active source links retained. See cleanup_receipt.json.",
+  "drive": "Desktop + mounted Drive-folder5files SHA256 verified. Independent cloud upload completion unconfirmed.",
+  "render_pid": 24300,
+  "render_inputs_id": "1d63066125488883668f7bedf18196fb903f6139f15e511043aefbabf1ae7266",
+  "opening": "All8birds composed alternatives contrast22-27<30; chose railing with contrast57.65,color51.28,motion16.61percent. No rulewaiver/gradechange.",
+  "process_note": "Render, QA, delivery, library and cleanup jobs finished. Historical PIDs must not be treated as active.",
+  "library_job": "Completed260catalog clips; all4exact source MD5/SHA256 verified before and after cleanup; actual folder-delivery use recorded.",
+  "qa": "All15technical checks, actual5encodedphone sheets+motion+hook,2covers PASSED. 890frames; full1423358audio samples,lag0,corr.99997079,gain-.00466dB.",
+  "output": "output/NewSong_Relaxed_Dgt5o/NewSong_Relaxed_Dgt5o_UPLOAD.mp4;34716983bytes;SHA256 e9a9710b7605da98a4e65075f36d77a2b447913e3cbdfecebaa9c9c9fa651315",
+  "delivery_complete": "delivery_complete.json"
+}

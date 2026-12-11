@@ -1,0 +1,81 @@
+{
+  "source": "C:\\Users\\shahi\\Downloads\\only-vocalsnn-2026-hanan-all-rights-reservednall-DgdIY9bstbe.mp3",
+  "audio_sha256": "e231069b7537e5fb0946ff8e64c9e5e29dba1fa3afb06c356d0a8032de19a990",
+  "duration": 28.352971,
+  "frames": 851,
+  "original_filename": "only-vocalsnn-2026-hanan-all-rights-reservednall-DgdIY9bstbe.mp3",
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "mp3",
+        "codec_long_name": "MP3 (MPEG audio layer 3)",
+        "codec_type": "audio",
+        "codec_tag_string": "[0][0][0][0]",
+        "codec_tag": "0x0000",
+        "mime_codec_string": "mp4a.40.34",
+        "sample_fmt": "fltp",
+        "sample_rate": "44100",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/14112000",
+        "start_pts": 353600,
+        "start_time": "0.025057",
+        "duration_ts": 400117120,
+        "duration": "28.352971",
+        "bit_rate": "263535",
+        "disposition": {
+          "default": 0,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "encoder": "Lavc61.19"
+        }
+      }
+    ],
+    "format": {
+      "filename": "input\\NewAudio20261206\\song.mp3",
+      "nb_streams": 1,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mp3",
+      "format_long_name": "MP2/3 (MPEG audio layer 2/3)",
+      "start_time": "0.025057",
+      "duration": "28.352971",
+      "size": "935531",
+      "bit_rate": "263966",
+      "probe_score": 52,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2mp41",
+        "encoder": "Lavf61.7.103"
+      }
+    }
+  },
+  "song_path": "C:\\footage-reels\\input\\BaarishMeinPhir\\song.mp3",
+  "working_title": "Baarish Mein Phir - Thehro Na",
+  "composition_reference": "https://www.youtube.com/watch?v=ERXZcApoSKs",
+  "recording_credit": "Unconfirmed; downloaded filename says Hanan. Do not assign original singer credit to this recording."
+}

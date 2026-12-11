@@ -1,0 +1,26 @@
+{
+  "request": "can you make it a little shorter/lesser in size",
+  "interpretation": "smaller file size, full duration retained",
+  "original_bytes": 24499436,
+  "small_bytes": 11289351,
+  "reduction_percent": 53.9,
+  "file": "C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\YourPath_StopStressing_SMALL.mp4",
+  "sha256": "e9a57606d1af987beda9dfbbea2840f9d62a5ad0b40f3f4e8e4fd186ac52a19a",
+  "checks": {
+    "1080x1920": true,
+    "fps30": true,
+    "frames634": true,
+    "bt709": true,
+    "complete_decode": true,
+    "identical_complete_audio_packets": true,
+    "smaller_than_original": true
+  },
+  "technical_status": "PASSED",
+  "manual_status": "PASSED",
+  "video_duration": "21.133333",
+  "audio_duration": "21.108345",
+  "audio_start_time": "0.000000",
+  "encoding": "4Mbps two-pass x264 medium/film; copied checked AAC audio",
+  "scope": "User-authorized compact alternative only; original9Mbps upload and shared generation settings unchanged",
+  "manual_review": "Actually inspected all6 encoded phone frames and18 motion tiles. Quote letters remain clean and easily readable, consistent dark sky and warm lamp; no conspicuous block artifacts, flashes or text distortion. Same complete audio packets,634frames1080x1920/30fps retained."
+}

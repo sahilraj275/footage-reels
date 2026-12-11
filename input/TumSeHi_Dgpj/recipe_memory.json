@@ -1,0 +1,23 @@
+{
+  "project": "TumSeHi_Dgpj",
+  "date": "2026-12-10",
+  "status": "CANCELLED_RENDER_REMOVAL_REQUESTED",
+  "authorization": "Prior build and delivery revoked by user2026-12-10. Original audio/source footage retained.",
+  "audio": "song.mp3; complete35.783356s retained; SHA256 in selected shotlist and render binding",
+  "shots": "34759747 street /35314761 Kolkata lights /20700988 sea /28955423 city shore; exact Downloads copies in picks, pexels and footage/manual; selected_sources.json hashes authoritative",
+  "timing": "cuts0/3.92/7.3/17.8; source in.2/.2/.2/.3; all speed1; frozen plan/render binding",
+  "lyrics": "Shor mein khamoshi hai / Thodi si behoshi hai / Tum se hi through11.38s. Subsequent music holds existing Tum Se Hi phrase. VAD tail hi/en returned no speech; incoherent earlier ASR rejected; performer/version unverified.",
+  "style": "Exact accepted red Roman210RGB180/8/8@.90 and fine white Urdu92, moody_cinema, push.07, watermark and pop/loop timing preserved. After actual phone review S02cx.42cy.655/.68 and S03/S04cy.18/.205. Initial layout archived in review/.",
+  "approval": "Actual5context/crop pairs plus18motion samples per source and20revised phone stills inspected; four sources and full sequence passed. Sparse frame limitations retained; no full-playback claim.",
+  "renderer": "engine/render_tum_se_hi.py; direct two-pass9Mupload, seed7reset each pass, pass1null/statistics, pass2onlyvideo; no master/intermediate video",
+  "output": "output/TumSeHi_Dgpj/TumSeHi_Dgpj_UPLOAD.mp4",
+  "process": "No render running; sole UPLOAD complete. Prior PIDs are historical.",
+  "next": "User cancelled render/sync and requested deletion. Consult render_removal_receipt.json for verified removal; no rebuild or delivery without new explicit instruction.",
+  "delivery": "Desktop/Footage Reels/TumSeHi_EveningMemories and H:/My Drive/Footage Reels/TumSeHi_EveningMemories; one UPLOAD,2covers,Captions/Instagram_Reels.txt and YouTube_Shorts.txt; exact copies only",
+  "pending": [],
+  "no_cleanup": true,
+  "video_sha256": "4d616cb349784374d227709342fb1c065ae92589ecd1e8940abc6275c8a0e8b3",
+  "video_bytes": 42325228,
+  "bright_first_preview": "review/bright_first_option/comparison.jpg",
+  "bright_first_metrics": "review/bright_first_option/metrics.json"
+}

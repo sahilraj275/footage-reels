@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "total_required_shots": 4,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 4,
+    "library": 0,
+    "approved": 4,
+    "rejected_candidates": 0,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "RUNNING",
+    "render_inputs_id": "20e7e31283107922484a9d489148036d19497b4041cd3b9c11406ba22d3eb88e",
+    "selection_id": "f1744ad87a48f715b6f587706f58e7976024e99c442bfaa46290f5ab5f16ae6f",
+    "output": "C:\\footage-reels\\output\\NewSong_Everyday_DfTX4\\NewSong_Everyday_DfTX4_render.mp4",
+    "pid": 22120
+  }
+}

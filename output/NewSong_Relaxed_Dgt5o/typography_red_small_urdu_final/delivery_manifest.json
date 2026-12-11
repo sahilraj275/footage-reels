@@ -1,0 +1,37 @@
+{
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "date": "2026-12-10",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\KyaYehMumkinHai_SunsetHope_SmallUrdu",
+  "drive": "H:\\My Drive\\Footage Reels\\KyaYehMumkinHai_SunsetHope_SmallUrdu",
+  "files": [
+    {
+      "file": "KyaYehMumkinHai_UPLOAD.mp4",
+      "bytes": 34726759,
+      "sha256": "0f4acea95c4a22e95cba2319a1a3eae09efaa4ad831cc3a115477ec70efc1dae"
+    },
+    {
+      "file": "KyaYehMumkinHai_cover1_railing.jpg",
+      "bytes": 167507,
+      "sha256": "031a694ec1fe14340c46ccc84b0425ef1d89bd2104cd96ecf05b1112cd210170"
+    },
+    {
+      "file": "KyaYehMumkinHai_cover2_sea.jpg",
+      "bytes": 208050,
+      "sha256": "0f762c847e0de4e53cd63a508484f1d5a7186f916ba1dabcadbbea2ef1c8fd10"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1209,
+      "sha256": "41517e736d55e735c2b554a7d3ad6d44e04aa46b66a9fcc5fc485da4886808c4"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1170,
+      "sha256": "8cc6bf59a9647630a08f5c73fd60acd8e116cd4c0c7433e8cacd780b71fefd01"
+    }
+  ],
+  "robocopy_exit_code": 0,
+  "cloud_upload_confirmed": false,
+  "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+  "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+}

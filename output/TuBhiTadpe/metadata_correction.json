@@ -1,0 +1,33 @@
+{
+  "operation": "Lossless H264 VUI/container metadata correction",
+  "input_sha256": "17b02869ba1f90b9dd89dc47c6ffa2d34e64af3a53d4769bbaa2c97dd70537f0",
+  "output_sha256": "ee22075272a4da3f81514fbdb52f8b3513fcd5e24fe0959bb099f4d9987a0d2c",
+  "backup": "C:\\footage-reels\\output\\TuBhiTadpe\\TuBhiTadpe_before_metadata_17b02869ba.mp4",
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-threads",
+    "2",
+    "-i",
+    "C:\\footage-reels\\output\\TuBhiTadpe\\TuBhiTadpe_render.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c",
+    "copy",
+    "-bsf:v",
+    "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "C:\\footage-reels\\output\\TuBhiTadpe\\TuBhiTadpe_metadata_fixed.mp4"
+  ]
+}

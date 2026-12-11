@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "scope": "NewSong_ThreeClips_DfHl9",
+  "authorization": "User attached typography screenshot and requested this style; Roman handwritten side phrases replace Urdu for this reel only.",
+  "reference": "User-attached orange sunset screenshot: dark heavy wide caps, small white connected handwriting upper-left/lower-right; no play button copied.",
+  "bold_font": "fonts/ArchivoBlack-Regular.ttf",
+  "script_font": "fonts/Allison-Regular.ttf",
+  "bold_fill": [
+    34,
+    27,
+    25
+  ],
+  "bold_opacity": 0.9,
+  "bold_outline": [
+    155,
+    149,
+    137
+  ],
+  "outline_opacity": 0.65,
+  "outline_pixels": 1,
+  "script_fill": [
+    250,
+    248,
+    244
+  ],
+  "protected": "Existing grade, push, pop, loop, watermark, audio and two-pass upload settings retained.",
+  "night_bold_fill": [
+    168,
+    158,
+    144
+  ],
+  "night_bold_opacity": 0.76,
+  "night_outline": [
+    28,
+    26,
+    26
+  ],
+  "background_response": "Existing house warm-grey light ghost treatment on these dark sources; dark screenshot fill retained as reference metadata, no forced illegible dark-on-dark text."
+}

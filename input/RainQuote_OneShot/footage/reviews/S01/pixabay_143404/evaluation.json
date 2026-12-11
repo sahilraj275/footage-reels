@@ -1,0 +1,237 @@
+{
+  "candidate_id": "pixabay:143404",
+  "source_id": "pixabay:143404",
+  "shot_id": "S01",
+  "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+  "candidate": {
+    "candidate_id": "pixabay:143404",
+    "source_id": "pixabay:143404",
+    "provider": "pixabay",
+    "footage_id": "143404",
+    "title": "Pixabay video 143404",
+    "description": "",
+    "tags": "snowfall, snow, rain, rainfall, heavy, raining, winter, winter snow",
+    "preview_url": "https://cdn.pixabay.com/video/2022/12/18/143404-782186620_tiny.mp4",
+    "download_url": "https://cdn.pixabay.com/video/2022/12/18/143404-782186620_large.mp4",
+    "source_url": "https://pixabay.com/videos/id-143404/",
+    "duration": 27.4,
+    "width": 4094,
+    "height": 2160,
+    "orientation": "horizontal",
+    "author": "FestiMania",
+    "creator": {
+      "name": "FestiMania",
+      "id": 17107587
+    },
+    "licence": "Pixabay Content License",
+    "license_info": {
+      "name": "Pixabay Content License",
+      "url": "https://pixabay.com/service/license-summary/"
+    },
+    "attribution_requirements": {
+      "required_on_results": true,
+      "text": "Footage from Pixabay",
+      "url": "https://pixabay.com"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": false,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\pixabay\\pixabay_143404.mp4",
+    "md5": "caa16992708e5a6b0a90089729bb1ac7",
+    "sha256": "023c17ad49f2c824d0e336e1d5a2110c5d5f1a7e9fc767454dc14b22eedd8542"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [],
+    "crop_width": 1215.0,
+    "query_matches": [
+      "heavy",
+      "rain"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 9.125,
+    "visual_score": null
+  },
+  "score": 38,
+  "status": "rejected",
+  "reasons": [
+    "strict_visual_violation:abstract_flakes_not_requested_outdoor_heavy_rain",
+    "authenticity_uncertain_or_rejected",
+    "visual_check_failed_or_missing:no_polished_commercial_look",
+    "visual_check_failed_or_missing:scene_emotion_relevant"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\pixabay\\pixabay_143404.mp4",
+    "clip_sha256": "023c17ad49f2c824d0e336e1d5a2110c5d5f1a7e9fc767454dc14b22eedd8542",
+    "shot_id": "S01",
+    "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+    "source_info": {
+      "width": 4094,
+      "height": 2160,
+      "duration": 27.4,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.0,
+    "speed": 1.0,
+    "crop": [
+      0.35161211529066927,
+      0.0,
+      0.6483878847093307,
+      1.0
+    ],
+    "required_duration": 11.681043,
+    "native_crop_width": 1215.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\00_context.jpg",
+        "sha256": "bade1737d72dafb5238334c3c07714736734cc99ff0bebfd162829813ba2947d",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\00_crop.jpg",
+        "sha256": "03b6b88a64c5f8e416058c01a8ae525fa1453cb1744f937694aefcb0fe1c0cf8",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\01_context.jpg",
+        "sha256": "7bd013d43f33116593018e81248b13cba452cd00716962ff4225e5e707afc799",
+        "time": 2.937761
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\01_crop.jpg",
+        "sha256": "9215e11e2e8630db32759dac91c378d9f7b3baf884c929115431e53bd6ea15ef",
+        "time": 2.937761
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\02_context.jpg",
+        "sha256": "dbaf3204e621ff1c7424612964c45b61016bb6a6f5f42a6304d79ac5f0addbcf",
+        "time": 5.835522
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\02_crop.jpg",
+        "sha256": "86c4ce8a3efe3f804bff6ee9a7c6225fccfd458f07d519c1c10b779fd500d71b",
+        "time": 5.835522
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\03_context.jpg",
+        "sha256": "18171bb3e284497048e53e913b39886fb1c2556e7f5787ef610868340f0630c4",
+        "time": 8.733282
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\03_crop.jpg",
+        "sha256": "c2e7c523ce8e2fb071cd19d6f392983650111c5d9e7104bcca39909b220ee7f7",
+        "time": 8.733282
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\04_context.jpg",
+        "sha256": "6a328e8450799076a369f9f819ebe27c7104e7136ebd4a09c1fcb2bbf56bb94b",
+        "time": 11.631043
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\04_crop.jpg",
+        "sha256": "c5b85211444c59a40ea7d935cb5d255191cb909ab93ce826919801d76d71d76a",
+        "time": 11.631043
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\motion.jpg",
+      "sha256": "2e18746983a7137975dd5f7fdf64938db7e566d9479d622b0962dc76c3db9e42",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pixabay_143404\\frames.jpg",
+      "sha256": "977a03a25258732e38e5d24e08ff9791c8e70d4fd6a241bad6f3bdb426997542"
+    },
+    "statistics": {
+      "luminance": 0.2008,
+      "temperature": -0.1052,
+      "clipped_white_fraction": 0.0002,
+      "lyric_region_contrast": 0.1002,
+      "lyric_edge_density": 0.016,
+      "sampled_motion_difference": 0.1555
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "5ea80e43e90fd348877071d1ea03ec3c7adbf060b1e02d00ad12bb461ab2b290"
+  },
+  "review": {
+    "evidence_id": "5ea80e43e90fd348877071d1ea03ec3c7adbf060b1e02d00ad12bb461ab2b290",
+    "clip_sha256": "023c17ad49f2c824d0e336e1d5a2110c5d5f1a7e9fc767454dc14b22eedd8542",
+    "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+    "reviewer": "Codex actual visual inspection",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "uncertain",
+    "violations": [
+      "abstract_flakes_not_requested_outdoor_heavy_rain"
+    ],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": false,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": false,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 20,
+      "reference_similarity": 3,
+      "emotional_relevance": 3,
+      "composition": 5,
+      "framing_motion": 7
+    },
+    "observations": {
+      "authenticity": "White flake-like pieces and large defocused circles against dark background; no grounded neighbourhood context. Exact snow/water identity uncertain.",
+      "reference_similarity": "No roof, open-air rain curtain or ordinary look-up environment; isolated abstract flake closeup.",
+      "emotional_relevance": "Does not communicate the user-requested heavy rainfall outside.",
+      "composition": "Large bright circles pass through the quote region at all five time samples.",
+      "framing_motion": "Ordered bursts show falling irregular flakes and sweeping bokeh changes, not dense directional rain streaks."
+    },
+    "notes": "Inspected all five full-context/crop pairs and three ordered motion bursts; rejected for mismatch."
+  },
+  "scores": {
+    "authenticity": 20,
+    "reference_similarity": 3,
+    "emotional_relevance": 3,
+    "composition": 5,
+    "framing_motion": 7
+  }
+}

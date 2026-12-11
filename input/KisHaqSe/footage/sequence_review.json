@@ -1,0 +1,26 @@
+{
+  "sequence_id": "c1c5c4e67acfdd03f6bbd267cfb2df73bd6b688349eb559d3787a1d22f4a9146",
+  "reviewer": "OpenAI Codex actual source/motion sheets and corrected 25-still phone-size review, 2026-12-07",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Quiet personal environments stay restrained: night walk -> dusk branches -> rain window -> fog bench -> train -> warm sunset -> courtyard lights -> snowy night. No staged actor, drone or glossy commercial insert.",
+    "colour_temperature": "Present goodbye is cooler; the fog bench introduces earthy tones, train returns to blue hour, and sunset/bulbs are a deliberate fond-memory warm passage before night returns. Common protected moody_cinema grade ties them together. Preserve actual daylight and mixed blue courtyard lamp.",
+    "emotional_progression": "Letting go without entitlement -> gentle release -> relationship left behind -> no bitterness -> unfinished journey -> fond beauty -> shared moments -> remembered world. Wafa pickup and full audio remain.",
+    "scene_connections": "Wind/trees connect dusk, window exterior and park; path and train share departure; branches bridge sunset into hanging courtyard foliage; practical lights connect courtyard to final night path and the opening loop. This is a memory montage, not one continuous geographic/day scene.",
+    "quality": "All eight actual sources meet native 1080p vertical crop and duration, score 87-94 and passed strict source/motion checks. None is from immediately previous Baarish. Five fresh files and exactly three existing library slots.",
+    "repetition": "Eight different source IDs/hashes. No repeated shot within the sequence. The returning opening words over the last night shot motivate the loop without repeating footage.",
+    "lyric_framing": "Paired text uses the upper night sky/window/trees, lower clear dusk sky for S02, then fixed Urdu phrases over darker tracks/upper foliage/sky. First phone-size pass identified low Roman contrast in S02/S06; force dark ghosts on S02 and light ghosts on S06, then recheck those stills before binding. Watermark stays fixed and separate. Corrected S02 dark Roman and S06 light Roman stills were actually inspected; words and shaped Urdu remain readable and separated from the watermark."
+  },
+  "warning_resolutions": {
+    "temperature_jump:S04->S05": "Intentional cut from earthy foggy park to cooler blue-hour passenger travel at Adhoora sa safar. Raw temperature changes but common house grade keeps contrast coherent. Ordered actual source/graded stills inspected; no accidental exposure flash.",
+    "temperature_jump:S05->S06": "Intentional cooler unfinished-journey shot to warm fond memory at Magar kitna suhana tha. The house grade is unchanged; branches lead into courtyard foliage and practical bulbs before night returns. Actual ordered graded stills inspected."
+  }
+}

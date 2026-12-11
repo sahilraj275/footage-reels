@@ -1,0 +1,51 @@
+{
+  "evidence_id": "2454cbc8f945e136a4e943bd9967fbdf54e9b2779c9517ad4794cbe253f1486f",
+  "clip_sha256": "9b5c26282c0bce9baa436c11ffa75f9f2659342bd281bd2b864c58f89f8a467d",
+  "shot_fingerprint": "e4ec8d85e3779a9cc7627d68f56815ab79fcd5b553bf56da9598c975e345c38a",
+  "reviewer": "Codex actual five context/crop pairs,18ordered motion samples and revised composed phone previews2026-12-09",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 22,
+    "emotional_relevance": 13,
+    "composition": 12,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Scooter and car approach continuously, pedestrians move naturally, decorative light cycles change without geometric artifacts. All context/crop pairs and18ordered burst frames inspected.",
+    "reference_similarity": "Personal pavement-side view of a real Kolkata street; parked ordinary vehicles and gently imperfect framing, not a commercial tourism aerial.",
+    "emotional_relevance": "Glowing street lights give Thodi si behoshi a romantic everyday-evening context without literal staged actors.",
+    "composition": "Initial.57text crossed bright ornaments and was rejected. Revised same-size red/white text at cx.42and cy.655/.68 uses lower pavement; actual revised phone previews checked clear of overhead lights and fixed watermark.",
+    "framing_motion": "Native1080x1920, source.2-3.58s speed1. Natural real-time scooter/car motion and gentle camera drift. Color cycling is practical string lights, not an added effect."
+  },
+  "notes": "Actual frame/motion-sheet inspection only; sparse-sample limitations retained. No provenance certification/full-playback claim. Final text positions checked in composed phone frames; initial plan statistics region is only a screening aid."
+}

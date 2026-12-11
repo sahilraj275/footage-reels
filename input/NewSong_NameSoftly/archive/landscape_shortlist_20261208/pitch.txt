@@ -1,0 +1,47 @@
+TU MERA NAAM LE — PHIR SE PYAAR
+Fast footage shotlist requested 2026-12-08. Full supplied audio:15.024717s.
+Source: there-is-a-name-that-spoken-softly-can-make-love-DgSHZlvJG3z.mp3
+MD5 eee5e60e87547f2ca3d092d7d360733b; no prior song.mp3 match.
+Prompt-free medium hi+ur transcription completed in82.83s; both agree on the lines.
+
+LYRICS / MEANING
+0.00-about6.0: Tu mera naam le aise ki phir se pyaar ho jaaye.
+Meaning: say my name in a way that makes me fall in love again.
+About6.0-11.9: Tujhe har roz dekhun aur mujhe har baar ho jaaye.
+Meaning: I could see you every day and fall in love every time.
+About11.9-15.024717: Phir se pyaar ho jaaye.
+Meaning: falling in love again; the sung ending finishes around14.56-14.58.
+Hindi/Urdu ASR disagree by0.24s around first phrase boundary; proposed cuts are approximate, not vocal-energy locked.
+
+ONE STORY
+The seaside evening you would happily live again. Warm, tender romance, quiet shore-level movement, a small couple in the landscape and open sea/sky for lyrics. No specific filming location claimed.
+
+PROPOSED SHOTS — TWO FRESH + TWO LIBRARY
+0.00-3.24 | Tu mera naam le aise ki | Low human camera near wet sand, a soft wave rolling toward us under a peach dusk sky. Fresh Pixabay138588.
+https://pixabay.com/videos/id-138588/
+3.24-about6.00 | Phir se pyaar ho jaaye | A couple's silhouettes walking side-by-side along a seaside promenade, small against the fading sky. Fresh Pixabay20454.
+https://pixabay.com/videos/id-20454/
+About6.00-11.90 | Tujhe har roz dekhun aur mujhe har baar ho jaaye | Wider sea horizon, amber-pink sky and readable small moving waves; a calm held view. Library Pixabay21175.
+https://pixabay.com/videos/id-21175/
+About11.90-15.024717 | Phir se pyaar ho jaaye | Wide shoreline at sunset, gentle surf spreading across wet sand under a warm clouded sky. Library Pixabay216199.
+https://pixabay.com/videos/id-216199/
+
+STYLE
+Existing moody_cinema, Roman grey Bebas + shaped Urdu Nastaliq, fixed @scenebysahil watermark; hard cuts on the actual sung phrases. Full user audio unchanged. Opening Urdu hook readable from frame0; exact safe layout is checked on the actual final crops before rendering.
+
+SEARCH / INSPECTION EVIDENCE
+Actually viewed primary reference overview and library sunset_sun/rain_water/trees_nature sheets. Selected library possibilities21175/216199 are not in the previous DonoJude4-source delivery. Their frames were separately viewed at2s.
+Executed existing quota/cache-aware Pixabay search through footage.sourcing.pixabay_search with beach sunset waves, coast sea walking, seaside promenade evening. Saved all36metadata hits in shot_search.json.
+Actually viewed low-resolution provider preview frames at2s for20454/217407/138588/388064, plus library21175/216199. Provider says non-AI and native4K for the shortlisted fresh sources; these remain metadata claims until original download/probe.
+Rejected217407 for this sequence: bright daytime walled coastal terrace with busy foreground and a hard time-of-day mismatch. Do not portray it as dusk.
+Not preferred388064: much brighter pale shoreline with highlight-heavy right edge, less compatible with the requested tender dusk sequence.
+Fresh138588 preview shows a shore-level breaking wave against warm sunset clouds; fresh20454 shows two foreground silhouettes walking together against a natural dusk sky, distant pedestrians and a tower at far left. Final vertical crop must omit the tower without losing the couple/lyric space and must be inspected across the actual interval.
+This is a searched shotlist, not full source approval: one still per shortlisted source was inspected. Full original-byte resolution/provenance, five context/crop pairs, motion bursts and complete-sequence acceptance remain pending. No renderer was bound, no final selection approved and no video rendered or synced.
+
+SONG IDENTIFICATION
+The exact lyric search found a Tu Mera Naam Le listing:
+https://www.lyricbright.com/tu-mera-naam-le-aise-ki-fir-se-pyar-ho-jaye-lyrics/
+This secondary page is a title/lyric lead, not sufficient verification of the singer/mix in the supplied recording. Do not add its artist credits without primary-source confirmation.
+
+NEXT
+Review this direction with user. If proceeding, turn the brief into the existing validated shot plan, initialize persistent footage workflow, record actual library audits, acquire fresh original candidates through Pixabay->Coverr->manual Pexels as needed, inspect complete intervals/crops/motion and sequence. Preserve the2library/2fresh allocation and all existing standards. No delivery/sync authorized in this request.

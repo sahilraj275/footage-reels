@@ -1,0 +1,35 @@
+{
+  "video": "output\\JabChaliSardHawa\\JabChaliSardHawa_render.mp4",
+  "sha256": "ed5ce5dc970642ea9b76682ad4b55635e92fb9cab84fcda1e336d6ca914752d3",
+  "checks": {
+    "1080x1920": true,
+    "fps30": true,
+    "frames795": true,
+    "bt709": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "no_black_cut_or_loop_samples": true,
+    "ending_matches_checked_scene": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 1271778,
+    "output_samples_48k": 1271778,
+    "delay_samples": 0,
+    "correlation": 0.9999454944997767,
+    "gain_db": -0.003465830143479116
+  },
+  "frame_count": 795,
+  "first_frame_mean_rgb_difference": 1.8213004758230453,
+  "ending_background_mean_rgb_difference": 3.3910017636684304,
+  "loop_scene_mean_luma_change": 60.16144515174897,
+  "loop_note": "Intentional Ganges boat to leafy lamp street hard cut. Opening Urdu line returns before loop; no inserted black frame; ending compared with independently checked final sunset still.",
+  "hook_exit_code": 1,
+  "hook_output": "JabChaliSardHawa_render\n  frame0: brightness 37, contrast 31, colourfulness 36\n  motion: first 1 s 2.5%  |  first 3 s 7.6%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: almost nothing moves in the first second (2.5% of pixels/frame)\n  sheet: C:\\footage-reels\\output\\JabChaliSardHawa\\qa_master\\JabChaliSardHawa_render_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_notes": "Codex inspected three encoded phone sheets (all cuts, ending/loop) and the encoded motion sheet; readable red Roman/white Urdu, shifted Dal Lake placement, fixed watermark, no black cut frames. Hook2.5percent first-second motion warning remains unresolved; no threshold waiver inferred."
+}

@@ -1,0 +1,20 @@
+TU MERA NAAM LE — STRONGEST SHOT FIRST
+2026-12-08 | full audio15.024717s | native portrait only
+
+User downloaded the first two source links and asked to use the best shot as hook.
+Both downloads copied/hash-verified under downloads/. Original Downloads preserved.
+Beach is1080x1920; couple download is720x1280despite its1080_1920filename.
+Couple file is rejected for production and needs a genuine1080x1920or higher copy.
+
+REVISED PROPOSED ORDER (same4source choices; reordered before final plan approval)
+0.00-3.24 | Tu mera naam le aise ki |216199golden sunset/shore/surf, sourcein0.15: strongest visual first.
+3.24-6.00 | Phir se pyaar ho jaaye |4603941small walking couple/palms: HIGHER-RESOLUTION COPY REQUIRED.
+6.00-11.90 | Tujhe har roz dekhun aur mujhe har baar ho jaaye |35625491clouded sunset beach/footprints.
+11.90-15.024717 | Phir se pyaar ho jaaye |227567warm surf and wet sand; lyric needs quieter dark area.
+
+The2fresh/2library allocation is retained. Hook decision:hook_comparison.json.
+User rule persisted in AGENTS/VISUAL_STYLE/FOOTAGE_WORKFLOW and project policy2026-12-08.1.
+Original plans preserved under archive/. No full render or Drive sync started.
+Next:obtain realHDcouple source, review all final source intervals, refine onsets,
+validate the shot plan and existing pipeline state, then check actual lyric layouts
+and sequence. Full source review sheets are evidence, not automatic approval.

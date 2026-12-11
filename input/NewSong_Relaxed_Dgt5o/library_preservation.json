@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-10",
+  "status": "ALL4DOWNLOADS_SHA256_PRESERVED",
+  "catalog_count": 260,
+  "files": [
+    {
+      "source_id": "pexels:18294277",
+      "download": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\picks\\shot_02.mp4",
+      "library": "C:\\footage-reels\\library\\night_road_city\\night_road_city_soft-peach-sky-and-water-behind-silhouetted-trai_pexels18294277.mp4",
+      "sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+      "md5": "aa838fa1a677593804f25477f9bc908e"
+    },
+    {
+      "source_id": "pexels:34765509",
+      "download": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\picks\\shot_01.mp4",
+      "library": "C:\\footage-reels\\library\\rain_water\\rain_water_small-birds-around-a-boat-warm-sun-and-its-refle_pexels34765509.mp4",
+      "sha256": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+      "md5": "7792edd5e7d8187f8e67a311e494bdf9"
+    },
+    {
+      "source_id": "pexels:35462024",
+      "download": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\picks\\shot_03.mp4",
+      "library": "C:\\footage-reels\\library\\rain_water\\rain_water_sun-and-a-shimmering-path-of-light-on-gentle-sho_pexels35462024.mp4",
+      "sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+      "md5": "327c6cfa30ab4dfaf1462723726c2cd9"
+    },
+    {
+      "source_id": "pexels:20700988",
+      "download": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\picks\\shot_04.mp4",
+      "library": "C:\\footage-reels\\library\\rain_water\\rain_water_sunset-sea-view-mumbai_pexels20700988.mp4",
+      "sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+      "md5": "7947b4f92d27d6caaa2164e7dae79f29"
+    }
+  ],
+  "cleanup_performed": true,
+  "delivery_use_recorded": true,
+  "postcleanup_verified": true,
+  "cleanup_receipt": "cleanup_receipt.json",
+  "publication_scope": "Verified Desktop+Drive-folder delivery only; no social publishing"
+}

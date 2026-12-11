@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:63973",
+  "source_id": "pixabay:63973",
+  "provider": "pixabay",
+  "footage_id": "63973",
+  "title": "Pixabay video 63973",
+  "description": "Snowy shopping street at night with illuminated trees and wet pavement.",
+  "tags": "snow, cold, winter, dark, night, 4k, evening, snowing, city, urban, shops, street, empty, quiet, peaceful, stores",
+  "preview_url": "https://cdn.pixabay.com/video/2021/02/03/63973-509068417_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2021/02/03/63973-509068417_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-63973/",
+  "duration": 22.605,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "Matthias_Groeneveld",
+  "creator": {
+    "name": "Matthias_Groeneveld",
+    "id": 4535957
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\pixabay\\pixabay_63973.mp4",
+  "md5": "e374c1195ba968bdaec069e597cddc7d",
+  "sha256": "6e81f68ced4be54aacfb2ab6cf0d7c2038fbc36a6c43d88f3855b2a531400330"
+}

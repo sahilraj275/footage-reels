@@ -1,0 +1,222 @@
+{
+  "candidate_id": "pexels:19193293",
+  "source_id": "pexels:19193293",
+  "shot_id": "S03",
+  "shot_fingerprint": "8fa99f19d12594a2a8a98161b01c8cfa1e13140488be41ab1c9823a0293a46b8",
+  "candidate": {
+    "candidate_id": "pexels:19193293",
+    "source_id": "pexels:19193293",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_lamp-room_pexels19193293.mp4",
+    "md5": "54569ed2f9940f402edf0393906e4591",
+    "width": 1080,
+    "height": 1920,
+    "duration": 11.266667,
+    "tags": "",
+    "description": "lamp room",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://www.pexels.com/video/19193293/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "prior_reels": [
+      "PhirSeJaaneWala"
+    ],
+    "catalog_status": "USED",
+    "legacy_search": "",
+    "source_provider": "library",
+    "sha256": "3ad5535315d48dd6e08e124f3c531099da26ff5838dec8c6f00a69fc8ff8308b",
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "lamp",
+      "room"
+    ],
+    "personal_context": [
+      "lamp"
+    ],
+    "retrieval_priority": 11.0,
+    "visual_score": null
+  },
+  "score": 90,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_lamp-room_pexels19193293.mp4",
+    "clip_sha256": "3ad5535315d48dd6e08e124f3c531099da26ff5838dec8c6f00a69fc8ff8308b",
+    "shot_id": "S03",
+    "shot_fingerprint": "8fa99f19d12594a2a8a98161b01c8cfa1e13140488be41ab1c9823a0293a46b8",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 11.266667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 2.0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 6.87,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\00_context.jpg",
+        "sha256": "7e957e393e61b5008118dbf31fce762e914c3713693238420e34bab931543c37",
+        "time": 2.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\00_crop.jpg",
+        "sha256": "7e957e393e61b5008118dbf31fce762e914c3713693238420e34bab931543c37",
+        "time": 2.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\01_context.jpg",
+        "sha256": "0d1e30140ddfa63de9d0a5f9cae71b58a96dfc6ff4dc95155e793bce3d09984b",
+        "time": 3.735
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\01_crop.jpg",
+        "sha256": "0d1e30140ddfa63de9d0a5f9cae71b58a96dfc6ff4dc95155e793bce3d09984b",
+        "time": 3.735
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\02_context.jpg",
+        "sha256": "43faa11209b0d3e76d035ebd7448d4efbc708f4b3a9f231abfc24ebfdb7da826",
+        "time": 5.43
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\02_crop.jpg",
+        "sha256": "43faa11209b0d3e76d035ebd7448d4efbc708f4b3a9f231abfc24ebfdb7da826",
+        "time": 5.43
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\03_context.jpg",
+        "sha256": "b7dbf97bc729e31e8c38a661f18cd1e244fdc1409f08f34c774010e801420bd8",
+        "time": 7.125
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\03_crop.jpg",
+        "sha256": "b7dbf97bc729e31e8c38a661f18cd1e244fdc1409f08f34c774010e801420bd8",
+        "time": 7.125
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\04_context.jpg",
+        "sha256": "1e83bc81e17a20892dae7df5ea7d59faf92a788e25173efcad90e6c121ffbac5",
+        "time": 8.82
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\04_crop.jpg",
+        "sha256": "1e83bc81e17a20892dae7df5ea7d59faf92a788e25173efcad90e6c121ffbac5",
+        "time": 8.82
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\motion.jpg",
+      "sha256": "5bca0de782d494ef575e19e27f7e7aad0daf32f83560fad6f753c7bc0ad06444",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\frames.jpg",
+      "sha256": "3e6c93c25d4f30c9999e740607a8b13a8c65313f4210694d2bacbb4b5f60c54c"
+    },
+    "statistics": {
+      "luminance": 0.0555,
+      "temperature": 0.0163,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0987,
+      "lyric_edge_density": 0.0918,
+      "sampled_motion_difference": 0.0084
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "b277aaa41d86ee07963870fbbacfa57d36e4578bcadb25a3943c5bd25287a8d6"
+  },
+  "review": {
+    "evidence_id": "b277aaa41d86ee07963870fbbacfa57d36e4578bcadb25a3943c5bd25287a8d6",
+    "clip_sha256": "3ad5535315d48dd6e08e124f3c531099da26ff5838dec8c6f00a69fc8ff8308b",
+    "shot_fingerprint": "8fa99f19d12594a2a8a98161b01c8cfa1e13140488be41ab1c9823a0293a46b8",
+    "reviewer": "OpenAI Codex visual review, 2026-12-06",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 15,
+      "composition": 12,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "Five context/crop columns retain the same real window grille, room corners, lamp shade and floor stand; exposure and light falloff are consistent.",
+      "reference_similarity": "A modest empty room with a practical light and visible window has the ordinary inhabited context required by the reference.",
+      "emotional_relevance": "One light left on holds the long wish phrase without a decorative moon cutaway or a staged person.",
+      "composition": "The lamp is low on the right. Keep the word pairs on the dark upper wall above the grille, whose horizontal bars would otherwise compete with text.",
+      "framing_motion": "Native 1080x1920; the sampled camera approaches and shifts gently, with consistent parallax/scaling of the lamp and window. No accelerated environmental change or distracting shake in the ordered bursts."
+    },
+    "notes": "Actually inspected every context/crop column in frames.jpg and all three ordered bursts in motion.jpg. Sparse frames are not full playback or proof of provenance. Encoded stills/QA still required; shot-specific framing limitations are recorded above."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 15,
+    "composition": 12,
+    "framing_motion": 8
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "video": "C:\\footage-reels\\output\\NewSong_Relaxed_Dgt5o\\NewSong_Relaxed_Dgt5o_UPLOAD.mp4",
+  "sha256": "e9a9710b7605da98a4e65075f36d77a2b447913e3cbdfecebaa9c9c9fa651315",
+  "bytes": 34716983,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "no_black_cut_or_loop_samples": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 1423358,
+    "output_samples_48k": 1423358,
+    "delay_samples": 0,
+    "correlation": 0.999970792563116,
+    "gain_db": -0.004655764850699692
+  },
+  "frame_count": 890,
+  "first_frame_mean_rgb_difference": 1.9911024305555556,
+  "ending_background_mean_rgb_difference": 4.662253968253968,
+  "loop_note": "Intentional sea-to-passenger-sunset hard cut; opening words return during final0.20s, full source audio uninterrupted.",
+  "hook_exit_code": 0,
+  "hook_output": "NewSong_Relaxed_Dgt5o_UPLOAD\n  frame0: brightness 81, contrast 57, colourfulness 51\n  motion: first 1 s 5.3%  |  first 3 s 6.7%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\NewSong_Relaxed_Dgt5o\\qa_upload\\NewSong_Relaxed_Dgt5o_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_review": {
+    "reviewer": "Codex actual encoded image inspection2026-12-10",
+    "evidence": [
+      "encoded_phone_sheet_1.jpg",
+      "encoded_phone_sheet_2.jpg",
+      "encoded_phone_sheet_3.jpg",
+      "encoded_phone_sheet_4.jpg",
+      "encoded_phone_sheet_5.jpg",
+      "encoded_motion_sheet.jpg",
+      "NewSong_Relaxed_Dgt5o_UPLOAD_hook.jpg"
+    ],
+    "observations": [
+      "25actualencoded phone frames at lyrics, all cuts +/-0.05s and ending retain the approved red Roman/white Urdu style and usable lyric space.",
+      "Passenger rail, birds, waves and final sea transition coherently without black sampled cuts; original real motion visible in encoded motion sheet.",
+      "Fixed watermark present. Source boat lettering is out of lyric interval; passing narrow poles are ordinary passenger parallax.",
+      "Shore sun/reflection remains below text; white Urdu readable against sky. Last opening phrase returns at29.633s.",
+      "Hook sheet shows readable opening phrase at frame0 and natural passenger movement; numerical hook gate passes."
+    ],
+    "limits": "Actual sampled phone/motion evidence inspected, not continuous playback or a retention guarantee."
+  }
+}

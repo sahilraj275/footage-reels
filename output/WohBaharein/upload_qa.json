@@ -1,0 +1,13 @@
+{
+  "frames": 917,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "video_decode": "passed",
+  "video_bitrate": "8993204",
+  "audio": "AAC packet stream SHA256 identical to checked master",
+  "audio_hash": "SHA256=ab9f371dd89458a538c29222dd01ed29eda6e8c9fc64580a30ac5671b5f18cf0",
+  "hook": "passed",
+  "covers": "two 1080x1920 JPEGs",
+  "drive_copy_sha256": "all three files match Desktop",
+  "visual_review": "passed: encoded hook and both covers reviewed at phone size; Urdu readable, subjects clear"
+}

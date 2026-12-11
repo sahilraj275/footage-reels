@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "ig_length": true,
+    "ig_5_hashtags": true,
+    "yt_title_length": true,
+    "yt_description_length": true,
+    "yt_3_hashtags": true
+  },
+  "original_song_source": "https://www.tseries.com/videos/tseries/PL9bw4S5ePsEElQF-B9PCiGIIRvE_-LFhM/mt9xg0mmt28",
+  "recording_version": "UNVERIFIED",
+  "public_credit_scope": "original song only",
+  "date": "2026-12-09"
+}

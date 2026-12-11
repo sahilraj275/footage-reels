@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:2e6058d40379eef6af5ea4d3725c112d",
+  "source_id": "manual:2e6058d40379eef6af5ea4d3725c112d",
+  "provider": "manual",
+  "footage_id": "2e6058d40379eef6af5ea4d3725c112d",
+  "title": "Wind chime hanging beneath an ordinary porch roof",
+  "description": "Wind chime hanging beneath an ordinary porch roof",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/serene-outdoor-metal-wind-chime-in-summer-breeze-34568268/",
+  "duration": 9.542867,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_06.mp4",
+  "md5": "2e6058d40379eef6af5ea4d3725c112d",
+  "sha256": "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

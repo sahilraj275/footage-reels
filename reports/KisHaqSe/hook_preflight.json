@@ -1,0 +1,8 @@
+{
+  "scope": "Unencoded exact first 32 renderer frames; encoded hook must still pass.",
+  "brightness": 79.29933333574458,
+  "contrast": 51.25683105482847,
+  "colourfulness": 34.260223388671875,
+  "motion_first_second": 16.409907085905353,
+  "passed": true
+}

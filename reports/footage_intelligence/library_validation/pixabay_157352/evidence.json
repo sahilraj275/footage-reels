@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\library\\moon_stars\\moon_stars_moon-trees-night_pixabay157352.mp4",
+  "clip_sha256": "4fcb3d6eb6ac008d3b388a718ef6f390db871795ef73cd634a94478c6ab5fbbf",
+  "shot_id": "R01",
+  "shot_fingerprint": "5385112dcb15d7fa30cbe2f8c763dc12204c3b9788542264db399042a9626b0a",
+  "source_info": {
+    "width": 1080,
+    "height": 1920,
+    "duration": 8.433333,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.3,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 3.5,
+  "native_crop_width": 1080.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\00_context.jpg",
+      "sha256": "23095de7b86b4cf5bbe35b602290c016e5fd6c7f2624c7defd4fc4351f3ccc06",
+      "time": 0.34
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\00_crop.jpg",
+      "sha256": "23095de7b86b4cf5bbe35b602290c016e5fd6c7f2624c7defd4fc4351f3ccc06",
+      "time": 0.34
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\01_context.jpg",
+      "sha256": "47f5194f51c9ff3d9de2d2fc08f5074d172075a8a5b2c20a66e9e963b0f62005",
+      "time": 1.1925
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\01_crop.jpg",
+      "sha256": "47f5194f51c9ff3d9de2d2fc08f5074d172075a8a5b2c20a66e9e963b0f62005",
+      "time": 1.1925
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\02_context.jpg",
+      "sha256": "7fcc7cf36637825b4505576cec5b8ec9553a327bddb1bf997f38bdc6d7fba559",
+      "time": 2.045
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\02_crop.jpg",
+      "sha256": "7fcc7cf36637825b4505576cec5b8ec9553a327bddb1bf997f38bdc6d7fba559",
+      "time": 2.045
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\03_context.jpg",
+      "sha256": "3f52bed12421d8705845d75c7a2816a9bf0e9afa8fc43ebb784818f900cf7722",
+      "time": 2.8975
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\03_crop.jpg",
+      "sha256": "3f52bed12421d8705845d75c7a2816a9bf0e9afa8fc43ebb784818f900cf7722",
+      "time": 2.8975
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\04_context.jpg",
+      "sha256": "7211aa98c9dabec155068c70c272dd161df60a58cbd989c4006fcb41907f0a36",
+      "time": 3.75
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\04_crop.jpg",
+      "sha256": "7211aa98c9dabec155068c70c272dd161df60a58cbd989c4006fcb41907f0a36",
+      "time": 3.75
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\motion.jpg",
+    "sha256": "cede08f06846b80ee6fcf54f2ad700b8eb7c91e29e35dea4b0a87bc73084bbe5",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pixabay_157352\\frames.jpg",
+    "sha256": "3a6f9f46fb832e8b293f40941420f8b9d29f53eac4e9f998dce4991f2c15c1af"
+  },
+  "statistics": {
+    "luminance": 0.2051,
+    "temperature": 0.0207,
+    "clipped_white_fraction": 0.0003,
+    "lyric_region_contrast": 0.0519,
+    "lyric_edge_density": 0.1159,
+    "sampled_motion_difference": 0.014
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "32f376632954c347ec4a9a7a990e6ca3084f6dc1f6637231a42a58299a1c6863"
+}

@@ -1,0 +1,44 @@
+PEXELS DOWNLOAD LIST - Tere Badle Main Ro Leta
+FALLBACK ONLY: user requested Pixabay first; eight Pixabay originals have now been downloaded. See pixabay_candidates.jpg before using this list. Save any later Pexels downloads into Downloads.
+Five missing shot types: 1, 2, 3, 5, 6. One or two strong candidates each is enough.
+
+RULES
+- Real personal phone-footage feel: ordinary home, balcony, window or quiet neighbourhood.
+- NIGHT / clearly dark footage, calm movement. No bright daytime footage to fake into night.
+- Vertical >=1080p; landscape must be 4K. I will ffprobe every file; names can misstate resolution.
+- No drone / aerial, studio / isolated black backgrounds, time-lapse, macro product setup, AI / CGI or shaky handheld.
+- No readable signs, number plates or religious buildings. Keep light sources small with visible surrounding detail; no large blown white areas.
+- Leave dark empty space for words. Rain should visibly move. Keep the original Pexels filename / video ID.
+- No Pinterest / TikTok reposts.
+
+1 | 00.0-06.6 | khushi se apni aankhon ko
+   Rain seen from a sheltered doorway or small balcony at NIGHT; distant warm streetlamp, real neighbourhood. A dark wall / sky area for the first full line.
+   https://www.pexels.com/search/videos/rain%20balcony%20night/
+   https://www.pexels.com/search/videos/rain%20outside%20window%20night/
+
+2 | 06.6-12.2 | main ashkon mein bhigo leta [mein/se to verify]
+   One hand reaching outside a home window / balcony to catch falling rain. Real setting visible; no tap-water / handwashing footage.
+   https://www.pexels.com/search/videos/hand%20catching%20rain/
+   https://www.pexels.com/search/videos/hand%20rain%20window/
+
+3 | 12.2-24.2 | tere badle main ro leta [long sustained phrase]
+   Rain running down a real side window; a quiet residential night with small warm lights beyond. No skyline, readable signs or headlight white-out. Aim for >=12 seconds usable, or >=8 seconds with calm movement suitable for modest slowing.
+   https://www.pexels.com/search/videos/rain%20window%20night%20street/
+   https://www.pexels.com/search/videos/rain%20window%20city%20lights/
+
+4 | 24.2-30.4 | mere badle tu hans leti | OPTIONAL FRESH ALTERNATIVE
+   Existing possibility: library hanging bulbs, Pexels 16516145 (used in AashiqDil, not last reel). A fresh clip can show simple warm string lights moving over an ordinary balcony / terrace at night; no luxury wedding setup.
+   https://www.pexels.com/search/videos/balcony%20string%20lights/
+   https://www.pexels.com/search/videos/terrace%20lights%20night/
+
+5 | 30.4-36.5 | mujhe ae kaash tera dard
+   An empty ordinary chair on a sheltered home balcony at night, rain beyond the edge. A little warm house light; no resort, posed person or studio.
+   https://www.pexels.com/search/videos/empty%20chair%20balcony%20rain/
+   https://www.pexels.com/search/videos/balcony%20rain%20night/
+
+6 | 36.5-41.2 | saara mil gaya hota
+   Look down from standing height at a puddle on a quiet lane at NIGHT, amber streetlight reflection breaking under falling drops. Real pavement and a little surrounding context.
+   https://www.pexels.com/search/videos/puddle%20night%20rain/
+   https://www.pexels.com/search/videos/street%20light%20rain%20reflection/
+
+These are search routes, not pre-checked clip recommendations. Final choices depend on the actual downloads and your contact-sheet approval.

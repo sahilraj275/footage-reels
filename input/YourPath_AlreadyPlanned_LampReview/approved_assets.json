@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-07",
+  "user_approval": "make the final video and sync to the drive",
+  "approved_layout": "font_review_v2",
+  "files": {
+    "song.mp3": "0ce5c2b96836faa07be816159425d0dc05550ea4b909485c8c53c1a925d1cae0",
+    "font_review_v2/quote_overlay.png": "856fae027bb52e3e1d1399b340d0e5295a6639672722b818f4cdf2a050b80079",
+    "font_review_v2/StreetLamp_Font_Review.jpg": "f107546e5e9e02ada10bc64d15000254375b254deaa26e17ef216cbbe221c2db",
+    "font_review_v2/review_state.json": "896b5d59fa3ba9cc07858a3f7b96cd702e2dbb7bbbb302eefe5391394fb2d78e",
+    "C:\\Windows\\Fonts\\segoepr.ttf": "91046862e08fbade0bdd648e81c4efbe6a963947f8b6e32b64a28fe39073c468"
+  },
+  "source_sha256": "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+  "source_in": 0,
+  "speed": 0.85,
+  "full_audio": true,
+  "quote_static": true,
+  "one_shot": true,
+  "no_extra_zoom": true
+}

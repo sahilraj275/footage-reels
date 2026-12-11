@@ -1,0 +1,238 @@
+{
+  "candidate_id": "manual:7792edd5e7d8187f8e67a311e494bdf9",
+  "source_id": "manual:7792edd5e7d8187f8e67a311e494bdf9",
+  "shot_id": "S02",
+  "shot_fingerprint": "7f819940e52aa8437a8faa14d89465c51cc83470398fc3d96b1be2fe664b5cfc",
+  "candidate": {
+    "candidate_id": "manual:7792edd5e7d8187f8e67a311e494bdf9",
+    "source_id": "manual:7792edd5e7d8187f8e67a311e494bdf9",
+    "provider": "manual",
+    "footage_id": "7792edd5e7d8187f8e67a311e494bdf9",
+    "title": "Small birds around a boat, warm sun and its reflection on a hazy river",
+    "description": "Small birds around a boat, warm sun and its reflection on a hazy river",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/tranquil-boat-ride-at-sunrise-on-river-34765509/",
+    "duration": 21.933333,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "Shubh Agrawal",
+    "creator": {
+      "name": "Shubh Agrawal"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Shubh Agrawal"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_02.mp4",
+    "md5": "7792edd5e7d8187f8e67a311e494bdf9",
+    "sha256": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "birds",
+      "reflection",
+      "river",
+      "warm"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 17.0,
+    "visual_score": null
+  },
+  "score": 92,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_02.mp4",
+    "clip_sha256": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+    "shot_id": "S02",
+    "shot_fingerprint": "7f819940e52aa8437a8faa14d89465c51cc83470398fc3d96b1be2fe664b5cfc",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 21.933333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 4.6,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 7.58,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\00_context.jpg",
+        "sha256": "d14ff00397da3351908fcc77e5857e33e4b42f8ff8fd4edcf586698ae8bac1a5",
+        "time": 4.64
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\00_crop.jpg",
+        "sha256": "d14ff00397da3351908fcc77e5857e33e4b42f8ff8fd4edcf586698ae8bac1a5",
+        "time": 4.64
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\01_context.jpg",
+        "sha256": "2e72deb3e7459c8705454d0b167daabf2fe006a4fb21c42e18d731ef5b3b0ffa",
+        "time": 6.5125
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\01_crop.jpg",
+        "sha256": "2e72deb3e7459c8705454d0b167daabf2fe006a4fb21c42e18d731ef5b3b0ffa",
+        "time": 6.5125
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\02_context.jpg",
+        "sha256": "ac6766ba5997b152d485e425538f00c03bf5246be856675f4f5fd01325d0b24d",
+        "time": 8.385
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\02_crop.jpg",
+        "sha256": "ac6766ba5997b152d485e425538f00c03bf5246be856675f4f5fd01325d0b24d",
+        "time": 8.385
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\03_context.jpg",
+        "sha256": "135d82cf262d3faa69854cd553c138c1a39d4ea7f4af40683b38fea2deb9399f",
+        "time": 10.2575
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\03_crop.jpg",
+        "sha256": "135d82cf262d3faa69854cd553c138c1a39d4ea7f4af40683b38fea2deb9399f",
+        "time": 10.2575
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\04_context.jpg",
+        "sha256": "fe2284fbe69884c60521c68c0b613d61e65b24fb09904e64c41a35244bbad559",
+        "time": 12.13
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\04_crop.jpg",
+        "sha256": "fe2284fbe69884c60521c68c0b613d61e65b24fb09904e64c41a35244bbad559",
+        "time": 12.13
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\motion.jpg",
+      "sha256": "e532b967c03cdc9ab2b340913332a745adf3cecb6825a526a25b5721550e7d15",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S02\\manual_7792edd5e7d8187f8e67a311e494bdf9\\frames.jpg",
+      "sha256": "4362332eba1cb1b53ee1aaf122a655f5ab62f626fd0d961513b31f86eca7ca82"
+    },
+    "statistics": {
+      "luminance": 0.5167,
+      "temperature": 0.1573,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0367,
+      "lyric_edge_density": 0.015,
+      "sampled_motion_difference": 0.0125
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "8a27eb4e85025987929f11147e33aca3e5c05f11afebf73a098993c4a09b8136"
+  },
+  "review": {
+    "evidence_id": "8a27eb4e85025987929f11147e33aca3e5c05f11afebf73a098993c4a09b8136",
+    "clip_sha256": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+    "shot_fingerprint": "7f819940e52aa8437a8faa14d89465c51cc83470398fc3d96b1be2fe664b5cfc",
+    "reviewer": "Codex actual5context/crop pairs and18ordered motion samples per shot plus25composed phone stills2026-12-10",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Sun, water reflection, birds, distant treeline and boat edges remain coherent across five context/crop pairs and eighteen ordered motion samples. Bird wings and positions vary continuously. No synthetic signs seen.",
+      "reference_similarity": "Warm sky and small birds over reflective water closely match the reference subject and personal viewpoint. Actual capture device not verified.",
+      "emotional_relevance": "Open sky and birds carry hopeful longing without staged actors or literal lyric illustration.",
+      "composition": "Source4.6s starts after readable boat lettering has moved away. Upper-middle dark grey sky holds red Roman and white Urdu at.43/.455; sun above and birds/reflection below. All25composed phone stills checked.",
+      "framing_motion": "Native1080x1920 source4.6-12.18s at speed1; normal bird flight and water motion. Reviewed interval regenerated after ordering change."
+    },
+    "notes": "Actual sampled evidence inspection, not a continuous-playback/device/provenance certification. Preserve sparse-sample limits; encoded visual and technical QA required."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

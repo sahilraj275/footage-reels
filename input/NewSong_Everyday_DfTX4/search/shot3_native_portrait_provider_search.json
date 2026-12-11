@@ -1,0 +1,3455 @@
+[
+  {
+    "provider": "pixabay",
+    "query": "mumbai rain window",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:28236",
+        "source_id": "pixabay:28236",
+        "provider": "pixabay",
+        "footage_id": "28236",
+        "title": "Pixabay video 28236",
+        "description": "Raindrops stream down a blue window, blurring the dark city outside.",
+        "tags": "rain, raindrop, window, glass, water, droplet, rainfall, water-streak, wet, beautiful wallpaper, weather, blue, dark, reflection, blur, building, city, storm, gloomy, close-up, background, rain on window",
+        "preview_url": "https://cdn.pixabay.com/video/2019/10/24/28236-368501609_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/10/24/28236-368501609_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-28236/",
+        "duration": 15.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "lawlaw91",
+        "creator": {
+          "name": "lawlaw91",
+          "id": 7186072
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:11722",
+        "source_id": "pixabay:11722",
+        "provider": "pixabay",
+        "footage_id": "11722",
+        "title": "Pixabay video 11722",
+        "description": "Raindrops trickle down a window in front of blurred lights at night.",
+        "tags": "rain, raindrop, window, glass, water, dripping, streak, night, streetlight, bokeh, blur, reflection, backlight, close-up, weather, moody, darkness, yellow, green, abstract",
+        "preview_url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-11722/",
+        "duration": 33.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Iconikmg",
+        "creator": {
+          "name": "Iconikmg",
+          "id": 6316332
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:189290",
+        "source_id": "pixabay:189290",
+        "provider": "pixabay",
+        "footage_id": "189290",
+        "title": "Pixabay video 189290",
+        "description": "",
+        "tags": "raindrop, drops, rain, window, window glass, wet, glass",
+        "preview_url": "https://cdn.pixabay.com/video/2023/11/16/189290-885321799_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/11/16/189290-885321799_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-189290/",
+        "duration": 27.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:217105",
+        "source_id": "pixabay:217105",
+        "provider": "pixabay",
+        "footage_id": "217105",
+        "title": "Pixabay video 217105",
+        "description": "",
+        "tags": "window, rain, pillow, coast, zandvoort, netherlands, holland",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/17/217105_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/17/217105_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-217105/",
+        "duration": 50.0,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Matthias_Groeneveld",
+        "creator": {
+          "name": "Matthias_Groeneveld",
+          "id": 4535957
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:189189",
+        "source_id": "pixabay:189189",
+        "provider": "pixabay",
+        "footage_id": "189189",
+        "title": "Pixabay video 189189",
+        "description": "",
+        "tags": "raindrops, drops, rain, window, window glass, wet, glass",
+        "preview_url": "https://cdn.pixabay.com/video/2023/11/15/189189-884961175_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/11/15/189189-884961175_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-189189/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:42420",
+        "source_id": "pixabay:42420",
+        "provider": "pixabay",
+        "footage_id": "42420",
+        "title": "Pixabay video 42420",
+        "description": "A green pothos cutting in a glass jar sits by a rain-streaked window.",
+        "tags": "rain, raindrop, window, condensation, houseplant, pothos, plant-cutting, propagation, root, glass-jar, windowsill, indoor, greenery, water, still-life, rainy-day, close-up, nature, calm, home-decor, plant",
+        "preview_url": "https://cdn.pixabay.com/video/2020/06/17/42420-431511648_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/06/17/42420-431511648_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-42420/",
+        "duration": 26.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "wonderlandwoo",
+        "creator": {
+          "name": "wonderlandwoo",
+          "id": 16854939
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:12214",
+        "source_id": "pixabay:12214",
+        "provider": "pixabay",
+        "footage_id": "12214",
+        "title": "Pixabay video 12214",
+        "description": "Autumn still life with fruit by a window overlooking a rainy lake and colorful forest.",
+        "tags": "autumn, siberia, nature, rain, window",
+        "preview_url": "https://cdn.pixabay.com/video/2017/09/26/12214-236265312_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/09/26/12214-236265312_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-12214/",
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "MixailMixail",
+        "creator": {
+          "name": "MixailMixail",
+          "id": 2979612
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:217379",
+        "source_id": "pixabay:217379",
+        "provider": "pixabay",
+        "footage_id": "217379",
+        "title": "Pixabay video 217379",
+        "description": "",
+        "tags": "rain, window, drops, weather, water, gloomy, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/19/217379_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/19/217379_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-217379/",
+        "duration": 31.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Alex_Jauk",
+        "creator": {
+          "name": "Alex_Jauk",
+          "id": 16800354
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:168313",
+        "source_id": "pixabay:168313",
+        "provider": "pixabay",
+        "footage_id": "168313",
+        "title": "Pixabay video 168313",
+        "description": "",
+        "tags": "rain, raindrop, glass, window glass, trees, wind, bad weather, stormy, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/06/22/168313-838656609_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/06/22/168313-838656609_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-168313/",
+        "duration": 30.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:132131",
+        "source_id": "pixabay:132131",
+        "provider": "pixabay",
+        "footage_id": "132131",
+        "title": "Pixabay video 132131",
+        "description": "",
+        "tags": "flowers, roses, rain, water, window sill, pot plant",
+        "preview_url": "https://cdn.pixabay.com/video/2022/09/21/132131-752320595_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/09/21/132131-752320595_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-132131/",
+        "duration": 60.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Sathishrakey",
+        "creator": {
+          "name": "Sathishrakey",
+          "id": 29535233
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:219031",
+        "source_id": "pixabay:219031",
+        "provider": "pixabay",
+        "footage_id": "219031",
+        "title": "Pixabay video 219031",
+        "description": "",
+        "tags": "rain, rainy, water, glass, window, storm, 4k, hd",
+        "preview_url": "https://cdn.pixabay.com/video/2024/07/01/219031_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/07/01/219031_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-219031/",
+        "duration": 30.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Lenzatic",
+        "creator": {
+          "name": "Lenzatic",
+          "id": 15400574
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:32630",
+        "source_id": "pixabay:32630",
+        "provider": "pixabay",
+        "footage_id": "32630",
+        "title": "Pixabay video 32630",
+        "description": "Raindrops on a window with a blurred urban building in the rainy background.",
+        "tags": "rain, window, raindrop, water droplet, glass, rain on window, rainy weather, overcast sky, cloud, urban scene, building, house, tree, blurred background, foreground, wet, gloomy, nature, exterior, residential building, droplet on glass",
+        "preview_url": "https://cdn.pixabay.com/video/2020/02/20/32630-393990051_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/02/20/32630-393990051_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-32630/",
+        "duration": 22.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "sensorycznyTata",
+        "creator": {
+          "name": "sensorycznyTata",
+          "id": 3622789
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:94680",
+        "source_id": "pixabay:94680",
+        "provider": "pixabay",
+        "footage_id": "94680",
+        "title": "Pixabay video 94680",
+        "description": "Regen, Regen, Regen \ud83d\ude20\ud83c\udf27\ufe0f\u2602\ufe0f\u2614",
+        "tags": "rain, glass, window glass, water, raindrop, rainy weather, wet, drops, drips, rainy",
+        "preview_url": "https://cdn.pixabay.com/video/2021/11/05/94680-643084362_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/11/05/94680-643084362_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-94680/",
+        "duration": 25.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:8258",
+        "source_id": "pixabay:8258",
+        "provider": "pixabay",
+        "footage_id": "8258",
+        "title": "Pixabay video 8258",
+        "description": "Raindrops ripple across a puddle, distorting the reflection of an urban building.",
+        "tags": "rain, raindrop, puddle, water, reflection, ripple, rainfall, wet, surface, urban, building, window, facade, weather, overcast, gloomy, texture, abstract, close-up, blue, rain-on-window",
+        "preview_url": "https://cdn.pixabay.com/video/2017/03/08/8258-207598623_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/03/08/8258-207598623_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-8258/",
+        "duration": 15.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:84910",
+        "source_id": "pixabay:84910",
+        "provider": "pixabay",
+        "footage_id": "84910",
+        "title": "Pixabay video 84910",
+        "description": "",
+        "tags": "rain, drops, glass, window, water, droplets, rainy, weather, surface, windscreen, nature, drip, blue",
+        "preview_url": "https://cdn.pixabay.com/video/2021/08/13/84910-587646685_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/08/13/84910-587646685_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-84910/",
+        "duration": 17.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kmeel_com",
+        "creator": {
+          "name": "Kmeel_com",
+          "id": 5075826
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:86014",
+        "source_id": "pixabay:86014",
+        "provider": "pixabay",
+        "footage_id": "86014",
+        "title": "Pixabay video 86014",
+        "description": "",
+        "tags": "drops, rain, window, glass, surface, ruffles, waves, water, wet, liquid, pool, reflection, structure",
+        "preview_url": "https://cdn.pixabay.com/video/2021/08/22/86014-593059138_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/08/22/86014-593059138_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-86014/",
+        "duration": 19.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kmeel_com",
+        "creator": {
+          "name": "Kmeel_com",
+          "id": 5075826
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:84916",
+        "source_id": "pixabay:84916",
+        "provider": "pixabay",
+        "footage_id": "84916",
+        "title": "Pixabay video 84916",
+        "description": "",
+        "tags": "rain, window, drops, droplets, glass, wet, water, rainy, weather, surface, windscreen, humid, nature, clouds",
+        "preview_url": "https://cdn.pixabay.com/video/2021/08/13/84916-587646675_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/08/13/84916-587646675_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-84916/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kmeel_com",
+        "creator": {
+          "name": "Kmeel_com",
+          "id": 5075826
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:181916",
+        "source_id": "pixabay:181916",
+        "provider": "pixabay",
+        "footage_id": "181916",
+        "title": "Pixabay video 181916",
+        "description": "",
+        "tags": "raindrop, rain, water, lake, rainy weather, drops, wet, raindrops jump, slow motion, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/09/23/181916-867576005_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/09/23/181916-867576005_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-181916/",
+        "duration": 45.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:10746",
+        "source_id": "pixabay:10746",
+        "provider": "pixabay",
+        "footage_id": "10746",
+        "title": "Pixabay video 10746",
+        "description": "A green shrub sways gently in the wind and rain.",
+        "tags": "storm, rain, wind, thunderstorm, weather, cloudburst, rain clouds, heavy rain, downpour, str\u00f6mender rain, rain shower, shrub",
+        "preview_url": "https://cdn.pixabay.com/video/2017/07/20/10746-226632886_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/07/20/10746-226632886_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-10746/",
+        "duration": 22.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Moos-Media",
+        "creator": {
+          "name": "Moos-Media",
+          "id": 615889
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:10885",
+        "source_id": "pixabay:10885",
+        "provider": "pixabay",
+        "footage_id": "10885",
+        "title": "Pixabay video 10885",
+        "description": "Raindrops fall onto wet pavement, creating ripples around a soft reflection.",
+        "tags": "rain, raindrops, puddle, drops, water, weather, wet, nature, liquid, autumn, season, environment",
+        "preview_url": "https://cdn.pixabay.com/video/2017/07/23/10885-226635374_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/07/23/10885-226635374_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-10885/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Life-Of-Vids",
+        "creator": {
+          "name": "Life-Of-Vids",
+          "id": 1282862
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:151744",
+        "source_id": "pixabay:151744",
+        "provider": "pixabay",
+        "footage_id": "151744",
+        "title": "Pixabay video 151744",
+        "description": "",
+        "tags": "rain, raindrops, heavy rain, spring",
+        "preview_url": "https://cdn.pixabay.com/video/2023/02/22/151744-801455851_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/02/22/151744-801455851_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-151744/",
+        "duration": 19.0,
+        "width": 2732,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "Sayakulov",
+        "creator": {
+          "name": "Sayakulov",
+          "id": 33601011
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:174773",
+        "source_id": "pixabay:174773",
+        "provider": "pixabay",
+        "footage_id": "174773",
+        "title": "Pixabay video 174773",
+        "description": "",
+        "tags": "tree, rain, heavy rain, nature, forest, woods, rainfall, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2023/08/05/174773-852018365_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/08/05/174773-852018365_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-174773/",
+        "duration": 15.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "_tahasultan",
+        "creator": {
+          "name": "_tahasultan",
+          "id": 38648977
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3899",
+        "source_id": "pixabay:3899",
+        "provider": "pixabay",
+        "footage_id": "3899",
+        "title": "Pixabay video 3899",
+        "description": "Rain runs down a window, blurring the city scene in the background.",
+        "tags": "rain, window, raindrop, water, glass, wet, rainfall, reflection, blur, building, street, urban, overcast, gray, weather, windowpane, droplet, streak, interior, storefront",
+        "preview_url": "https://cdn.pixabay.com/video/2016/07/20/3899-175596491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/07/20/3899-175596491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3899/",
+        "duration": 16.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "MilanWulf",
+        "creator": {
+          "name": "MilanWulf",
+          "id": 2066474
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:151629",
+        "source_id": "pixabay:151629",
+        "provider": "pixabay",
+        "footage_id": "151629",
+        "title": "Pixabay video 151629",
+        "description": "",
+        "tags": "rain, raindrops, close-up, spring, heavy rain",
+        "preview_url": "https://cdn.pixabay.com/video/2023/02/21/151629-801075780_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/02/21/151629-801075780_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-151629/",
+        "duration": 30.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Sayakulov",
+        "creator": {
+          "name": "Sayakulov",
+          "id": 33601011
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:30224",
+        "source_id": "pixabay:30224",
+        "provider": "pixabay",
+        "footage_id": "30224",
+        "title": "Pixabay video 30224",
+        "description": "Heavy rain blurs trees and buildings seen through a wet window.",
+        "tags": "heavy rain, rain, storm",
+        "preview_url": "https://cdn.pixabay.com/video/2019/12/15/30224-380473802_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/12/15/30224-380473802_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-30224/",
+        "duration": 7.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "virtualMaryam",
+        "creator": {
+          "name": "virtualMaryam",
+          "id": 5864951
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:150531",
+        "source_id": "pixabay:150531",
+        "provider": "pixabay",
+        "footage_id": "150531",
+        "title": "Pixabay video 150531",
+        "description": "",
+        "tags": "rain, raindrops, meditation, relaxation",
+        "preview_url": "https://cdn.pixabay.com/video/2023/02/13/150531-798555662_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/02/13/150531-798555662_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-150531/",
+        "duration": 58.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Sayakulov",
+        "creator": {
+          "name": "Sayakulov",
+          "id": 33601011
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:31393",
+        "source_id": "pixabay:31393",
+        "provider": "pixabay",
+        "footage_id": "31393",
+        "title": "Pixabay video 31393",
+        "description": "Rain falls into a shallow puddle, creating ripples across the wet ground.",
+        "tags": "rain drops, rain, mud",
+        "preview_url": "https://cdn.pixabay.com/video/2020/01/19/31393-386853467_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/01/19/31393-386853467_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-31393/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "grigou7",
+        "creator": {
+          "name": "grigou7",
+          "id": 14960856
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:6847",
+        "source_id": "pixabay:6847",
+        "provider": "pixabay",
+        "footage_id": "6847",
+        "title": "Pixabay video 6847",
+        "description": "Rain falls on pale meadow grass, swaying gently in the wind against a soft green background.",
+        "tags": "rain, field, wind, blow, storm, precipitate, landscape, summer, nature, weather, green, fresh, clouds, thunderstorm, live wallpaper",
+        "preview_url": "https://cdn.pixabay.com/video/2016/12/22/6847-196978755_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/12/22/6847-196978755_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-6847/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Sch\u00e4ferle",
+        "creator": {
+          "name": "Sch\u00e4ferle",
+          "id": 3372715
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:214985",
+        "source_id": "pixabay:214985",
+        "provider": "pixabay",
+        "footage_id": "214985",
+        "title": "Pixabay video 214985",
+        "description": "",
+        "tags": "rain, water, raining, nature, overlay",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/02/214985_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/02/214985_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-214985/",
+        "duration": 20.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "livemedia_7",
+        "creator": {
+          "name": "livemedia_7",
+          "id": 44189634
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:212725",
+        "source_id": "pixabay:212725",
+        "provider": "pixabay",
+        "footage_id": "212725",
+        "title": "Pixabay video 212725",
+        "description": "",
+        "tags": "sky, rain, heavy rain, clouds, atmospheric, rain clouds, storm, weather, drone, aerial, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/05/20/212725_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/05/20/212725_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-212725/",
+        "duration": 6.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "DancingSky",
+        "creator": {
+          "name": "DancingSky",
+          "id": 40680872
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "india rainy street",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:212726",
+        "source_id": "pixabay:212726",
+        "provider": "pixabay",
+        "footage_id": "212726",
+        "title": "Pixabay video 212726",
+        "description": "",
+        "tags": "rain, street, shiva, raining, kolkata, rainy day, india",
+        "preview_url": "https://cdn.pixabay.com/video/2024/05/20/212726_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/05/20/212726_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-212726/",
+        "duration": 12.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Shinjan",
+        "creator": {
+          "name": "Shinjan",
+          "id": 39189342
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1643",
+        "source_id": "pixabay:1643",
+        "provider": "pixabay",
+        "footage_id": "1643",
+        "title": "Pixabay video 1643",
+        "description": "People walk through a busy street market in a narrow Indian city lane.",
+        "tags": "India, street market, narrow street, pedestrian, crowd, shopping, storefront, shop, vendor, vegetable cart, produce, bicycle, motorcycle, urban, alley, market stall, awning, street sign, city life, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1643/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:5278",
+        "source_id": "pixabay:5278",
+        "provider": "pixabay",
+        "footage_id": "5278",
+        "title": "Pixabay video 5278",
+        "description": "A couple with umbrellas walks along a rainy night street glowing with colorful neon reflections.",
+        "tags": "rain, rainy night, street, wet pavement, reflection, puddle, umbrella, silhouette, pedestrian, couple, walking, city, night, neon light, colorful, car, urban, rainfall, backlight, gesture",
+        "preview_url": "https://cdn.pixabay.com/video/2016/09/14/5278-182817488_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/09/14/5278-182817488_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-5278/",
+        "duration": 61.0,
+        "width": 1840,
+        "height": 1034,
+        "orientation": "horizontal",
+        "author": "waiguobox",
+        "creator": {
+          "name": "waiguobox",
+          "id": 2405726
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:181916",
+        "source_id": "pixabay:181916",
+        "provider": "pixabay",
+        "footage_id": "181916",
+        "title": "Pixabay video 181916",
+        "description": "",
+        "tags": "raindrop, rain, water, lake, rainy weather, drops, wet, raindrops jump, slow motion, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/09/23/181916-867576005_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/09/23/181916-867576005_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-181916/",
+        "duration": 45.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:352006",
+        "source_id": "pixabay:352006",
+        "provider": "pixabay",
+        "footage_id": "352006",
+        "title": "Pixabay video 352006",
+        "description": "Nebel, Wald, Gr\u00fcn, Wiesen, Nebelbildung, Regentag",
+        "tags": "fog, forest, green, grasslands, fogging, rainy day, rainy, rainy weather, landscape, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2026/05/11/352006_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/05/11/352006_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-352006/",
+        "duration": 53.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:122873",
+        "source_id": "pixabay:122873",
+        "provider": "pixabay",
+        "footage_id": "122873",
+        "title": "Pixabay video 122873",
+        "description": "",
+        "tags": "raindrop, rainy day, plant in the rain, rainy",
+        "preview_url": "https://cdn.pixabay.com/video/2022/07/02/122873-726391982_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/07/02/122873-726391982_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-122873/",
+        "duration": 55.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:215347",
+        "source_id": "pixabay:215347",
+        "provider": "pixabay",
+        "footage_id": "215347",
+        "title": "Pixabay video 215347",
+        "description": "",
+        "tags": "rain, rainy day, rain clouds, rainy, precipitation, weather, rainy weather, raindrops, nature, landscape, timelapse",
+        "preview_url": "https://cdn.pixabay.com/video/2024/06/04/215347_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/06/04/215347_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-215347/",
+        "duration": 23.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:119198",
+        "source_id": "pixabay:119198",
+        "provider": "pixabay",
+        "footage_id": "119198",
+        "title": "Pixabay video 119198",
+        "description": "Wet asphalt with raindrops and puddles in the pits around the manhole in rainy weather.",
+        "tags": "rain, nature, city, urban, street, asphalt, liquid, outdoors, pavement, puddle, raindrop, rainy, ripple, splashing, road, weather, wet",
+        "preview_url": "https://cdn.pixabay.com/video/2022/06/04/119198-717347081_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/06/04/119198-717347081_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-119198/",
+        "duration": 6.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "WizArto",
+        "creator": {
+          "name": "WizArto",
+          "id": 22313394
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:152798",
+        "source_id": "pixabay:152798",
+        "provider": "pixabay",
+        "footage_id": "152798",
+        "title": "Pixabay video 152798",
+        "description": "",
+        "tags": "couple, lovers, hands, love, street, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-152798/",
+        "duration": 27.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "ghasoub",
+        "creator": {
+          "name": "ghasoub",
+          "id": 2782812
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:199958",
+        "source_id": "pixabay:199958",
+        "provider": "pixabay",
+        "footage_id": "199958",
+        "title": "Pixabay video 199958",
+        "description": "",
+        "tags": "mountain, himalayas, himachal, shiva, manali, travel, india, falls, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-199958/",
+        "duration": 23.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "HarshitAggarwal",
+        "creator": {
+          "name": "HarshitAggarwal",
+          "id": 42294966
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:94680",
+        "source_id": "pixabay:94680",
+        "provider": "pixabay",
+        "footage_id": "94680",
+        "title": "Pixabay video 94680",
+        "description": "Regen, Regen, Regen \ud83d\ude20\ud83c\udf27\ufe0f\u2602\ufe0f\u2614",
+        "tags": "rain, glass, window glass, water, raindrop, rainy weather, wet, drops, drips, rainy",
+        "preview_url": "https://cdn.pixabay.com/video/2021/11/05/94680-643084362_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/11/05/94680-643084362_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-94680/",
+        "duration": 25.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:16160",
+        "source_id": "pixabay:16160",
+        "provider": "pixabay",
+        "footage_id": "16160",
+        "title": "Pixabay video 16160",
+        "description": "Lightning flashes over rough ocean waves beneath dark storm clouds at night.",
+        "tags": "storm, ocean, sky, rain, the waves, wind, dark clouds, rolling sea, anger, a strong wind, clouds, sea, night, darkness, rainy, cloudy, water, lightning",
+        "preview_url": "https://cdn.pixabay.com/video/2018/05/11/16160-269534741_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/05/11/16160-269534741_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-16160/",
+        "duration": 40.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Macb3t",
+        "creator": {
+          "name": "Macb3t",
+          "id": 8900437
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:141700",
+        "source_id": "pixabay:141700",
+        "provider": "pixabay",
+        "footage_id": "141700",
+        "title": "Pixabay video 141700",
+        "description": "",
+        "tags": "plants, succulents, rainy day, raindrop, rainy weather, water",
+        "preview_url": "https://cdn.pixabay.com/video/2022/12/05/141700-778335047_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/12/05/141700-778335047_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-141700/",
+        "duration": 59.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:2347",
+        "source_id": "pixabay:2347",
+        "provider": "pixabay",
+        "footage_id": "2347",
+        "title": "Pixabay video 2347",
+        "description": "Rainy city street with passing cars, viewed from a cafe.",
+        "tags": "sidewalk, traffic jam, cars, traffic, road, jam, city, street, urban, busy, rush hour, parking, rainy",
+        "preview_url": "https://cdn.pixabay.com/video/2016/02/29/2347-157269979_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/02/29/2347-157269979_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-2347/",
+        "duration": 43.0,
+        "width": 1280,
+        "height": 720,
+        "orientation": "horizontal",
+        "author": "Life-Of-Vids",
+        "creator": {
+          "name": "Life-Of-Vids",
+          "id": 1282862
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:135124",
+        "source_id": "pixabay:135124",
+        "provider": "pixabay",
+        "footage_id": "135124",
+        "title": "Pixabay video 135124",
+        "description": "",
+        "tags": "rainy day, raindrop, wet, rainy, wet plant",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/16/135124-761273418_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/16/135124-761273418_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-135124/",
+        "duration": 59.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:8698",
+        "source_id": "pixabay:8698",
+        "provider": "pixabay",
+        "footage_id": "8698",
+        "title": "Pixabay video 8698",
+        "description": "Busy Indian intersection filled with cars, motorcycles, rickshaws and pedestrians in evening traffic.",
+        "tags": "india, crossroads, traffic, busy, road, street, city, transportation, shiva, car, speed, highway, urban, travel, vehicle",
+        "preview_url": "https://cdn.pixabay.com/video/2017/04/15/8698-213454544_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2017/04/15/8698-213454544_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-8698/",
+        "duration": 39.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "surendrabhati",
+        "creator": {
+          "name": "surendrabhati",
+          "id": 5044482
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:174996",
+        "source_id": "pixabay:174996",
+        "provider": "pixabay",
+        "footage_id": "174996",
+        "title": "Pixabay video 174996",
+        "description": "",
+        "tags": "clouds, weather, rainy day, rainy weather, thunderclouds, the atmosphere, nature, cloudy",
+        "preview_url": "https://cdn.pixabay.com/video/2023/08/07/174996-852559033_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/08/07/174996-852559033_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-174996/",
+        "duration": 40.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:426",
+        "source_id": "pixabay:426",
+        "provider": "pixabay",
+        "footage_id": "426",
+        "title": "Pixabay video 426",
+        "description": "A woman walks along a rainy city street under a red umbrella.",
+        "tags": "woman, walking, red umbrella, rain, rainy weather, city street, sidewalk, wet pavement, city, storefront, parked car, reflection, pedestrian, commute, daily life, overcast, street scene, coat, motion, daytime",
+        "preview_url": "https://cdn.pixabay.com/video/2015/08/13/426-136184280_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/08/13/426-136184280_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-426/",
+        "duration": 9.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Vimeo-Free-Videos",
+        "creator": {
+          "name": "Vimeo-Free-Videos",
+          "id": 1283884
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:387491",
+        "source_id": "pixabay:387491",
+        "provider": "pixabay",
+        "footage_id": "387491",
+        "title": "Pixabay video 387491",
+        "description": "",
+        "tags": "india, varanasi, festival, shiva, music, nature, landscape",
+        "preview_url": "https://cdn.pixabay.com/video/2026/11/06/387491_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-387491/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "u_x477jyb5tc",
+        "creator": {
+          "name": "u_x477jyb5tc",
+          "id": 58450520
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:163258",
+        "source_id": "pixabay:163258",
+        "provider": "pixabay",
+        "footage_id": "163258",
+        "title": "Pixabay video 163258",
+        "description": "",
+        "tags": "umbrella, rain, meadow, grass, forest, raindrop, wet, rainy day, rainy weather, weather, nature",
+        "preview_url": "https://cdn.pixabay.com/video/2023/05/16/163258-827461367_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/05/16/163258-827461367_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-163258/",
+        "duration": 20.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "NickyPe",
+        "creator": {
+          "name": "NickyPe",
+          "id": 10327513
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1044",
+        "source_id": "pixabay:1044",
+        "provider": "pixabay",
+        "footage_id": "1044",
+        "title": "Pixabay video 1044",
+        "description": "Black-and-white street scene with pedestrians and cars at a Manhattan intersection.",
+        "tags": "New York City, Manhattan, street, intersection, pedestrian, car, traffic, skyscraper, building, avenue, crosswalk, cityscape, urban, black-and-white, monochrome, walking, commute, architecture, downtown, United States, street-level, motion, city street, daily life",
+        "preview_url": "https://cdn.pixabay.com/video/2015/10/16/1044-142621375_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/10/16/1044-142621375_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-1044/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:135126",
+        "source_id": "pixabay:135126",
+        "provider": "pixabay",
+        "footage_id": "135126",
+        "title": "Pixabay video 135126",
+        "description": "",
+        "tags": "rain, raindrops, rainy",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/16/135126-761273426_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/16/135126-761273426_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-135126/",
+        "duration": 59.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:118894",
+        "source_id": "pixabay:118894",
+        "provider": "pixabay",
+        "footage_id": "118894",
+        "title": "Pixabay video 118894",
+        "description": "",
+        "tags": "grass, rain, rainy day, rainy weather, wet",
+        "preview_url": "https://cdn.pixabay.com/video/2022/06/01/118894-716230883_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/06/01/118894-716230883_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-118894/",
+        "duration": 34.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:32287",
+        "source_id": "pixabay:32287",
+        "provider": "pixabay",
+        "footage_id": "32287",
+        "title": "Pixabay video 32287",
+        "description": "Pedestrians walk along a busy shopping street in Bangalore, India.",
+        "tags": "street, Bangalore, India, Karnataka, pedestrian, shop, storefront, sign, temple, shrine, urban, market, sidewalk, crowd, walking, scooter, traffic, commercial district, sunlight, street scene",
+        "preview_url": "https://cdn.pixabay.com/video/2020/02/13/32287-391434445_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/02/13/32287-391434445_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-32287/",
+        "duration": 7.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "shekharpoorna",
+        "creator": {
+          "name": "shekharpoorna",
+          "id": 9592159
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:118524",
+        "source_id": "pixabay:118524",
+        "provider": "pixabay",
+        "footage_id": "118524",
+        "title": "Pixabay video 118524",
+        "description": "",
+        "tags": "flower, rhododendron, rainy weather, rainy day, blossom, bloom",
+        "preview_url": "https://cdn.pixabay.com/video/2022/05/29/118524-715426700_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/05/29/118524-715426700_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-118524/",
+        "duration": 23.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3175",
+        "source_id": "pixabay:3175",
+        "provider": "pixabay",
+        "footage_id": "3175",
+        "title": "Pixabay video 3175",
+        "description": "Busy Indian street with cycle rickshaws, pedestrians and street vendors.",
+        "tags": "India, urban street, street market, cycle rickshaw, auto rickshaw, bicycle, pedestrian, street vendor, produce cart, fruit, shop, storefront, traffic, vehicle, crowd, motion blur, daylight, documentary, public transport, Devanagari script, city life",
+        "preview_url": "https://cdn.pixabay.com/video/2016/05/12/3175-166339863_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/05/12/3175-166339863_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3175/",
+        "duration": 16.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:223334",
+        "source_id": "pixabay:223334",
+        "provider": "pixabay",
+        "footage_id": "223334",
+        "title": "Pixabay video 223334",
+        "description": "",
+        "tags": "tomatoes, rainy weather, weather, rain, vegetables",
+        "preview_url": "https://cdn.pixabay.com/video/2024/07/26/223334_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/07/26/223334_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-223334/",
+        "duration": 22.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:133967",
+        "source_id": "pixabay:133967",
+        "provider": "pixabay",
+        "footage_id": "133967",
+        "title": "Pixabay video 133967",
+        "description": "",
+        "tags": "grass, rainy day, rain",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/07/133967-758552206_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/07/133967-758552206_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-133967/",
+        "duration": 29.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "adege",
+        "creator": {
+          "name": "adege",
+          "id": 4994132
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:5275",
+        "source_id": "pixabay:5275",
+        "provider": "pixabay",
+        "footage_id": "5275",
+        "title": "Pixabay video 5275",
+        "description": "A pedestrian with an umbrella walks through a rainy night on a wet street glowing with colorful neon.",
+        "tags": "rain, rainy night, city street, pedestrian, umbrella, walking, car, traffic, wet asphalt, puddle, reflection, neon light, silhouette, storefront, night, rainfall, urban, colorful, motion blur, city light",
+        "preview_url": "https://cdn.pixabay.com/video/2016/09/14/5275-182817509_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/09/14/5275-182817509_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-5275/",
+        "duration": 35.0,
+        "width": 1864,
+        "height": 1048,
+        "orientation": "horizontal",
+        "author": "waiguobox",
+        "creator": {
+          "name": "waiguobox",
+          "id": 2405726
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:21782",
+        "source_id": "pixabay:21782",
+        "provider": "pixabay",
+        "footage_id": "21782",
+        "title": "Pixabay video 21782",
+        "description": "Pedestrians walk along a city street beside a parked bicycle.",
+        "tags": "walking, pedestrian, foot, shoe, street, sidewalk, cobblestone, pavement, city, urban, bicycle, cyclist, motion, low-angle, close-up, shadow, storefront, commute, crowd, street-life",
+        "preview_url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21782/",
+        "duration": 44.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "SAHN_VIT",
+        "creator": {
+          "name": "SAHN_VIT",
+          "id": 6616497
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "pixabay",
+    "query": "kolkata street",
+    "candidates": [
+      {
+        "candidate_id": "pixabay:212726",
+        "source_id": "pixabay:212726",
+        "provider": "pixabay",
+        "footage_id": "212726",
+        "title": "Pixabay video 212726",
+        "description": "",
+        "tags": "rain, street, shiva, raining, kolkata, rainy day, india",
+        "preview_url": "https://cdn.pixabay.com/video/2024/05/20/212726_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/05/20/212726_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-212726/",
+        "duration": 12.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Shinjan",
+        "creator": {
+          "name": "Shinjan",
+          "id": 39189342
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:153282",
+        "source_id": "pixabay:153282",
+        "provider": "pixabay",
+        "footage_id": "153282",
+        "title": "Pixabay video 153282",
+        "description": "",
+        "tags": "street, kolkata, calcutta, shiva, india, travel",
+        "preview_url": "https://cdn.pixabay.com/video/2023/03/05/153282-804933520_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/03/05/153282-804933520_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-153282/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "majidvj",
+        "creator": {
+          "name": "majidvj",
+          "id": 17504467
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:343037",
+        "source_id": "pixabay:343037",
+        "provider": "pixabay",
+        "footage_id": "343037",
+        "title": "Pixabay video 343037",
+        "description": "",
+        "tags": "kolkata, india, nature, shiva, bengal, calcutta, travel, city, architecture, river, bridge, building, memorial, street, culture, landmark, landscape, lake, raw, asthetic, cinematic, ai generated",
+        "preview_url": "https://cdn.pixabay.com/video/2026/03/28/343037_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/03/28/343037_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-343037/",
+        "duration": 7.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "kuntal2005",
+        "creator": {
+          "name": "kuntal2005",
+          "id": 28582052
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": true,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:152798",
+        "source_id": "pixabay:152798",
+        "provider": "pixabay",
+        "footage_id": "152798",
+        "title": "Pixabay video 152798",
+        "description": "",
+        "tags": "couple, lovers, hands, love, street, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-152798/",
+        "duration": 27.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "ghasoub",
+        "creator": {
+          "name": "ghasoub",
+          "id": 2782812
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1643",
+        "source_id": "pixabay:1643",
+        "provider": "pixabay",
+        "footage_id": "1643",
+        "title": "Pixabay video 1643",
+        "description": "People walk through a busy street market in a narrow Indian city lane.",
+        "tags": "India, street market, narrow street, pedestrian, crowd, shopping, storefront, shop, vendor, vegetable cart, produce, bicycle, motorcycle, urban, alley, market stall, awning, street sign, city life, walking",
+        "preview_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.mp4",
+        "source_url": "https://pixabay.com/videos/id-1643/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:1044",
+        "source_id": "pixabay:1044",
+        "provider": "pixabay",
+        "footage_id": "1044",
+        "title": "Pixabay video 1044",
+        "description": "Black-and-white street scene with pedestrians and cars at a Manhattan intersection.",
+        "tags": "New York City, Manhattan, street, intersection, pedestrian, car, traffic, skyscraper, building, avenue, crosswalk, cityscape, urban, black-and-white, monochrome, walking, commute, architecture, downtown, United States, street-level, motion, city street, daily life",
+        "preview_url": "https://cdn.pixabay.com/video/2015/10/16/1044-142621375_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/10/16/1044-142621375_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-1044/",
+        "duration": 14.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:21782",
+        "source_id": "pixabay:21782",
+        "provider": "pixabay",
+        "footage_id": "21782",
+        "title": "Pixabay video 21782",
+        "description": "Pedestrians walk along a city street beside a parked bicycle.",
+        "tags": "walking, pedestrian, foot, shoe, street, sidewalk, cobblestone, pavement, city, urban, bicycle, cyclist, motion, low-angle, close-up, shadow, storefront, commute, crowd, street-life",
+        "preview_url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21782/",
+        "duration": 44.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "SAHN_VIT",
+        "creator": {
+          "name": "SAHN_VIT",
+          "id": 6616497
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:208442",
+        "source_id": "pixabay:208442",
+        "provider": "pixabay",
+        "footage_id": "208442",
+        "title": "Pixabay video 208442",
+        "description": "",
+        "tags": "basketball, hoop, net, urban, street, outdoors, sports, city",
+        "preview_url": "https://cdn.pixabay.com/video/2024/04/18/208442_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2024/04/18/208442_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-208442/",
+        "duration": 15.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "JoshuaWoroniecki",
+        "creator": {
+          "name": "JoshuaWoroniecki",
+          "id": 12734309
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:23258",
+        "source_id": "pixabay:23258",
+        "provider": "pixabay",
+        "footage_id": "23258",
+        "title": "Pixabay video 23258",
+        "description": "Crowds stream through Seoul's brightly lit Myeongdong shopping street at night.",
+        "tags": "Seoul, South Korea, Myeongdong, shopping street, pedestrian, crowd, night, evening, city, urban, storefront, neon sign, illuminated, street food, market, tourism, walking, motion blur, timelapse, Korean sign",
+        "preview_url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-23258/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:275498",
+        "source_id": "pixabay:275498",
+        "provider": "pixabay",
+        "footage_id": "275498",
+        "title": "Pixabay video 275498",
+        "description": "",
+        "tags": "woman, young, skater, skate, skateboard, sport, skateboarding, style, street, lifestyle, urban, extreme, skateboarder, board",
+        "preview_url": "https://cdn.pixabay.com/video/2025/04/29/275498_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2025/04/29/275498_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-275498/",
+        "duration": 13.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "blackmarketmusic",
+        "creator": {
+          "name": "blackmarketmusic",
+          "id": 2976878
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:326677",
+        "source_id": "pixabay:326677",
+        "provider": "pixabay",
+        "footage_id": "326677",
+        "title": "Pixabay video 326677",
+        "description": "",
+        "tags": "fireworks, party, celebrate, new year, 2026, extreme, drone, celebration, fun, explosion, ascending, street, house, urban, buildings",
+        "preview_url": "https://cdn.pixabay.com/video/2026/01/08/326677_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2026/01/08/326677_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-326677/",
+        "duration": 16.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Gylfi",
+        "creator": {
+          "name": "Gylfi",
+          "id": 28844009
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:173333",
+        "source_id": "pixabay:173333",
+        "provider": "pixabay",
+        "footage_id": "173333",
+        "title": "Pixabay video 173333",
+        "description": "",
+        "tags": "street, crosswalk, people, walking, crossing street, city",
+        "preview_url": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/07/26/173333-849202521_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-173333/",
+        "duration": 19.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "TahaImtiaz16",
+        "creator": {
+          "name": "TahaImtiaz16",
+          "id": 38189550
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:14476",
+        "source_id": "pixabay:14476",
+        "provider": "pixabay",
+        "footage_id": "14476",
+        "title": "Pixabay video 14476",
+        "description": "A scooter passes a sunlit stone house on a quiet street.",
+        "tags": "house, stone, street, motorbike, old, person, architecture, building, travel, home, tourism, summer, turkey, city",
+        "preview_url": "https://cdn.pixabay.com/video/2018/02/24/14476-257440741_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2018/02/24/14476-257440741_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-14476/",
+        "duration": 11.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "wastedgeneration",
+        "creator": {
+          "name": "wastedgeneration",
+          "id": 3184449
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:149927",
+        "source_id": "pixabay:149927",
+        "provider": "pixabay",
+        "footage_id": "149927",
+        "title": "Pixabay video 149927",
+        "description": "",
+        "tags": "rain, path, street, night",
+        "preview_url": "https://cdn.pixabay.com/video/2023/02/09/149927-797491624_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2023/02/09/149927-797491624_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-149927/",
+        "duration": 9.0,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Danishsiddiqui",
+        "creator": {
+          "name": "Danishsiddiqui",
+          "id": 33468163
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:53902",
+        "source_id": "pixabay:53902",
+        "provider": "pixabay",
+        "footage_id": "53902",
+        "title": "Pixabay video 53902",
+        "description": "",
+        "tags": "traffic, city traffic, drone, transportation, crowd, driving, megalopolis, city, street, urban, car, sun, evening, sunset, schaffhausen, switzerland, live wallpaper",
+        "preview_url": "https://cdn.pixabay.com/video/2020/10/31/53902-476396222_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/10/31/53902-476396222_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-53902/",
+        "duration": 5.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "xat-ch",
+        "creator": {
+          "name": "xat-ch",
+          "id": 12531001
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:57770",
+        "source_id": "pixabay:57770",
+        "provider": "pixabay",
+        "footage_id": "57770",
+        "title": "Pixabay video 57770",
+        "description": "",
+        "tags": "chinatown, street market, chinese, shopping street, traditional, colorful streets, shopping",
+        "preview_url": "https://cdn.pixabay.com/video/2020/11/29/57770-486809739_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/11/29/57770-486809739_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-57770/",
+        "duration": 13.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Close-UpStock",
+        "creator": {
+          "name": "Close-UpStock",
+          "id": 18521081
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:5278",
+        "source_id": "pixabay:5278",
+        "provider": "pixabay",
+        "footage_id": "5278",
+        "title": "Pixabay video 5278",
+        "description": "A couple with umbrellas walks along a rainy night street glowing with colorful neon reflections.",
+        "tags": "rain, rainy night, street, wet pavement, reflection, puddle, umbrella, silhouette, pedestrian, couple, walking, city, night, neon light, colorful, car, urban, rainfall, backlight, gesture",
+        "preview_url": "https://cdn.pixabay.com/video/2016/09/14/5278-182817488_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/09/14/5278-182817488_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-5278/",
+        "duration": 61.0,
+        "width": 1840,
+        "height": 1034,
+        "orientation": "horizontal",
+        "author": "waiguobox",
+        "creator": {
+          "name": "waiguobox",
+          "id": 2405726
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3627",
+        "source_id": "pixabay:3627",
+        "provider": "pixabay",
+        "footage_id": "3627",
+        "title": "Pixabay video 3627",
+        "description": "People walk along a busy city street, filmed at pavement level with a focus on feet and shoes.",
+        "tags": "shoe, sneaker, sandal, foot, leg, pedestrian, crowd, walking, street, sidewalk, pavement, city, urban, stroller, wheel, market, shopping, low-angle, close-up, movement, everyday-life",
+        "preview_url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3627/",
+        "duration": 16.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:107195",
+        "source_id": "pixabay:107195",
+        "provider": "pixabay",
+        "footage_id": "107195",
+        "title": "Pixabay video 107195",
+        "description": "Shanghai at night",
+        "tags": "harbor, city, street, shanghai",
+        "preview_url": "https://cdn.pixabay.com/video/2022/02/09/107195-678157265_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/02/09/107195-678157265_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-107195/",
+        "duration": 17.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "Ancrr",
+        "creator": {
+          "name": "Ancrr",
+          "id": 25495148
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:21118",
+        "source_id": "pixabay:21118",
+        "provider": "pixabay",
+        "footage_id": "21118",
+        "title": "Pixabay video 21118",
+        "description": "Night traffic in Seoul seen from above, with light trails along a busy urban road.",
+        "tags": "Seoul, South Korea, night, city, traffic, car, street, road, aerial, light-trail, time-lapse, long-exposure, urban, building, downtown, illumination, transportation, cityscape, vehicle, evening",
+        "preview_url": "https://cdn.pixabay.com/video/2019/02/01/21118-315137091_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/02/01/21118-315137091_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21118/",
+        "duration": 6.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3134",
+        "source_id": "pixabay:3134",
+        "provider": "pixabay",
+        "footage_id": "3134",
+        "title": "Pixabay video 3134",
+        "description": "Nighttime cityscape with illuminated skyscrapers and a busy street.",
+        "tags": "city, night, cityscape, skyline, skyscraper, high-rise, office building, downtown, urban, architecture, street, traffic, vehicle, streetlight, window light, business district, evening, illuminated, elevated view, nighttime",
+        "preview_url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3134/",
+        "duration": 54.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Life-Of-Vids",
+        "creator": {
+          "name": "Life-Of-Vids",
+          "id": 1282862
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:21116",
+        "source_id": "pixabay:21116",
+        "provider": "pixabay",
+        "footage_id": "21116",
+        "title": "Pixabay video 21116",
+        "description": "A Seoul intersection glows at night with festive lights and traffic trails.",
+        "tags": "Seoul, South Korea, city, street, night, intersection, traffic, car, vehicle, light trail, neon, skyscraper, crosswalk, pedestrian crossing, urban, festive light, holiday decoration, billboard, long exposure, motion blur",
+        "preview_url": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21116/",
+        "duration": 7.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:28889",
+        "source_id": "pixabay:28889",
+        "provider": "pixabay",
+        "footage_id": "28889",
+        "title": "Pixabay video 28889",
+        "description": "Pedestrians walk along busy Lord Street, a shopping street in Liverpool.",
+        "tags": "Liverpool, Lord Street, pedestrian street, shopping street, city, urban, England, United Kingdom, architecture, storefront, building, pedestrian, crowd, walking, stroller, retail, tourism, overcast, paved street, street scene",
+        "preview_url": "https://cdn.pixabay.com/video/2019/11/08/28889-372617786_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/11/08/28889-372617786_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-28889/",
+        "duration": 31.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "pauldaley1977",
+        "creator": {
+          "name": "pauldaley1977",
+          "id": 10215152
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:21115",
+        "source_id": "pixabay:21115",
+        "provider": "pixabay",
+        "footage_id": "21115",
+        "title": "Pixabay video 21115",
+        "description": "A city bus passes along a busy street, creating a pronounced motion blur.",
+        "tags": "bus, city bus, public transport, city traffic, city, street, road, traffic, vehicle, movement, motion blur, speed, passing, blue, white, cityscape, transit, transportation, commute, urban infrastructure",
+        "preview_url": "https://cdn.pixabay.com/video/2019/02/01/21115-315137069_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2019/02/01/21115-315137069_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-21115/",
+        "duration": 6.0,
+        "width": 2560,
+        "height": 1440,
+        "orientation": "horizontal",
+        "author": "RafterJr72",
+        "creator": {
+          "name": "RafterJr72",
+          "id": 11468402
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:136554",
+        "source_id": "pixabay:136554",
+        "provider": "pixabay",
+        "footage_id": "136554",
+        "title": "Pixabay video 136554",
+        "description": "",
+        "tags": "cars, street, traffic, city, entertainment",
+        "preview_url": "https://cdn.pixabay.com/video/2022/10/26/136554-764417387_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/10/26/136554-764417387_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-136554/",
+        "duration": 12.0,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "Ure\u00f1aFilms",
+        "creator": {
+          "name": "Ure\u00f1aFilms",
+          "id": 22044723
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:143",
+        "source_id": "pixabay:143",
+        "provider": "pixabay",
+        "footage_id": "143",
+        "title": "Pixabay video 143",
+        "description": "Pedestrians walk along a city street past traffic and historic buildings in black and white.",
+        "tags": "pedestrian, city street, city, urban, walking, street crossing, car, traffic, low angle, black-and-white, monochrome, building, historic architecture, sidewalk, roadway, crowd, passerby, downtown, street life, motion blur, documentary, vehicle, public space",
+        "preview_url": "https://cdn.pixabay.com/video/2015/08/08/143-135737226_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2015/08/08/143-135737226_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-143/",
+        "duration": 13.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:86746",
+        "source_id": "pixabay:86746",
+        "provider": "pixabay",
+        "footage_id": "86746",
+        "title": "Pixabay video 86746",
+        "description": "",
+        "tags": "rain, sidewalk, storm, floor, tiles, thunderstorm, wet, street, city, scenic, urban",
+        "preview_url": "https://cdn.pixabay.com/video/2021/08/29/86746-594416971_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2021/08/29/86746-594416971_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-86746/",
+        "duration": 20.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "Kmeel_com",
+        "creator": {
+          "name": "Kmeel_com",
+          "id": 5075826
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:45686",
+        "source_id": "pixabay:45686",
+        "provider": "pixabay",
+        "footage_id": "45686",
+        "title": "Pixabay video 45686",
+        "description": "",
+        "tags": "street, man, worker, vietnam, life",
+        "preview_url": "https://cdn.pixabay.com/video/2020/07/27/45686-446485357_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2020/07/27/45686-446485357_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-45686/",
+        "duration": 29.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "bianhpro1st",
+        "creator": {
+          "name": "bianhpro1st",
+          "id": 17236998
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:127690",
+        "source_id": "pixabay:127690",
+        "provider": "pixabay",
+        "footage_id": "127690",
+        "title": "Pixabay video 127690",
+        "description": "",
+        "tags": "road, street, crowd, people, urban, city",
+        "preview_url": "https://cdn.pixabay.com/video/2022/08/12/127690-739144743_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2022/08/12/127690-739144743_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-127690/",
+        "duration": 18.0,
+        "width": 3840,
+        "height": 2160,
+        "orientation": "horizontal",
+        "author": "u_1p3mkvqzd2",
+        "creator": {
+          "name": "u_1p3mkvqzd2",
+          "id": 29227387
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      },
+      {
+        "candidate_id": "pixabay:3175",
+        "source_id": "pixabay:3175",
+        "provider": "pixabay",
+        "footage_id": "3175",
+        "title": "Pixabay video 3175",
+        "description": "Busy Indian street with cycle rickshaws, pedestrians and street vendors.",
+        "tags": "India, urban street, street market, cycle rickshaw, auto rickshaw, bicycle, pedestrian, street vendor, produce cart, fruit, shop, storefront, traffic, vehicle, crowd, motion blur, daylight, documentary, public transport, Devanagari script, city life",
+        "preview_url": "https://cdn.pixabay.com/video/2016/05/12/3175-166339863_tiny.mp4",
+        "download_url": "https://cdn.pixabay.com/video/2016/05/12/3175-166339863_large.mp4",
+        "source_url": "https://pixabay.com/videos/id-3175/",
+        "duration": 16.0,
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "author": "Coverr-Free-Footage",
+        "creator": {
+          "name": "Coverr-Free-Footage",
+          "id": 1281706
+        },
+        "licence": "Pixabay Content License",
+        "license_info": {
+          "name": "Pixabay Content License",
+          "url": "https://pixabay.com/service/license-summary/"
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "text": "Footage from Pixabay",
+          "url": "https://pixabay.com"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": []
+      }
+    ]
+  },
+  {
+    "provider": "coverr",
+    "query": "mumbai rain window",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "india rainy street",
+    "candidates": []
+  },
+  {
+    "provider": "coverr",
+    "query": "kolkata street",
+    "candidates": []
+  }
+]

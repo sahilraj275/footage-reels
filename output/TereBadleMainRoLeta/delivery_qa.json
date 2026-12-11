@@ -1,0 +1,10 @@
+{
+  "video_frames": 1236,
+  "size": "1080x1920",
+  "fps": 30,
+  "container_seconds": "41.200000",
+  "audio_seconds": "41.170385",
+  "video_bit_rate": "9014520",
+  "audio_packets_identical_to_master": true,
+  "audio_packet_hash": "SHA256=56f4d8e807c7b1eef950ed08d23bcf8699f677f6f31c19c3a74cbc2c025a86a1"
+}

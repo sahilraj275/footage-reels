@@ -1,0 +1,6 @@
+JabChaliSardHawa_render
+  frame0: brightness 37, contrast 31, colourfulness 36
+  motion: first 1 s 2.5%  |  first 3 s 7.6%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  FAIL: almost nothing moves in the first second (2.5% of pixels/frame)
+  sheet: C:\footage-reels\output\JabChaliSardHawa\qa_master\JabChaliSardHawa_render_hook.jpg

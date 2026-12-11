@@ -1,0 +1,12 @@
+{
+  "compared": {
+    "street.2-1.2": "Passenger movement already visible at frame0, dark canopy separates opening lyric from autos; strongest readable ordinary night composition.",
+    "Kolkata.2-1.2": "Immediate scooter/light movement but overhead decorations compete with opening line; better second scene with lower text.",
+    "sea.2-1.2": "Gentle ripples and haze better for Tum se hi than a stronger action opening.",
+    "shore.3-1.3": "Beautiful waves, but bright sky/city more suitable for lingering warm ending."
+  },
+  "selected_source": "pexels:34759747",
+  "source_in": 0.2,
+  "reason": "Best joint lyric readability, immediate actual movement and ordinary Indian setting; no retention guarantee.",
+  "method": "Actual source opening samples plus composed phone comparison"
+}

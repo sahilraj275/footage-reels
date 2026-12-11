@@ -1,0 +1,26 @@
+{
+  "request": "Prior smaller-file preference; current final lyric video and Drive sync authorization",
+  "interpretation": "smaller file size, full duration retained",
+  "original_bytes": 32175849,
+  "small_bytes": 14647246,
+  "reduction_percent": 54.5,
+  "file": "C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_WideTravel_SMALL.mp4",
+  "sha256": "5241d8d6a0080805a08d85cd9956b4520da8d63c1aa89d07c71d32af93f05b88",
+  "checks": {
+    "1080x1920": true,
+    "fps30": true,
+    "frames829": true,
+    "bt709": true,
+    "complete_decode": true,
+    "identical_complete_audio_packets": true,
+    "smaller_than_original": true
+  },
+  "technical_status": "PASSED",
+  "manual_status": "PASSED",
+  "video_duration": "27.633333",
+  "audio_duration": "27.609932",
+  "audio_start_time": "0.000000",
+  "encoding": "4Mbps two-pass x264 medium/film; copied checked AAC audio",
+  "scope": "Compact alternative honoring the prior smaller-file preference; original9Mbps upload and shared generation settings unchanged",
+  "manual_observations": "Actually reviewed6encoded phone frames and18motion tiles; lyric readability and natural movement preserved, no conspicuous compression artifacts. Complete audio packets identical."
+}

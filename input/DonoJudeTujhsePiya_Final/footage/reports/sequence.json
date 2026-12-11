@@ -1,0 +1,52 @@
+{
+  "sequence_id": "308aea6c3099fc945f12471761a3d1539fc19379b147609461c2d5e1bdf5e7f9",
+  "status": "ready_for_user_clip_approval",
+  "errors": [],
+  "warnings": [],
+  "selected": [
+    {
+      "shot_id": "S01",
+      "candidate_id": "pixabay:370552",
+      "score": 93
+    },
+    {
+      "shot_id": "S02",
+      "candidate_id": "pixabay:375838",
+      "score": 88
+    },
+    {
+      "shot_id": "S03",
+      "candidate_id": "pexels:15232112",
+      "score": 96
+    },
+    {
+      "shot_id": "S04",
+      "candidate_id": "pixabay:153976",
+      "score": 92
+    }
+  ],
+  "editorial_review_template": {
+    "sequence_id": "308aea6c3099fc945f12471761a3d1539fc19379b147609461c2d5e1bdf5e7f9",
+    "reviewer": "",
+    "checks": {
+      "atmosphere": null,
+      "colour_temperature": null,
+      "emotional_progression": null,
+      "scene_connections": null,
+      "quality": null,
+      "repetition": null,
+      "lyric_framing": null
+    },
+    "notes": {
+      "atmosphere": "",
+      "colour_temperature": "",
+      "emotional_progression": "",
+      "scene_connections": "",
+      "quality": "",
+      "repetition": "",
+      "lyric_framing": ""
+    },
+    "warning_resolutions": {}
+  },
+  "note": "Selection report only. Does not modify picks, render, deliver, or imply user approval."
+}

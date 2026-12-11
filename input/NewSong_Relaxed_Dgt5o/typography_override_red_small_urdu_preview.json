@@ -1,0 +1,37 @@
+{
+  "version": "4.0.0-preview",
+  "date": "2026-12-10",
+  "scope": "Original red with small thinner Urdu preview",
+  "authorization": "User rejected wine and requested original red while retaining smaller thinner Urdu, with review.",
+  "roman": {
+    "font": "Bebas Neue",
+    "rgb": [
+      180,
+      8,
+      8
+    ],
+    "hex": "#B40808",
+    "opacity": 0.9,
+    "cap_height_px": 210
+  },
+  "urdu": {
+    "font": "Noto Nastaliq Urdu",
+    "size": 64,
+    "weight": 400,
+    "thinning_base": 0.35,
+    "thinning_eroded": 0.65,
+    "thinning": "0.35 alpha +0.65 eroded alpha;3x3kernel; retain original alpha to preserve fine joins/dots",
+    "colour": "warm white"
+  },
+  "preserved": [
+    "source bytes and order",
+    "trims,speed,crops",
+    "audio and lyric onsets",
+    "Roman size,font",
+    "white Urdu colour",
+    "text positions,animations,loop",
+    "grade,gamma,push,watermark",
+    "1080x1920/30fps/direct9Mbps2pass upload"
+  ],
+  "shared_default_changed": false
+}

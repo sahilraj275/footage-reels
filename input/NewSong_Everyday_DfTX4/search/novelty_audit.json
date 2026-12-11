@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "checks": {
+    "37771386": [],
+    "250847": [],
+    "19231459": [],
+    "14017665": []
+  },
+  "previous_reel": "NewSong_PhoneUnique_DgacO",
+  "rejected_previous_subjects": [
+    "hand in sunlight",
+    "two pigeons",
+    "garden swing",
+    "green bus seat/window",
+    "sunlit stairs",
+    "porch chime",
+    "rooftop cloud/sunset/moon montage"
+  ],
+  "library_review_basis": "Actual eight library sheets and twelve unused source stills inspected earlier in this session, with saved contact sheet in NewSong_PhoneUnique_DgacO/search/library_audit.jpg. Current catalog233checked. Unused library curtain/rain/bridge options repeat familiar families; library-aisle846is landscape (native check required) and new portrait alternatives preferred. No library source chosen for this request for unique scenes.",
+  "provider_rejects": [
+    "pixabay177315: detached open bridge/sky view repeats landscape family; actual preview inspected",
+    "pixabay86867: metadata describes woman working/drinking; not chosen for place-based memory arc. No actual visual rejection or approval claimed.",
+    "pixabay227567: already used shoreline source",
+    "Coverr zero matching results in six concrete searches"
+  ],
+  "limits": "Source ID novelty within saved project/catalog records is not a claim of global exclusivity; phone appearance is not recording-device verification."
+}

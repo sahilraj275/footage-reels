@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "configuration_version": "2026-12-06.1",
+  "canonical_instructions": "AGENTS.md",
+  "claude_import": "@AGENTS.md",
+  "documents": {
+    "visual_style": "docs/VISUAL_STYLE.md",
+    "footage_workflow": "docs/FOOTAGE_WORKFLOW.md",
+    "video_generation": "docs/VIDEO_GENERATION.md",
+    "implementation_status": "docs/IMPLEMENTATION_STATUS.md",
+    "project_history": "docs/PROJECT_HISTORY.md"
+  },
+  "configurations": {
+    "visual": {
+      "path": "engine/footage/profiles/REAL_WORLD_CINEMATIC.json",
+      "version": "1"
+    },
+    "providers": {
+      "path": "engine/footage/provider_settings.json",
+      "version": "1.0.0"
+    },
+    "generation": {
+      "path": "config/VIDEO_GENERATION.json",
+      "version": "1.0.0"
+    },
+    "references": {
+      "path": "references/manifest.json",
+      "version": "1.0.0"
+    }
+  },
+  "selection": {
+    "rank_order": [
+      "score_descending",
+      "candidate_id_ascending"
+    ],
+    "retrieval_order": [
+      "retrieval_priority_descending",
+      "candidate_id_ascending"
+    ],
+    "reuse_saved_approved_selection": true,
+    "library_first": true,
+    "manual_provider": "manual_pexels",
+    "automated_provider_order_from": "providers.provider_order"
+  },
+  "manual_fallback": {
+    "directory": "footage/manual",
+    "filename_pattern": "shot_{number:02}.mp4",
+    "manifest": "sources.csv",
+    "search_base_url": "https://www.pexels.com/search/videos/",
+    "queries_per_missing_shot": 3,
+    "api_allowed": false,
+    "scraping_allowed": false,
+    "visual_review_required": true
+  },
+  "persistence": {
+    "state": "footage/progress.json",
+    "configuration_snapshot": "footage/configuration/manifest.json",
+    "renderer_contract": "footage/render.json",
+    "render_input_manifest": "footage/render_inputs.json",
+    "resume_configuration_policy": "reuse_frozen_snapshot; reject_overrides",
+    "legacy_state_policy": "adopt_matching_plan_profile_without_reselection",
+    "shot_statuses": [
+      "PENDING",
+      "SEARCHING_PIXABAY",
+      "SEARCHING_COVERR",
+      "AWAITING_VISUAL_VERIFICATION",
+      "APPROVED",
+      "MISSING_FOOTAGE",
+      "MANUAL_FOOTAGE_RECEIVED",
+      "REJECTED"
+    ]
+  },
+  "search": {
+    "min_variations": 3,
+    "max_variations": 5,
+    "max_query_words": 9,
+    "abstract_terms": [
+      "heartbreak",
+      "loneliness",
+      "lonely",
+      "sadness",
+      "sad",
+      "nostalgia",
+      "nostalgic",
+      "emotion",
+      "romantic",
+      "melancholy",
+      "melancholic",
+      "love",
+      "memories",
+      "longing"
+    ],
+    "abstract_phrases": [
+      "broken heart",
+      "missing someone",
+      "missing you"
+    ]
+  }
+}

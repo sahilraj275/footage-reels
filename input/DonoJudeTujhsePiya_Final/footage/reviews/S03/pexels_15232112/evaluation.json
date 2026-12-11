@@ -1,0 +1,219 @@
+{
+  "candidate_id": "pexels:15232112",
+  "source_id": "pexels:15232112",
+  "shot_id": "S03",
+  "shot_fingerprint": "64977f51072cba6f66d7b4e47628fe95a45bec3ad3cdfffb8ceb1ef48ef0d897",
+  "candidate": {
+    "candidate_id": "pexels:15232112",
+    "source_id": "pexels:15232112",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\rain_water\\rain_water_boat-on-a-lake-between-old-houses-cloudy-sky-day_pexels15232112.mp4",
+    "md5": "e93dbee250e8f729661338b753ca18d7",
+    "width": 1080,
+    "height": 1920,
+    "duration": 18.866667,
+    "tags": "",
+    "description": "boat on a lake between old houses, cloudy sky, day",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://www.pexels.com/video/15232112/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "",
+    "source_provider": "library",
+    "sha256": "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "boat",
+      "houses",
+      "lake"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 13.0,
+    "visual_score": null
+  },
+  "score": 96,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\library\\rain_water\\rain_water_boat-on-a-lake-between-old-houses-cloudy-sky-day_pexels15232112.mp4",
+    "clip_sha256": "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+    "shot_id": "S03",
+    "shot_fingerprint": "64977f51072cba6f66d7b4e47628fe95a45bec3ad3cdfffb8ceb1ef48ef0d897",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 18.866667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 9.18,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\00_context.jpg",
+        "sha256": "38b73cb591cae318674c121a34cd639a4c4cf08f45119bac051563b76b500b04",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\00_crop.jpg",
+        "sha256": "38b73cb591cae318674c121a34cd639a4c4cf08f45119bac051563b76b500b04",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\01_context.jpg",
+        "sha256": "0a9989d8c4adba056585c7389cb6535428a05bbf908d35bf7ee3a7e4704cb8a8",
+        "time": 2.3125
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\01_crop.jpg",
+        "sha256": "0a9989d8c4adba056585c7389cb6535428a05bbf908d35bf7ee3a7e4704cb8a8",
+        "time": 2.3125
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\02_context.jpg",
+        "sha256": "ac79c47950b294a97cd596e83a7e0d932918c928df5eaf3c23246ab94653a581",
+        "time": 4.585
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\02_crop.jpg",
+        "sha256": "ac79c47950b294a97cd596e83a7e0d932918c928df5eaf3c23246ab94653a581",
+        "time": 4.585
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\03_context.jpg",
+        "sha256": "50cbb7cc540ec72679ff0adb935e90ef927cf1aba6deb96fa8ecb377cabf6abe",
+        "time": 6.8575
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\03_crop.jpg",
+        "sha256": "50cbb7cc540ec72679ff0adb935e90ef927cf1aba6deb96fa8ecb377cabf6abe",
+        "time": 6.8575
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\04_context.jpg",
+        "sha256": "97f3384cb12abc84cbcc51a255722a43a926f84d179ae0d9b8e1f006374e5f16",
+        "time": 9.13
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\04_crop.jpg",
+        "sha256": "97f3384cb12abc84cbcc51a255722a43a926f84d179ae0d9b8e1f006374e5f16",
+        "time": 9.13
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\motion.jpg",
+      "sha256": "7b08e4678356910647159b99414921ac30a4b3cd1c47d59d9b2cf7f4d7ca6b88",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S03\\pexels_15232112\\frames.jpg",
+      "sha256": "fcd6c591a80573b763849cb0b98740367a707274437d62dde05ebc51d5b641db"
+    },
+    "statistics": {
+      "luminance": 0.5295,
+      "temperature": -0.0465,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0738,
+      "lyric_edge_density": 0.0995,
+      "sampled_motion_difference": 0.0168
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "528632a32e9a26a92827ce150969f4cf5404c9c73c65c11b401acdbed07288b8"
+  },
+  "review": {
+    "evidence_id": "528632a32e9a26a92827ce150969f4cf5404c9c73c65c11b401acdbed07288b8",
+    "clip_sha256": "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+    "shot_fingerprint": "64977f51072cba6f66d7b4e47628fe95a45bec3ad3cdfffb8ceb1ef48ef0d897",
+    "reviewer": "Codex actual context/crop/ordered-motion review plus13 rendered phone-size lyric stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 34,
+      "reference_similarity": 24,
+      "emotional_relevance": 15,
+      "composition": 14,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Real boat-passenger viewpoint; boatman rowing with coherent boat/house/water parallax. Full9.18s context/motion reviewed.",
+      "reference_similarity": "Natural human travel, light and setting; exact source from user-approved moving preview.",
+      "emotional_relevance": "Wide mountain/cloud/travel world supports warm devotion and explicit user feedback.",
+      "composition": "Actual10.4/12.6/14.8/17.3s phone stills: pair rows in large sky clear of boatman/houses.",
+      "framing_motion": "Full reviewed duration, native vertical crop, speed1; no added zoom/loop/artificial movers or close-ups."
+    },
+    "notes": "Final+sync authorized after four-source preview. Actually inspected five context/crop pairs and18 ordered temporal samples per source,13 lyric phone stills; corrected Mohabbat position rechecked. Full27.609932s source audio retained. No unverified Kashmir location claim."
+  },
+  "scores": {
+    "authenticity": 34,
+    "reference_similarity": 24,
+    "emotional_relevance": 15,
+    "composition": 14,
+    "framing_motion": 9
+  }
+}

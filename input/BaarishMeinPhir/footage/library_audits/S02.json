@@ -1,0 +1,42 @@
+{
+  "shot_id": "S02",
+  "shot_fingerprint": "4426646a6d5ffdb523cc588c2e0681ccef95516bf4c11da5d260169a3757401d",
+  "catalog_sha256": "3325a446ed5125692e61e9fac47ad79f68e511dc30e9b735165795903f4ae855",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "OpenAI Codex, actual library sheets plus selected interval evidence, 2026-12-06",
+  "approved_index_fingerprint": "absent",
+  "inspected_sheets": [
+    "3c76612c31eb6c30e0e8c0d2cf32a2b569758ef233461554098a059cb660b08f"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "3c76612c31eb6c30e0e8c0d2cf32a2b569758ef233461554098a059cb660b08f"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:134053": "Contact sheet: railing and soft greenery; plausible alternate, but 134054 adds visible ledge/ripple action. No separate interval approval claimed.",
+    "pixabay:134054": "Actually inspected S02 exact five context/crop frames and three ordered motion bursts; selected for drops, ledge ripples and an ordinary balcony viewpoint.",
+    "pixabay:134055": "Contact sheet: wider railing and distant hills; less intimate than the selected ledge. No interval approval claimed.",
+    "pixabay:172759": "Contact sheet: bright green leaf close-up; lacks the darker balcony/table context needed for this shot.",
+    "pixabay:189189": "Contact sheet: isolated purple-lit glass drops with little everyday context; not preferred to the contextual evening window.",
+    "pixabay:189290": "Contact sheet: purple/black isolated drops; fails the personal environmental direction.",
+    "pixabay:94680": "Contact sheet: bright daylight glass; weaker evening continuity than 263333. No interval approval claimed.",
+    "pixabay:367164": "Contact sheet: open river/bridge at dusk, rather than a rain-covered home window. Filename is misleading."
+  },
+  "required_candidate_ids": [
+    "pixabay:134053",
+    "pixabay:134054",
+    "pixabay:134055",
+    "pixabay:172759",
+    "pixabay:189189",
+    "pixabay:189290",
+    "pixabay:94680",
+    "pixabay:367164"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit.",
+  "coverage_reason": "Selected local candidate passes the separate actual interval/crop/motion review. No online search or false remaining-gap audit is needed. Notes explicitly distinguish contact-sheet triage from interval approval.",
+  "selected_interval_reviews": "input\\BaarishMeinPhir\\footage\\reviews\\S02"
+}

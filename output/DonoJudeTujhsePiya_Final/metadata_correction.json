@@ -1,0 +1,33 @@
+{
+  "operation": "Lossless H264 VUI/container metadata correction",
+  "input_sha256": "57ec6dea4f77afb61f4cb2d3f527a4f967e5fed24cca4c4e11aa501d346ecf36",
+  "output_sha256": "60029079615daf8c1cb23a8456456e30f21ea11076e2d627794f9604e609fcb6",
+  "backup": "C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_Final_before_metadata_57ec6dea4f.mp4",
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-threads",
+    "2",
+    "-i",
+    "C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_Final_render.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c",
+    "copy",
+    "-bsf:v",
+    "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_Final_metadata_fixed.mp4"
+  ]
+}

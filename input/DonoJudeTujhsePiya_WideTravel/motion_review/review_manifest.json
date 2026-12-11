@@ -1,0 +1,95 @@
+{
+  "status": "PENDING_USER_FOOTAGE_APPROVAL",
+  "purpose": "12-second silent four-source direction review, not final song video",
+  "original_audio_unchanged": true,
+  "audio_in_preview": false,
+  "dimensions": [
+    540,
+    960
+  ],
+  "fps": 30,
+  "frames": 360,
+  "sources": [
+    {
+      "shot_id": "S01",
+      "source_id": "pixabay:370552",
+      "source_url": "https://pixabay.com/videos/id-370552/",
+      "creator": "Jacko-007",
+      "source": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_370552.mp4",
+      "source_sha256": "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b",
+      "in_point": 0.0,
+      "review_seconds": 3.0,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "evidence_id": "31365589b6afc29bc2b40cc0512f9943359ff27cec347ba2f4ce02af2e77e9ed",
+      "review_title": "Clouds over green mountains"
+    },
+    {
+      "shot_id": "S02",
+      "source_id": "pixabay:375838",
+      "source_url": "https://pixabay.com/videos/id-375838/",
+      "creator": "Matthias_Groeneveld",
+      "source": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_375838.mp4",
+      "source_sha256": "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b",
+      "in_point": 0.0,
+      "review_seconds": 3.0,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "5ce689b4670811aed4fa16bf3667140ce10af0657f8fdc3a983656b9391f2dba",
+      "review_title": "A traveller's valley view"
+    },
+    {
+      "shot_id": "S03",
+      "source_id": "pexels:15232112",
+      "source_url": "https://www.pexels.com/video/15232112/",
+      "creator": "(user download)",
+      "source": "C:\\footage-reels\\library\\rain_water\\rain_water_boat-on-a-lake-between-old-houses-cloudy-sky-day_pexels15232112.mp4",
+      "source_sha256": "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+      "in_point": 0.0,
+      "review_seconds": 3.0,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "78aee94ba1e8522cc10b50113ca4dcc194412a10a27c2fd1745458d50b65ad78",
+      "review_title": "From a passenger boat"
+    },
+    {
+      "shot_id": "S06",
+      "source_id": "pixabay:153976",
+      "source_url": "https://pixabay.com/videos/id-153976/",
+      "creator": "adege",
+      "source": "C:\\footage-reels\\library\\rain_water\\rain_water_sun-setting-horizon-sea_pixabay153976.mp4",
+      "source_sha256": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+      "in_point": 0.0,
+      "review_seconds": 3.0,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "evidence_id": "8191e5a41f38f464befecb4bfaad11ca2f9c7b712a3f9bab931583928a3ad87e",
+      "review_title": "Distant ridges and open sky"
+    }
+  ],
+  "location_note": "Kashmir-like visual direction; not all sources filmed in Kashmir. Geographical claims are not made.",
+  "sha256": "d9c082039b5c6b20ed0c80325132298d3a67b668d3014c9198df31e62a59bb2a",
+  "actual_source_review": "Actually inspected five full-context/crop pairs and18motion tiles for each of the four shown sources. Rejected222630 postcard/static-cloud uncertainty and235737 aerial drift. No close-up plants or prior rejected six-shot source included.",
+  "next": "User review of wide real-motion travel direction; afterward confirm complete source sequence and actual shaped lyric overlays before final render.",
+  "preview_status": "TECHNICAL_AND_ACTUAL_ENCODED_VISUAL_REVIEW_PASSED"
+}

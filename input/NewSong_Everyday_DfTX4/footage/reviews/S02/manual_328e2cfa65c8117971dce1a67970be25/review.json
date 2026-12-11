@@ -1,0 +1,51 @@
+{
+  "evidence_id": "bff3c1eff27b916a68f46d8891f2606fa99e8c93e65f4847a587593feacf4eb5",
+  "clip_sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+  "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+  "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Painted boats, ropes, river ripples and changing bird wing positions remain physically coherent.",
+    "reference_similarity": "An ordinary observer at Varanasi river edge, with boat foreground and open sky.",
+    "emotional_relevance": "Soft river light and passing birds keep the tender longing of Mere hain jo woh.",
+    "composition": "Phone preview initially put white Urdu on pale sky; final text moved down over water for improved readability, red Roman retained. Boats remain visible below.",
+    "framing_motion": "Eighteen ordered samples show birds entering/leaving and fluttering naturally with restrained water movement. No time-lapse/aerial view."
+  },
+  "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+}

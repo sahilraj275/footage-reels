@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "configuration_snapshot_id": "6dd21ec6ebce76f7097766a04bbdfcd3dd059b7e9a2dffd533a6b6a006dbee10",
+  "configuration_version": "2026-12-08.1",
+  "plan_fingerprint": "c4913b74a37592eb32b18a4d42176f31590f086225bafa6a1f373f2d5990c0bf",
+  "renderer": "C:\\footage-reels\\engine\\render_namesoftly.py",
+  "renderer_sha256": "a29d050d34d5c27b2b2671f1826eb6fd0baae1462ddcfd4d2e1ec139c267aa17",
+  "audio_sha256": "b57750324647fd1e14ea577070f013b2f7e406a474bcda3f5f13fc6c0abe84e7",
+  "audio_duration_seconds": 15.024717,
+  "frame_count": 451,
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "count_rule": "ceil(audio_duration_seconds * fps)"
+  },
+  "random_seed": 7,
+  "parameters": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "look": "moody_cinema",
+    "seeds": [
+      7
+    ],
+    "flags": {
+      "-v": [
+        "error",
+        "error",
+        "error",
+        "error"
+      ],
+      "-threads": [
+        "2",
+        "2"
+      ],
+      "-filter_threads": [
+        "1"
+      ],
+      "-map": [
+        "0:v:0",
+        "0:v",
+        "1:a"
+      ],
+      "-an": [
+        "-sn"
+      ],
+      "-sn": [
+        "-dn"
+      ],
+      "-dn": [
+        "-vf"
+      ],
+      "-f": [
+        "rawvideo",
+        "rawvideo"
+      ],
+      "-pix_fmt": [
+        "rgb24",
+        "rgb24",
+        "yuv420p"
+      ],
+      "-show_entries": [
+        "format=duration",
+        "stream=width,height"
+      ],
+      "-of": [
+        "csv=p=0",
+        "csv=p=0"
+      ],
+      "-y": [
+        "-threads"
+      ],
+      "-i": [
+        "-"
+      ],
+      "-": [
+        "-i"
+      ],
+      "-vf": [
+        "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+      ],
+      "-c:v": [
+        "libx264"
+      ],
+      "-crf": [
+        "15"
+      ],
+      "-preset": [
+        "slow"
+      ],
+      "-colorspace": [
+        "bt709"
+      ],
+      "-color_primaries": [
+        "bt709"
+      ],
+      "-color_trc": [
+        "bt709"
+      ],
+      "-c:a": [
+        "aac"
+      ],
+      "-b:a": [
+        "256k"
+      ],
+      "-threads:v": [
+        "2"
+      ],
+      "-select_streams": [
+        "v:0"
+      ]
+    },
+    "saved_effects": {
+      "PUSH": 0.07,
+      "SAT": {},
+      "LOOP_OUT": 0.36,
+      "LOOP_IN": 0.2
+    }
+  },
+  "runtime": {
+    "python": "3.10.7",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "Pillow": "11.1.0",
+      "opencv-python": null,
+      "opencv-python-headless": "5.0.0.93",
+      "faster-whisper": "1.2.1"
+    },
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "fonts": {
+      "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+      "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+    },
+    "text_browser": {
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+      "installed_version_directories": [
+        "158.0.4370.61"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 6.12,
+      "candidate_id": "pixabay:216199",
+      "source_id": "pixabay:216199",
+      "source_path": "C:\\footage-reels\\library\\rain_water\\rain_water_sunset-sea_pixabay216199.mp4",
+      "source_sha256": "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c",
+      "in_point": 0.15,
+      "source_end": 6.2700000000000005,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "97f1e0814539e1c2751f8bf919eb39966c46a37482bb25cb2e0cc0572c460a03",
+      "score": 94
+    },
+    {
+      "id": "S02",
+      "start": 6.12,
+      "end": 11.98,
+      "candidate_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+      "source_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+      "source_path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\manual\\shot_02.mp4",
+      "source_sha256": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+      "in_point": 0.15,
+      "source_end": 6.010000000000001,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "002d34e84903f759332e1d6727bde8409aed9ad268309c67268754aada336d62",
+      "score": 92
+    },
+    {
+      "id": "S03",
+      "start": 11.98,
+      "end": 15.024717,
+      "candidate_id": "pixabay:227567",
+      "source_id": "pixabay:227567",
+      "source_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_door-light_pixabay227567.mp4",
+      "source_sha256": "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac",
+      "in_point": 0.15,
+      "source_end": 3.194717,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "cbc50077bf62fc8f8ade4392981f72c8193cb62809898c81885d0fd1434ef6ac",
+      "score": 92
+    }
+  ],
+  "render_inputs_id": "232bb4213178367e4e6729ec10913facdc6fac6eefd77eec6bc3f9fcd633b436"
+}

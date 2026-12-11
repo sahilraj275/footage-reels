@@ -1,0 +1,53 @@
+{
+  "name": "REAL_WORLD_CINEMATIC",
+  "version": 1,
+  "acceptance_threshold": 80,
+  "weights": {
+    "authenticity": 35,
+    "reference_similarity": 25,
+    "emotional_relevance": 15,
+    "composition": 15,
+    "framing_motion": 10
+  },
+  "minimum_crop_width": 1080,
+  "minimum_review_frames": 5,
+  "scoring_anchors": {
+    "authenticity": "30-35: coherent real objects, natural light, ordinary environmental context in all samples; 20-29: weaker evidence. Suspected synthesis always rejects regardless of points.",
+    "reference_similarity": "21-25: grounded intimate perspective, restrained scene and natural imperfections, as in the supplied neighbourhood/vehicle reference. Subject or colour matching alone earns no similarity points.",
+    "emotional_relevance": "12-15: supports this shot's lyric context and story intent without literal illustration; unrelated beautiful footage scores low.",
+    "composition": "12-15: reviewed crop preserves subjects and provides usable space in the planned lyric region across all samples. Check foreground lights and signs, not just a mid-frame thumbnail.",
+    "framing_motion": "8-10: native 1080p or better vertical crop, clear environmental detail, calm continuous sampled movement; no distracting shake, artificial zoom or time compression."
+  },
+  "require_motion_review": true,
+  "source_order": ["library", "pixabay", "coverr", "manual_pexels"],
+  "reference": {
+    "path": "input/VisualReference/reference.mp4",
+    "sha256": "c38e4641b9faeeb52e9fc59153544203ea8240c0d98a78feb25c93389f7f65ae",
+    "calibration": "reports/footage_intelligence/reference_calibration.json",
+    "principles": [
+      "Ground celestial subjects in visible wires, roofs, trees or a shoreline; no space imagery.",
+      "Prefer an ordinary person's eye level, looking up, or view from inside a vehicle.",
+      "Natural exposure imperfections and gentle camera movement are compatible with the look.",
+      "Keep simple areas available for lyrics; preserve the fixed watermark space at y=0.766.",
+      "Match intimacy, physical plausibility and restraint, not the reference's exact subjects or colours."
+    ],
+    "exclusions": "Benchmark has lyrics, a creator handle and 720p compression. These are not acceptable source-clip attributes."
+  },
+  "hard_reject_patterns": {
+    "synthetic": ["\\bai[ -]?generated\\b", "\\bai\\b", "\\bgenerative ai\\b", "\\bartificial intelligence\\b", "\\bcgi\\b", "\\b3d\\b", "\\b(synthetic|computer[ -]generated|vfx|visual effects|artificial particles)\\b", "\\b(render|rendered|rendering|animation|animated|motion graphics|digital art)\\b"],
+    "space_fantasy": ["\\b(galax(y|ies)|nebula(e)?|outer space|solar system|exoplanet|spacecraft|fantasy|surreal|sci[ -]?fi|cyberpunk)\\b", "\\b(milky way|astrophotography|telescope|astronomical)\\b", "\\b(planet|planets)\\b"],
+    "drone_timelapse": ["\\b(drone|aerial|hyperlapse|timelapse)\\b", "\\btime[ -]lapse\\b"],
+    "commercial_studio": ["\\b(corporate|promotional|product showcase|studio lighting|black background|green screen|isolated object)\\b"],
+    "embedded_branding": ["\\b(watermark|watermarked|embedded text|company logo|brand logo)\\b"]
+  },
+  "personal_context_terms": ["window", "windshield", "street", "roof", "rooftop", "wires", "balcony", "table", "home", "hand", "shore", "train", "bus", "car", "lamp", "residential", "pov"],
+  "query_stopwords": ["a", "an", "the", "of", "on", "in", "at", "from", "through", "behind", "above", "over", "with", "and", "by", "to"],
+  "sequence": {
+    "max_luminance_jump": 0.42,
+    "max_temperature_jump": 0.28,
+    "max_quality_score_drop": 18,
+    "require_editorial_review": true
+  },
+  "grading_policy": "Song-specific source lighting and palette. This profile never modifies engine/looks.py or any render settings.",
+  "review_policy": "Metadata and image statistics are not authenticity verification. An identified human or an available vision-capable agent must actually inspect evidence. Uncertainty blocks approval. No external AI API is used."
+}

@@ -1,0 +1,29 @@
+Tum Se Hi - 35.8s - shortlist only
+
+Romantic city evening into quiet water. Opening phrase: Shor mein khamoshi hai / Thodi si behoshi hai / Tum se hi. Recording performer/version unverified. Remaining sung content/tail not reliably transcribed.
+
+1. Bustling Night Street in Urban India
+https://www.pexels.com/video/bustling-night-street-in-urban-india-34759747/
+Native portrait 2160x3840, page duration 11s. library.
+Provisional opener; existing library reuse from AashiqDil/TuBhiTadpe, not the immediately preceding reel.
+Source description explicitly identifies urban India; source tags Indian Street and India Street. Exact city unverified.
+
+2. Enchanting Christmas Lights on Kolkata Streets
+https://www.pexels.com/video/enchanting-christmas-lights-on-kolkata-streets-35314761/
+Native portrait 2160x3840, page duration 10s. online.
+Fresh street-light scene; warmer emotional bridge from everyday city noise.
+Source title and description explicitly identify Kolkata; original indexed tags include India and Eastern India.
+
+3. Sunset Over Mumbai's Iconic Coastline
+https://www.pexels.com/video/sunset-over-mumbai-s-iconic-coastline-28955423/
+Native portrait 2160x3840, page duration 24s. online.
+Fresh city-to-water transition; use only if actual motion is real-time and natural.
+Source title and description explicitly identify Mumbai skyline/coastline; linked preview filename includes Bandra Worli Sea Link.
+
+4. Sunset Sea View | Mumbai
+https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/
+Native portrait 2160x3840, page duration 11s. online.
+Fresh quiet closer, or alternative to the other waterfront scene if two sea views feel repetitive.
+Source title Mumbai and description explicitly identify Mumbai's coast.
+
+All linked stills inspected. Full motion, exact source intervals and composed phone lyric readability remain unverified. Provisional opener only. No render or delivery requested/performed.

@@ -1,0 +1,6 @@
+{"at": "2026-12-07T12:22:45.461366+00:00", "stage": "media_rejected", "shot_id": "S01", "candidate_id": "pexels:19765526", "reasons": ["insufficient_duration"]}
+{"at": "2026-12-07T16:08:53.139131+00:00", "stage": "evidence_ready", "shot_id": "S01", "candidate_id": "pexels:19765526", "folder": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526"}
+{"at": "2026-12-07T16:09:28.535652+00:00", "stage": "visual_evaluation", "shot_id": "S01", "candidate_id": "pexels:19765526", "status": "eligible_for_selection", "score": 92, "reasons": ["visually_reviewed_above_threshold"]}
+{"at": "2026-12-07T16:10:12.197814+00:00", "stage": "evidence_ready", "shot_id": "S01", "candidate_id": "pixabay:367601", "folder": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pixabay_367601"}
+{"at": "2026-12-07T16:10:41.641283+00:00", "stage": "evidence_ready", "shot_id": "S01", "candidate_id": "pixabay:63970", "folder": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pixabay_63970"}
+{"at": "2026-12-07T16:10:41.711278+00:00", "stage": "shot_approved", "shot_id": "S01", "candidate_id": "pexels:19765526", "score": 92}

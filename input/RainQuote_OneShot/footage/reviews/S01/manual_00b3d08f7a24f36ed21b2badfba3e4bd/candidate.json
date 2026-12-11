@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:00b3d08f7a24f36ed21b2badfba3e4bd",
+  "source_id": "manual:00b3d08f7a24f36ed21b2badfba3e4bd",
+  "provider": "manual",
+  "footage_id": "00b3d08f7a24f36ed21b2badfba3e4bd",
+  "title": "Heavy rain falling through open air at night, lit by a real exterior light, with a small roof edge or ordinary neighbourhood context; no roof-drip closeup.",
+  "description": "Heavy rain falling through open air at night, lit by a real exterior light, with a small roof edge or ordinary neighbourhood context; no roof-drip closeup.",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/street-lamps-on-rainy-evening-5765474/",
+  "duration": 13.763333,
+  "width": 3840,
+  "height": 1920,
+  "orientation": "horizontal",
+  "author": "Phil Desforges",
+  "creator": {
+    "name": "Phil Desforges"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Phil Desforges"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\manual\\shot_01.mp4",
+  "md5": "00b3d08f7a24f36ed21b2badfba3e4bd",
+  "sha256": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

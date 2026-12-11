@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:e9bf85e5eed5a38adefbd78feff79126",
+  "source_id": "manual:e9bf85e5eed5a38adefbd78feff79126",
+  "provider": "manual",
+  "footage_id": "e9bf85e5eed5a38adefbd78feff79126",
+  "title": "Nighttime rain on bustling city streets",
+  "description": "Nighttime rain on bustling city streets",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/nighttime-rain-on-bustling-city-streets-40316687/",
+  "duration": 6.333333,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Thanzeena Husain",
+  "creator": {
+    "name": "Thanzeena Husain"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Thanzeena Husain"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_02.mp4",
+  "md5": "e9bf85e5eed5a38adefbd78feff79126",
+  "sha256": "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

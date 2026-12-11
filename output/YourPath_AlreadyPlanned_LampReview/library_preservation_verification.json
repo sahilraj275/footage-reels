@@ -1,0 +1,43 @@
+{
+  "original_count": 210,
+  "new_catalog_count": 212,
+  "all_original_paths_sizes_mtimes_catalog_md5_unchanged": true,
+  "new_clip_count": 2,
+  "new_entries": [
+    {
+      "theme": "lamps_lights",
+      "file": "lamps_lights/lamps_lights_pixabay-video-217947_pixabay217947.mp4",
+      "what": "Pixabay video 217947",
+      "status": "candidate",
+      "used_in": "",
+      "size": "3840x2160",
+      "seconds": "72.1",
+      "source": "https://pixabay.com/videos/id-217947/",
+      "author": "YanaHD",
+      "licence": "Pixabay Content License",
+      "search": "Pixabay video 217947",
+      "tags": "grass, field, plants, meadow, lush, green, foliage, outdoor, growth, vegetation, countryside, tranquility, summer, sunlight, breeze, rural, scenic, peaceful, windy, wind, cinematic, blade of grass, nature",
+      "from_song": "YourPath_AlreadyPlanned",
+      "md5": "cb8496adf1402e8cb77d841836f236c7"
+    },
+    {
+      "theme": "trees_nature",
+      "file": "trees_nature/trees_nature_pixabay-video-134383_pixabay134383.mp4",
+      "what": "Pixabay video 134383",
+      "status": "candidate",
+      "used_in": "",
+      "size": "3840x2160",
+      "seconds": "30.1",
+      "source": "https://pixabay.com/videos/id-134383/",
+      "author": "OneGod_TheFather",
+      "licence": "Pixabay Content License",
+      "search": "Pixabay video 134383",
+      "tags": "grass, breeze, wind, autumn, forest, woods, nature",
+      "from_song": "YourPath_AlreadyPlanned",
+      "md5": "600fe6f322ded8d3cb3f3195053f5365"
+    }
+  ],
+  "updater_exit": 0,
+  "contact_sheets_refreshed": 9,
+  "source_usage_recorded": true
+}

@@ -1,0 +1,40 @@
+{
+  "project": "JabChaliSardHawa",
+  "status": "DELIVERED_DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "authorization": "User2026-12-09finalvideo with earlier red typography; standing package/Drive delivery afterQA",
+  "duration": 26.495374,
+  "frames": 795,
+  "source_manifest": "selected_sources.json",
+  "plan": "shot_plan.json",
+  "configuration": "footage/configuration/manifest.json",
+  "progress": "footage/progress.json",
+  "renderer": "engine/render_jab_chali_sard_hawa.py",
+  "audio_sha256": "8e9ec32eaca49d1d6e61ecb82f0f0810bdbcf1e8fbe7c2902fd087275c6a2899",
+  "source_sha256": [
+    "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+    "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+    "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+    "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec"
+  ],
+  "cuts": [
+    0,
+    9,
+    14.62,
+    19.02
+  ],
+  "typography": "Previous TuBhiTadpe/Mohabbat: red180/8/8at.90; Urdu92px; Roman210cap",
+  "qa": "engine/qa_jab_chali_sard_hawa.py",
+  "delivery": "engine/deliver_jab_chali_sard_hawa.py",
+  "drive_at_build_start": "H: unavailable",
+  "next": "No build or folder-sync work remains. Cloud upload completion not independently confirmed. No publication or cleanup authorized.",
+  "cleanup": "NOT AUTHORIZED",
+  "master": "output/JabChaliSardHawa/JabChaliSardHawa_render.mp4",
+  "master_sha256": "ed5ce5dc970642ea9b76682ad4b55635e92fb9cab84fcda1e336d6ca914752d3",
+  "hook": "Retained disclosed motion warning: master2.5percent/upload2.2percent vs3target. User2026-12-09sync it to the drive authorizes existing final delivery.",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\JabChaliSardHawa_NightMemories",
+  "drive": "H:\\My Drive\\Footage Reels\\JabChaliSardHawa_NightMemories",
+  "delivery_manifest": "output/JabChaliSardHawa/delivery_manifest.json",
+  "upload_sha256": "12fc337a4f50847e54382b605b53f140ad53677b8d2366c93e3c0ba741886099",
+  "cloud_upload_confirmed": false,
+  "library": "254catalogclips; all4selectedsourceSHA256verified in library_preservation.json"
+}

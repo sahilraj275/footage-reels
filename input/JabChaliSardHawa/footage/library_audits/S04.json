@@ -1,0 +1,55 @@
+{
+  "shot_id": "S04",
+  "shot_fingerprint": "936429b5c6ddd6972326e6408cf5c5aad88f5d296e127bcb05e0b4a9601032b8",
+  "catalog_sha256": "179a663c9ee1f1d244e2c5d1005c37765fd2760cf0932cf67e49ae5f98771a0c",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual library contact sheet screening 2026-12-09",
+  "approved_index_fingerprint": "ab9fdf36e344c2447c5e9b3bcfe4ed0f6edcdbb895dcc1d5996ea05608f8c85b",
+  "inspected_sheets": [
+    "b066762da1968b5fa5eee6258455b4ab291267e97dd5989407d8b4d803153849",
+    "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05",
+    "c807fc3caf537cda54f38bb6291ec2eb1a5b98dffc2e03b489013501cfa101f2",
+    "b59d40e844d197328b11a7e186e10427eb70ac84c8be7a4f344cbfcbe53bc3e5"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "b066762da1968b5fa5eee6258455b4ab291267e97dd5989407d8b4d803153849"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "c807fc3caf537cda54f38bb6291ec2eb1a5b98dffc2e03b489013501cfa101f2"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\other.jpg",
+      "sha256": "b59d40e844d197328b11a7e186e10427eb70ac84c8be7a4f344cbfcbe53bc3e5"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:190482": "Elevated dense city traffic/light trails, wrong personal viewpoint.",
+    "pixabay:217605": "Illuminated monumental facade and reflections, not ordinary phone street.",
+    "pixabay:317868": "Moonlit water/clouds, more detached than personal lamp view.",
+    "pixabay:232937": "Wicker lamp against bright blue dusk, landscape and wrong composition.",
+    "pixabay:220753": "Decorated boat at night, bright busy ornamentation.",
+    "pexels:15277736": "Rainy urban road: recent candidate, existing selected rain scene retained.",
+    "pixabay:19627": "Glowing high-rise highway scene, too commercial and detached.",
+    "pixabay:197828": "Crowded railway platform, wrong night-lamp subject."
+  },
+  "required_candidate_ids": [
+    "pixabay:190482",
+    "pixabay:217605",
+    "pixabay:317868",
+    "pixabay:232937",
+    "pixabay:220753",
+    "pexels:15277736",
+    "pixabay:19627",
+    "pixabay:197828"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "User downloaded the four shortlisted fresh India sources and requested final build. Preserve these selections; no forced reuse. Screening only, no full-interval library approval.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

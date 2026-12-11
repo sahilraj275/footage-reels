@@ -1,0 +1,30 @@
+{
+  "catalog_count": 254,
+  "selected_sources": [
+    {
+      "source_id": "pexels:35010963",
+      "library_file": "night_road_city/night_road_city_quiet-night-street-with-soft-lamplight_pexels35010963.mp4",
+      "sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+      "matches": true
+    },
+    {
+      "source_id": "pexels:40316687",
+      "library_file": "night_road_city/night_road_city_nighttime-rain-on-bustling-city-streets_pexels40316687.mp4",
+      "sha256": "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+      "matches": true
+    },
+    {
+      "source_id": "pexels:29284005",
+      "library_file": "rain_water/rain_water_sunset-over-dal-lake-in-kashmir_pexels29284005.mp4",
+      "sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+      "matches": true
+    },
+    {
+      "source_id": "pexels:35622767",
+      "library_file": "rain_water/rain_water_boat-on-the-ganges-at-varanasi_pexels35622767.mp4",
+      "sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+      "matches": true
+    }
+  ],
+  "status": "FOUR_EXACT_SOURCE_SHA256_VERIFIED"
+}

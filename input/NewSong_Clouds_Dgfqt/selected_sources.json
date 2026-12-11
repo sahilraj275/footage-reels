@@ -1,0 +1,124 @@
+{
+  "sources": [
+    {
+      "shot_id": "S01",
+      "original_shortlist_number": 1,
+      "source_url": "https://www.pexels.com/video/stunning-urban-sunset-silhouette-video-36744509/",
+      "download": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\downloads\\15571728_1080_1920_30fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\picks\\01_sunset.mp4",
+      "sha256": "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 25.033333,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "online",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame matches linked source still; downloaded asset ID may differ from page ID."
+    },
+    {
+      "shot_id": "S02",
+      "original_shortlist_number": 3,
+      "source_url": "https://www.pexels.com/video/glowing-sky-6353206/",
+      "download": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\downloads\\6353206-hd_1080_1920_30fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\picks\\02_pink.mp4",
+      "sha256": "c223f01aa0c136a4aa1bddfa86792179f49913bffd2b0279b9d4a883089afb11",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 15.9159,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "online",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame matches linked source still; downloaded asset ID may differ from page ID."
+    },
+    {
+      "shot_id": "S03",
+      "original_shortlist_number": 2,
+      "source_url": "https://www.pexels.com/video/dramatic-skyline-with-power-lines-and-birds-36688669/",
+      "download": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\downloads\\15552279_1080_1920_30fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\picks\\03_wires.mp4",
+      "sha256": "7c16668fe3de2cb58b0eb79f672985e06c6008e0c580be54c30c7a449ac417f1",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 10.333333,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "online",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame matches linked source still; downloaded asset ID may differ from page ID."
+    },
+    {
+      "shot_id": "S04",
+      "original_shortlist_number": 5,
+      "source_url": "https://www.pexels.com/video/6316944/",
+      "download": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\downloads\\6316944-hd_1080_1920_25fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\picks\\04_moon.mp4",
+      "sha256": "f6d58051d6914404a6e60b44bfa8d30b57d2c9aec27fac9317fb07d240d81968",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 7.28,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "library",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame matches linked source still; downloaded asset ID may differ from page ID."
+    },
+    {
+      "shot_id": "S05",
+      "original_shortlist_number": 6,
+      "source_url": "https://www.pexels.com/video/serene-sunset-with-streetlight-silhouette-40818060/",
+      "download": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\downloads\\17438653_1080_1920_60fps.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\picks\\05_lamp.mp4",
+      "sha256": "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 14.5145,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "online",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame matches linked source still; downloaded asset ID may differ from page ID."
+    },
+    {
+      "shot_id": "S06",
+      "original_shortlist_number": 7,
+      "source_url": "https://pixabay.com/videos/id-371211/",
+      "download": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\downloads\\371211_small.mp4",
+      "pick": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\picks\\06_palms.mp4",
+      "sha256": "c26ba9593a217968dccaeba97055a2dda8bca73359d095bdba7c0420974a51da",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 19.966667,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "source_preference": "library",
+      "source_in": 0.15,
+      "speed": 1.0,
+      "filename_asset_note": "Actual downloaded frame matches linked source still; downloaded asset ID may differ from page ID."
+    }
+  ],
+  "user_authorization": "Downloaded all except4; build with6videos",
+  "rejected_shortlist_shot4": "User disliked rainy window; omitted, not replaced.",
+  "source_mix": {
+    "library": 2,
+    "fresh_user_download": 4
+  }
+}

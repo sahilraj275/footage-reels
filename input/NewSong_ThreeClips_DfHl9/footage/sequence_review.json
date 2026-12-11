@@ -1,0 +1,23 @@
+{
+  "sequence_id": "b2c06b90d5d418c51fdd33c801ddfe3fb2933691eb10c5e64a53e0717f678d3e",
+  "reviewer": "Codex actual source temporal/context/crop inspection and final9phone typography frames",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Three personally observed night scenes, exactly user-selected clips.",
+    "colour_temperature": "Blue-hour sky moves to warmer garden light then cool moon clouds. Protected house grade unifies them; source darkness remains visible.",
+    "emotional_progression": "Finding oneself in eyes, then breathing together; quiet intimate upward views.",
+    "scene_connections": "Moon, lights and moon connect a night memory. Cuts6.42/9.60on sung phrases from dualASR. Strongest actual opening selected.",
+    "quality": "Actual89/89/88scores; all shared hard gates except native resolution pass. Exact-byte explicit user waiver covers720/576sources, scores and1080sharedminimum unchanged.",
+    "repetition": "Three different exact supplied sources, no repetition, artificial motion or source looping.",
+    "lyric_framing": "Compact heavy Roman caps and fine white handwritten corner phrases. Warm-grey background-response required for dark footage; opening text above moon, later text clear of main lights/trees, fixedwatermark retained. All9stills phone checked, finalincoming opening phrase checked."
+  },
+  "warning_resolutions": {}
+}

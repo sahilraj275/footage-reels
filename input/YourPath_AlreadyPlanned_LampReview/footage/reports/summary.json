@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "total_required_shots": 1,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 0,
+    "library": 1,
+    "approved": 1,
+    "rejected_candidates": 2,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "RUNNING",
+    "render_inputs_id": "6ccd7b5f06d509dfd14332e80cc0b2873191e7418400a09bf35535592266d964",
+    "selection_id": "07e006dad5298933a56c955dbec9d21c78a3cd7c9a16943e1e23f9f55193154e",
+    "output": "C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\YourPath_AlreadyPlanned_LampReview_render.mp4",
+    "pid": 13884
+  }
+}

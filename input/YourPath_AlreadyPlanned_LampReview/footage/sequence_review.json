@@ -1,0 +1,23 @@
+{
+  "sequence_id": "a879a661287623a255d2c9d43837a87d0fb8054710313214bf7f71b3e930da59",
+  "reviewer": "Codex actual approved full single-shot composition and source motion evidence",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Warm vintage lamp against dark sky, user-approved calming night aesthetic.",
+    "colour_temperature": "Single continuous shot, same approved moody_cinema source treatment; no intershot jumps.",
+    "emotional_progression": "Fixed reassurance quote throughout; natural moths supply life without dramatic cuts.",
+    "scene_connections": "One continuous source, no montage transitions or scene mismatches.",
+    "quality": "Actual five source/crop pairs and18 ordered temporal samples inspected; native1080x1920, exact slowed interval fits source.",
+    "repetition": "One continuous shot, no source loop; repeated timeline appearances do not occur.",
+    "lyric_framing": "Full exact quote reflowed to three lines in approved Segoe Print72px. Actual390x693 preview readable above lamp, separated from watermark."
+  },
+  "warning_resolutions": {}
+}

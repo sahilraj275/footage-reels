@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-09",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\JabChaliSardHawa_NightMemories",
+  "drive": "H:\\My Drive\\Footage Reels\\JabChaliSardHawa_NightMemories",
+  "master_sha256": "ed5ce5dc970642ea9b76682ad4b55635e92fb9cab84fcda1e336d6ca914752d3",
+  "format": "Exact checked CRF15 final master; no new upload re-encode",
+  "authorization": {
+    "date": "2026-12-09",
+    "project": "JabChaliSardHawa",
+    "master_sha256": "ed5ce5dc970642ea9b76682ad4b55635e92fb9cab84fcda1e336d6ca914752d3",
+    "authorization": "After being shown the rendered master and its 2.5percent vs3percent first-second motion warning, user explicitly instructed: sync it to the drive.",
+    "scope": "Deliver this exact reviewed master unchanged, retaining the disclosed motion warning. No global threshold change, different failure, source or replacement master authorized.",
+    "hook_exit_code": 1,
+    "technical_checks": "PASSED",
+    "visual_review": "PASSED"
+  },
+  "cloud_upload_confirmed": false,
+  "files": [
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1034,
+      "sha256": "f9c0227ae2d56e008d30586478a86abb02a2080f6db239100a85c689ad59f1ad"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 884,
+      "sha256": "5af6763ecb69c06654fc54ea809f24bac48f7dcb9627999e613b307e52abd320"
+    },
+    {
+      "file": "JabChaliSardHawa_cover1_lamps.jpg",
+      "bytes": 278683,
+      "sha256": "5bd7f1024160d79786ec52c0bfc5a61470294610ecead3d2146255d568db60d3"
+    },
+    {
+      "file": "JabChaliSardHawa_cover2_ganges.jpg",
+      "bytes": 218927,
+      "sha256": "6de6c0644d119148c38ab3717f79cb1933ce1158e2b6ee522fa7705889f0e788"
+    },
+    {
+      "file": "JabChaliSardHawa_FINAL.mp4",
+      "bytes": 132927566,
+      "sha256": "ed5ce5dc970642ea9b76682ad4b55635e92fb9cab84fcda1e336d6ca914752d3"
+    }
+  ],
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "robocopy_exit_code": 1,
+  "cloud_note": "Mounted Drive-folder copies verified; independent cloud upload completion not confirmed."
+}

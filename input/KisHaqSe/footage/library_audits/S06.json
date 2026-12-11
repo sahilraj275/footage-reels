@@ -1,0 +1,50 @@
+{
+  "shot_id": "S06",
+  "shot_fingerprint": "1c94acaa337ecaf4ef20bbcd8e9c18b156d2ca5836acdddcbfc37d811773dd9c",
+  "catalog_sha256": "5e2d1fa3699bbb016b18d4067c26ec133382565cb94da73ed9db9f0ad1e9cb70",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "OpenAI Codex actual library-sheet triage and two sampled candidate intervals, 2026-12-07",
+  "approved_index_fingerprint": "71a73eb1695ae188ba72ef57987b0ffcd0ff28c7583aa46bbbe8a0b5b868b60b",
+  "inspected_sheets": [
+    "37db640a137f6c265ecc0f868ace5d4643c9e7784cfee63c7b5dec27b3ce95f9",
+    "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec",
+    "89d0a01f086810f1bb7177e4869e254c301e367bced6ec9be21cb1cef56644a5"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\flowers.jpg",
+      "sha256": "37db640a137f6c265ecc0f868ace5d4643c9e7784cfee63c7b5dec27b3ce95f9"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\sunset_sun.jpg",
+      "sha256": "89d0a01f086810f1bb7177e4869e254c301e367bced6ec9be21cb1cef56644a5"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:64930": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: sunset silhouette tree. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:216134": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: petals falling. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:227907": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: sun through leaves. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:254636": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: sunset tree silhouette. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:260677": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: sunset tree silhouette. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:325502": "Sheet shows snowy woodland from above; wrong scene and aerial context. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:329014": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: sun sinking. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:364783": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: sunset lone tree silhouette. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation."
+  },
+  "required_candidate_ids": [
+    "pixabay:64930",
+    "pixabay:216134",
+    "pixabay:227907",
+    "pixabay:254636",
+    "pixabay:260677",
+    "pixabay:325502",
+    "pixabay:329014",
+    "pixabay:364783"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "This shot is allocated fresh online footage under the user-approved 2-library/6-new source mix; existing holdings may fit but are deliberately excluded.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

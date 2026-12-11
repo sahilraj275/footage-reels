@@ -1,0 +1,147 @@
+{
+  "title": "Tu Mera Naam Le — Phir Se Pyaar",
+  "duration": 15.024717,
+  "previous_reel": "DonoJudeTujhsePiya_Final",
+  "status": "PROPOSED_SHOTLIST_ONLY",
+  "analysis": {
+    "meaning": "The speaker wants to hear their name from the beloved and fall in love again, every time they see them.",
+    "context": "Tender romantic address to a beloved, not a breakup or absence story.",
+    "emotional_progression": "Soft invitation, renewed affection, an everyday view that remains beautiful, a returning refrain.",
+    "musical_intensity": "Sung phrase structure from dual-language ASR; no separate musical-intensity measurement or direct listening claimed.",
+    "atmosphere": "Warm coastal dusk; familiar, peaceful and affectionate.",
+    "story": "The seaside evening you would happily live again.",
+    "timing_status": "Approximate phrase cuts, final onsets require vocal-energy refinement."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 3.24,
+      "lyrics": "Tu mera naam le aise ki",
+      "emotional_intent": "soft invitation",
+      "scene": "wide sunset beach with footprints, natural surf and open clouded sky",
+      "lighting": "sunset",
+      "palette": "peach sky, natural dark blue water, warm sand",
+      "perspective": "human eye-level from the beach",
+      "movement": "real shore surf",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.5
+      ],
+      "source_preference": "online",
+      "search_queries": [
+        "sunset beach footprints",
+        "beach sunset waves",
+        "shore waves dusk"
+      ],
+      "proposed_candidate": "pexels:35625491",
+      "approval": "UNVERIFIED_FULL_INTERVAL",
+      "source_url": "https://www.pexels.com/video/serene-sunset-beach-with-waves-and-footprints-35625491/",
+      "source_dimensions": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 3.24,
+      "end": 6.0,
+      "lyrics": "Phir se pyaar ho jaaye",
+      "emotional_intent": "renewed affection",
+      "scene": "small couple walking on a beach beneath an open dusk sky with palms at right",
+      "lighting": "last light",
+      "palette": "muted peach and blue sky, dark human silhouettes",
+      "perspective": "human eye-level from the beach",
+      "movement": "ordinary walking",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.5
+      ],
+      "source_preference": "online",
+      "search_queries": [
+        "couple walking beach sunset",
+        "seaside promenade evening",
+        "seafront walking dusk"
+      ],
+      "proposed_candidate": "pexels:4603941",
+      "approval": "UNVERIFIED_FULL_INTERVAL",
+      "source_url": "https://www.pexels.com/video/a-couple-walking-on-the-beach-4603941/",
+      "source_dimensions": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 6.0,
+      "end": 11.9,
+      "lyrics": "Tujhe har roz dekhun aur mujhe har baar ho jaaye",
+      "emotional_intent": "a familiar view that remains beautiful",
+      "scene": "small waves wash over wet sand with warm reflected sunlight",
+      "lighting": "sunset",
+      "palette": "soft amber pink sky and dark blue water",
+      "perspective": "human low shore-level view",
+      "movement": "restrained natural small waves",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.5
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "sea wet sand sunset",
+        "shore waves dusk",
+        "beach sunset waves"
+      ],
+      "proposed_candidate": "pixabay:227567",
+      "approval": "UNVERIFIED_FULL_INTERVAL",
+      "source_url": "https://pixabay.com/videos/id-227567/",
+      "source_dimensions": [
+        2160,
+        3840
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 11.9,
+      "end": 15.024717,
+      "lyrics": "Phir se pyaar ho jaaye",
+      "emotional_intent": "warm refrain and desire to repeat the evening",
+      "scene": "wide sunset shoreline with surf, wet sand and warm clouds",
+      "lighting": "sunset",
+      "palette": "warm clouds and restrained sand reflections",
+      "perspective": "human shore-level wide view",
+      "movement": "natural surf spreading and receding",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.5
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "sunset waves wet beach",
+        "sea sunset shore",
+        "waves sand dusk"
+      ],
+      "proposed_candidate": "pixabay:216199",
+      "approval": "UNVERIFIED_FULL_INTERVAL",
+      "source_url": "https://pixabay.com/videos/id-216199/",
+      "source_dimensions": [
+        2160,
+        3840
+      ]
+    }
+  ],
+  "orientation_requirement": {
+    "native_portrait_only": true,
+    "aspect_ratio": "9:16",
+    "minimum_width": 1080,
+    "reason": "User rejected landscape source links on2026-12-08; applies to this corrected shotlist."
+  }
+}

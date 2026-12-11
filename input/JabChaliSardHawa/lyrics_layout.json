@@ -1,0 +1,358 @@
+[
+  [
+    0,
+    3.54,
+    [
+      {
+        "kind": "urp",
+        "text": "جب چلی سرد ہوا",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "JAB",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 0,
+        "end": 1.0,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "CHALI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 1.0,
+        "end": 1.98,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SARD",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 1.98,
+        "end": 2.66,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HAWA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 2.66,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    3.54,
+    9,
+    [
+      {
+        "kind": "urp",
+        "text": "میں نے تجھے یاد کیا",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 3.54,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MAIN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 3.54,
+        "end": 4.0,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "NE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 4.0,
+        "end": 4.28,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TUJHE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 4.28,
+        "end": 4.92,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "YAAD",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 4.92,
+        "end": 5.58,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KIYA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 5.58,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    9,
+    14.62,
+    [
+      {
+        "kind": "urp",
+        "text": "اس کا رونا نہیں",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 9,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "ISKA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 9,
+        "end": 10.6,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "RONA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 10.6,
+        "end": 12.02,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "NAHIN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 12.02,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    14.62,
+    19.02,
+    [
+      {
+        "kind": "urp",
+        "text": "کیوں تم نے کیا دل برباد",
+        "cx": 0.5,
+        "cy": 0.24,
+        "size": 92,
+        "on": 14.62,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "KYUN",
+        "cx": 0.5,
+        "cy": 0.265,
+        "size": 210,
+        "on": 14.62,
+        "end": 15.04,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TUMNE",
+        "cx": 0.5,
+        "cy": 0.265,
+        "size": 210,
+        "on": 15.04,
+        "end": 15.64,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KIYA",
+        "cx": 0.5,
+        "cy": 0.265,
+        "size": 210,
+        "on": 15.64,
+        "end": 16.5,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DIL",
+        "cx": 0.5,
+        "cy": 0.265,
+        "size": 210,
+        "on": 16.5,
+        "end": 17.08,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "BARBAAD",
+        "cx": 0.5,
+        "cy": 0.265,
+        "size": 210,
+        "on": 17.08,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    19.02,
+    21.7,
+    [
+      {
+        "kind": "urp",
+        "text": "اس کا غم ہے کہ",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 19.02,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "ISKA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 19.02,
+        "end": 20.46,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "GHAM",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 20.46,
+        "end": 20.64,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HAI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 20.64,
+        "end": 21.48,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 21.48,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    21.7,
+    null,
+    [
+      {
+        "kind": "urp",
+        "text": "بہت دیر میں برباد کیا",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 21.7,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "BAHUT",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 21.7,
+        "end": 22.58,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DER",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 22.58,
+        "end": 23.62,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MEIN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 23.62,
+        "end": 23.84,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "BARBAAD",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 23.84,
+        "end": 24.94,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KIYA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 24.94,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ]
+]

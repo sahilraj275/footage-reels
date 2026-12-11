@@ -1,0 +1,28 @@
+Saiyaara / Yaadon Ke Taare | full23.151701s supplied audio
+Story: familiar places and an ordinary journey bring someone back to mind.
+Four fresh nativeportrait candidates, one per sung line. Original recording version unverified.
+Actual linked website stills and Pixabay lane preview sampled; final native-source probe/motion/crop/text review pending.
+
+S01 0.00-5.92s | Yaadon ke taare tootenge kaise
+A yellow train passing a real railway crossing
+https://www.pexels.com/video/dutch-railway-crossing-with-speeding-train-37771386/
+Native1080x1920/9:16 per website or provider metadata
+Ordinary roadside observer position, barrier, tracks and wires; natural movement of a passing train offers an opening hook. Actual linked still reviewed; final opening interval/motion and timebase unverified.
+
+S02 5.92-11.28s | Mere hain jo woh roothenge kaise
+Quiet residential lane with a blue scooter outside a home
+https://pixabay.com/videos/id-250847/
+Native1080x1920/9:16 per website or provider metadata
+Actual provider preview inspected: ordinary white houses, parked blue scooter, paving, plants and wires. Eighteen temporal preview samples inspected at0-1/20-21/40-41s; a bird crosses around20s while plants move subtly. Suggest preview interval18.8s onward; final native source still needs probe/full-interval review.
+
+S03 11.28-17.48s | Beete dinon ki kholi kitaabein
+Following someone through a narrow, warm library aisle
+https://www.pexels.com/video/a-man-walking-down-a-long-hallway-in-a-library-19231459/
+Native1080x1920/9:16 per website or provider metadata
+Actual linked still inspected: tall shelves, books, patterned floor and a person walking away. Familiar study/library memory rather than staged couple performance. Shelves are busy; actual phone lyric placement/readability remains required before approval.
+
+S04 17.48-23.15s | Guzre palon ko kaise bhula dein
+A tea glass on a ferry table beside a window
+https://www.pexels.com/video/turkish-tea-on-table-14017665/
+Native1080x1920/9:16 per website or provider metadata
+Actual linked still inspected: glass of tea, real table, curved window, water and an ordinary passenger in background. Personal seated viewpoint provides a quiet closing moment. No recording-device verification or final motion approval claimed.

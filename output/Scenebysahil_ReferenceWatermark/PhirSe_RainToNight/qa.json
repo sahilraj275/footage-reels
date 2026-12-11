@@ -1,0 +1,48 @@
+{
+  "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\PhirSe_RainToNight\\PhirSe_RainToNight_UPLOAD.mp4",
+  "source": "C:\\footage-reels\\input\\WatermarkOriginals\\PhirSe_RainToNight_UPLOAD.mp4",
+  "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\PhirSe_RainToNight\\PhirSe_RainToNight_UPLOAD.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1121,
+  "duration": 37.366667,
+  "audio_hash": "SHA256=352a9a2d7ce11fe81a205dea2b2b6827e2f025788245e8f76df24a28cec2e0df",
+  "audio_unchanged": true,
+  "decode_passed": true,
+  "sha256": "834d9c4f5d90df322e7d0256077f584b17bcb94755a8f08eeef84eeb37a895d8",
+  "source_sha256": "21eb6f056dfa5b8ced8fb3bf3cd44384d85bc0fc5ac6920d1daf209926dd69fd",
+  "audio_source_sha256": "21eb6f056dfa5b8ced8fb3bf3cd44384d85bc0fc5ac6920d1daf209926dd69fd",
+  "watermark": {
+    "text": "© @scenebysahil",
+    "opacity": 0.38,
+    "center": [
+      540,
+      1470
+    ],
+    "font": "segoeui.ttf",
+    "font_size": 32,
+    "color": [
+      248,
+      247,
+      243
+    ],
+    "shadow_opacity": 0.12,
+    "placement": [
+      [
+        0.0,
+        1470
+      ]
+    ]
+  },
+  "hook": "PhirSe_RainToNight_UPLOAD\n  frame0: brightness 40, contrast 32, colourfulness 21\n  motion: first 1 s 8.0%  |  first 3 s 7.3%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is dull (colourfulness 21 < 25)\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\PhirSe_RainToNight\\qa\\PhirSe_RainToNight_UPLOAD_hook.jpg\n",
+  "inherited_hook_warnings": [
+    "FAIL: frame 0 is dull (colourfulness 21 < 25)"
+  ],
+  "timing": {
+    "audio_start_time": 0.0,
+    "audio_duration": 37.362333,
+    "start_and_duration_unchanged": true,
+    "video_duration_unchanged": true
+  }
+}

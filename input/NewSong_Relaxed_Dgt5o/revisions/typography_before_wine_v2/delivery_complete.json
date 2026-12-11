@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-10",
+  "status": "DELIVERED_AND_SCOPED_CLEANUP_COMPLETE",
+  "video_sha256": "e9a9710b7605da98a4e65075f36d77a2b447913e3cbdfecebaa9c9c9fa651315",
+  "video_bytes": 34716983,
+  "audio_samples_48k": 1423358,
+  "audio_delay_samples": 0,
+  "source_and_encoded_qa": "PASSED",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\KyaYehMumkinHai_SunsetHope",
+  "drive": "H:\\My Drive\\Footage Reels\\KyaYehMumkinHai_SunsetHope",
+  "delivery_manifest": "output\\NewSong_Relaxed_Dgt5o\\delivery_manifest.json",
+  "cloud_upload_confirmed": false,
+  "library_catalog_count": 260,
+  "postcleanup_archive_verification": "PASSED using retained picks after Downloads recycling",
+  "recycled_file_count": 28,
+  "recycled_logical_bytes": 1308227071,
+  "recycle_bin_emptied": false,
+  "actual_disk_space_reclaimed": "not claimed; bin contents and hard links still consume storage",
+  "covers_visual_review": "PASSED actual covers_review.jpg inspected",
+  "social_publication": false,
+  "next_action": "No render, delivery or cleanup work remains; retain the final and source library."
+}

@@ -1,0 +1,223 @@
+{
+  "candidate_id": "pixabay:263333",
+  "source_id": "pixabay:263333",
+  "shot_id": "S01",
+  "shot_fingerprint": "fa861859b07ed9dd58e8d5085caa6feba888b66e5a41b5262754b9605c506c03",
+  "candidate": {
+    "candidate_id": "pixabay:263333",
+    "source_id": "pixabay:263333",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\rain_water\\rain_water_rain-window_pixabay263333.mp4",
+    "md5": "89f1ad913733558b4c5e8f962503855e",
+    "width": 3840,
+    "height": 2160,
+    "duration": 16.12,
+    "tags": "showers, nature, water, dark, herb, leaves, bloom, rain, window, bokeh, glass",
+    "description": "rain window",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://pixabay.com/videos/id-263333/",
+    "author": "mootlak",
+    "licence": "Pixabay Content License",
+    "prior_reels": [
+      "TereBadleMainRoLeta"
+    ],
+    "catalog_status": "USED",
+    "legacy_search": "rain window night",
+    "source_provider": "library",
+    "sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1215.0,
+    "query_matches": [
+      "glass",
+      "rain",
+      "window"
+    ],
+    "personal_context": [
+      "window"
+    ],
+    "retrieval_priority": 15.125,
+    "visual_score": null
+  },
+  "score": 92,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\library\\rain_water\\rain_water_rain-window_pixabay263333.mp4",
+    "clip_sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+    "shot_id": "S01",
+    "shot_fingerprint": "fa861859b07ed9dd58e8d5085caa6feba888b66e5a41b5262754b9605c506c03",
+    "source_info": {
+      "width": 3840,
+      "height": 2160,
+      "duration": 16.12,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 7.0,
+    "speed": 1.0,
+    "crop": [
+      0.341796875,
+      0.0,
+      0.658203125,
+      1.0
+    ],
+    "required_duration": 3.62,
+    "native_crop_width": 1215.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\00_context.jpg",
+        "sha256": "d54ac8ca663d965160e167c7fc5a6980587b726e386f855ad52bcef173b9f9fc",
+        "time": 7.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\00_crop.jpg",
+        "sha256": "d5341cbd2893d0f1312b14c686460a96c66a5fe0a4c22a778cc8f8a100817282",
+        "time": 7.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\01_context.jpg",
+        "sha256": "7dc35e95627e6bfce769934067817b6776d9cb43be478612df9b1d25a0fb7cb0",
+        "time": 7.9225
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\01_crop.jpg",
+        "sha256": "65ab63ea6efc8eedc375308c76ca0b557e233b6961cc6b1e5386c34da78c734e",
+        "time": 7.9225
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\02_context.jpg",
+        "sha256": "ccfa8a6ef30e2fbf45ef2b76958fd98b40c8e8dcb13f4db89046df8eaba046eb",
+        "time": 8.805
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\02_crop.jpg",
+        "sha256": "5a616bf5014dd2b9486c0f086b865a0b101ee58d975b4c1f7fd578f8e5e1b534",
+        "time": 8.805
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\03_context.jpg",
+        "sha256": "07e6bc47a79209a68efda0cd51c722952e892f7cc2fd7cd833433df7527bef5a",
+        "time": 9.6875
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\03_crop.jpg",
+        "sha256": "527b5ba4e953fcc8b61324b37e054e915e97f609fd67af6057ed9b702d0691f4",
+        "time": 9.6875
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\04_context.jpg",
+        "sha256": "1b5e1ac4d31da567943234a9d93edec27372bf3053f8116219ba7950fb0a85af",
+        "time": 10.57
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\04_crop.jpg",
+        "sha256": "fa236f71f947e564113b3f416356d1236a2d301091deed84baf5365843248d6b",
+        "time": 10.57
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\motion.jpg",
+      "sha256": "bbd6d8c3b2bc7c172d4553f51d1ecd87c5a8a20b253d6e632d0aae9594994d92",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\frames.jpg",
+      "sha256": "c136aacc2e438e829536f0d9fcde7cb1b183858491f458ea7388e93bd1b9f63e"
+    },
+    "statistics": {
+      "luminance": 0.2716,
+      "temperature": -0.0788,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0834,
+      "lyric_edge_density": 0.1061,
+      "sampled_motion_difference": 0.0088
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "d388e2b97850c98d1c78ababd5818cd613a9f328c9755e9fa78585d2971c1612"
+  },
+  "review": {
+    "evidence_id": "d388e2b97850c98d1c78ababd5818cd613a9f328c9755e9fa78585d2971c1612",
+    "clip_sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+    "shot_fingerprint": "fa861859b07ed9dd58e8d5085caa6feba888b66e5a41b5262754b9605c506c03",
+    "reviewer": "OpenAI Codex visual review, 2026-12-06",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 22,
+      "emotional_relevance": 15,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Five full views show wet glass, irregular drop trails and consistent defocused real lights; refraction follows the changing drops without implausible objects.",
+      "reference_similarity": "A quiet inside-looking-out view with ordinary rain and imperfect focus has the intimate, grounded restraint of the shared reference.",
+      "emotional_relevance": "Drops resting and slipping on glass support the plea to stay and establish the home-window story immediately.",
+      "composition": "The upper dark glass preserves broad space for large words; distant lights sit below the main lyric area. No readable text, watermark or large clipped areas in context or crop.",
+      "framing_motion": "Native 4K landscape gives a 1215-pixel-wide central vertical crop. Three ordered bursts show drops naturally joining and running, with a steady camera."
+    },
+    "notes": "Actually inspected frames.jpg (all five context and crop columns) and motion.jpg (all three ordered bursts). Sparse samples are not full playback or proof of provenance."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 15,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

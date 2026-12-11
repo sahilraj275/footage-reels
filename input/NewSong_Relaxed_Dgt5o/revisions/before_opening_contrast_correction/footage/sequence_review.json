@@ -1,0 +1,23 @@
+{
+  "sequence_id": "23d6e120db85facf36a4a109ed4de7954f6720e9a07c7ce8db1b97d4bda29a03",
+  "reviewer": "Codex actual source, motion and25phone frames",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Warm quiet outdoor observations with genuine birds, travel and water; relaxed reference direction retained.",
+    "colour_temperature": "Peach/red river to orange passenger sunset, pale warm glint and subdued sea. Same moody_cinema and gamma1.7; compatible warm sources with deliberate shore brightness.",
+    "emotional_progression": "Hopeful birds, invitation during quiet travel, warm open shore, lingering horizon.",
+    "scene_connections": "Four sung lines cut at0/7.5/15.08/22.64, eight shorter text phrases. Full audio29.653288s retained and opening phrase returns at final.20s.",
+    "quality": "All4native1080x1920 and exact source bytes preserved; source5pairs+18motion each inspected, no artificial placeholders. Source boat lettering avoided by4.6s in-point.",
+    "repetition": "Three fresh sources and one library reuse20700988; none belongs to immediately previous delivered JabChaliSardHawa. Water views differ in birds/boat, railing, shore activity and open horizon.",
+    "lyric_framing": "Established Roman210red180/8/8@.90, fine white Urdu92, same animation/grade/push.07/watermark. Sky placements protect sun/reflections;25phone stills inspected including cuts and loop."
+  },
+  "warning_resolutions": {}
+}

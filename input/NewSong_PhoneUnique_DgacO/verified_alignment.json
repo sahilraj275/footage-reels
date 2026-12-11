@@ -1,0 +1,14 @@
+{
+  "cuts": [
+    4.6,
+    7.02,
+    11.94,
+    16.8,
+    19.28
+  ],
+  "audio_duration": 26.123855,
+  "frames": 784,
+  "method": "Hindi medium ASR with composition spelling cross-check; vocal-band line gaps refine cuts11.94/16.80/19.28. Continuous legato cuts4.60/7.02follow phrase timing. Initial aa retains full supplied audio; opening hook shown from0.",
+  "recording_artist": "unverified",
+  "urdu_asr": "Unreliable aa hallucination; not used"
+}

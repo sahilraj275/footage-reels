@@ -1,0 +1,6 @@
+IshqMohabbat_SunsetToNight_UPLOAD
+  frame0: brightness 134, contrast 59, colourfulness 89
+  motion: first 1 s 9.2%  |  first 3 s 10.6%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  numbers OK
+  sheet: C:\footage-reels\output\Scenebysahil_Watermarked\IshqMohabbat_SunsetToNight\qa\IshqMohabbat_SunsetToNight_UPLOAD_hook.jpg

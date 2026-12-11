@@ -1,0 +1,570 @@
+[
+  [
+    0,
+    4.6,
+    [
+      {
+        "kind": "urp",
+        "text": "عشق بھی تو میرا پیار بھی تو",
+        "cx": 0.5,
+        "cy": 0.22,
+        "size": 58,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "ISHQ",
+        "cx": 0.5,
+        "cy": 0.245,
+        "size": 230,
+        "on": 0,
+        "end": 2.88,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI",
+        "cx": 0.5,
+        "cy": 0.245,
+        "size": 230,
+        "on": 2.88,
+        "end": 3.0,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "TU",
+        "cx": 0.5,
+        "cy": 0.245,
+        "size": 230,
+        "on": 3.0,
+        "end": 3.36,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "MERA",
+        "cx": 0.5,
+        "cy": 0.245,
+        "size": 230,
+        "on": 3.36,
+        "end": 3.62,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "PYAAR",
+        "cx": 0.5,
+        "cy": 0.245,
+        "size": 230,
+        "on": 3.62,
+        "end": 4.12,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.245,
+        "size": 230,
+        "on": 4.12,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    4.6,
+    7.02,
+    [
+      {
+        "kind": "urp",
+        "text": "میری بات ذات جذبات بھی تو",
+        "cx": 0.5,
+        "cy": 0.26,
+        "size": 58,
+        "on": 4.6,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MERI",
+        "cx": 0.5,
+        "cy": 0.28500000000000003,
+        "size": 230,
+        "on": 4.6,
+        "end": 4.88,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BAAT",
+        "cx": 0.5,
+        "cy": 0.28500000000000003,
+        "size": 230,
+        "on": 4.88,
+        "end": 5.3,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "ZAAT",
+        "cx": 0.5,
+        "cy": 0.28500000000000003,
+        "size": 230,
+        "on": 5.3,
+        "end": 5.72,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "JAZBAAT",
+        "cx": 0.5,
+        "cy": 0.28500000000000003,
+        "size": 230,
+        "on": 5.72,
+        "end": 6.54,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.28500000000000003,
+        "size": 230,
+        "on": 6.54,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    7.02,
+    9.56,
+    [
+      {
+        "kind": "urp",
+        "text": "پرواز بھی تو روحِ ساز بھی تو",
+        "cx": 0.5,
+        "cy": 0.6,
+        "size": 58,
+        "on": 7.02,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "PARWAAZ",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 7.02,
+        "end": 7.8,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 7.8,
+        "end": 8.24,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "ROOH-E-SAAZ",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 8.24,
+        "end": 9.02,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 9.02,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    9.56,
+    11.94,
+    [
+      {
+        "kind": "urp",
+        "text": "میری سانس نبض اور حیات بھی تو",
+        "cx": 0.5,
+        "cy": 0.6,
+        "size": 58,
+        "on": 9.56,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MERI",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 9.56,
+        "end": 9.78,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "SAANS",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 9.78,
+        "end": 10.22,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "NABZ",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 10.22,
+        "end": 10.7,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "AUR",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 10.7,
+        "end": 10.84,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "HAYAAT",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 10.84,
+        "end": 11.46,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 11.46,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    11.94,
+    14.4,
+    [
+      {
+        "kind": "urp",
+        "text": "میرا راز بھی تو پکھراج بھی تو",
+        "cx": 0.5,
+        "cy": 0.66,
+        "size": 58,
+        "on": 11.94,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MERA",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 11.94,
+        "end": 12.2,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "RAAZ",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 12.2,
+        "end": 12.74,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 12.74,
+        "end": 13.14,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "PUKHRAJ",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 13.14,
+        "end": 13.92,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 13.92,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    14.4,
+    16.8,
+    [
+      {
+        "kind": "urp",
+        "text": "میری آس پیاس اور لباس بھی تو",
+        "cx": 0.5,
+        "cy": 0.66,
+        "size": 58,
+        "on": 14.4,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MERI",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 14.4,
+        "end": 14.7,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "AAS",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 14.7,
+        "end": 15.14,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "PYAAS",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 15.14,
+        "end": 15.54,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "AUR",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 15.54,
+        "end": 15.76,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "LIBAAS",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 15.76,
+        "end": 16.32,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.685,
+        "size": 230,
+        "on": 16.32,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    16.8,
+    19.28,
+    [
+      {
+        "kind": "urp",
+        "text": "میری جیت بھی تو میری ہار بھی تو",
+        "cx": 0.5,
+        "cy": 0.53,
+        "size": 58,
+        "on": 16.8,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MERI",
+        "cx": 0.5,
+        "cy": 0.555,
+        "size": 230,
+        "on": 16.8,
+        "end": 17.1,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "JEET",
+        "cx": 0.5,
+        "cy": 0.555,
+        "size": 230,
+        "on": 17.1,
+        "end": 17.56,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.555,
+        "size": 230,
+        "on": 17.56,
+        "end": 18.12,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "MERI",
+        "cx": 0.5,
+        "cy": 0.555,
+        "size": 230,
+        "on": 18.12,
+        "end": 18.32,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "HAAR",
+        "cx": 0.5,
+        "cy": 0.555,
+        "size": 230,
+        "on": 18.32,
+        "end": 18.82,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.555,
+        "size": 230,
+        "on": 18.82,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ],
+  [
+    19.28,
+    null,
+    [
+      {
+        "kind": "urp",
+        "text": "میرا کاج راج اور مزاج بھی تو",
+        "cx": 0.5,
+        "cy": 0.6,
+        "size": 58,
+        "on": 19.28,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MERA",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 19.28,
+        "end": 19.62,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "KAAJ",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 19.62,
+        "end": 20.04,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "RAAJ",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 20.04,
+        "end": 20.52,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "AUR",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 20.52,
+        "end": 20.72,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "MIZAAJ",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 20.72,
+        "end": 22.0,
+        "force": "dark"
+      },
+      {
+        "kind": "en",
+        "text": "BHI TU",
+        "cx": 0.5,
+        "cy": 0.625,
+        "size": 230,
+        "on": 22.0,
+        "end": null,
+        "force": "dark"
+      }
+    ]
+  ]
+]

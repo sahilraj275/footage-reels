@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "renderer_sha256": "b7c66a71ac3de4553e571d22059c0967b41b7fbabd1a190aa2871dfd3ef9e1c8",
+  "config_sha256": "559acbd10b04899fa7258c205d0ed8a077c04c728571e12a34866eda78ec21b3",
+  "resolution_exception_sha256": "08c0b224d2a1ce4fa1a33d00115c7886c028fda18324d13325d759095e6924c2",
+  "protected_shared_files": "Unchanged, repository check required",
+  "source_sha256": [
+    "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+    "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+    "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed"
+  ]
+}

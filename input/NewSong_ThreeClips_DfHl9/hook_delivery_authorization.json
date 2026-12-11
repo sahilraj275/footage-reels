@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "approved": true,
+  "date": "2026-12-11",
+  "user_answer": "sync it",
+  "context": "After the finished video and explicit keep/revise request disclosed quiet opening contrast, colour and motion warnings, user requested sync.",
+  "video_sha256": "b85259178f998bed51e5ffa13c9a3f5ea83d6ad1d7b7367f54ef4eeb0698fc06",
+  "hook_output": "NewSong_ThreeClips_DfHl9_UPLOAD\n  frame0: brightness 50, contrast 22, colourfulness 23\n  motion: first 1 s 1.8%  |  first 3 s 1.8%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is flat (contrast 22 < 30): reads as an empty screen\n  FAIL: almost nothing moves in the first second (1.8% of pixels/frame)\n  FAIL: frame 0 is dull (colourfulness 23 < 25)\n  sheet: C:\\footage-reels\\output\\NewSong_ThreeClips_DfHl9\\qa_upload\\NewSong_ThreeClips_DfHl9_UPLOAD_hook.jpg\n",
+  "scope": "Existing exact video only; no global threshold or source/render changes"
+}

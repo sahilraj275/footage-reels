@@ -1,0 +1,51 @@
+{
+  "evidence_id": "0e0da9d67e2a05b91c796654bda253dbd3f422cd42df0a6b2d562f36906f140b",
+  "clip_sha256": "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7",
+  "shot_fingerprint": "c3bdb069e8d51153a9c43860d43007d4140d3442c24abb9fe5635b86a818a524",
+  "reviewer": "Codex actual five context/crop pairs,18ordered motion samples and revised composed phone previews2026-12-09",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Normal-speed advancing/receding waves, foam and shoreline changes are coherent; skyline and clouds stable, slight genuine hand movement. Five pairs and18burst frames inspected.",
+    "reference_similarity": "Ground-level Mumbai shore with wet sand and ordinary small debris establishes a personal observer rather than polished aerial postcard footage.",
+    "emotional_relevance": "Warm waves and city silhouette sustain the instrumental memory and gentle romantic ending.",
+    "composition": "Initial.28text crossed skyline/sun and was rejected. Revised.18/.205text uses upper cloud space, preserving buildings, wave action and fixed watermark. Gamma1.7same as accepted prior water treatment.",
+    "framing_motion": "Native1080x1920, source.3-18.283356s at speed1. Close samples show natural wave rate, no time compression or cuts. Page-related timelapse tag did not establish actual motion; actual reviewed interval resolves this concern."
+  },
+  "notes": "Actual frame/motion-sheet inspection only; sparse-sample limitations retained. No provenance certification/full-playback claim. Final text positions checked in composed phone frames; initial plan statistics region is only a screening aid."
+}

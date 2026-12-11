@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\library\\flowers\\flowers_dried-flowers-window_pexels9354232.mp4",
+  "clip_sha256": "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+  "shot_id": "S03",
+  "shot_fingerprint": "b30591afd420d8e160652bab9ad37ab1be1cd67d3945d17eff87c3b62f0d33f7",
+  "source_info": {
+    "width": 1080,
+    "height": 1920,
+    "duration": 13.213806,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 1.0,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 6.26,
+  "native_crop_width": 1080.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\00_context.jpg",
+      "sha256": "1eb8a2a0a7336d2673cd4f6617a9e9bf25bd5b4c4904af2816fda92a040937b3",
+      "time": 1.04
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\00_crop.jpg",
+      "sha256": "1eb8a2a0a7336d2673cd4f6617a9e9bf25bd5b4c4904af2816fda92a040937b3",
+      "time": 1.04
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\01_context.jpg",
+      "sha256": "02bdc849d6939af4e3ab837543435b0e5168a7bd56dca887eafad3361f8249e2",
+      "time": 2.5825
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\01_crop.jpg",
+      "sha256": "02bdc849d6939af4e3ab837543435b0e5168a7bd56dca887eafad3361f8249e2",
+      "time": 2.5825
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\02_context.jpg",
+      "sha256": "b5b04f69c68b874fa04e2d03d34c89abd68122b83633353e656968770adfbc2d",
+      "time": 4.125
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\02_crop.jpg",
+      "sha256": "b5b04f69c68b874fa04e2d03d34c89abd68122b83633353e656968770adfbc2d",
+      "time": 4.125
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\03_context.jpg",
+      "sha256": "8543027b487f39949b741d614de48b228d7f055d3c5588ce4a4dc781ebc53855",
+      "time": 5.6675
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\03_crop.jpg",
+      "sha256": "8543027b487f39949b741d614de48b228d7f055d3c5588ce4a4dc781ebc53855",
+      "time": 5.6675
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\04_context.jpg",
+      "sha256": "32d59345da2235eebe99d980b9adf7ac148c45a969c33912a7a109c43b6b1875",
+      "time": 7.21
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\04_crop.jpg",
+      "sha256": "32d59345da2235eebe99d980b9adf7ac148c45a969c33912a7a109c43b6b1875",
+      "time": 7.21
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\motion.jpg",
+    "sha256": "a473905d17210a931eeff2b082a824a6be087d9ae1f486a5de2e4824195bcd3d",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S03\\pexels_9354232\\frames.jpg",
+    "sha256": "6bf5de6091089502bb6ab4d85f3287c329a92b027b09d6effa026accadd2797c"
+  },
+  "statistics": {
+    "luminance": 0.1421,
+    "temperature": 0.0136,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.1508,
+    "lyric_edge_density": 0.0419,
+    "sampled_motion_difference": 0.0047
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "a4d14c7ba997e7cc56f7b85634c8ccb6305c40cbc0fc138c43e2db9ebf2ad8e3"
+}

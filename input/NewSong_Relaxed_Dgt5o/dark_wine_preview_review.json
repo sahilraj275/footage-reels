@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "scope": "User requested dark-wine preview image only",
+  "roman_hex": "#782D43",
+  "roman_rgb": [
+    120,
+    45,
+    67
+  ],
+  "roman_opacity": 0.9,
+  "urdu_size_px": 64,
+  "urdu_thinning": "0.35original alpha +0.65eroded alpha; preserve joins and dots",
+  "inspected": [
+    "Actual composed6stills at0/3/9/17/25/28.4s",
+    "DarkWine_Typography_Preview.jpg4scene phone sheet"
+  ],
+  "observations": [
+    "Roman is visibly darker burgundy than prior muted wine, still distinguishable over inspected dark sky and bright sky.",
+    "White Urdu is smaller and finer, with joins and dots visible in phone previews.",
+    "Same approved footage/order/trims/audio/positions/animations/grade/watermark; original delivered final remains unchanged."
+  ],
+  "preview": "output\\NewSong_Relaxed_Dgt5o\\typography_dark_wine_preview\\DarkWine_Typography_Preview.jpg",
+  "preview_sha256": "7e4139d95b1158c9c79c5e1ccbaa18581080452dfd3d3c98c63f6144838ff3cc",
+  "full_video_rendered": false,
+  "earlier_wine_v2_render": "Stopped at user steering; original canonical binding/progress restored; no WineV2 final delivered.",
+  "next": "Present preview; await user feedback or explicit final-build instruction. Do not resume stopped lighter-wine build."
+}

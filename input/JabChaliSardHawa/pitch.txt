@@ -1,0 +1,30 @@
+JAB CHALI SARD HAWA - researched shortlist, 2026-12-09
+
+SHORTLIST ONLY. Four native 9:16 page-verified candidates; still previews inspected. Full motion, native downloaded bytes, exact intervals and lyric-on-shot checks remain unverified.
+
+Full user audio: 26.495374 seconds. Recording singer/version remains unverified.
+Mood: quiet longing and regret. Provisional opener: warm lamps and leafy street 35010963; compare actual motion before fixing.
+
+1. Quiet night street with soft lamplight - 2160x3840, native portrait, page 10s
+https://www.pexels.com/video/quiet-night-street-with-soft-lamplight-35010963/
+Country evidence: Clip-page tag Mumbai Night; linked preview filename bangalore-street. Both support India, but exact city is unresolved.
+Observed: Eye-level pavement beside a tree-lined road, warm globe lamps at upper right, foliage and dark sky; plausible everyday viewpoint. Dark upper-left area is the provisional lyric band. Approaching headlights and leaf movement must be assessed in actual footage.
+
+2. Nighttime rain on bustling city streets - 1080x1920, native portrait, page 6s
+https://www.pexels.com/video/nighttime-rain-on-bustling-city-streets-40316687/
+Country evidence: Clip-page India Rain and Kerala Rain tags. Country supported by source metadata; exact city unknown.
+Observed: Personal shelter-side view of hard rain, wet road, passing auto-rickshaw and warm canopy lights. Readable shop signage and mixed exposure need interval/crop review before approval. No full-motion or sharpness pass claimed from this still.
+
+3. Sunset over Dal Lake in Kashmir - 1080x1920, native portrait, page 6s
+https://www.pexels.com/video/serene-sunset-over-dal-lake-in-kashmir-29284005/
+Country evidence: Clip description names Dal Lake, Kashmir; clip tags include Srinagar and Jammu And Kashmir. Other broad tags are not treated as exact locations.
+Observed: Lake-edge view with a partly cropped shikara at lower left, sun and reflection, low horizon and textured clouds. Ground-level personal framing is promising; check actual motion for time compression and avoid a glossy tourism-montage feel. Potential lyric area above the boat; sun must remain outside text.
+
+4. Boat on the Ganges at Varanasi - 1080x1920, native portrait, page 13s
+https://www.pexels.com/video/tranquil-boat-ride-on-ganges-river-sunset-35622767/
+Country evidence: Clip description explicitly names Ganges at Varanasi, with Varanasi/Banaras and Indian Landscape tags.
+Observed: Small boat against broad warm hazy sky/water, viewed from another boat with a red rope at lower middle. This leaves broad lyric space above the horizon. Keep rope away from lettering; preview still cannot establish camera stability, real-time speed or full interval quality.
+
+Source order and all in-points/cuts are provisional. No source is APPROVED.
+No library reuse forced; prior recent reels excluded. Six Pixabay then six Coverr query results saved in search/provider_search.json.
+Next: user checks/downloads choices; actual-file and motion/phone-text review, then validated plan if proceeding.

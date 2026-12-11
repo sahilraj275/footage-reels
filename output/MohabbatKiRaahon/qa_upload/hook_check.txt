@@ -1,0 +1,6 @@
+MohabbatKiRaahon_NightFlame_UPLOAD
+  frame0: brightness 27, contrast 37, colourfulness 42
+  motion: first 1 s 3.2%  |  first 3 s 2.8%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  numbers OK
+  sheet: C:\footage-reels\output\MohabbatKiRaahon\qa_upload\MohabbatKiRaahon_NightFlame_UPLOAD_hook.jpg

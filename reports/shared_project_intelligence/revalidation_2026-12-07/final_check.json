@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "errors": [],
+  "configuration_version": "2026-12-06.2",
+  "protected_artifacts": 23,
+  "primary_reference": "C:\\footage-reels\\references\\real_world_cinematic\\reference.mp4",
+  "project": {
+    "name": "KisHaqSe",
+    "state_exists": true,
+    "snapshot_id": "d654e3e04f3e800e8158db4b00d8b5f23784094021b342ae6033390b45668faf",
+    "shots": {
+      "S01": "APPROVED",
+      "S02": "APPROVED",
+      "S03": "APPROVED",
+      "S04": "APPROVED",
+      "S05": "APPROVED",
+      "S06": "APPROVED",
+      "S07": "APPROVED",
+      "S08": "APPROVED"
+    }
+  }
+}

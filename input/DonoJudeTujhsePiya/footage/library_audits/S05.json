@@ -1,0 +1,45 @@
+{
+  "shot_id": "S05",
+  "shot_fingerprint": "61ce6f5d12447be54d2ea9b2ce94cfbd76b5f2fffcad1f19ad24b1384a7d52d0",
+  "catalog_sha256": "e34be08f3bef09f3bbf99b4c56459a964ed1dc0ef60b10961443ab5ed66af28e",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "",
+  "approved_index_fingerprint": "a2b135d6a7c86ba2b33e67aeabdefe945a01607978127fbba640a153965c4955",
+  "inspected_sheets": [],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\flowers.jpg",
+      "sha256": "56600595c529a7277d41f7e6c1d31e53604b4f6b7e228f0a6e95364bde84a521"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "1f27bb1328b647711977c13e2c4e5b50fab30c745a1a55156474cc5ec10707b5"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "193808afe1d887982f8c37e5e53a37c5248ac47d8ea58c0abeb397309d07ac56"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "da096a764ec00f34fab9df5ea4a763362e1c9d510d4f10963cb68ebb86b3214b"
+    }
+  ],
+  "candidates_reviewed": {},
+  "required_candidate_ids": [
+    "pixabay:216134",
+    "pixabay:131446",
+    "pixabay:325502",
+    "pixabay:172759",
+    "pixabay:317868",
+    "pixabay:188929",
+    "pixabay:345986",
+    "pixabay:387361"
+  ],
+  "library_sufficient": null,
+  "gap_reason": "",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

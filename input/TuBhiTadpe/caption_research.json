@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-09",
+  "footage_sources": [
+    "https://www.pexels.com/video/vibrant-outdoor-bonfire-under-night-sky-32271707/",
+    "https://www.pexels.com/video/heavy-rainfall-on-city-street-at-night-35675329/",
+    "https://pixabay.com/videos/id-191441/",
+    "https://www.pexels.com/video/palm-trees-decorated-with-twinkling-lights-at-dusk-34658520/",
+    "https://www.pexels.com/video/bustling-night-street-in-urban-india-34759747/",
+    "https://www.pexels.com/video/tranquil-lake-boat-at-sunset-35403119/"
+  ],
+  "autocomplete": [
+    {
+      "folder": "TuBhiTadpe_NightLights",
+      "query": "tu bhi tadpe",
+      "service": "youtube",
+      "suggestions": [
+        "tu bhi tadpegi",
+        "tu bhi tadpegi ek din jana",
+        "tu bhi tadpe",
+        "tu bhi tadpe til til",
+        "tu bhi tadpe meri yaad mein",
+        "tu bhi tadpega",
+        "tu bhi tadpe anamika",
+        "tu bhi tadpega song",
+        "tu bhi tadpegi pyar ko",
+        "tu bhi tadpe meri tarah"
+      ]
+    },
+    {
+      "folder": "TuBhiTadpe_NightLights",
+      "query": "tu bhi tadpe",
+      "service": "google",
+      "suggestions": [
+        "tu bhi tadpe jiya main tadpe lyrics",
+        "tu bhi tadpe",
+        "tu bhi tadpe jive main tadpe lyrics",
+        "tu bhi tadpe jive mai tadpa lyrics",
+        "tu bhi tadpe song lyrics",
+        "tu bhi tadpe jive main tadpa",
+        "tu bhi tadpegi ek din jana",
+        "tu bhi tadpe main bhi tadpu"
+      ]
+    },
+    {
+      "folder": "TuBhiTadpe_NightLights",
+      "query": "tera dil na lage lyrics",
+      "service": "youtube",
+      "suggestions": [
+        "tere bina dil na lage lyrics",
+        "tere bina kahin dil na lage lyrics"
+      ]
+    },
+    {
+      "folder": "TuBhiTadpe_NightLights",
+      "query": "tera dil na lage lyrics",
+      "service": "google",
+      "suggestions": []
+    }
+  ],
+  "recording_artist_version": "Unverified",
+  "song_identity": "Unverified"
+}

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "user_authorization": "sync to thr drive",
+  "source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\GiveItYourAll_HeavyRain",
+  "drive_destination": "H:\\My Drive\\Footage Reels\\GiveItYourAll_HeavyRain",
+  "robocopy_exit_code": 1,
+  "files": [
+    {
+      "file": "GiveItYourAll_HeavyRain_UPLOAD.mp4",
+      "bytes": 13654572,
+      "sha256": "065ce6d3b48cbca145457cd52b0b40f3cb9d0a3414d0603f54911560b0d6da25",
+      "match": true
+    },
+    {
+      "file": "Cover_1_GiveItYourAll.jpg",
+      "bytes": 161702,
+      "sha256": "9df66b92b11a0e62b2a7ad433d3070a8df5e9933c2d1935534665e6d4c2b3418",
+      "match": true
+    },
+    {
+      "file": "Cover_2_HeavyRain.jpg",
+      "bytes": 130826,
+      "sha256": "1688e5c1d0134852a7bf6302ec7a4992bf57fb94f4a9c18a9324ba565d5d16fa",
+      "match": true
+    }
+  ],
+  "copy_status": "COPIED_ALL3_SHA256_VERIFIED",
+  "cloud_upload_status": "VERIFIED_ONLINE",
+  "verification_method": "Actual native Edge Google Drive web UI: folder displays final video and both covers; H Drive Explorer shows cloud icons; all3 Desktop/H hashes match.",
+  "cloud_folder_url": "https://drive.google.com/drive/folders/1LA0hmLlTqAjS4KNoid-viZx8sM1T_i8p",
+  "cloud_video_url": "https://drive.google.com/file/d/1cmE5E2VEBt0v42UYJjHDL5rSJqzcajo2/view",
+  "cloud_file_names": [
+    "Cover_1_GiveItYourAll.jpg",
+    "Cover_2_HeavyRain.jpg",
+    "GiveItYourAll_HeavyRain_UPLOAD.mp4"
+  ]
+}

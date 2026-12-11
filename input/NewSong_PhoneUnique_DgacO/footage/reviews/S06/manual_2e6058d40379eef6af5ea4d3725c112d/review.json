@@ -1,0 +1,51 @@
+{
+  "evidence_id": "30b5d570dc4c8a7e1e68a47ace75ed2cd7534e2429c2f2d5937362dc9c83693c",
+  "clip_sha256": "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d",
+  "shot_fingerprint": "0c438eb8dfee3fe90d34b8a5850d8ded03f72ce95bef2b45b3759fa949aafdf1",
+  "reviewer": "Codex actual5context/crop pairs+18ordered motion samples and final phone-size text previews",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Porch post and rafters remain rigid while wooden chime pieces rotate and sway irregularly in wind; natural garden behind. Genuine ordinary home viewpoint, no recording-device claim.",
+    "reference_similarity": "Human eye-level/personal home/passenger framing, everyday physical context and natural light. Same intimacy principles as reference; fresh subjects rather than sky/roof repeats.",
+    "emotional_relevance": "Tender devotion and small details of an ordinary day, matching the Ishq bhi tu verse. All six actual sources chosen/downloaded by user.",
+    "composition": "Moved closing block to .60 against brighter garden behind chime; previous dark-rafter placement rejected internally. Final positions in lyrics_layout.json/text_placement_review.json supersede initial proposed lyric-region estimate. Fine white Urdu over pinned dark Roman, watermark fixed at1470; actual21phone stills plus revised11samples checked.",
+    "framing_motion": "Actual1080x1920first video stream, sourcein.15/speed1, no loop or missing duration. Five source/crop pairs plus three six-frame motion bursts actually inspected."
+  },
+  "notes": "No exception to hard gates. Samples do not certify recording device or exhaustive provenance. Gentle real camera motion retained, no artificial shake added. Initial aa retained with full hook visible at0; full supplied audio unchanged."
+}

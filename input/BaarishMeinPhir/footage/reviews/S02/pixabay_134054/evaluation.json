@@ -1,0 +1,221 @@
+{
+  "candidate_id": "pixabay:134054",
+  "source_id": "pixabay:134054",
+  "shot_id": "S02",
+  "shot_fingerprint": "4426646a6d5ffdb523cc588c2e0681ccef95516bf4c11da5d260169a3757401d",
+  "candidate": {
+    "candidate_id": "pixabay:134054",
+    "source_id": "pixabay:134054",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\rain_water\\rain_water_balcony-rain_pixabay134054.mp4",
+    "md5": "6b6826232f69858ec6ade9161d1af992",
+    "width": 3840,
+    "height": 2160,
+    "duration": 20.053333,
+    "tags": "rain, raindrop, balcony, storm, thunderstorm, eve, road, wind, hachenburg, railing",
+    "description": "balcony rain",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://pixabay.com/videos/id-134054/",
+    "author": "Matias_Luge",
+    "licence": "Pixabay Content License",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "balcony rain",
+    "source_provider": "library",
+    "sha256": "5064673d97631ec067cefe4a09f2dde0c29dc8ddbe6a7e867efa7202bda7ee8d",
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1215.0,
+    "query_matches": [
+      "balcony",
+      "railing",
+      "rain"
+    ],
+    "personal_context": [
+      "balcony"
+    ],
+    "retrieval_priority": 15.125,
+    "visual_score": null
+  },
+  "score": 94,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\library\\rain_water\\rain_water_balcony-rain_pixabay134054.mp4",
+    "clip_sha256": "5064673d97631ec067cefe4a09f2dde0c29dc8ddbe6a7e867efa7202bda7ee8d",
+    "shot_id": "S02",
+    "shot_fingerprint": "4426646a6d5ffdb523cc588c2e0681ccef95516bf4c11da5d260169a3757401d",
+    "source_info": {
+      "width": 3840,
+      "height": 2160,
+      "duration": 20.053333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 7.5,
+    "speed": 1.0,
+    "crop": [
+      0.341796875,
+      0.0,
+      0.658203125,
+      1.0
+    ],
+    "required_duration": 3.61,
+    "native_crop_width": 1215.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\00_context.jpg",
+        "sha256": "7414d52acfc64db94d39c6e15b9cd5c54a97c7d5336c1117eee5ebfb9236acde",
+        "time": 7.54
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\00_crop.jpg",
+        "sha256": "a32378d8546ee9227e0ba24d3f76d10e9ea408da56d59e8a21945c393f272b54",
+        "time": 7.54
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\01_context.jpg",
+        "sha256": "896efe5901e5bdc884b236acad39f77bf16c21fd6b7afc1adfc78e58534d2578",
+        "time": 8.42
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\01_crop.jpg",
+        "sha256": "0877b0f91612b02c80375d4dc11d86f0554e83ac5ab900b61a4e536f43cf4a70",
+        "time": 8.42
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\02_context.jpg",
+        "sha256": "482da715b4cc20fd734b014402485ef8d8ab78ed4b7ab49d3a286c2004d6fce0",
+        "time": 9.3
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\02_crop.jpg",
+        "sha256": "72afe20d894048be4c733863991e42372b2c0171a0acc75aca7b5a3dcc209fe1",
+        "time": 9.3
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\03_context.jpg",
+        "sha256": "bcfea5d1e278ba8c12568884fbd223c2a7d4ac3afca0d98ec073ae1fc5280957",
+        "time": 10.18
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\03_crop.jpg",
+        "sha256": "cda8298e4dd23f52fed660c52458787e5b5a943702c51d01c4e916c6ac1062a4",
+        "time": 10.18
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\04_context.jpg",
+        "sha256": "0a892b2c98880fca2f3960ad3b65998a90f1718bdba857cbac5470776ff1c0f6",
+        "time": 11.06
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\04_crop.jpg",
+        "sha256": "bf1b606c5d975a10c0d1ad73053b2308fd286105fa1dc988ddba2477e43b5556",
+        "time": 11.06
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\motion.jpg",
+      "sha256": "5c3b59fbc65f9a2978df083722dbd52f23698f38e8736887087faa07ddc131d1",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\frames.jpg",
+      "sha256": "7d38016777cf9d40084c71d98b461a47580013fe015afee995ecb56e2b57d262"
+    },
+    "statistics": {
+      "luminance": 0.2578,
+      "temperature": -0.1005,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0797,
+      "lyric_edge_density": 0.037,
+      "sampled_motion_difference": 0.0137
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "1d5f1b0d6a364e46141ff92792ca0c294dbf9b489691faf9e3ff3c0069d79d92"
+  },
+  "review": {
+    "evidence_id": "1d5f1b0d6a364e46141ff92792ca0c294dbf9b489691faf9e3ff3c0069d79d92",
+    "clip_sha256": "5064673d97631ec067cefe4a09f2dde0c29dc8ddbe6a7e867efa7202bda7ee8d",
+    "shot_fingerprint": "4426646a6d5ffdb523cc588c2e0681ccef95516bf4c11da5d260169a3757401d",
+    "reviewer": "OpenAI Codex visual review, 2026-12-06",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 34,
+      "reference_similarity": 23,
+      "emotional_relevance": 15,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Five context views show an ordinary balcony railing, blurred neighbouring wall and a water-covered ledge. Irregular splashes and changing rings retain consistent real geometry.",
+      "reference_similarity": "The imperfect domestic viewpoint is much closer to the shared neighbourhood reference than polished rain textures or aerial scenes.",
+      "emotional_relevance": "Rain slipping off the rail supports the second plea while keeping the viewer at the same home.",
+      "composition": "The upper soft dark greenery and railing area gives space above the busier rippling ledge. No readable signs, logos or extensive clipped whites in the reviewed context.",
+      "framing_motion": "The 4K source supplies a native 1215-pixel vertical crop; all three bursts show natural drop impact and still camera framing."
+    },
+    "notes": "Actually inspected every context/crop column in frames.jpg and all three ordered bursts in motion.jpg. Sparse frames are not full playback or proof of provenance. Encoded stills/QA still required; shot-specific framing limitations are recorded above."
+  },
+  "scores": {
+    "authenticity": 34,
+    "reference_similarity": 23,
+    "emotional_relevance": 15,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

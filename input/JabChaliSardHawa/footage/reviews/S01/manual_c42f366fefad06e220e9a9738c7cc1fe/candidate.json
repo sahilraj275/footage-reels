@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:c42f366fefad06e220e9a9738c7cc1fe",
+  "source_id": "manual:c42f366fefad06e220e9a9738c7cc1fe",
+  "provider": "manual",
+  "footage_id": "c42f366fefad06e220e9a9738c7cc1fe",
+  "title": "Quiet night street with soft lamplight",
+  "description": "Quiet night street with soft lamplight",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/quiet-night-street-with-soft-lamplight-35010963/",
+  "duration": 10.266667,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Raaj Ugar",
+  "creator": {
+    "name": "Raaj Ugar"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Raaj Ugar"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_01.mp4",
+  "md5": "c42f366fefad06e220e9a9738c7cc1fe",
+  "sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

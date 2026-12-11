@@ -1,0 +1,34 @@
+test_ai_flag_rejected_even_when_film_keyword_match (test_footage_intelligence.SelectionTests) ... ok
+test_api_failure_does_not_expose_keyed_url (test_footage_intelligence.SelectionTests) ... ok
+test_broad_moon_sky_stars_and_lunar_not_banned (test_footage_intelligence.SelectionTests) ... ok
+test_candidate_bytes_must_match_evidence (test_footage_intelligence.SelectionTests) ... ok
+test_changed_clip_crop_or_shot_invalidates_review (test_footage_intelligence.SelectionTests) ... ok
+test_crops_preserve_geometry (test_footage_intelligence.SelectionTests) ... ok
+test_exact_threshold_and_configurable_threshold (test_footage_intelligence.SelectionTests) ... ok
+test_explicit_ai_flag_cannot_be_hidden_by_null_alias (test_footage_intelligence.SelectionTests) ... ok
+test_fetch_deduplicates_before_download_and_rejects_ai (test_footage_intelligence.SelectionTests) ... ok
+test_high_scoring_sequence_exposure_jump_requires_resolution (test_footage_intelligence.SelectionTests) ... ok
+test_keyless_cached_search (test_footage_intelligence.SelectionTests) ... ok
+test_library_gap_audit_cannot_be_empty_or_stale (test_footage_intelligence.SelectionTests) ... ok
+test_manual_string_flags_and_nonfinite_metadata (test_footage_intelligence.SelectionTests) ... ok
+test_media_url_allowlist (test_footage_intelligence.SelectionTests) ... ok
+test_metadata_never_assigns_visual_score (test_footage_intelligence.SelectionTests) ... ok
+test_missing_analysis_bad_timeline_and_watermark (test_footage_intelligence.SelectionTests) ... ok
+test_missing_context_and_nan_scores_block (test_footage_intelligence.SelectionTests) ... ok
+test_no_review_is_unverified (test_footage_intelligence.SelectionTests) ... ok
+test_previous_reel_and_duplicates (test_footage_intelligence.SelectionTests) ... ok
+test_prohibited_content_is_hard_rejection (test_footage_intelligence.SelectionTests) ... ok
+test_queries_are_editorial_and_variable (test_footage_intelligence.SelectionTests) ... ok
+test_rank_does_not_trust_stored_status_or_score (test_footage_intelligence.SelectionTests) ... ok
+test_reference_cannot_be_used_as_approved_source (test_footage_intelligence.SelectionTests) ... ok
+test_rendition_uses_crop_not_provider_name (test_footage_intelligence.SelectionTests) ... ok
+test_resolution_and_actual_duration (test_footage_intelligence.SelectionTests) ... ok
+test_sequence_missing_or_duplicate_shots_block (test_footage_intelligence.SelectionTests) ... ok
+test_sequence_requires_real_editorial_record (test_footage_intelligence.SelectionTests) ... ok
+test_strict_visual_violation_beats_perfect_score (test_footage_intelligence.SelectionTests) ... ok
+test_unknown_authenticity_and_missing_motion_block (test_footage_intelligence.SelectionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.924s
+
+OK

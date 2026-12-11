@@ -1,0 +1,190 @@
+{
+  "renderer": "C:\\footage-reels\\engine\\render_ishqbhitu.py",
+  "renderer_sha256": "5ddddb70eb6411908afcbeb7c85c6768e248b8c8bb8cb17fa3053c423248f5d9",
+  "plan_fingerprint": "7e5cd4b2633eec7911bf906bc70bafd88af9fda05e0ca98d81c7000a3c2ca559",
+  "project": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO",
+  "audio_sha256": "4c180047956bcc3b46ff0cdd3a730a5f682752276994b6030712eec17624f334",
+  "shots": [
+    [
+      0,
+      "01_hand.mp4",
+      0.15,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      4.6,
+      "02_pigeons.mp4",
+      0.15,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      7.02,
+      "03_swing.mp4",
+      0.15,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      11.94,
+      "04_bus.mp4",
+      0.15,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      16.8,
+      "05_stairs.mp4",
+      0.15,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      19.28,
+      "06_chime.mp4",
+      0.15,
+      1.0,
+      0.5,
+      1.0
+    ]
+  ],
+  "output": "C:\\footage-reels\\output\\NewSong_PhoneUnique_DgacO\\NewSong_PhoneUnique_DgacO_render.mp4",
+  "shared": {
+    "configuration_snapshot_id": "2d9a391e3980d46e3940ed454ae031a00480af20a5c9870428f142f1b5f5aea0",
+    "configuration_version": "2026-12-08.3",
+    "parameters": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "look": "moody_cinema",
+      "seeds": [
+        7
+      ],
+      "flags": {
+        "-v": [
+          "error",
+          "error",
+          "error",
+          "error"
+        ],
+        "-threads": [
+          "2",
+          "2"
+        ],
+        "-filter_threads": [
+          "1"
+        ],
+        "-map": [
+          "0:v:0",
+          "0:v",
+          "1:a"
+        ],
+        "-an": [
+          "-sn"
+        ],
+        "-sn": [
+          "-dn"
+        ],
+        "-dn": [
+          "-vf"
+        ],
+        "-f": [
+          "rawvideo",
+          "rawvideo"
+        ],
+        "-pix_fmt": [
+          "rgb24",
+          "rgb24",
+          "yuv420p"
+        ],
+        "-show_entries": [
+          "format=duration",
+          "stream=width,height"
+        ],
+        "-of": [
+          "csv=p=0",
+          "csv=p=0"
+        ],
+        "-y": [
+          "-threads"
+        ],
+        "-i": [
+          "-"
+        ],
+        "-": [
+          "-i"
+        ],
+        "-vf": [
+          "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+        ],
+        "-c:v": [
+          "libx264"
+        ],
+        "-crf": [
+          "15"
+        ],
+        "-preset": [
+          "slow"
+        ],
+        "-colorspace": [
+          "bt709"
+        ],
+        "-color_primaries": [
+          "bt709"
+        ],
+        "-color_trc": [
+          "bt709"
+        ],
+        "-c:a": [
+          "aac"
+        ],
+        "-b:a": [
+          "256k"
+        ],
+        "-threads:v": [
+          "2"
+        ],
+        "-select_streams": [
+          "v:0"
+        ]
+      },
+      "saved_effects": {
+        "PUSH": 0.07,
+        "SAT": {},
+        "LOOP_OUT": 0.36,
+        "LOOP_IN": 0.2
+      }
+    },
+    "runtime": {
+      "python": "3.10.7",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.2.6",
+        "Pillow": "11.1.0",
+        "opencv-python": null,
+        "opencv-python-headless": "5.0.0.93",
+        "faster-whisper": "1.2.1"
+      },
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+      "fonts": {
+        "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+        "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+        "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+      },
+      "text_browser": {
+        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+        "installed_version_directories": [
+          "158.0.4370.61"
+        ]
+      }
+    }
+  }
+}

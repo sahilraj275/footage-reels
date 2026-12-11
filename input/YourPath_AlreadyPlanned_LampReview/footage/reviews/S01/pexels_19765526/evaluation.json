@@ -1,0 +1,221 @@
+{
+  "candidate_id": "pexels:19765526",
+  "source_id": "pexels:19765526",
+  "shot_id": "S01",
+  "shot_fingerprint": "4a04115022402fff03a388418467998a1df675450c16efd341a4f2c8da76d949",
+  "candidate": {
+    "candidate_id": "pexels:19765526",
+    "source_id": "pexels:19765526",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_moth-lamp_pexels19765526.mp4",
+    "md5": "49cd3a03d1b7dd3f4336b075e68d014e",
+    "width": 1080,
+    "height": 1920,
+    "duration": 18.266667,
+    "tags": "",
+    "description": "moth lamp",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://www.pexels.com/video/19765526/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "prior_reels": [
+      "AashiqDil"
+    ],
+    "catalog_status": "USED",
+    "legacy_search": "",
+    "source_provider": "library",
+    "sha256": "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "lamp"
+    ],
+    "personal_context": [
+      "lamp"
+    ],
+    "retrieval_priority": 7.0,
+    "visual_score": null
+  },
+  "score": 92,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_moth-lamp_pexels19765526.mp4",
+    "clip_sha256": "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+    "shot_id": "S01",
+    "shot_fingerprint": "4a04115022402fff03a388418467998a1df675450c16efd341a4f2c8da76d949",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 18.266667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.0,
+    "speed": 0.85,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 21.108345,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\00_context.jpg",
+        "sha256": "955fef6a259f4443e54536b09e973d0d4639c89abd6768ed93ba34e1812f0480",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\00_crop.jpg",
+        "sha256": "955fef6a259f4443e54536b09e973d0d4639c89abd6768ed93ba34e1812f0480",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\01_context.jpg",
+        "sha256": "0f63afd7bf2df3b1627877221283a1f98a9eb08bf1142877c501f64080eea942",
+        "time": 4.503023
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\01_crop.jpg",
+        "sha256": "0f63afd7bf2df3b1627877221283a1f98a9eb08bf1142877c501f64080eea942",
+        "time": 4.503023
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\02_context.jpg",
+        "sha256": "3d1d644cf42066facf65db86e4ca8b0d93095f29dce1bb82f0877aa6bcd5db48",
+        "time": 8.966047
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\02_crop.jpg",
+        "sha256": "3d1d644cf42066facf65db86e4ca8b0d93095f29dce1bb82f0877aa6bcd5db48",
+        "time": 8.966047
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\03_context.jpg",
+        "sha256": "77f1fc5cd64576237c9a0c249ebfa403bf5d3adea3280c962e2fbbd6a0b99411",
+        "time": 13.42907
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\03_crop.jpg",
+        "sha256": "77f1fc5cd64576237c9a0c249ebfa403bf5d3adea3280c962e2fbbd6a0b99411",
+        "time": 13.42907
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\04_context.jpg",
+        "sha256": "20705a8251780da145469df70ed474d0f3d8aa3631f6f20e9143dfb7fb7d379e",
+        "time": 17.892093
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\04_crop.jpg",
+        "sha256": "20705a8251780da145469df70ed474d0f3d8aa3631f6f20e9143dfb7fb7d379e",
+        "time": 17.892093
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\motion.jpg",
+      "sha256": "0b7fc1102c5cb712d5d959169c857148a7ae6852b169a06aeaf4d6be481f678f",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned_LampReview\\footage\\reviews\\S01\\pexels_19765526\\frames.jpg",
+      "sha256": "77e72971364252761c331ef81596221b529b6ef86671c048a03786bc41738fab"
+    },
+    "statistics": {
+      "luminance": 0.0843,
+      "temperature": 0.0268,
+      "clipped_white_fraction": 0.009,
+      "lyric_region_contrast": 0.0228,
+      "lyric_edge_density": 0.0186,
+      "sampled_motion_difference": 0.0084
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "fe2801f3225554b582daccbc37a575aadbee04bf92f449b5090b0d62d73e8242"
+  },
+  "review": {
+    "evidence_id": "fe2801f3225554b582daccbc37a575aadbee04bf92f449b5090b0d62d73e8242",
+    "clip_sha256": "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+    "shot_fingerprint": "4a04115022402fff03a388418467998a1df675450c16efd341a4f2c8da76d949",
+    "reviewer": "Codex actual source/crop/motion and composed phone-frame review",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "Coherent real vintage lamp and branches, physically plausible moths in five source/crop pairs and18 temporal tiles; no synthesis signs or embedded marks observed.",
+      "reference_similarity": "Human upward night view and warm practical light resemble the accepted intimate filmed-lamp reference principle.",
+      "emotional_relevance": "Warm steady light against quiet night provides a reassuring scene for the supplied quote.",
+      "composition": "Lamp in lower-right leaves dark sky for full text. Font review v2 at390x693 has readable open Segoe Print letters, clear of the bright lamp.",
+      "framing_motion": "Stable slight natural framing drift and moth flight. Approved video0.85speed covers full audio without looping."
+    },
+    "notes": "New production evidence frame/motion sheets byte-identical to the previously actually inspected review-only evidence. User approved shot then revised font; final request make the final video and sync to the drive. Lamp luminous interior is a small plausible practical light; retain approved image exposure."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  }
+}

@@ -1,0 +1,183 @@
+[
+  {
+    "id": 179544,
+    "file": "input\\TereBadleMainRoLeta\\clips\\hands_catching_rain_179544.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "width": 3840,
+          "height": 2160,
+          "avg_frame_rate": "25/1"
+        },
+        {
+          "index": 1,
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "10.858333",
+        "size": "19745287"
+      }
+    },
+    "three_frames_decoded": true
+  },
+  {
+    "id": 217710,
+    "file": "input\\TereBadleMainRoLeta\\clips\\rain_puddle_dark_217710.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "width": 3840,
+          "height": 2160,
+          "avg_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "36.102733",
+        "size": "198497625"
+      }
+    },
+    "three_frames_decoded": true
+  },
+  {
+    "id": 188929,
+    "file": "input\\TereBadleMainRoLeta\\clips\\rain_roof_night_188929.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "width": 3840,
+          "height": 2160,
+          "avg_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "60.000000",
+        "size": "183004798"
+      }
+    },
+    "three_frames_decoded": true
+  },
+  {
+    "id": 223552,
+    "file": "input\\TereBadleMainRoLeta\\clips\\rain_stairs_night_223552.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "width": 2160,
+          "height": 3840,
+          "avg_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "19.419400",
+        "size": "81243296"
+      }
+    },
+    "three_frames_decoded": true
+  },
+  {
+    "id": 263333,
+    "file": "input\\TereBadleMainRoLeta\\clips\\rain_window_night_263333.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "width": 3840,
+          "height": 2160,
+          "avg_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "16.120000",
+        "size": "38211269"
+      }
+    },
+    "three_frames_decoded": true
+  },
+  {
+    "id": 232937,
+    "file": "input\\TereBadleMainRoLeta\\clips\\warm_hanging_lamp_232937.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "width": 3840,
+          "height": 2160,
+          "avg_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "14.347667",
+        "size": "28076915"
+      }
+    },
+    "three_frames_decoded": true
+  },
+  {
+    "id": 154401,
+    "file": "input\\TereBadleMainRoLeta\\clips\\wet_lane_night_154401.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "avg_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "19.300000",
+        "size": "13992078"
+      }
+    },
+    "three_frames_decoded": true
+  },
+  {
+    "id": 190805,
+    "file": "input\\TereBadleMainRoLeta\\clips\\wet_leaves_night_190805.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "avg_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "10.610000",
+        "size": "7841394"
+      }
+    },
+    "three_frames_decoded": true
+  }
+]

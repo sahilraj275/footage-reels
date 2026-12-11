@@ -1,0 +1,42 @@
+{
+  "video": "C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\YourPath_StopStressing_UPLOAD.mp4",
+  "sha256": "26d4494782ba63629701ab1fd0727d2486454fcf5eb75206557cc93d07e79bc5",
+  "label": "upload",
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "complete_decode": true,
+    "audio_zero_delay": true,
+    "audio_correlation": true,
+    "source_audio_not_truncated": true,
+    "audio_gain": true,
+    "matches_approved_first_image": true,
+    "loop_no_brightness_flash": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 1013201,
+    "output_samples_48k": 1013201,
+    "source_decoded_seconds": 21.10835416666667,
+    "output_decoded_seconds": 21.10835416666667,
+    "delay_samples": 0,
+    "correlation": 0.9999428021118618,
+    "gain_db": -0.009575211070713664,
+    "extra_tail_samples": 0
+  },
+  "video_frames": 634,
+  "approved_frame_rgb_mean_difference": 1.9417765365002684,
+  "loop_mean_luma_jump": 0.24087751273149038,
+  "hook_exit_code": 1,
+  "hook_output": "YourPath_StopStressing_UPLOAD\n  frame0: brightness 27, contrast 32, colourfulness 22\n  motion: first 1 s 3.2%  |  first 3 s 3.1%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is dull (colourfulness 22 < 25)\n  sheet: C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\qa_upload\\YourPath_StopStressing_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "user_approved_look": "User-approved vintage lamp, dark sky and readable Segoe Print gold quote, font review v2. Preserve this exact look.",
+  "manual_review": "Actually inspected6 encoded390x693 phone frames and18 motion tiles. Exact three-line Segoe Print quote readable throughout, lamp and dark grade match approved appearance; no visual artifacts or black flash. Fixed watermark stable. Audio sample count1013201 unchanged, zero lag; upload AAC packets identical to checked master.",
+  "hook_exception": {
+    "reason": "Exact user-approved dark street-lamp source and font-review-v2 appearance retained at final render request; generic colourfulness22 below25, brightness27 and contrast32, motion3.2percent. No regrade or threshold change. This is a reel-specific approved-look exception, not a numbers OK result.",
+    "authorization": "make the final video and sync to the drive",
+    "scope": "YourPath_AlreadyPlanned_LampReview only"
+  }
+}

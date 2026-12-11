@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:526b3e16537cd25bbd4d9ed65616d783",
+  "source_id": "manual:526b3e16537cd25bbd4d9ed65616d783",
+  "provider": "manual",
+  "footage_id": "526b3e16537cd25bbd4d9ed65616d783",
+  "title": "Hand reaching into warm sunlight and tree shadows",
+  "description": "Hand reaching into warm sunlight and tree shadows",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/a-person-holding-a-hand-with-a-shadow-on-it-14436328/",
+  "duration": 6.84,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_01.mp4",
+  "md5": "526b3e16537cd25bbd4d9ed65616d783",
+  "sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

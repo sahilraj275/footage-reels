@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-07",
+  "status": "FINAL_DELIVERED_DRIVE_FOLDER_VERIFIED",
+  "source_id": "pexels:19765526",
+  "source_url": "https://www.pexels.com/video/19765526/",
+  "creator": "unknown; existing user-downloaded library source",
+  "source": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_moth-lamp_pexels19765526.mp4",
+  "source_sha256": "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+  "audio_duration": 21.108345,
+  "audio_identity": "unverified; quote supplied by user is the only display text",
+  "quote": "Your path is already planned\nStop stressing",
+  "font": "Same Freehand Signature, thin compressed right-slanted treatment from approved previous reel",
+  "gold_rgb": [
+    229,
+    185,
+    97
+  ],
+  "line_widths": [
+    820,
+    458
+  ],
+  "line_top_y": [
+    610,
+    705
+  ],
+  "source_in": 0.0,
+  "speed": 0.85,
+  "crop_command": "scale=1080:1920:flags=lanczos",
+  "visual_review": "Actually inspected five context/crop pairs and18 ordered motion tiles; real coherent lamp and natural moth movement, slight framing drift, no visible watermark/text. Phone preview and three-time quote sheet actually inspected; gold text reads clearly in dark sky, separated from lamp.",
+  "video_rendered": true,
+  "background_only": true,
+  "next": "Await user final feedback; no cleanup authorized. Cloud upload completion not independently confirmed.",
+  "production_gate": "Existing metadata duration prefilter rejects native18.266667s against21.108345s before applying speed0.85. Direct standard make_evidence validates17.942093s source interval. No production approval/override or renderer bound. Resolve slowed-source production handoff honestly after user image approval without lowering shared thresholds.",
+  "delivery_review": {
+    "directory": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\_Reviews\\YourPath_AlreadyPlanned_StreetLamp",
+    "files": [
+      {
+        "name": "Shotlist_YourPath_AlreadyPlanned.jpg",
+        "sha256": "653afa511dc00275316940111f5d6cf0bd121b106c079fcb2470c42a25aad573"
+      },
+      {
+        "name": "phone_preview.jpg",
+        "sha256": "65c4a2231b8a78c083f0e47f05f56ca0804286dbc9006ca7b544ab40ae009e69"
+      }
+    ]
+  },
+  "text_size_note": "First line increased from660px to820px width, same font/stroke treatment; second458px. Clear dark region y610/705.",
+  "shot_user_feedback": "it is good but the quote is hard to read improve the font style",
+  "active_typography_review": "font_review_v2/review_state.json",
+  "final_video": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\YourPath_StopStressing\\YourPath_StopStressing_UPLOAD.mp4",
+  "drive_folder": "H:\\My Drive\\Footage Reels\\YourPath_StopStressing"
+}

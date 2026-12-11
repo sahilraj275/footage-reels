@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Kis Haq Se - A Goodbye Without Bitterness",
+  "duration": 49.06517,
+  "analysis": {
+    "meaning": "A plea to separate gently: I have no right to stop you, but do not let an ending turn into hatred. The unfinished journey still holds the best memories.",
+    "lyrical_context": "Eight main lines agree across the Hindi/Urdu transcripts. Line four pronoun is imperfect in both ASR passes (Us/Use); its meaning is clear but final typesetting needs verification. The complete file includes a Wafa pickup near 47.99s and ends at 49.065170s. Recording singer/version unconfirmed; no song-specific visual reference supplied.",
+    "emotional_progression": "Let someone go -> ask for gentleness -> accept the ended relationship -> protect it from bitterness -> remember the unfinished journey -> cherish the good parts -> return to a quiet empty street.",
+    "musical_intensity": "Two-language word timestamps and vocal-band rises indicate eight approximately six-second sung phrases. Hold one steady shot per phrase; the brief final Wafa pickup stays on the last shot. No direct audiovisual playback review is claimed.",
+    "nostalgia": "Ordinary windows, flowers, a passenger journey, branches and practical porch lights suggest memories someone actually lived.",
+    "romantic_melancholic_atmosphere": "Tender loss with dignity and warmth; restrained human viewpoints, no cosmic imagery or staged drama.",
+    "story": "You walk away gently; I keep our unfinished journey as a good memory."
+  },
+  "previous_reel": "BaarishMeinPhir",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 5.92,
+      "lyrics": "Tumhein rokun to kis haq se",
+      "emotional_intent": "Let the person leave without chasing or staged acting.",
+      "scene": "A person walking away along a quiet blue-hour lane",
+      "lighting": "blue hour with a warm practical streetlamp",
+      "palette": "natural cool blue/grey present, restrained amber memory highlights",
+      "perspective": "ordinary human eye level or inside a home/train",
+      "movement": "gentle natural movement, no drone or time compression",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.56
+      ],
+      "source_preference": "online",
+      "search_queries": [
+        "walking street",
+        "walking away",
+        "night walking"
+      ],
+      "required_duration": 5.92,
+      "fingerprint": "201b574f0228c628381cee147826994d6d3e1b96b27fb8c9da16f91adab6affd"
+    },
+    {
+      "id": "S02",
+      "start": 5.92,
+      "end": 12.34,
+      "lyrics": "Mujhe chhodo to narmi se",
+      "emotional_intent": "Make the goodbye feel gentle through real small movement.",
+      "scene": "Leaves moving gently beside a home window or balcony",
+      "lighting": "soft late-evening natural light",
+      "palette": "natural cool blue/grey present, restrained amber memory highlights",
+      "perspective": "ordinary human eye level or inside a home/train",
+      "movement": "gentle natural movement, no drone or time compression",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.56
+      ],
+      "source_preference": "online",
+      "search_queries": [
+        "leaves wind",
+        "tree window",
+        "leaves evening"
+      ],
+      "required_duration": 6.42,
+      "fingerprint": "f54396b2703d4f6829e39d18108037a9fd1f17f2ecf2fa7557c87318dd826ca8"
+    },
+    {
+      "id": "S03",
+      "start": 12.34,
+      "end": 18.6,
+      "lyrics": "Jo rishta reh nahi sakta",
+      "emotional_intent": "A memory remains in an ordinary home; no broken-object melodrama.",
+      "scene": "Faded flowers on a real windowsill",
+      "lighting": "muted natural window light",
+      "palette": "natural cool blue/grey present, restrained amber memory highlights",
+      "perspective": "ordinary human eye level or inside a home/train",
+      "movement": "gentle natural movement, no drone or time compression",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.56
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "flowers window evening",
+        "dried flowers windowsill",
+        "flowers table window"
+      ],
+      "required_duration": 6.26,
+      "fingerprint": "b30591afd420d8e160652bab9ad37ab1be1cd67d3945d17eff87c3b62f0d33f7"
+    },
+    {
+      "id": "S04",
+      "start": 18.6,
+      "end": 23.87,
+      "lyrics": "Use nafrat na banne do",
+      "emotional_intent": "The place remains warm and welcoming after someone leaves.",
+      "scene": "An empty neighbourhood bench beneath a warm lamp",
+      "lighting": "night under a small practical lamp",
+      "palette": "natural cool blue/grey present, restrained amber memory highlights",
+      "perspective": "ordinary human eye level or inside a home/train",
+      "movement": "gentle natural movement, no drone or time compression",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.56
+      ],
+      "source_preference": "online",
+      "search_queries": [
+        "bench night",
+        "park bench",
+        "bench evening"
+      ],
+      "required_duration": 5.27,
+      "fingerprint": "4378a9333ad0df5065be4cde4aaa0807c6521460a08df446c5e4a8afff8b5a79"
+    },
+    {
+      "id": "S05",
+      "start": 23.87,
+      "end": 29.87,
+      "lyrics": "Adhoora sa safar apna",
+      "emotional_intent": "An unfinished journey from an actual passenger viewpoint.",
+      "scene": "Railway tracks seen through a moving train window",
+      "lighting": "cool dusk",
+      "palette": "natural cool blue/grey present, restrained amber memory highlights",
+      "perspective": "ordinary human eye level or inside a home/train",
+      "movement": "gentle natural movement, no drone or time compression",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.56
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "train window dusk",
+        "railway window evening",
+        "train journey window"
+      ],
+      "required_duration": 6.0,
+      "fingerprint": "4cd3e3a4780006315e082de8b1771ee3b5ff54a95d7a492e792afc1a67f0dcb3"
+    },
+    {
+      "id": "S06",
+      "start": 29.87,
+      "end": 35.87,
+      "lyrics": "Magar kitna suhana tha",
+      "emotional_intent": "Turn toward the warmth of the good memories.",
+      "scene": "Sunset seen through branches from ground level",
+      "lighting": "warm natural sunset",
+      "palette": "natural cool blue/grey present, restrained amber memory highlights",
+      "perspective": "ordinary human eye level or inside a home/train",
+      "movement": "gentle natural movement, no drone or time compression",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.56
+      ],
+      "source_preference": "online",
+      "search_queries": [
+        "sunset trees",
+        "sunset branches",
+        "sunset leaves"
+      ],
+      "required_duration": 6.0,
+      "fingerprint": "1c94acaa337ecaf4ef20bbcd8e9c18b156d2ca5836acdddcbfc37d811773dd9c"
+    },
+    {
+      "id": "S07",
+      "start": 35.87,
+      "end": 42.45,
+      "lyrics": "Tere sang jo bhi guzra",
+      "emotional_intent": "A familiar shared place, rather than a posed couple.",
+      "scene": "Warm porch bulbs with roof or foliage visible",
+      "lighting": "warm practical bulbs at blue hour",
+      "palette": "natural cool blue/grey present, restrained amber memory highlights",
+      "perspective": "ordinary human eye level or inside a home/train",
+      "movement": "gentle natural movement, no drone or time compression",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.56
+      ],
+      "source_preference": "online",
+      "search_queries": [
+        "hanging bulbs",
+        "string lights",
+        "porch lights"
+      ],
+      "required_duration": 6.58,
+      "fingerprint": "9d62484d2ed3f896e374767f0b35a54740cdd3f524c85f5bac05b1480de813ad"
+    },
+    {
+      "id": "S08",
+      "start": 42.45,
+      "end": 49.06517,
+      "lyrics": "Wahi mera zamana tha",
+      "emotional_intent": "Return to the opening kind of place, now empty: acceptance. Hold for the Wafa pickup.",
+      "scene": "A quiet empty lane with receding lamps, at eye level",
+      "lighting": "calm cool night with restrained warm lamps",
+      "palette": "natural cool blue/grey present, restrained amber memory highlights",
+      "perspective": "ordinary human eye level or inside a home/train",
+      "movement": "gentle natural movement, no drone or time compression",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.56
+      ],
+      "source_preference": "online",
+      "search_queries": [
+        "street night",
+        "empty alley",
+        "lane night"
+      ],
+      "required_duration": 6.61517,
+      "fingerprint": "ed5c3d547c96c0091f054c7d03c7793415be44ae96c7c85a6c0ba33ca4bfbb0e"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

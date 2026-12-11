@@ -1,0 +1,10 @@
+{
+  "status": "PASSED",
+  "reviewer": "OpenAI Codex",
+  "count": 25,
+  "scope": "Actual 1080x1920 stills viewed in ordered 270x480 phone-size sheets; corrected S02/S06 contrast and final pickup/loop inspected.",
+  "first_frame_full_urdu": true,
+  "watermark_fixed": true,
+  "style": "Existing Phir Se/Baarish protected text, grade and motion implementation",
+  "remaining": "Encoded full-master QA required."
+}

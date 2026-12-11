@@ -1,0 +1,368 @@
+[
+  [
+    0,
+    3.54,
+    [
+      {
+        "kind": "urp",
+        "text": "محبت کی راہوں میں",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MOHABBAT",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 0.0,
+        "end": 1.57,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 1.57,
+        "end": 1.86,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "RAAHON",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 1.86,
+        "end": 3.26,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MEIN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 3.26,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    3.54,
+    6.97,
+    [
+      {
+        "kind": "urp",
+        "text": "آکر تو دیکھو",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 3.54,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "AAKAR",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 3.54,
+        "end": 5.08,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TO",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 5.08,
+        "end": 5.5,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DEKHO",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 5.5,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    6.97,
+    10.76,
+    [
+      {
+        "kind": "urp",
+        "text": "تیرے لیے میں جیوں",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 6.97,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TERE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 6.97,
+        "end": 8.0,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "LIYE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 8.0,
+        "end": 8.92,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MAIN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 8.92,
+        "end": 9.69,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "JIYUN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 9.69,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    10.76,
+    14.17,
+    [
+      {
+        "kind": "urp",
+        "text": "تجھ پہ ہی میں جان دوں",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 10.76,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TUJH",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 10.76,
+        "end": 11.18,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "PE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 11.18,
+        "end": 11.46,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 11.46,
+        "end": 11.66,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MAIN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 11.66,
+        "end": 12.55,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "JAAN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 12.55,
+        "end": 13.32,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DOON",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 13.32,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    14.17,
+    17.22,
+    [
+      {
+        "kind": "urp",
+        "text": "دل کی کہوں، دل کی سنوں",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 14.17,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "DIL",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 14.17,
+        "end": 14.62,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 14.62,
+        "end": 14.83,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KAHUN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 14.83,
+        "end": 15.85,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DIL",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 15.85,
+        "end": 16.32,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 16.32,
+        "end": 16.51,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SUNUN",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 16.51,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    17.22,
+    null,
+    [
+      {
+        "kind": "urp",
+        "text": "عشق ہے، دل لگی نہیں ہے",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 17.22,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "ISHQ",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 17.22,
+        "end": 17.7,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HAI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 17.7,
+        "end": 18.27,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DILLAGI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 18.27,
+        "end": 19.58,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "NAHI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 19.58,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ]
+]

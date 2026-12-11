@@ -1,0 +1,49 @@
+TU MERA NAAM LE — CORRECTED NATIVE PORTRAIT SHOTLIST
+2026-12-08 | full audio15.024717s | @scenebysahil
+
+S01 0.00-3.24s | wide sunset beach with footprints, natural surf and open clouded sky
+https://www.pexels.com/video/serene-sunset-beach-with-waves-and-footprints-35625491/
+Native1080x1920 (9:16) | online
+Pexels source page explicitly lists1080x1920/9:16; original file not downloaded
+
+S02 3.24-6.00s | small couple walking on a beach beneath an open dusk sky with palms at right
+https://www.pexels.com/video/a-couple-walking-on-the-beach-4603941/
+Native1080x1920 (9:16) | online
+Pexels source page explicitly lists1080x1920/9:16; original file not downloaded
+
+S03 6.00-11.90s | small waves wash over wet sand with warm reflected sunlight
+https://pixabay.com/videos/id-227567/
+Native2160x3840 (9:16) | library
+Existing actual library file ffprobe:first video stream2160x3840,30fps,18.733333s
+
+S04 11.90-15.02s | wide sunset shoreline with surf, wet sand and warm clouds
+https://pixabay.com/videos/id-216199/
+Native2160x3840 (9:16) | library
+Existing actual library file ffprobe:first video stream2160x3840,60fps,7.333333s
+
+The user correctly identified landscape sources in the previous proposed list.
+Original138588,20454and21175 are withdrawn for this portrait-only revision.
+Original216199is native portrait and retained. Prior proposed files are preserved
+under archive/landscape_shortlist_20261208; no approved selection was reset.
+
+Two fresh Pexels sources and two existing library sources keep the2+2allocation.
+Pixabay6queries found portrait217457(pool/water, not the desired shore),377587
+(top-down aerial, rejected),383544(blown sun highlights, rejected), plus existing
+227567/216199. Other results were drones/unrelated. Coverr3couplequeries had no
+eligible portrait matches;3wavequeries produced AI/720p/timelapse results, rejected.
+Search receipts:portrait_search.json,portrait_coverr_search.json,
+portrait_coverr_waves.json. Manual Pexels fallback pages were then researched.
+
+Actual source-page reference stills inspected for Pexels35625491and4603941,
+and actual library frames for227567/216199. Their portrait dimensions are supported
+by source-page metadata(first two) and actual local file probes(last two).
+Pexels9241543was considered but not chosen: bright closer posed-looking pair in
+pale outfits, less like the small silhouettes and open sky of this direction.
+
+This is a corrected shotlist, not full source/sequence approval. Pexels originals
+need manual download, then actual-byte probe and full interval/crop/motion review.
+No browser/desktop control, final rendering or Drive sync was performed.
+Download only the two Pexels clips for the next stage; the other two already exist
+in the library. Preserve all source files. Approximate sung cuts still require
+vocal-energy refinement. Existing lyrics, style, grade, watermark and full audio
+remain the intended production contract.

@@ -1,0 +1,23 @@
+{
+    "date":  "2026-12-10",
+    "authorization":  "User: delete the render and remove from sync too",
+    "results":  [
+                    {
+                        "file":  "C:\\footage-reels\\output\\TumSeHi_Dgpj\\TumSeHi_Dgpj_UPLOAD.mp4",
+                        "bytes":  42325228,
+                        "status":  "RECYCLED_ABSENCE_VERIFIED"
+                    },
+                    {
+                        "folder":  "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TumSeHi_EveningMemories",
+                        "status":  "FOLDER_NOT_PRESENT",
+                        "mount_available":  true
+                    },
+                    {
+                        "folder":  "H:\\My Drive\\Footage Reels\\TumSeHi_EveningMemories",
+                        "status":  "FOLDER_NOT_PRESENT",
+                        "mount_available":  false
+                    }
+                ],
+    "audio_and_sources_preserved":  true,
+    "cloud_upload_confirmation":  false
+}

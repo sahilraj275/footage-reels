@@ -1,0 +1,51 @@
+{
+  "evidence_id": "c71b4f9f7e649b5eaf349f5840c531fa76981c45dcb06afd513f8eb861cb5fa4",
+  "clip_sha256": "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+  "shot_fingerprint": "729018b4cb8852e1b82c0239bd595e7e6106ef42fb152c33c461c6c2c53e9cd0",
+  "reviewer": "Codex actual context/crop/motion and phone composition inspection 2026-12-09",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 12,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Heavy rain, puddle splashes, auto and car passages are coherent across five pairs and three ordered bursts; practical storefront lighting, no artificial particles.",
+    "reference_similarity": "Casual shelter-side pan across an everyday rain street; no staged commercial subject.",
+    "emotional_relevance": "Rain and warm light maintain intimate longing.",
+    "composition": "Ordinary shop signs remain in upper background; they are part of the filmed street, not overlaid branding. Text sits across road/rain below shop signs in checked phone stills. Canopy warmth retains red legibility.",
+    "framing_motion": "Native1080x1920, slow genuine pan with continuous cars/rain, source .2-5.82s; no jump cuts or time compression in samples."
+  },
+  "notes": "Actual inspected evidence, sparse-sample limits retained; no provenance certification or full playback claim."
+}

@@ -1,0 +1,6 @@
+{
+  "exact_three_sources_eligible": true,
+  "watermark_still_rejected": true,
+  "wrong_shot_still_rejected": true,
+  "original_native_resolution_rejections_preserved": true
+}

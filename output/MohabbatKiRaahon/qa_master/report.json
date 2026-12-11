@@ -1,0 +1,35 @@
+{
+    "video":  "..\\output\\MohabbatKiRaahon\\MohabbatKiRaahon_render.mp4",
+    "sha256":  "f6ded4fa861a2b24ab2da9eb8fab35c972b00e9c5ad7bd62d959ad647df38ff8",
+    "checks":  {
+                   "1080x1920":  true,
+                   "fps30":  true,
+                   "frames607":  true,
+                   "bt709":  true,
+                   "complete_decode":  true,
+                   "full_audio_not_truncated":  true,
+                   "zero_delay":  true,
+                   "audio_correlation":  true,
+                   "audio_gain_unchanged":  true,
+                   "matches_checked_first_frame":  true,
+                   "no_black_cut_or_loop_samples":  true,
+                   "ending_matches_checked_scene":  true
+               },
+    "technical_status":  "PASSED",
+    "audio":  {
+                  "source_samples_48k":  970848,
+                  "output_samples_48k":  970848,
+                  "delay_samples":  0,
+                  "correlation":  0.999625646092111,
+                  "gain_db":  -0.0288676116625319
+              },
+    "frame_count":  607,
+    "first_frame_mean_rgb_difference":  1.7086466370884774,
+    "ending_background_mean_rgb_difference":  3.964983164983165,
+    "loop_scene_mean_luma_change":  53.55877427340535,
+    "loop_note":  "Intentional Ganga-sunset to diyas hard cut. Opening Urdu line returns before loop; no inserted black frame; ending compared with independently checked final sunset still.",
+    "hook_exit_code":  0,
+    "hook_output":  "MohabbatKiRaahon_render\n  frame0: brightness 27, contrast 37, colourfulness 42\n  motion: first 1 s 3.3%  |  first 3 s 2.9%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\MohabbatKiRaahon\\qa_master\\MohabbatKiRaahon_render_hook.jpg\n",
+    "manual_status":  "PASSED",
+    "manual_review":  "Claude 2026-12-09: encoded phone sheets 1-3, motion sheet and hook numbers reviewed; all lyric words/Urdu readable on six shots, real motion, watermark present, no black/loop defect. Ending check uses 1/8-scale comparison (rippled water), threshold 8 unchanged."
+}

@@ -1,0 +1,51 @@
+{
+  "evidence_id": "002d34e84903f759332e1d6727bde8409aed9ad268309c67268754aada336d62",
+  "clip_sha256": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+  "shot_fingerprint": "e79ee0a691e488b0bd3f14815edcaf42cace68c4330753842fdb350a61619a45",
+  "reviewer": "Codex actual final-interval context/crop/ordered-motion plus17 rendered phone lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Footprints remain anchored as real surf advances and breaks; plausible clouds and horizon, slight coherent handheld movement in reviewed context/crop/motion samples.",
+    "reference_similarity": "Quiet eye-level shoreline and naturally uneven sunset light; intimate filmed place rather than polished commercial staging.",
+    "emotional_relevance": "A familiar beach path and changing waves support seeing the beloved anew every day.",
+    "composition": "Word pairs in cloud/sky and later fixed white Urdu phrases through ghost words. Actual phone stills6.17-11.9s inspected; no text at watermark and readable contrast retained.",
+    "framing_motion": "Actual1080x1920native portrait; exact0.15-6.01s source interval atspeed1. Gentle surf and camera drift, no aerial/timelapse appearance in inspected samples."
+  },
+  "notes": "Actual five context/crop pairs and18 ordered temporal samples inspected across the exact final interval. Sparse sampling is not provenance certification or full playback. Three preselected sources preserved. User explicitly requested final video; full audio and established grade/type/watermark retained."
+}

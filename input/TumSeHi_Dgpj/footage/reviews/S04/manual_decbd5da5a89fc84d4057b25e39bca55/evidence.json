@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_04.mp4",
+  "clip_sha256": "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7",
+  "shot_id": "S04",
+  "shot_fingerprint": "c3bdb069e8d51153a9c43860d43007d4140d3442c24abb9fe5635b86a818a524",
+  "source_info": {
+    "width": 1080,
+    "height": 1920,
+    "duration": 24.3,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.3,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 17.983356,
+  "native_crop_width": 1080.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\00_context.jpg",
+      "sha256": "4230f7401e79820dc8db4633992213892e99c0d90ab06fd846aab46d146393bb",
+      "time": 0.34
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\00_crop.jpg",
+      "sha256": "4230f7401e79820dc8db4633992213892e99c0d90ab06fd846aab46d146393bb",
+      "time": 0.34
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\01_context.jpg",
+      "sha256": "5ea21c295ec72b09a1b762b999f3be09603ffcb001c410e96583a8d8d85fdf65",
+      "time": 4.813339
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\01_crop.jpg",
+      "sha256": "5ea21c295ec72b09a1b762b999f3be09603ffcb001c410e96583a8d8d85fdf65",
+      "time": 4.813339
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\02_context.jpg",
+      "sha256": "38d2b61d7b5cd1a037a2b570d3eff7b6e10f19729999221beffdecaa9111beb1",
+      "time": 9.286678
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\02_crop.jpg",
+      "sha256": "38d2b61d7b5cd1a037a2b570d3eff7b6e10f19729999221beffdecaa9111beb1",
+      "time": 9.286678
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\03_context.jpg",
+      "sha256": "4bba8799a7ac5c09848ac75905bb6ffe54f34d39cfd916a2eb25496c7f0c23ab",
+      "time": 13.760017
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\03_crop.jpg",
+      "sha256": "4bba8799a7ac5c09848ac75905bb6ffe54f34d39cfd916a2eb25496c7f0c23ab",
+      "time": 13.760017
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\04_context.jpg",
+      "sha256": "f991d99527c7d78f85d611e7f83da4b39767a111317c95df912842c30ad67012",
+      "time": 18.233356
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\04_crop.jpg",
+      "sha256": "f991d99527c7d78f85d611e7f83da4b39767a111317c95df912842c30ad67012",
+      "time": 18.233356
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\motion.jpg",
+    "sha256": "db43c2ee94a896cf206188ca4c3f835dc9b71e438b74a4853553f40b403b3cef",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\frames.jpg",
+    "sha256": "d16dedad18d3c73a98858abcaa7186c4734968f573308c0c2c67a7ada056dae8"
+  },
+  "statistics": {
+    "luminance": 0.4424,
+    "temperature": 0.1164,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.2737,
+    "lyric_edge_density": 0.1043,
+    "sampled_motion_difference": 0.0288
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "0e0da9d67e2a05b91c796654bda253dbd3f422cd42df0a6b2d562f36906f140b"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Tum Se Hi",
+  "duration": 35.783356,
+  "analysis": {
+    "meaning": "The beloved brings quiet within noise and a feeling of romantic absorption.",
+    "lyrical_context": "Hindi/Urdu medium ASR agrees on Shor mein khamoshi hai, Thodi si behoshi hai, Tum se hi through11.38s. VAD tail review in Hindi/English finds no reliable speech11.2-end; incoherent prior tail hallucination rejected. Recording performer/version unverified.",
+    "emotional_progression": "Ordinary city movement, sparkling night lights, quiet sea, lingering warm shore.",
+    "musical_intensity": "Sung opening through11.38s followed by extended music; full35.783356s retained without invented tail lyrics.",
+    "nostalgia": "Personal street and shore viewpoints recall an evening with someone.",
+    "romantic_melancholic_atmosphere": "Tender, absorbed and gently wistful.",
+    "story": "A busy evening settles into a quiet waterfront memory."
+  },
+  "previous_reel": "JabChaliSardHawa",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 3.92,
+      "lyrics": "Shor mein khamoshi hai",
+      "emotional_intent": "Romantic absorption and quiet everyday memories",
+      "scene": "Bustling Night Street in Urban India",
+      "lighting": "Practical night lights or natural hazy sunset",
+      "palette": "Muted natural warm night and dusk tones",
+      "perspective": "Ordinary street passenger or ground-level waterfront observer",
+      "movement": "Genuine restrained camera and environmental movement",
+      "lyric_region": [
+        0.12,
+        0.37,
+        0.88,
+        0.65
+      ],
+      "search_queries": [
+        "india night street trees",
+        "kolkata street string lights",
+        "mumbai sea shore sunset"
+      ],
+      "source_preference": "library",
+      "required_duration": 3.92,
+      "fingerprint": "84f5c334e5645f07fb4268118761f37811c6d9215075dac3e2026cdcd0bb8832"
+    },
+    {
+      "id": "S02",
+      "start": 3.92,
+      "end": 7.3,
+      "lyrics": "Thodi si behoshi hai",
+      "emotional_intent": "Romantic absorption and quiet everyday memories",
+      "scene": "Enchanting Christmas Lights on Kolkata Streets",
+      "lighting": "Practical night lights or natural hazy sunset",
+      "palette": "Muted natural warm night and dusk tones",
+      "perspective": "Ordinary street passenger or ground-level waterfront observer",
+      "movement": "Genuine restrained camera and environmental movement",
+      "lyric_region": [
+        0.12,
+        0.37,
+        0.88,
+        0.65
+      ],
+      "search_queries": [
+        "india night street trees",
+        "kolkata street string lights",
+        "mumbai sea shore sunset"
+      ],
+      "source_preference": "online",
+      "required_duration": 3.38,
+      "fingerprint": "e4ec8d85e3779a9cc7627d68f56815ab79fcd5b553bf56da9598c975e345c38a"
+    },
+    {
+      "id": "S03",
+      "start": 7.3,
+      "end": 17.8,
+      "lyrics": "Tum se hi, tum se hi",
+      "emotional_intent": "Romantic absorption and quiet everyday memories",
+      "scene": "Sunset Sea View | Mumbai",
+      "lighting": "Practical night lights or natural hazy sunset",
+      "palette": "Muted natural warm night and dusk tones",
+      "perspective": "Ordinary street passenger or ground-level waterfront observer",
+      "movement": "Genuine restrained camera and environmental movement",
+      "lyric_region": [
+        0.12,
+        0.18,
+        0.88,
+        0.43
+      ],
+      "search_queries": [
+        "india night street trees",
+        "kolkata street string lights",
+        "mumbai sea shore sunset"
+      ],
+      "source_preference": "online",
+      "required_duration": 10.5,
+      "fingerprint": "7747072698ba4ad79717806b3572ac748476c765c558d2f5605809c370ef3d64"
+    },
+    {
+      "id": "S04",
+      "start": 17.8,
+      "end": 35.783356,
+      "lyrics": "Instrumental continuation; hold Tum Se Hi title, no invented sung words",
+      "emotional_intent": "Romantic absorption and quiet everyday memories",
+      "scene": "Sunset Over Mumbai's Iconic Coastline",
+      "lighting": "Practical night lights or natural hazy sunset",
+      "palette": "Muted natural warm night and dusk tones",
+      "perspective": "Ordinary street passenger or ground-level waterfront observer",
+      "movement": "Genuine restrained camera and environmental movement",
+      "lyric_region": [
+        0.12,
+        0.18,
+        0.88,
+        0.43
+      ],
+      "search_queries": [
+        "india night street trees",
+        "kolkata street string lights",
+        "mumbai sea shore sunset"
+      ],
+      "source_preference": "online",
+      "required_duration": 17.983356,
+      "fingerprint": "c3bdb069e8d51153a9c43860d43007d4140d3442c24abb9fe5635b86a818a524"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

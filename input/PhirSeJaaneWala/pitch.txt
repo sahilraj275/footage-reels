@@ -1,0 +1,27 @@
+FOOTAGE REELS #4 - Phir Se Jaane Wala Hai (working title; vocals-only MP3 from Downloads 17:39, 37.36 s, audio untouched)
+1121 frames @30 fps. No reference reel: path A (pitch from the song).
+
+STORY: "the evening he leaves again": tears on the window at dusk -> the house goes dark -> the empty road at night.
+Look: personal phone footage from inside a home, moody_cinema grade, dusk -> night.
+
+LYRIC TABLE (time, line, meaning, shot)
+ 0.00- 4.56  phir se aansu aankh mein aaye       tears in my eyes again            rain running down a window pane at dusk, from inside a room
+ 4.56- 9.38  woh mujhe phir se tadpaane wala hai he is about to torment me again   curtain moving in a dark room, evening light behind it
+ 9.38-14.42  apna dard bhi lagaane wala hai (?)  he'll lay his pain on me too       a wilting rose / dried flowers on a table by the window
+14.42-18.44  ghar ka mujrim banaane wala hai     he'll make me the culprit at home  a door left half open, warm corridor light, dark room
+18.44-23.64  apni fitrat phir dikhaane wala hai  he'll show his true nature again   clouds sliding over the moon above a rooftop
+23.64-27.88  lagta hai phir se woh jaane wala hai seems he is leaving again          car tail lights going away down a wet street at night
+27.88-33.10  bebas hai dil / bechain hai saansein heart helpless, breath restless      hand on a fogged / rainy window at night (city lights blurred)
+33.30-37.36  lagta hai phir se woh jaane wala hai seems he is leaving again          lone street lamp in night rain, empty lane (loop back to frame 0)
+
+TEXT
+- Word pairs 0-18.4 s (AANSU / AANKH, TADPAANE, DARD, MUJRIM), phrase mode 18.4-end (small Urdu line, big grey word per onset:
+  FITRAT, JAANE, BEBAS, BECHAIN, SAANSEIN, JAANE).
+- Urdu Nastaliq from the lyric (Urdu whisper pass available in whisper.json).
+- Frame 0 hook: "phir se aansu aankh mein aaye".
+
+CHECK WITH USER: line 3 heard as "lagaane" (could be "jagaane" / "jataane"); song title + singer unknown.
+
+SEARCH (Pixabay first, short everyday words):
+  "rain window" "curtain window" "dried flowers" "door light" "moon clouds rooftop" "car night rain" "rain glass night" "street lamp rain"
+  Door / room / lane shots likely need the user's Pexels download list (Indian home look).

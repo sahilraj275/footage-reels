@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-07",
+  "authorization": "make the final video and sync to the drive",
+  "source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\YourPath_StopStressing",
+  "destination": "H:\\My Drive\\Footage Reels\\YourPath_StopStressing",
+  "robocopy_exit": 1,
+  "elapsed_seconds": 0.359,
+  "files": [
+    {
+      "file": "YourPath_StopStressing_UPLOAD.mp4",
+      "bytes": 24499436,
+      "sha256": "26d4494782ba63629701ab1fd0727d2486454fcf5eb75206557cc93d07e79bc5",
+      "drive_path": "H:\\My Drive\\Footage Reels\\YourPath_StopStressing\\YourPath_StopStressing_UPLOAD.mp4",
+      "sha256_verified": true
+    },
+    {
+      "file": "Cover_1_YourPath.jpg",
+      "bytes": 220232,
+      "sha256": "736bbdf7b992940a42787efc41a0e758ce5a63d7908593f05d1ae0ab06518c8c",
+      "drive_path": "H:\\My Drive\\Footage Reels\\YourPath_StopStressing\\Cover_1_YourPath.jpg",
+      "sha256_verified": true
+    },
+    {
+      "file": "Cover_2_StopStressing.jpg",
+      "bytes": 184580,
+      "sha256": "4e129301e768d817e9af7698347e7b1837f28f6beb780a1ebeb2613a2f0b5378",
+      "drive_path": "H:\\My Drive\\Footage Reels\\YourPath_StopStressing\\Cover_2_StopStressing.jpg",
+      "sha256_verified": true
+    }
+  ],
+  "drive_folder_copy": "VERIFIED",
+  "cloud_upload_completion": "NOT_INDEPENDENTLY_CONFIRMED",
+  "desktop_or_browser_control": false
+}

@@ -1,0 +1,240 @@
+{
+  "candidate_id": "manual:e0d0572f5b644281dffa35f82a2934aa",
+  "source_id": "manual:e0d0572f5b644281dffa35f82a2934aa",
+  "shot_id": "S05",
+  "shot_fingerprint": "7d070add1bb3e367bd084f48233676b5739508286f8b010f206cfaa9feb2c4e7",
+  "candidate": {
+    "candidate_id": "manual:e0d0572f5b644281dffa35f82a2934aa",
+    "source_id": "manual:e0d0572f5b644281dffa35f82a2934aa",
+    "provider": "manual",
+    "footage_id": "e0d0572f5b644281dffa35f82a2934aa",
+    "title": "A roadside lamp and perched bird against the dusk sky",
+    "description": "A roadside lamp and perched bird against the dusk sky",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/serene-sunset-with-streetlight-silhouette-40818060/",
+    "duration": 14.5145,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "",
+    "creator": {
+      "name": ""
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": ""
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_05.mp4",
+    "md5": "e0d0572f5b644281dffa35f82a2934aa",
+    "sha256": "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "bird",
+      "dusk",
+      "lamp",
+      "sky"
+    ],
+    "personal_context": [
+      "lamp"
+    ],
+    "retrieval_priority": 19.0,
+    "visual_score": null
+  },
+  "score": 93,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_05.mp4",
+    "clip_sha256": "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d",
+    "shot_id": "S05",
+    "shot_fingerprint": "7d070add1bb3e367bd084f48233676b5739508286f8b010f206cfaa9feb2c4e7",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 14.5145,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.15,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 5.0,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\00_context.jpg",
+        "sha256": "5aa4e4bbe239f5c7aef9ac1985eb30cf0420ac52eb23c8b2fde39fc61fab8ae2",
+        "time": 0.19
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\00_crop.jpg",
+        "sha256": "5aa4e4bbe239f5c7aef9ac1985eb30cf0420ac52eb23c8b2fde39fc61fab8ae2",
+        "time": 0.19
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\01_context.jpg",
+        "sha256": "183ca5e64883d883d032da91f902efdeaf77408a93db808c1b36e60a12e7769e",
+        "time": 1.4175
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\01_crop.jpg",
+        "sha256": "183ca5e64883d883d032da91f902efdeaf77408a93db808c1b36e60a12e7769e",
+        "time": 1.4175
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\02_context.jpg",
+        "sha256": "c62eb832edab95a32f9c7fce132e733a4da61a7a466b5f2ebf68aa67fca5b625",
+        "time": 2.645
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\02_crop.jpg",
+        "sha256": "c62eb832edab95a32f9c7fce132e733a4da61a7a466b5f2ebf68aa67fca5b625",
+        "time": 2.645
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\03_context.jpg",
+        "sha256": "ae1083be78dc8bc23ebddcba9f12ed396e872c7a840d47b32461686289235d18",
+        "time": 3.8725
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\03_crop.jpg",
+        "sha256": "ae1083be78dc8bc23ebddcba9f12ed396e872c7a840d47b32461686289235d18",
+        "time": 3.8725
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\04_context.jpg",
+        "sha256": "18c31517eaf288d7e0b12fe3f0d2b0e376a5d8cd2e43c9f683d13d25755721ef",
+        "time": 5.1
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\04_crop.jpg",
+        "sha256": "18c31517eaf288d7e0b12fe3f0d2b0e376a5d8cd2e43c9f683d13d25755721ef",
+        "time": 5.1
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\motion.jpg",
+      "sha256": "e9c50dc0bb0fe1982ca774d1b9f0170d50d99593f8042a1768392bbdc3914ee2",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S05\\manual_e0d0572f5b644281dffa35f82a2934aa\\frames.jpg",
+      "sha256": "ea4f9d2151e69bb2894a23126b2f5de3c35dc1728025d974d600dfa2d6f7e658"
+    },
+    "statistics": {
+      "luminance": 0.5225,
+      "temperature": -0.0094,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0646,
+      "lyric_edge_density": 0.0,
+      "sampled_motion_difference": 0.0018
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "257a332c2d20415f90c1c5b20cd231d62791220ef1b45aa2980f9e5fc35b15ca"
+  },
+  "review": {
+    "evidence_id": "257a332c2d20415f90c1c5b20cd231d62791220ef1b45aa2980f9e5fc35b15ca",
+    "clip_sha256": "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d",
+    "shot_fingerprint": "7d070add1bb3e367bd084f48233676b5739508286f8b010f206cfaa9feb2c4e7",
+    "reviewer": "Codex actual5context/crop pairs+18ordered temporal frames per source and16final phone lyric stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 24,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "Human upward view of ordinary lamp and perched bird against dusk. Gentle coherent camera drift, no aerial viewpoint or synthetic signs in sampled images.",
+      "reference_similarity": "Personal neighbourhood roof/street/sky world, connected to supplied reference and explicit phone-feel feedback.",
+      "emotional_relevance": "Fits the current sung phrase and private memory/restlessness arc; source chosen by user, rainy window excluded.",
+      "composition": "Actual phone typography previews checked: full small Urdu sentence through dark Roman, readable sky area, fixed watermark reserved. Moon Roman is restrained charcoal grey rather than white.",
+      "framing_motion": "Actual1080x1920portrait bytes, speed1sourcein0.15, full required duration covered. Five context/crop pairs+18motion samples actually inspected."
+    },
+    "notes": "All six user-selected clips retained. S01time-compression is an explicitly approved single-source exception; other gates and scores unchanged. Typography58px/400with fractional stroke thinning; exact screenshot font unverified, appearance matched. Sparse samples cannot certify provenance or all brief defects."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  }
+}

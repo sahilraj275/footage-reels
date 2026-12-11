@@ -1,0 +1,240 @@
+{
+  "candidate_id": "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+  "source_id": "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+  "shot_id": "S03",
+  "shot_fingerprint": "8ba7779db9c8e094f1bd991fd76ccb038aedf8e268dbe2b48abfd0f8d8dc8530",
+  "candidate": {
+    "candidate_id": "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+    "source_id": "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+    "provider": "manual",
+    "footage_id": "5c3f78c356b5c06dfea7b7cb301f5f20",
+    "title": "Empty garden swing beneath a tree",
+    "description": "Empty garden swing beneath a tree",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/tranquil-autumn-swing-in-park-setting-34748154/",
+    "duration": 13.383333,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "",
+    "creator": {
+      "name": ""
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": ""
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_03.mp4",
+    "md5": "5c3f78c356b5c06dfea7b7cb301f5f20",
+    "sha256": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "empty",
+      "garden",
+      "swing",
+      "tree"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 17.0,
+    "visual_score": null
+  },
+  "score": 92,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_03.mp4",
+    "clip_sha256": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+    "shot_id": "S03",
+    "shot_fingerprint": "8ba7779db9c8e094f1bd991fd76ccb038aedf8e268dbe2b48abfd0f8d8dc8530",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 13.383333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.15,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 4.92,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\00_context.jpg",
+        "sha256": "3751316463a196a34c3d073a94b63f73238ee6802b64cf4fadcd0992bea89770",
+        "time": 0.19
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\00_crop.jpg",
+        "sha256": "3751316463a196a34c3d073a94b63f73238ee6802b64cf4fadcd0992bea89770",
+        "time": 0.19
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\01_context.jpg",
+        "sha256": "28f5b6deee160f5d875555affab42b90b7fa7b9d845e00f1ce0324971389ae42",
+        "time": 1.3975
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\01_crop.jpg",
+        "sha256": "28f5b6deee160f5d875555affab42b90b7fa7b9d845e00f1ce0324971389ae42",
+        "time": 1.3975
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\02_context.jpg",
+        "sha256": "e123d4a6f66804f5343944cc349622676c06a2576dd827b5516ee5092625f12e",
+        "time": 2.605
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\02_crop.jpg",
+        "sha256": "e123d4a6f66804f5343944cc349622676c06a2576dd827b5516ee5092625f12e",
+        "time": 2.605
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\03_context.jpg",
+        "sha256": "baa88de9833df2c8e3b381c582119fde4526707f4ec5006e4d9145fb91026d2f",
+        "time": 3.8125
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\03_crop.jpg",
+        "sha256": "baa88de9833df2c8e3b381c582119fde4526707f4ec5006e4d9145fb91026d2f",
+        "time": 3.8125
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\04_context.jpg",
+        "sha256": "90cc5bfe40ba24a5ddc34b0b8ef8179eff2eb42751a5704e89729447a9343be3",
+        "time": 5.02
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\04_crop.jpg",
+        "sha256": "90cc5bfe40ba24a5ddc34b0b8ef8179eff2eb42751a5704e89729447a9343be3",
+        "time": 5.02
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\motion.jpg",
+      "sha256": "788e0fefee6e4b3b915ee167e259fe03d7d28ef6d5fabe5d724b5a359ed1b6b8",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S03\\manual_5c3f78c356b5c06dfea7b7cb301f5f20\\frames.jpg",
+      "sha256": "9c119425609366a16218f5ec283fee0036fc1d8710653636fa32a9b2ec826643"
+    },
+    "statistics": {
+      "luminance": 0.3385,
+      "temperature": 0.1996,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1629,
+      "lyric_edge_density": 0.348,
+      "sampled_motion_difference": 0.0343
+    },
+    "warnings": [
+      "Busy proposed lyric region; inspect readability"
+    ],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "682ae4025880fad24c57145ceec42320007a3b5f022d512f72dca6a19205bb88"
+  },
+  "review": {
+    "evidence_id": "682ae4025880fad24c57145ceec42320007a3b5f022d512f72dca6a19205bb88",
+    "clip_sha256": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+    "shot_fingerprint": "8ba7779db9c8e094f1bd991fd76ccb038aedf8e268dbe2b48abfd0f8d8dc8530",
+    "reviewer": "Codex actual5context/crop pairs+18ordered motion samples and final phone-size text previews",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Empty wooden swing and chains under a real mottled tree trunk, green grass and autumn foliage. Seat shifts gently under gravity; background remains coherent without time-compressed sky or aerial motion.",
+      "reference_similarity": "Human eye-level/personal home/passenger framing, everyday physical context and natural light. Same intimacy principles as reference; fresh subjects rather than sky/roof repeats.",
+      "emotional_relevance": "Tender devotion and small details of an ordinary day, matching the Ishq bhi tu verse. All six actual sources chosen/downloaded by user.",
+      "composition": "Sunlit grass around swing, fixed block below busy foliage. Final positions in lyrics_layout.json/text_placement_review.json supersede initial proposed lyric-region estimate. Fine white Urdu over pinned dark Roman, watermark fixed at1470; actual21phone stills plus revised11samples checked.",
+      "framing_motion": "Actual1080x1920first video stream, sourcein.15/speed1, no loop or missing duration. Five source/crop pairs plus three six-frame motion bursts actually inspected."
+    },
+    "notes": "No exception to hard gates. Samples do not certify recording device or exhaustive provenance. Gentle real camera motion retained, no artificial shake added. Initial aa retained with full hook visible at0; full supplied audio unchanged."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

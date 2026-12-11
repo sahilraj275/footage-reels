@@ -1,0 +1,14 @@
+{
+  "authorization": "User requested final video with the earlier red typography.",
+  "files": {
+    "song.mp3": "8e9ec32eaca49d1d6e61ecb82f0f0810bdbcf1e8fbe7c2902fd087275c6a2899",
+    "lyrics_layout.json": "54f97e34e45a771e4dc33a16b6bbf097fa2b498b2f8becd27db1dffa463995ae",
+    "verified_lyrics.txt": "ed962742de08af0f23377385e765cd8a3790a927d28a9f0f849d761b8f5a3dc3",
+    "typography_override.json": "9b902b4d9af3e8251096e0ca758e0b83d5d1018c25b811e74d28ca602b0dc571",
+    "picks/shot_01.mp4": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+    "picks/shot_02.mp4": "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+    "picks/shot_03.mp4": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+    "picks/shot_04.mp4": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec"
+  },
+  "visual_qa": "Source/sequence approval required before final render"
+}

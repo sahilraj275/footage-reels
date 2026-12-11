@@ -1,0 +1,149 @@
+[
+  {
+    "query": "beach sunset waves",
+    "hits": [
+      {
+        "candidate_id": "coverr:NeC28q7lBQ",
+        "source_id": "coverr:NeC28q7lBQ",
+        "provider": "coverr",
+        "footage_id": "NeC28q7lBQ",
+        "title": "Elegant Evening at the Beach: A Stunning Sunset Moment",
+        "description": "A graceful woman in a flowing satin dress walks along the beach at sunset, with gentle waves lapping at her feet. The scene captures the beauty of nature and elegance, creating a serene and romantic atmosphere.",
+        "tags": "beach, sunset, elegant dress, ocean, woman, fashion, serene, romantic, outdoor, beauty",
+        "preview_url": "https://cdn.coverr.co/videos/user-ai-generation-FomhdaM140Cu/360p.mp4",
+        "download_url": "https://cdn.coverr.co/videos/user-ai-generation-FomhdaM140Cu/1080p.mp4?download=true",
+        "source_url": "https://coverr.co/videos/elegant-evening-at-the-beach-a-stunning-sunset-moment",
+        "duration": 5.041667,
+        "width": 720,
+        "height": 1280,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "id": "ZblzH2xlr6Sb"
+        },
+        "licence": "Coverr License",
+        "license_info": {
+          "name": "Coverr License",
+          "url": "https://coverr.co/license",
+          "free_stock_only": true,
+          "raw_redistribution": false
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "linked_logo": true,
+          "url": "https://coverr.co",
+          "logo": "https://storage.googleapis.com/coverr-public/logos/logo-white.svg",
+          "text": "Footage from Coverr"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": true,
+        "watermarked": null,
+        "prior_reels": [],
+        "source_api_url": "https://api.coverr.co/videos/NeC28q7lBQ",
+        "premium_flag": false,
+        "media_urls_expires_at": 1796774400.0,
+        "download_tracking": "mp4_download URL registers download; no extra stats ping required"
+      },
+      {
+        "candidate_id": "coverr:11HBktj6GE",
+        "source_id": "coverr:11HBktj6GE",
+        "provider": "coverr",
+        "footage_id": "11HBktj6GE",
+        "title": "Blue Food Truck Under Giant Pink Sunset Cloud on Beach",
+        "description": "A solitary blue food truck sits on a moonlit beach at dusk, its warm interior lights glowing beneath a towering cotton-candy pink thunderhead cloud; cinematic colors and gentle waves create a surreal coastal scene.",
+        "tags": "food truck, beach, sunset, pink cloud, dramatic sky, cumulonimbus, twilight, ocean, sand, night scene, cinematic, moody, street food, vehicle, wide shot, landscape, atmospheric, long shot, coastal, travel",
+        "preview_url": "https://cdn.coverr.co/videos/user-ai-generation-k9d1HtJjiTBz/360p.mp4",
+        "download_url": "https://cdn.coverr.co/videos/user-ai-generation-k9d1HtJjiTBz/1080p.mp4?download=true",
+        "source_url": "https://coverr.co/videos/blue-food-truck-under-giant-pink-sunset-cloud-on-beach",
+        "duration": 8.0,
+        "width": 720,
+        "height": 1280,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {
+          "id": "4zFxjNaQT0Bj"
+        },
+        "licence": "Coverr License",
+        "license_info": {
+          "name": "Coverr License",
+          "url": "https://coverr.co/license",
+          "free_stock_only": true,
+          "raw_redistribution": false
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "linked_logo": true,
+          "url": "https://coverr.co",
+          "logo": "https://storage.googleapis.com/coverr-public/logos/logo-white.svg",
+          "text": "Footage from Coverr"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": true,
+        "watermarked": null,
+        "prior_reels": [],
+        "source_api_url": "https://api.coverr.co/videos/11HBktj6GE",
+        "premium_flag": false,
+        "media_urls_expires_at": 1796774400.0,
+        "download_tracking": "mp4_download URL registers download; no extra stats ping required"
+      }
+    ]
+  },
+  {
+    "query": "shore waves dusk",
+    "hits": []
+  },
+  {
+    "query": "sea sunset",
+    "hits": [
+      {
+        "candidate_id": "coverr:2bfiRK705y",
+        "source_id": "coverr:2bfiRK705y",
+        "provider": "coverr",
+        "footage_id": "2bfiRK705y",
+        "title": "Pink sunset timelapse",
+        "description": "Timelapse of a beautiful, pink sunset by the sea. ",
+        "tags": "vertical, beach, sunset, holiday, beauty, red, pink, water, joy, relax, beautiful, scenery, peaceful, timelapse, clouds, sand, sea shore, cinematic",
+        "preview_url": "https://cdn.coverr.co/videos/coverr-pink-sunset-timelapse-4178/360p.mp4",
+        "download_url": "https://cdn.coverr.co/videos/coverr-pink-sunset-timelapse-4178/1080p.mp4?download=true",
+        "source_url": "https://coverr.co/videos/pink-sunset-timelapse-2bfirk705y",
+        "duration": 11.929,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {},
+        "licence": "Coverr License",
+        "license_info": {
+          "name": "Coverr License",
+          "url": "https://coverr.co/license",
+          "free_stock_only": true,
+          "raw_redistribution": false
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "linked_logo": true,
+          "url": "https://coverr.co",
+          "logo": "https://storage.googleapis.com/coverr-public/logos/logo-white.svg",
+          "text": "Footage from Coverr"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": [],
+        "source_api_url": "https://api.coverr.co/videos/2bfiRK705y",
+        "premium_flag": false,
+        "media_urls_expires_at": 1796774400.0,
+        "download_tracking": "mp4_download URL registers download; no extra stats ping required"
+      }
+    ]
+  }
+]

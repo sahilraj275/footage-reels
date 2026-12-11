@@ -1,0 +1,11 @@
+{
+  "operation": "lossless H264 VUI/container colour metadata correction; no picture/audio re-encode",
+  "input_sha256": "b9cb8bb33886ff2b0827d8c59cd90c3b1227a8187ccaf5ad3eaf67b58d63dc57",
+  "output_sha256": "d7b88f95629dcc902caeeea12b032882f26f657bf8989263a8356445d5e79a53",
+  "backup": "C:\\footage-reels\\output\\RainQuote_OneShot\\RainQuote_OneShot_before_metadata.mp4",
+  "verified_tags": {
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709"
+  }
+}

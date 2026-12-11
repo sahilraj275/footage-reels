@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-09",
+  "scope": "This Mohabbat Ki Raahon reel",
+  "authorization": "User: 'make the final video ... typography should match to the previous video' (Tu Bhi Tadpe)",
+  "roman": {
+    "font": "Bebas Neue",
+    "rgb": [
+      180,
+      8,
+      8
+    ],
+    "opacity": 0.9,
+    "cap_height_px": 210
+  },
+  "urdu": {
+    "font": "Noto Nastaliq Urdu",
+    "size": 92,
+    "weight": 400,
+    "thinning": ".65 alpha + .35 eroded alpha",
+    "colour": "warm white"
+  },
+  "same_as": "input/TuBhiTadpe/typography_override.json",
+  "shared_style_changed": false
+}

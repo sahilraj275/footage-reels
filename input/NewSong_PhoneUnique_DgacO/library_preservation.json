@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-08",
+  "status": "ALL_SIX_EXACT_SOURCES_PRESERVED",
+  "catalog_count": 233,
+  "sources": [
+    {
+      "shot_id": "S01",
+      "library_file": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_hand-reaching-into-warm-sunlight-and-tree-shadow_pexels14436328.mp4",
+      "sha256": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+      "source_id": "pexels:14436328"
+    },
+    {
+      "shot_id": "S02",
+      "library_file": "C:\\footage-reels\\library\\birds_animals\\birds_animals_two-pigeons-walking-together-on-pavement_pexels40715869.mp4",
+      "sha256": "b70e45525fe9996b66ef3ca9efd16ce92fb440b3420f2d5ec28aa65f0bc96c4f",
+      "source_id": "pexels:40715869"
+    },
+    {
+      "shot_id": "S03",
+      "library_file": "C:\\footage-reels\\library\\trees_nature\\trees_nature_empty-garden-swing-beneath-a-tree_pexels34748154.mp4",
+      "sha256": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+      "source_id": "pexels:34748154"
+    },
+    {
+      "shot_id": "S04",
+      "library_file": "C:\\footage-reels\\library\\night_road_city\\night_road_city_green-bus-seat-and-ordinary-street-through-the-w_pexels36354856.mp4",
+      "sha256": "4d21ec3c187b18f2f0e6aff6a027b247d0de0424fdd041e4d9ccf50eb01a728a",
+      "source_id": "pexels:36354856"
+    },
+    {
+      "shot_id": "S05",
+      "library_file": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_sunlight-crossing-a-quiet-staircase_pexels37410234.mp4",
+      "sha256": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+      "source_id": "pexels:37410234"
+    },
+    {
+      "shot_id": "S06",
+      "library_file": "C:\\footage-reels\\library\\other\\other_wind-chime-hanging-beneath-an-ordinary-porch-roo_pexels34568268.mp4",
+      "sha256": "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d",
+      "source_id": "pexels:34568268"
+    }
+  ],
+  "use_record": "delivery:EkDilEkJaan_IshqBhiTu:2026-12-08; delivery usage, not a social-publication claim"
+}

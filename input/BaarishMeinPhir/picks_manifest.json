@@ -1,0 +1,335 @@
+{
+  "schema_version": 2,
+  "title": "Baarish Mein Phir - Thehro Na",
+  "audio_sha256": "e231069b7537e5fb0946ff8e64c9e5e29dba1fa3afb06c356d0a8032de19a990",
+  "duration": 28.352971,
+  "frames": 851,
+  "story": "One rainy evening at home: a wish waits for an answer, and the last raindrop brings us back to the first.",
+  "selection_status": "all seven APPROVED; actual sequence/phone/encoded QA PASSED",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "start": 0.0,
+      "end": 3.62,
+      "lyrics": "Thehro na palkon pe, boondon si tum",
+      "shot": "Rain on the window",
+      "path": "input/BaarishMeinPhir/picks/1_thehro_rain_window.mp4",
+      "library_path": "C:\\footage-reels\\library\\rain_water\\rain_water_rain-window_pixabay263333.mp4",
+      "source_id": "pixabay:263333",
+      "source_url": "https://pixabay.com/videos/id-263333/",
+      "author": "mootlak",
+      "licence": "Pixabay Content License",
+      "sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+      "in_point": 7.0,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "gamma": 0.88,
+      "score": 92,
+      "scores": {
+        "authenticity": 33,
+        "reference_similarity": 22,
+        "emotional_relevance": 15,
+        "composition": 13,
+        "framing_motion": 9
+      },
+      "evidence_id": "d388e2b97850c98d1c78ababd5818cd613a9f328c9755e9fa78585d2971c1612",
+      "review": "input\\BaarishMeinPhir\\footage\\reviews\\S01\\pixabay_263333\\review.json",
+      "search_queries": [
+        "rain window night",
+        "window raindrops evening",
+        "rain glass home"
+      ],
+      "saturation": 1.25,
+      "original_provider": "pixabay",
+      "retrieved_from": "existing_library"
+    },
+    {
+      "shot_id": "S02",
+      "start": 3.62,
+      "end": 7.23,
+      "lyrics": "Boondon ki aadat hai, behko na tum",
+      "shot": "Drops on the balcony ledge",
+      "path": "input/BaarishMeinPhir/picks/2_boondon_balcony_rain.mp4",
+      "library_path": "C:\\footage-reels\\library\\rain_water\\rain_water_balcony-rain_pixabay134054.mp4",
+      "source_id": "pixabay:134054",
+      "source_url": "https://pixabay.com/videos/id-134054/",
+      "author": "Matias_Luge",
+      "licence": "Pixabay Content License",
+      "sha256": "5064673d97631ec067cefe4a09f2dde0c29dc8ddbe6a7e867efa7202bda7ee8d",
+      "in_point": 7.5,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "gamma": 1.08,
+      "score": 94,
+      "scores": {
+        "authenticity": 34,
+        "reference_similarity": 23,
+        "emotional_relevance": 15,
+        "composition": 13,
+        "framing_motion": 9
+      },
+      "evidence_id": "1d5f1b0d6a364e46141ff92792ca0c294dbf9b489691faf9e3ff3c0069d79d92",
+      "review": "input\\BaarishMeinPhir\\footage\\reviews\\S02\\pixabay_134054\\review.json",
+      "search_queries": [
+        "balcony rain",
+        "rain balcony railing",
+        "raindrops balcony ledge"
+      ],
+      "saturation": 1.0,
+      "original_provider": "pixabay",
+      "retrieved_from": "existing_library"
+    },
+    {
+      "shot_id": "S03",
+      "start": 7.23,
+      "end": 14.1,
+      "lyrics": "Thehri jo palkon pe, khwahish ho tum",
+      "shot": "One lamp left on in an empty room",
+      "path": "input/BaarishMeinPhir/picks/3_khwahish_room_lamp.mp4",
+      "library_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_lamp-room_pexels19193293.mp4",
+      "source_id": "pexels:19193293",
+      "source_url": "https://www.pexels.com/video/19193293/",
+      "author": null,
+      "licence": "Pexels License",
+      "sha256": "3ad5535315d48dd6e08e124f3c531099da26ff5838dec8c6f00a69fc8ff8308b",
+      "in_point": 2.0,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "gamma": 0.8,
+      "score": 90,
+      "scores": {
+        "authenticity": 32,
+        "reference_similarity": 23,
+        "emotional_relevance": 15,
+        "composition": 12,
+        "framing_motion": 8
+      },
+      "evidence_id": "b277aaa41d86ee07963870fbbacfa57d36e4578bcadb25a3943c5bd25287a8d6",
+      "review": "input\\BaarishMeinPhir\\footage\\reviews\\S03\\pexels_19193293\\review.json",
+      "search_queries": [
+        "lamp room night",
+        "floor lamp window",
+        "empty room lamp"
+      ],
+      "saturation": 1.0,
+      "original_provider": "pexels",
+      "retrieved_from": "existing_library"
+    },
+    {
+      "shot_id": "S04",
+      "start": 14.1,
+      "end": 17.67,
+      "lyrics": "Keh do na tum",
+      "shot": "Candle beside a real doorway",
+      "path": "input/BaarishMeinPhir/picks/4_kehdo_candle_table.mp4",
+      "library_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_candle-on-table_pixabay215086.mp4",
+      "source_id": "pixabay:215086",
+      "source_url": "https://pixabay.com/videos/id-215086/",
+      "author": "u_mv4esujzr4",
+      "licence": "Pixabay Content License",
+      "sha256": "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f",
+      "in_point": 2.3,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.937042459736457
+      ],
+      "gamma": 0.88,
+      "score": 91,
+      "scores": {
+        "authenticity": 32,
+        "reference_similarity": 23,
+        "emotional_relevance": 14,
+        "composition": 13,
+        "framing_motion": 9
+      },
+      "evidence_id": "ccce91950e45d11f795b27e5fa0ee092c2bb3c10bd292b85344cb4b286f6daf7",
+      "review": "input\\BaarishMeinPhir\\footage\\reviews\\S04\\pixabay_215086\\review.json",
+      "search_queries": [
+        "candle table evening",
+        "candle balcony night",
+        "lamp table window"
+      ],
+      "saturation": 1.0,
+      "original_provider": "pixabay",
+      "retrieved_from": "existing_library"
+    },
+    {
+      "shot_id": "S05",
+      "start": 17.67,
+      "end": 21.31,
+      "lyrics": "Aankhon se tum",
+      "shot": "Wet street under a lamp",
+      "path": "input/BaarishMeinPhir/picks/5_aankhon_wet_street.mp4",
+      "library_path": "C:\\footage-reels\\library\\rain_water\\rain_water_wet-leaves-night_pixabay190805.mp4",
+      "source_id": "pixabay:190805",
+      "source_url": "https://pixabay.com/videos/id-190805/",
+      "author": "fxzh",
+      "licence": "Pixabay Content License",
+      "sha256": "fbdb1283e356d568bfb19895304fea2e6fa6ab2923dab806cb6e132fa5ef4379",
+      "in_point": 1.0,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "gamma": 1.03,
+      "score": 87,
+      "scores": {
+        "authenticity": 33,
+        "reference_similarity": 22,
+        "emotional_relevance": 14,
+        "composition": 10,
+        "framing_motion": 8
+      },
+      "evidence_id": "9c26136c37fa60ee01c7d9192ed5864d5676a9488ba21b9731867cceefe60686",
+      "review": "input\\BaarishMeinPhir\\footage\\reviews\\S05\\pixabay_190805\\review.json",
+      "search_queries": [
+        "wet street night",
+        "rain street lamp",
+        "wet leaves night"
+      ],
+      "saturation": 1.0,
+      "original_provider": "pixabay",
+      "retrieved_from": "existing_library"
+    },
+    {
+      "shot_id": "S06",
+      "start": 21.31,
+      "end": 24.93,
+      "lyrics": "Saansein yeh kyun",
+      "shot": "Curtain taking a breath",
+      "path": "input/BaarishMeinPhir/picks/6_saansein_curtain.mp4",
+      "library_path": "C:\\footage-reels\\library\\home_window\\home_window_dark-curtain_pexels10531277.mp4",
+      "source_id": "pexels:10531277",
+      "source_url": "https://www.pexels.com/video/10531277/",
+      "author": null,
+      "licence": "Pexels License",
+      "sha256": "7d23ee20765a043de30c9e72c48a8221ca76f7a7071fa3f383f32b8f8c87cecb",
+      "in_point": 2.0,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "gamma": 1.35,
+      "score": 85,
+      "scores": {
+        "authenticity": 32,
+        "reference_similarity": 21,
+        "emotional_relevance": 14,
+        "composition": 10,
+        "framing_motion": 8
+      },
+      "evidence_id": "56c2cc5cad44d763dfe144e8e7d782ea631751f294fdcb9807a1a9619f792701",
+      "review": "input\\BaarishMeinPhir\\footage\\reviews\\S06\\pexels_10531277\\review.json",
+      "search_queries": [
+        "curtain window dark",
+        "curtain moving room",
+        "window curtain evening"
+      ],
+      "saturation": 1.0,
+      "original_provider": "pexels",
+      "retrieved_from": "existing_library"
+    },
+    {
+      "shot_id": "S07",
+      "start": 24.93,
+      "end": 28.352971,
+      "lyrics": "Chalein na, chalein na",
+      "shot": "Return to the opening window",
+      "path": "input/BaarishMeinPhir/picks/7_chalein_window_return.mp4",
+      "library_path": "C:\\footage-reels\\library\\rain_water\\rain_water_rain-window_pixabay263333.mp4",
+      "source_id": "pixabay:263333",
+      "source_url": "https://pixabay.com/videos/id-263333/",
+      "author": "mootlak",
+      "licence": "Pixabay Content License",
+      "sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+      "in_point": 3.577029,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "gamma": 0.88,
+      "score": 92,
+      "scores": {
+        "authenticity": 33,
+        "reference_similarity": 22,
+        "emotional_relevance": 15,
+        "composition": 13,
+        "framing_motion": 9
+      },
+      "evidence_id": "98f2afe161470a9faacc57002d6c082db7bfd4c0c4d0a9c051180c7520f6277d",
+      "review": "input\\BaarishMeinPhir\\footage\\reviews\\S07\\pixabay_263333\\review.json",
+      "search_queries": [
+        "rain window night",
+        "window rain evening",
+        "raindrops glass home"
+      ],
+      "saturation": 1.25,
+      "original_provider": "pixabay",
+      "retrieved_from": "existing_library"
+    }
+  ],
+  "credits_status": "Recording singer/version unconfirmed. Do not infer it from the composition or download filename.",
+  "supersedes": "archive/20261206_pre_shared_selection; draft moon pick retained, not selected",
+  "render_revision": "PTS normalized before fps conversion; first/last SAT 1.25; all 851 source frames verified without grade",
+  "master": {
+    "path": "C:\\footage-reels\\output\\BaarishMeinPhir\\BaarishMeinPhir_render.mp4",
+    "sha256": "fa08cbf9f252e6703118cb0461c03b1582cf83dda677c106c3f0cfe9c07428f7",
+    "frames": 851,
+    "qa_receipt": "reports\\BaarishMeinPhir\\qa.json"
+  },
+  "next_action": "Delivered and cloud sync confirmed. No render/delivery work pending. Recording singer/version, captions and publishing details remain unconfirmed; cleanup not requested.",
+  "delivery": {
+    "date": "2026-12-06",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\BaarishMeinPhir_AWishInTheRain",
+    "drive": "H:\\My Drive\\Footage Reels\\BaarishMeinPhir_AWishInTheRain",
+    "files": [
+      {
+        "file": "BaarishMeinPhir_AWishInTheRain_UPLOAD.mp4",
+        "bytes": 33077878,
+        "sha256": "8f221de1b3f13d72fb88dd7cfed93039a59cc27a908ba987cb49d588ae02aece"
+      },
+      {
+        "file": "BaarishMeinPhir_cover1_thehro_rain.jpg",
+        "bytes": 272049,
+        "sha256": "fe0c93f0c71061ed14faffba9288c6e0effb9bcbae3c0f529b7fceba35708e7f"
+      },
+      {
+        "file": "BaarishMeinPhir_cover2_khwahish_lamp.jpg",
+        "bytes": 188937,
+        "sha256": "d2098088fe5b82bb8ec5708aff299fb290875b22b7ef9c61344686e8ea71f010"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "audio": "AAC stream copied directly from the checked master",
+    "cloud_sync_verification": "output\\BaarishMeinPhir\\cloud_sync_verification.json",
+    "upload_qa": "output\\BaarishMeinPhir\\delivery_qa.json",
+    "delivery_status": "DELIVERED_AND_CLOUD_SYNC_CONFIRMED"
+  }
+}

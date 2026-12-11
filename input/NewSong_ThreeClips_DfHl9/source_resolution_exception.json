@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "approved": true,
+  "date": "2026-12-11",
+  "question": "Use exact720p/576p/720p clips and upscale?",
+  "user_answer": "Use these three clips",
+  "scope": {
+    "S01": {
+      "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+      "native_width": 720,
+      "native_height": 1280,
+      "shot_fingerprint": "60284719125907636e64f82283d114edc9a050b00f21c82fc7e2a735e2bb6e63"
+    },
+    "S02": {
+      "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+      "native_width": 720,
+      "native_height": 1280,
+      "shot_fingerprint": "afdc74502c96abeba1c8e41f4f0f15cbcb476b5f9d48e361048456e7d185f5bb"
+    },
+    "S03": {
+      "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+      "native_width": 576,
+      "native_height": 1024,
+      "shot_fingerprint": "f867bc4de739565f81777dc78d8a9678e0d992498e585a656fa8cf16825d2cc1"
+    }
+  },
+  "shared_minimum_crop_width": 1080,
+  "shared_profile_unchanged": true,
+  "minimum_crop_width_for_exact_sources": 576
+}

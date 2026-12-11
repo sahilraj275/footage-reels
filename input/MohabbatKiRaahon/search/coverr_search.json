@@ -1,0 +1,253 @@
+[
+ {
+  "provider": "coverr",
+  "shot": "S01_path",
+  "query": "india street night",
+  "results": []
+ },
+ {
+  "provider": "coverr",
+  "shot": "S01_path",
+  "query": "lamp night",
+  "results": [
+   {
+    "id": "P6nWEZZFOS",
+    "w": 1080,
+    "h": 1920,
+    "dur": 4.0,
+    "title": "Cozy Library Study Session in Winter",
+    "tags": "library, study, winter, students, bookstore, interior, cozy, reading, bookshelves, ambient light, learning, academic",
+    "url": "https://coverr.co/videos/cozy-library-study-session-in-winter",
+    "ai": true
+   }
+  ]
+ },
+ {
+  "provider": "coverr",
+  "shot": "S02_diya",
+  "query": "diya",
+  "results": [
+   {
+    "id": "eq54uTB0v7",
+    "w": 1080,
+    "h": 1920,
+    "dur": 15.24,
+    "title": "Vertical shot of flowers",
+    "tags": "vertical, white flower, spring, nature, wind, sunny day, season, leaves, petals, flower, trees, cherries, background, loop, beautiful, blossom",
+    "url": "https://coverr.co/videos/vertical-shot-of-flowers-eq54utb0v7",
+    "ai": false
+   },
+   {
+    "id": "ZQeB9bkb8P",
+    "w": 1080,
+    "h": 1920,
+    "dur": 11.28,
+    "title": "CN Tower",
+    "tags": "vertical, canada, building, iconic, needle, clouds, antenna, urban, city, skyscrapers, cloudy day, gloomy, glass, windows, still shot, beautiful, toronto, cn tower, canadian",
+    "url": "https://coverr.co/videos/cn-tower-zqeb9bkb8p",
+    "ai": false
+   },
+   {
+    "id": "rC6nfdYJsf",
+    "w": 1152,
+    "h": 2048,
+    "dur": 23.231542,
+    "title": "A girl spends time at an outdoor café",
+    "tags": "happy, eating, urban, outdoors, outside, people, cafe, girl, dessert, street food, vertical, leisure, lifestyle, gelato, sunny day, ice cream, city, smiling, fresh air, conversation, food, talking, mobile phone, smartphone",
+    "url": "https://coverr.co/videos/a-girl-spends-time-at-an-outdoor-cafe-rc6nfdyjsf",
+    "ai": false
+   },
+   {
+    "id": "ShRtrsAwjz",
+    "w": 1080,
+    "h": 1920,
+    "dur": 10.88,
+    "title": "Red street decorations",
+    "tags": "vertical, decoration, sky, red, balls, decor, street, urban, city, colorful, building, artsy, beautiful, background, loop, sunny day, hanging, hung, hung up, decorations",
+    "url": "https://coverr.co/videos/red-street-decorations-shrtrsawjz",
+    "ai": false
+   },
+   {
+    "id": "aE5qAYzGcL",
+    "w": 1080,
+    "h": 1920,
+    "dur": 10.553,
+    "title": "Pool party",
+    "tags": "swimming pool, summer, vacation, people, holiday, sun, water, hotel, game, vertical, sunbathing, umbrella, children, family, friendship, friends, sunny day, warm, swimming, aerial, entertaining, pool party",
+    "url": "https://coverr.co/videos/pool-party-ae5qayzgcl",
+    "ai": false
+   },
+   {
+    "id": "Pvvw8EyofT",
+    "w": 1152,
+    "h": 2048,
+    "dur": 37.328958,
+    "title": "Waves crashing near the coast",
+    "tags": "wave, sea, coast, rocks, ocean, beach, water, coastline, seashore, seaside, seascape, portugal, nazare, praia da nazare, crashing waves, tide, surf, windy, sunny day, nature, vertical, outside, outdoors, fresh air",
+    "url": "https://coverr.co/videos/waves-crashing-near-the-coast-pvvw8eyoft",
+    "ai": false
+   },
+   {
+    "id": "vwBbpkVmA0",
+    "w": 1152,
+    "h": 2048,
+    "dur": 21.27125,
+    "title": "A guy is fishing on the rocks by the sea",
+    "tags": "fishing, sea, guy, coast, rocks, wave, coastline, beach, ocean, seashore, seaside, seascape, fishing rod, nature, people, vertical, outside, outdoors, fresh air, sunny day",
+    "url": "https://coverr.co/videos/a-guy-is-fishing-on-the-rocks-by-the-sea-vwbbpkvma0",
+    "ai": false
+   },
+   {
+    "id": "fQoW4ViioC",
+    "w": 1080,
+    "h": 1920,
+    "dur": 16.182833,
+    "title": "Sun shining on a tree ",
+    "tags": "vertical, sky, trees, leaves, sunrise, morning, summer, landscape, calm, outdoor, air, plant, silence, beauty, nature, greenery, sun rays, sunny day, peaceful, scenery, beautiful, cinematic, background, loop, sunshine, serenity",
+    "url": "https://coverr.co/videos/sun-shining-on-a-tree-fqow4viioc",
+    "ai": false
+   },
+   {
+    "id": "s73ov6lXzt",
+    "w": 1080,
+    "h": 1920,
+    "dur": 12.8,
+    "title": "Canadian airplane flying ",
+    "tags": "vertical, travel, canada, flight, airplane, holiday, nature, landscape, water, environment, flying, vacation, seat, maple, wing, grass, field, pilot, transportation, day time, sunny day, canadian, maple leaf, plane",
+    "url": "https://coverr.co/videos/canadian-airplane-flying-s73ov6lxzt",
+    "ai": false
+   },
+   {
+    "id": "aXikFcuhT6",
+    "w": 1080,
+    "h": 1920,
+    "dur": 13.5135,
+    "title": "Cars on the highway",
+    "tags": "vertical, street, highway, speed, vehicle, car, motion, city, city life, roadside, walking, stripe, driving, fuss, drone, outdoor, civillization, transportation, transport, road trip, going places, commute, sunny day, sky, town, urban, lanes, background",
+    "url": "https://coverr.co/videos/cars-on-the-highway-axikfcuht6",
+    "ai": false
+   },
+   {
+    "id": "pTPwxUx1s5",
+    "w": 1080,
+    "h": 1920,
+    "dur": 20.887533,
+    "title": "Train in the woods",
+    "tags": "vertical, forest, trees, train, vehicle, locomotive, machinist, speed, railway, hurry, move, way, platform, nature, colorful, beautiful, background, greenery, bushes, grass, field, sky, outdoors, sunny day, soil, transportation, transport, public transport",
+    "url": "https://coverr.co/videos/train-in-the-woods-ptpwxux1s5",
+    "ai": false
+   },
+   {
+    "id": "KPO5zy95Pg",
+    "w": 1080,
+    "h": 1920,
+    "dur": 8.775433,
+    "title": "Bubbles on the street",
+    "tags": "vertical, ukraine, lviv, bubble, outdoor, building, people, rest, children, happy, soap, merriment, rainbow, colored, plaza, kids, play, joy, happiness, artsy, creative, colorful, architecture, house, sun rays, sunny day, background, urban, city",
+    "url": "https://coverr.co/videos/bubbles-on-the-street-kpo5zy95pg",
+    "ai": false
+   },
+   {
+    "id": "wGWKTMPMX7",
+    "w": 1080,
+    "h": 1920,
+    "dur": 11.606,
+    "title": "Canoeing in the lake",
+    "tags": "vertical, boat, lake, water, family, smile, trees, nature, people, canoe, sailing, park, bushes, walking, mother, father, son, relaxing, joy, enjoyment, happiness, happy, chilling, exploring, sunny day, summer, warm weather",
+    "url": "https://coverr.co/videos/canoeing-in-the-lake-wgwktmpmx7",
+    "ai": false
+   },
+   {
+    "id": "sn9rc1c47K",
+    "w": 1080,
+    "h": 1920,
+    "dur": 28.8288,
+    "title": "Bubbles in slow-motion",
+    "tags": "vertical, ukraine, lviv, bubble, outdoor, building, people, rest, children, happy, soap, merriment, rainbow, colored, plaza, kids, play, soap bubble, architecture, urban, city, street, happiness, enjoyment, artsy, creative, sky, sunny day, slow motion, colorful, beautiful, peaceful, scenery, background",
+    "url": "https://coverr.co/videos/bubbles-in-slow-motion-sn9rc1c47k",
+    "ai": false
+   },
+   {
+    "id": "QIdEIyWGzv",
+    "w": 1080,
+    "h": 1920,
+    "dur": 18.251567,
+    "title": "Horse and carriage in the city ",
+    "tags": "vertical, horses, street, city, life, outdoor, urbanization, building, inhabitant, society, civilization, excursion, trip, sunset, lviv, ukraine, urban, city life, horse carriage, ride, architecture, car, driving, beautiful, peaceful, scenery, sky, sunny day, background",
+    "url": "https://coverr.co/videos/horse-and-carriage-in-the-city-qideiywgzv",
+    "ai": false
+   },
+   {
+    "id": "g9re0sRUYA",
+    "w": 1080,
+    "h": 1920,
+    "dur": 11.053,
+    "title": "Vertical view of NYC",
+    "tags": "vertical, sky, clouds, building, water, nyc, manhattan, winter, modern, architecture, skyscrapers, glass, windows, cloudy weather, gloomy, postcard, urban, city, city life, usa, united states",
+    "url": "https://coverr.co/videos/vertical-view-of-nyc-g9re0sruya",
+    "ai": false
+   },
+   {
+    "id": "qlz28Yfl9F",
+    "w": 1080,
+    "h": 1920,
+    "dur": 10.386,
+    "title": "Vertical shot of NYC",
+    "tags": "vertical, urban, nyc, water, building, city, skyscrapers, modern, architecture, lake, people, trees, cloudy weather, clouds, gloomy, background, loop, vertical shot",
+    "url": "https://coverr.co/videos/vertical-shot-of-nyc-qlz28yfl9f",
+    "ai": false
+   },
+   {
+    "id": "fAoM7MmEIF",
+    "w": 1080,
+    "h": 1920,
+    "dur": 12.93,
+    "title": "Aerial view of Mexico",
+    "tags": "vertical, mexico city, building, city, urban, city life, people, tourism, visiting, holiday, vacation, flags, forest, greenery, trees, architecture, background, drone",
+    "url": "https://coverr.co/videos/aerial-view-of-mexico-faom7mmeif",
+    "ai": false
+   }
+  ]
+ },
+ {
+  "provider": "coverr",
+  "shot": "S02_diya",
+  "query": "candle flame",
+  "results": []
+ },
+ {
+  "provider": "coverr",
+  "shot": "S03_flame_rain",
+  "query": "rain street light",
+  "results": []
+ },
+ {
+  "provider": "coverr",
+  "shot": "S04_lights",
+  "query": "fairy lights",
+  "results": [
+   {
+    "id": "ZIl06WFPO0",
+    "w": 720,
+    "h": 1280,
+    "dur": 8.0,
+    "title": "Cozy Unboxing: Smiling Young Woman Opening a Package",
+    "tags": "unboxing, package, delivery box, young woman, smiling, phone, mobile, bedroom, cozy, fairy lights, bookshelf, corkboard, home interior, lifestyle, students, sweater, colorful sweater, knit cardigan, sitting, cross-legged, indoor, vertical video, portrait, happy, candid",
+    "url": "https://coverr.co/videos/cozy-unboxing-smiling-young-woman-opening-a-package",
+    "ai": true
+   }
+  ]
+ },
+ {
+  "provider": "coverr",
+  "shot": "S05_close",
+  "query": "india sunset river",
+  "results": []
+ },
+ {
+  "provider": "coverr",
+  "shot": "S05_close",
+  "query": "bonfire",
+  "results": []
+ }
+]

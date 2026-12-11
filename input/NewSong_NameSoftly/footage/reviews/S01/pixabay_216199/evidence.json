@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\library\\rain_water\\rain_water_sunset-sea_pixabay216199.mp4",
+  "clip_sha256": "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c",
+  "shot_id": "S01",
+  "shot_fingerprint": "c73ce21a391c73baad27c993cb11d0000755f62b3944865d6b955a21c1119ae3",
+  "source_info": {
+    "width": 2160,
+    "height": 3840,
+    "duration": 7.333333,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.15,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 6.12,
+  "native_crop_width": 2160.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\00_context.jpg",
+      "sha256": "f41a63a21932286b07b426ece280480dddf393ee8fe74a19026d760ed16a6826",
+      "time": 0.19
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\00_crop.jpg",
+      "sha256": "f41a63a21932286b07b426ece280480dddf393ee8fe74a19026d760ed16a6826",
+      "time": 0.19
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\01_context.jpg",
+      "sha256": "cc20d623e2eb0517deca962515601dc90bd87eaa310420f65052b990bec20f69",
+      "time": 1.6975
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\01_crop.jpg",
+      "sha256": "cc20d623e2eb0517deca962515601dc90bd87eaa310420f65052b990bec20f69",
+      "time": 1.6975
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\02_context.jpg",
+      "sha256": "df5539bcfea87f8766265d9029cdc85a82e2a1908f1e82b5c52f2945e9c84def",
+      "time": 3.205
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\02_crop.jpg",
+      "sha256": "df5539bcfea87f8766265d9029cdc85a82e2a1908f1e82b5c52f2945e9c84def",
+      "time": 3.205
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\03_context.jpg",
+      "sha256": "bdb27375085148c0369bb0d0579dd3cecf7c0c71643dd0c983327943f1981b9a",
+      "time": 4.7125
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\03_crop.jpg",
+      "sha256": "bdb27375085148c0369bb0d0579dd3cecf7c0c71643dd0c983327943f1981b9a",
+      "time": 4.7125
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\04_context.jpg",
+      "sha256": "a264c8e130e2ff56f0efcaaa9e45394f04071b1186bc9675030920337c532331",
+      "time": 6.22
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\04_crop.jpg",
+      "sha256": "a264c8e130e2ff56f0efcaaa9e45394f04071b1186bc9675030920337c532331",
+      "time": 6.22
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\motion.jpg",
+    "sha256": "cbf7b3ae315c950b3b3d5a8964183664b8d8f957ae65ab7e12c6642376bd414d",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199\\frames.jpg",
+    "sha256": "3945cc93d7af8f03a530989256dc5eea0e0207ecef8709d30f336b240505a260"
+  },
+  "statistics": {
+    "luminance": 0.3868,
+    "temperature": 0.1829,
+    "clipped_white_fraction": 0.0004,
+    "lyric_region_contrast": 0.1144,
+    "lyric_edge_density": 0.1083,
+    "sampled_motion_difference": 0.0208
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "97f1e0814539e1c2751f8bf919eb39966c46a37482bb25cb2e0cc0572c460a03"
+}

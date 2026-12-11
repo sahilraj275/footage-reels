@@ -1,0 +1,9 @@
+Supplied audio offline Hindi+Urdu ASR reconciled; phrase boundaries within0.22s except orthography. Urdu بانہیں/امید/تمہیں corrected. Complete audio retained. Original Phir Na Aisi Raat Aayegi composition identified; downloaded recording performer/version unverified.
+0.00 کیا یہ ممکن ہے کبھی
+3.84 تم میرے ہو پاؤ گے
+7.50 میں یہ بانہیں کھول دوں گا
+11.42 تم گلے لگ جاؤ گے
+15.08 جس طرح امید سے
+18.82 دیکھتا ہوں میں تمہیں
+22.64 تم مجھے بھی اُس نظر سے
+26.40 دیکھنے لگ جاؤ گے

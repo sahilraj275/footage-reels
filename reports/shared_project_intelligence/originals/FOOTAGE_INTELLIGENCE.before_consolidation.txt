@@ -1,0 +1,190 @@
+# REAL_WORLD_CINEMATIC footage selection
+
+This is the permanent sourcing standard from 2026-12-06. It changes footage search,
+filtering and selection only. Existing renderers, lyrics, fonts, animation, audio,
+transitions, composition, grading and export settings are outside its scope.
+
+The default profile is `engine/footage/profiles/REAL_WORLD_CINEMATIC.json`. Its
+threshold is 80/100. Weights are authenticity 35, reference similarity 25, emotional
+relevance 15, composition/readability 15, vertical framing/motion 10. Strict metadata
+or visual violations reject a clip at any score. There is no automatic lowering of
+standards and no paid AI service. Pillow, OpenCV and NumPy were already installed.
+
+Provider retrieval/resume and automatic render handoff are now documented in
+`engine/FOOTAGE_PROVIDERS.md`. The visual evidence and scoring rules below remain
+unchanged. The new runner replaces the old one-shot fetch CLI.
+
+## Architecture
+
+| File | Responsibility |
+| --- | --- |
+| `footage/config.py`, `profiles/REAL_WORLD_CINEMATIC.json` | Reusable rules, thresholds, rubric, pinned benchmark |
+| `footage/planning.py` | Validate song analysis, timelines, scene-specific queries and lyric space |
+| `footage/metadata.py` | Provider/catalog normalization, contextual prohibitions, duration/resolution, retrieval priority |
+| `footage/sourcing.py` | Library-first audit, cached Pixabay retrieval, duplicate checks, bounded streaming downloads |
+| `footage/visual.py` | First-video-stream probing, interval/crop evidence, review templates and evidence integrity |
+| `footage/ranking.py` | Hard gates, visual scores, ranking, sequence checks and decision logs |
+| `footage_intelligence.py` | Local editorial CLI |
+| `footage_fetch.py` | Planned library-gap candidate retrieval; never creates approved picks |
+
+Metadata retrieval priority is not a visual quality score. Likes and result position
+do not contribute to visual approval. Broad `moon`, `sky`, `stars` and `lunar` tags
+are allowed; specific space, telescope, synthetic, studio, drone and time-lapse
+descriptions reject. Old catalog names/searches can be misleading. Read actual frames.
+
+## 1. Make a real editorial brief
+
+Create `input/<Song>/visual_brief.json` after reading the lyrics/meaning and listening
+to the music. Keep the existing lyric timing workflow; this module does not transcribe
+or shift cuts. The agent/editor provides interpretation, not an emotion keyword table.
+
+Required top-level fields are `title`, `duration`, `analysis`, `shots`, and
+`previous_reel` (the immediately preceding delivered reel's catalog name, required
+for reel plans; explicit benchmark/validation purposes are exempt). `analysis`
+contains `meaning`, `lyrical_context`, `emotional_progression`, `musical_intensity`,
+`nostalgia`, `romantic_melancholic_atmosphere`, and a one-line `story`.
+
+Each shot contains:
+
+```json
+{
+  "id": "S01", "start": 0.0, "end": 3.5,
+  "lyrics": "the associated sung line",
+  "emotional_intent": "a quiet wish held back",
+  "scene": "rain on an apartment window",
+  "lighting": "blue hour with distant warm lamps",
+  "palette": "natural blue rain and small amber reflections",
+  "perspective": "inside looking through glass",
+  "movement": "stationary with natural falling rain",
+  "lyric_region": [0.08, 0.12, 0.92, 0.60],
+  "search_queries": ["rain apartment window", "window rain evening", "rain glass home"]
+}
+```
+
+These subjects/colours are an example, not defaults. Explore fresh physical scenes
+appropriate to each song; do not interpret every lyric literally. Supply 3-5 concise
+physical queries per shot. Alternatively supply `search_subject` and `search_location`
+and omit `search_queries` to derive variations from that shot's authored scene,
+lighting and perspective. Review derived wording. `required_duration` and shot
+fingerprints are computed. Timelines must cover the whole supplied duration without
+gaps. Reserve the fixed watermark at normalized y=0.766. The profile chooses source
+atmosphere and lighting per song; it never changes the existing colour grade.
+
+```powershell
+python engine/footage_intelligence.py plan input/Song/visual_brief.json --out input/Song/shot_plan.json
+python engine/footage_intelligence.py library --plan input/Song/shot_plan.json --shot S01 --out input/Song/library_S01.json
+```
+
+## 2. Library first, online sources for real gaps
+
+Use the persistent runner documented in `FOOTAGE_PROVIDERS.md`:
+
+```powershell
+python engine/footage_fetch.py init Song --plan input/Song/shot_plan.json
+python engine/footage_fetch.py resume Song
+```
+
+Inspect the generated library scouts and fill actual gap audits first. Reuse the
+best existing clips. Then the runner searches Pixabay, Coverr, and finally requests
+manual Pexels downloads for each remaining gap. An unverified candidate remains
+awaiting actual visual review, never an approved pick or an invented provider failure.
+Progress, successful selections, searches, downloads and per-shot reasons survive
+restart. The old positional query/--shot fetch invocation is superseded.
+
+## 3. Actually inspect visual evidence
+
+```powershell
+python engine/footage_intelligence.py evidence --plan input/Song/shot_plan.json --shot S01 --clip input/Song/clips/example.mp4 --in-point 2.0 --out input/Song/review/S01_candidate1
+```
+
+Optional `--speed` describes the intended source playback speed, and `--crop` is a
+normalized `left,top,right,bottom` box with 9:16 geometry. Neither changes rendering.
+Source time needed is shot duration times speed; no automatic looping fills gaps.
+Every proposed crop needs native width >=1080. First video stream is explicitly mapped,
+even for dual-stream Pexels files. No whole-shot raw video buffers are retained.
+
+Open `frames.jpg` (five full context frames and five proposed crops) and `motion.jpg`
+(three ordered six-frame bursts across the intended interval). Use the individually
+saved JPEGs to inspect detail. These are sparse samples, not full video playback.
+Watch actual preview segments/full interval when samples leave uncertainty. Observe
+scale, light, real environment, temporal plausibility, shake, signs/logos, foreground
+lights, clipped areas and the intended lyric region. Reject synthetic-looking or
+excessively polished stock even if every metadata keyword matches.
+
+Copy `review_template.json` to `review.json` and fill it only after actual inspection
+by a human or the available vision-capable agent. Record reviewer, method, all
+`inspected_frames` IDs, `motion_inspected`, authenticity, confidence, each required
+check, five component scores and actual observations. An image-processing heuristic
+cannot fill these fields. Use `violations` for strict visual failures; a suspected
+synthetic clip is rejected without needing definitive provenance. Uncertain
+authenticity or unavailable vision stays unverified and needs manual review.
+
+Frame/crop/interval/shot and clip bytes are hash-bound. Changing any of them invalidates
+the review. Metadata checks are repeated against actual decoded source dimensions and
+duration. Image luminance, colour balance, clipping and edge statistics provide review
+hints only; they are not an AI detector or a lyric-readability verdict.
+
+For external candidates, pass the candidate JSON from `candidates_S01.json` and its ID;
+for library candidates, use the stable source ID:
+
+```powershell
+python engine/footage_intelligence.py evaluate --plan input/Song/shot_plan.json --shot S01 --library-id pixabay:123 --evidence input/Song/review/S01_candidate1/evidence.json --review input/Song/review/S01_candidate1/review.json --out input/Song/review/evaluation1.json
+python engine/footage_intelligence.py evaluate --plan input/Song/shot_plan.json --shot S01 --candidate input/Song/candidates_S01.json --candidate-id pixabay:456 --evidence input/Song/review/S01_candidate2/evidence.json --review input/Song/review/S01_candidate2/review.json --out input/Song/review/evaluation2.json
+python engine/footage_intelligence.py rank --plan input/Song/shot_plan.json --evaluations input/Song/review/evaluation1.json input/Song/review/evaluation2.json --out input/Song/ranking.json
+```
+
+`eligible_for_selection` means >=80 with all checks complete, not user approval.
+Evaluated visual rejects retain component scores and reasons. Unverified candidates
+have no fabricated visual score. Ranking recomputes gates and scores from evidence;
+editing an old result's status cannot bypass them. Missing shots remain explicit gaps.
+Evaluation and sequence decisions are appended to `selection_decisions.jsonl`.
+
+## 4. Review the sequence and show the picks
+
+Choose one eligible evaluation per shot and run:
+
+```powershell
+python engine/footage_intelligence.py sequence --plan input/Song/shot_plan.json --evaluations input/Song/review/S01_evaluation.json input/Song/review/S02_evaluation.json --out input/Song/sequence_report.json
+```
+
+Copy the generated `editorial_review_template` to a review JSON. Actually compare the
+whole ordered storyboard and preview the chosen intervals, then fill observations for
+atmosphere, colour temperatures, emotion, scene connections, quality, repetition and
+lyric framing. Resolve each flagged exposure/temperature jump, quality drop or repeat
+with a specific reason or replace the clip. An intentional loop return may have a
+story reason; unnecessary repetition must be replaced. Re-run with `--review <file>`.
+Changing the plan, selections, crop, source bytes or reviews invalidates sequence
+approval. A high-scoring clip can still fail this editorial check.
+
+The latest provider-upgrade request authorizes automatic rendering after every shot
+is approved and the full sequence review passes; the runner documents and enforces
+that handoff in FOOTAGE_PROVIDERS.md. The evidence/scoring commands never stage picks, render or deliver. The persistent
+provider runner stages approved bytes and invokes a bound existing renderer only
+after all shots and the full-sequence review pass; see FOOTAGE_PROVIDERS.md. Existing stills,
+render QA and explicit delivery workflow continue unchanged. Exit code 2 means
+rejected, unverified, incomplete or a remaining gap; never treat it as approval.
+
+## Reference calibration and checks
+
+The attached reference is SHA256-pinned and already stored at
+`input/VisualReference/reference.mp4`. Its six actual scene changes are described in
+`reports/footage_intelligence/reference_calibration.json`, with observed strengths and
+limitations. `reference_brief.json`/`reference_plan.json` are a worked VISUAL calibration
+example; visible words label scenes and are not a music transcription or cut authority.
+All six scenes have inspected full/crop samples and ordered motion sheets in `benchmark/`.
+The 720p compressed reference contains captions and a handle, so benchmark extraction
+has a separate `benchmark_only` status. It cannot be accepted as source media and does
+not lower production crop resolution. Calibration is an editorial rubric anchored to
+observed frames, not training or validation of an automated authenticity classifier.
+
+```powershell
+python -m unittest discover -s engine/tests -v
+python -m compileall -q engine/footage engine/footage_intelligence.py engine/footage_fetch.py
+```
+
+Remaining limits: human/agent judgment is required; sparse samples can miss brief
+defects, signs and generated details, and cannot certify provenance. Review records
+are local attestations with hash integrity, not authenticated signatures. Provider caching now follows the documented TTLs in FOOTAGE_PROVIDERS.md; licences
+and CDN availability must still be checked when sourcing. The initial visual-only
+calibration required no network; live provider smoke checks from the later provider
+upgrade are recorded separately in reports/provider_architecture/.

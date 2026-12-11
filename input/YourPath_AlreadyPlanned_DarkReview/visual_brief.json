@@ -1,0 +1,40 @@
+{
+  "title": "Your path is already planned",
+  "duration": 21.108345,
+  "previous_reel": "RainQuote_OneShot",
+  "analysis": {
+    "meaning": "The user quote offers reassurance: release anxious control and let life unfold.",
+    "lyrical_context": "Quote-only reel; supplied recording identity/lyrics unconfirmed, never display invented sung words.",
+    "emotional_progression": "One continuous peaceful nature view, steady text throughout; no dramatic narrative.",
+    "musical_intensity": "Not yet verified; no beat-dependent cuts. Full recording retained.",
+    "nostalgia": "Watching rain quietly from shelter.",
+    "romantic_melancholic_atmosphere": "Calm reassurance and rest rather than romance or loss.",
+    "story": "Rain falls softly into a dark puddle; small ripples spread and settle, supporting release of worry."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 21.108345,
+      "lyrics": "Your path is already planned\nStop stressing",
+      "emotional_intent": "Feel safe, unhurried and reassured.",
+      "scene": "Soft rain rings on dark water seen from ground level.",
+      "lighting": "Dim natural light with restrained reflected silver highlights.",
+      "palette": "Deep charcoal and muted silver grey.",
+      "perspective": "Static human viewpoint down at a rain puddle.",
+      "movement": "Natural circular rain ripples, no artificial movers.",
+      "lyric_region": [
+        0.17,
+        0.36,
+        0.83,
+        0.47
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "rain puddle dark",
+        "rain ripples water",
+        "rain puddle evening"
+      ]
+    }
+  ]
+}

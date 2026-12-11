@@ -1,0 +1,239 @@
+{
+  "candidate_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+  "source_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+  "shot_id": "S02",
+  "shot_fingerprint": "e79ee0a691e488b0bd3f14815edcaf42cace68c4330753842fdb350a61619a45",
+  "candidate": {
+    "candidate_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+    "source_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+    "provider": "manual",
+    "footage_id": "c0c1df1a62db64269b6222772e9d2190",
+    "title": "wide sunset beach with footprints, natural surf and open clouded sky",
+    "description": "wide sunset beach with footprints, natural surf and open clouded sky",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/serene-sunset-beach-with-waves-and-footprints-35625491/",
+    "duration": 11.728383,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "",
+    "creator": {
+      "name": ""
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": ""
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\manual\\shot_02.mp4",
+    "md5": "c0c1df1a62db64269b6222772e9d2190",
+    "sha256": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "beach",
+      "footprints",
+      "sunset"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 13.0,
+    "visual_score": null
+  },
+  "score": 92,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\manual\\shot_02.mp4",
+    "clip_sha256": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+    "shot_id": "S02",
+    "shot_fingerprint": "e79ee0a691e488b0bd3f14815edcaf42cace68c4330753842fdb350a61619a45",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 11.728383,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.15,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 5.86,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\00_context.jpg",
+        "sha256": "5a8aacf86880e4a4f084feb86ee6455304b29bd2b37c8c357bb93edbf2e13b00",
+        "time": 0.19
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\00_crop.jpg",
+        "sha256": "5a8aacf86880e4a4f084feb86ee6455304b29bd2b37c8c357bb93edbf2e13b00",
+        "time": 0.19
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\01_context.jpg",
+        "sha256": "ea0a9f4463e8b8276990cddf723015bb1c4b91363f59131471f349bd3d123a71",
+        "time": 1.6325
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\01_crop.jpg",
+        "sha256": "ea0a9f4463e8b8276990cddf723015bb1c4b91363f59131471f349bd3d123a71",
+        "time": 1.6325
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\02_context.jpg",
+        "sha256": "51ede370c0af07e16065760c2c472a9e1df0d81c9edf530cafca3e3b0c7b0d81",
+        "time": 3.075
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\02_crop.jpg",
+        "sha256": "51ede370c0af07e16065760c2c472a9e1df0d81c9edf530cafca3e3b0c7b0d81",
+        "time": 3.075
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\03_context.jpg",
+        "sha256": "0e54d90de59895f834ba1d51e6c1fda8a892ac9f0689aaa658eb6b29b3ce297d",
+        "time": 4.5175
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\03_crop.jpg",
+        "sha256": "0e54d90de59895f834ba1d51e6c1fda8a892ac9f0689aaa658eb6b29b3ce297d",
+        "time": 4.5175
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\04_context.jpg",
+        "sha256": "c799577b28de94c3de3b89c9c95fca0648ce38144c2ef30671a74312103453a7",
+        "time": 5.96
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\04_crop.jpg",
+        "sha256": "c799577b28de94c3de3b89c9c95fca0648ce38144c2ef30671a74312103453a7",
+        "time": 5.96
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\motion.jpg",
+      "sha256": "dfa2fea6d243f0f411326938e8b4a98f4265ec430a3ffd7b2540c4058595b4d7",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190\\frames.jpg",
+      "sha256": "6d263fb2e51ba2025a2b050034946db52e3979d56f019dd43f4ae3541dd67eea"
+    },
+    "statistics": {
+      "luminance": 0.5053,
+      "temperature": 0.1821,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1413,
+      "lyric_edge_density": 0.1535,
+      "sampled_motion_difference": 0.0161
+    },
+    "warnings": [
+      "Busy proposed lyric region; inspect readability"
+    ],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "002d34e84903f759332e1d6727bde8409aed9ad268309c67268754aada336d62"
+  },
+  "review": {
+    "evidence_id": "002d34e84903f759332e1d6727bde8409aed9ad268309c67268754aada336d62",
+    "clip_sha256": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+    "shot_fingerprint": "e79ee0a691e488b0bd3f14815edcaf42cace68c4330753842fdb350a61619a45",
+    "reviewer": "Codex actual final-interval context/crop/ordered-motion plus17 rendered phone lyric stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "Footprints remain anchored as real surf advances and breaks; plausible clouds and horizon, slight coherent handheld movement in reviewed context/crop/motion samples.",
+      "reference_similarity": "Quiet eye-level shoreline and naturally uneven sunset light; intimate filmed place rather than polished commercial staging.",
+      "emotional_relevance": "A familiar beach path and changing waves support seeing the beloved anew every day.",
+      "composition": "Word pairs in cloud/sky and later fixed white Urdu phrases through ghost words. Actual phone stills6.17-11.9s inspected; no text at watermark and readable contrast retained.",
+      "framing_motion": "Actual1080x1920native portrait; exact0.15-6.01s source interval atspeed1. Gentle surf and camera drift, no aerial/timelapse appearance in inspected samples."
+    },
+    "notes": "Actual five context/crop pairs and18 ordered temporal samples inspected across the exact final interval. Sparse sampling is not provenance certification or full playback. Three preselected sources preserved. User explicitly requested final video; full audio and established grade/type/watermark retained."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "stage": "DELIVERED_SYNC_VERIFIED",
+  "source": "C:/Users/shahi/Downloads/kis-haq-se-DgE64LQojah.mp3",
+  "audio_sha256": "7b6a6df11708609eb35ad4d1c6e7ed630b0c18316e9349868ae96ba8a3727b29",
+  "duration": 49.06517,
+  "frames": 1472,
+  "scope": "User requested final video and sync to Drive on 2026-12-07.",
+  "configuration_version": "2026-12-06.2",
+  "library_shots": 3,
+  "new_online_shots_planned": 5,
+  "online_sources_status": "Five fresh Pixabay source files reviewed and approved; three fitting library sources approved. Master QA passed.",
+  "notes": "Both language transcripts saved. Cut times refined with the existing vocal-band onset tool; still draft until final lyric/onset review.",
+  "next_action": "No render, delivery or library work remains. Preserve approved state; await the next user request.",
+  "pitch_updated_local_date": "2026-12-07",
+  "delivery_folder": "H:/My Drive/Footage Reels/KisHaqSe_AGentleGoodbye",
+  "delivery_receipt": "output/KisHaqSe/delivery_manifest.json",
+  "library_preservation": "reports/KisHaqSe/library_preservation.json"
+}

@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-10",
+  "status": "READ_ONLY_PLAN",
+  "authorization": "User requested unnecessary Downloads and unused render cleanup; recycle only after final delivery and current source preservation",
+  "files": [
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\12527568_1080_1920_30fps.mp4",
+      "bytes": 116119121,
+      "sha256": "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7",
+      "md5": "decbd5da5a89fc84d4057b25e39bca55",
+      "archive": "C:\\footage-reels\\library\\sunset_sun\\sunset_sun_sunset-over-mumbai-s-iconic-coastline_pexels28955423.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\12630301_1080_1920_30fps.mp4",
+      "bytes": 4808494,
+      "sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+      "md5": "603b0419c81fbe3105ce5fd8a7497cae",
+      "archive": "C:\\footage-reels\\library\\rain_water\\rain_water_sunset-over-dal-lake-in-kashmir_pexels29284005.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\14736145_1080_1920_30fps.mp4",
+      "bytes": 10942631,
+      "sha256": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+      "md5": "d967ac0834f127cee1bec47160b71aaf",
+      "archive": "C:\\footage-reels\\library\\night_road_city\\night_road_city_night-street_pexels14744463.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\14738679_1080_1920_60fps.mp4",
+      "bytes": 21605656,
+      "sha256": "c0fb3258cce416e28397ad5110c790791e6154555decd698098c63e091e9f7cb",
+      "md5": "7792edd5e7d8187f8e67a311e494bdf9",
+      "archive": "C:\\footage-reels\\library\\rain_water\\rain_water_small-birds-around-a-boat-warm-sun-and-its-refle_pexels34765509.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\14831569_1080_1920_30fps.mp4",
+      "bytes": 6123481,
+      "sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+      "md5": "c42f366fefad06e220e9a9738c7cc1fe",
+      "archive": "C:\\footage-reels\\library\\night_road_city\\night_road_city_quiet-night-street-with-soft-lamplight_pexels35010963.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\14961557_1080_1920_30fps.mp4",
+      "bytes": 14770130,
+      "sha256": "9b5c26282c0bce9baa436c11ffa75f9f2659342bd281bd2b864c58f89f8a467d",
+      "md5": "50aa6513c09cc5849657535a8939a18c",
+      "archive": "C:\\footage-reels\\library\\night_road_city\\night_road_city_enchanting-christmas-lights-on-kolkata-streets_pexels35314761.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\15024059_1080_1920_30fps.mp4",
+      "bytes": 30525329,
+      "sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+      "md5": "327c6cfa30ab4dfaf1462723726c2cd9",
+      "archive": "C:\\footage-reels\\library\\rain_water\\rain_water_sun-and-a-shimmering-path-of-light-on-gentle-sho_pexels35462024.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\15096411_1080_1920_60fps.mp4",
+      "bytes": 6020008,
+      "sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+      "md5": "ea6da072fa5e695842304e2e20f37c49",
+      "archive": "C:\\footage-reels\\library\\rain_water\\rain_water_boat-on-the-ganges-at-varanasi_pexels35622767.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\17221944_1080_1920_30fps.mp4",
+      "bytes": 9820376,
+      "sha256": "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+      "md5": "e9bf85e5eed5a38adefbd78feff79126",
+      "archive": "C:\\footage-reels\\library\\night_road_city\\night_road_city_nighttime-rain-on-bustling-city-streets_pexels40316687.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\18294277-hd_1080_1920_30fps.mp4",
+      "bytes": 22608398,
+      "sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+      "md5": "aa838fa1a677593804f25477f9bc908e",
+      "archive": "C:\\footage-reels\\library\\night_road_city\\night_road_city_soft-peach-sky-and-water-behind-silhouetted-trai_pexels18294277.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\20700988-hd_1080_1920_60fps (1).mp4",
+      "bytes": 8245461,
+      "sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+      "md5": "7947b4f92d27d6caaa2164e7dae79f29",
+      "archive": "C:\\footage-reels\\library\\rain_water\\rain_water_sunset-sea-view-mumbai_pexels20700988.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\20700988-hd_1080_1920_60fps.mp4",
+      "bytes": 8245461,
+      "sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+      "md5": "7947b4f92d27d6caaa2164e7dae79f29",
+      "archive": "C:\\footage-reels\\library\\rain_water\\rain_water_sunset-sea-view-mumbai_pexels20700988.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\arijit-sir-Dgt5oKavJ_t.mp3",
+      "bytes": 876145,
+      "sha256": "3b0e882e3ae1741599cd7fbebcb981d613fbd8c45a563bc24d8457c7d0dd4d2f",
+      "md5": "1e57e63502f0a1274759fa097c375d4e",
+      "archive": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\song.mp3",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\jab-chali-sard-hawa-viewverse-ghulamalighazals-s-Dgr1CoUNaat.mp3",
+      "bytes": 835520,
+      "sha256": "8e9ec32eaca49d1d6e61ecb82f0f0810bdbcf1e8fbe7c2902fd087275c6a2899",
+      "md5": "705cee93f1e276f75ca53f574463dff8",
+      "archive": "C:\\footage-reels\\input\\JabChaliSardHawa\\song.mp3",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\SnapReels.Net_AQNTsfuWOwzz4-SmK-zFvQmrYZ_oM9D2-pnQHZL709HvStcYaEEfPb3DGRJYG4BbDMFDxZcO-xJiovIQFfuvJ2aBww_RfqmxupNABW4.mp4",
+      "bytes": 4320064,
+      "sha256": "e5f99e0717f77d99af30ca4e29aa562a8547550fcab9b3190a10cb68563b79c3",
+      "md5": "5d64ca6a0a6b06a82f49eb47e8145c4e",
+      "archive": "C:\\footage-reels\\references\\relaxed_phone_20261210\\reference.mp4",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\tum-se-hi-viewverse-tumsehi-tumsehidinhotahai-mo-DgpjJ8FOSKC.mp3",
+      "bytes": 1124097,
+      "sha256": "8b4c5f7d47df16713567463ba3c04e8ebc014b2281f8daa3e7351c69c6c2e601",
+      "md5": "e2fd617cffd503fe049510df6189eeed",
+      "archive": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\song.mp3",
+      "reason": "Redundant Downloads copy; exact archived bytes verified"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_Final_before_metadata_57ec6dea4f.mp4",
+      "bytes": 141403075,
+      "sha256": "57ec6dea4f77afb61f4cb2d3f527a4f967e5fed24cca4c4e11aa501d346ecf36",
+      "archive": "C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_Final_render.mp4",
+      "archive_sha256": "60029079615daf8c1cb23a8456456e30f21ea11076e2d627794f9604e609fcb6",
+      "streamhash": "0,v,SHA256=7aa6b49affe78f2106717fce4e082eb2c4be07c66d72399c3d6564ef06c1f678\n1,a,SHA256=96bb5cabb67a2b2f43ca4034b3ba841bdcb8e72c73905e99f34af41fac10fd9b",
+      "reason": "Obsolete pre-metadata backup; video/audio packet bytes match retained corrected render"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\JabChaliSardHawa\\JabChaliSardHawa_before_metadata_661d5fda1f.mp4",
+      "bytes": 132927547,
+      "sha256": "661d5fda1f420c298247523557cc8ecd830418d006cf9382d0c5a36a35199f03",
+      "archive": "C:\\footage-reels\\output\\JabChaliSardHawa\\JabChaliSardHawa_render.mp4",
+      "archive_sha256": "ed5ce5dc970642ea9b76682ad4b55635e92fb9cab84fcda1e336d6ca914752d3",
+      "streamhash": "0,v,SHA256=cb93056522ac94a9cd2d169b476198561e7a7b35dc2dabf8a42caeb077be2de6\n1,a,SHA256=f8b3046edb056a06e7700c901a2912a6476ea87fd39e802aa6384451610a27a3",
+      "reason": "Obsolete pre-metadata backup; video/audio packet bytes match retained corrected render"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\MohabbatKiRaahon\\MohabbatKiRaahon_before_metadata_ab387464d1.mp4",
+      "bytes": 100955002,
+      "sha256": "ab387464d1396682d19f4aa0b5facc257bd568b65106ffcd874f54c76cdd2749",
+      "archive": "C:\\footage-reels\\output\\MohabbatKiRaahon\\MohabbatKiRaahon_render.mp4",
+      "archive_sha256": "f6ded4fa861a2b24ab2da9eb8fab35c972b00e9c5ad7bd62d959ad647df38ff8",
+      "streamhash": "0,v,SHA256=ea59b150572183bfcad10ccc787d88f455cfcd9c7872e4fe803485d2bc0c10ef\n1,a,SHA256=a2ca34dcf28eaf0995156d8d305b59396f942dad0b4f5d44a54973e2269d5646",
+      "reason": "Obsolete pre-metadata backup; video/audio packet bytes match retained corrected render"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\NewSong_Clouds_Dgfqt\\NewSong_Clouds_Dgfqt_before_metadata_6157836f83.mp4",
+      "bytes": 200082164,
+      "sha256": "6157836f8368520505e6b6e25488baea1bcdcbfa38d46afc268a6595d81e95d3",
+      "archive": "C:\\footage-reels\\output\\NewSong_Clouds_Dgfqt\\NewSong_Clouds_Dgfqt_render.mp4",
+      "archive_sha256": "8cc38d01169756f317410c107d329b41e888f7cbde4cf783d533f82d1e23245c",
+      "streamhash": "0,v,SHA256=353d90142e4bc19ed9d20b2b30e56ca95a7d1a212fbe4f9deae965be13d76ca5\n1,a,SHA256=6751ada61928316b30b61a5d011e51f4e38b3a8b5034eb6ab7cfbaf1e3141d68",
+      "reason": "Obsolete pre-metadata backup; video/audio packet bytes match retained corrected render"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_before_metadata_07f1185a42.mp4",
+      "bytes": 113162742,
+      "sha256": "07f1185a42bb9f9fafa6c5113388a6abaad65885e5446d409293327dd5fbc387",
+      "archive": "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_render.mp4",
+      "archive_sha256": "ab5aedf716b0b31598a11c8ffa8621ecec0111503abd139448333cdedb362283",
+      "streamhash": "0,v,SHA256=fcde01adbc60debc9de0a9ba8d387393cc7a3a85d1c3ded28009adb27c2af8e4\n1,a,SHA256=95e6bce2c387e066be99c045e8daae5d7f2edfd3d21211853aa51ae47c1415b3",
+      "reason": "Obsolete pre-metadata backup; video/audio packet bytes match retained corrected render"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\NewSong_PhoneUnique_DgacO\\NewSong_PhoneUnique_DgacO_before_metadata_7da40e0663.mp4",
+      "bytes": 143166725,
+      "sha256": "7da40e0663f3c8b4532a049168488ef1a7897761650d537d5b7a6fe849436597",
+      "archive": "C:\\footage-reels\\output\\NewSong_PhoneUnique_DgacO\\NewSong_PhoneUnique_DgacO_render.mp4",
+      "archive_sha256": "0f5c02a923360e6af0c3a527409b5e11a0a879ca659c6bfbafeb96e1e76959bc",
+      "streamhash": "0,v,SHA256=dc56661e914450ba51088b953cb6a2c1932782aeba9726cf8d847a95d498e2fe\n1,a,SHA256=817c513116d4c34e11eacccc3f40bcf9e9d64c16190de77a8c8ee9a6baeaffaf",
+      "reason": "Obsolete pre-metadata backup; video/audio packet bytes match retained corrected render"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\TuBhiTadpe\\TuBhiTadpe_before_metadata_17b02869ba.mp4",
+      "bytes": 83038632,
+      "sha256": "17b02869ba1f90b9dd89dc47c6ffa2d34e64af3a53d4769bbaa2c97dd70537f0",
+      "archive": "C:\\footage-reels\\output\\TuBhiTadpe\\TuBhiTadpe_render.mp4",
+      "archive_sha256": "ee22075272a4da3f81514fbdb52f8b3513fcd5e24fe0959bb099f4d9987a0d2c",
+      "streamhash": "0,v,SHA256=5500f4f3a217a42910246f09d86073856c74fe68278f2ac063cd4e7cda9adf88\n1,a,SHA256=27ea2c6c6386452fde25c22269caef115d71100ff5ac3421b0f3af40a59b1ecb",
+      "reason": "Obsolete pre-metadata backup; video/audio packet bytes match retained corrected render"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\YourPath_AlreadyPlanned_LampReview_before_metadata_3b1dd2e2c5.mp4",
+      "bytes": 90499218,
+      "sha256": "3b1dd2e2c5c943968b94e3874d70324d46eb3126fd8b52c1bd92bab0e6f57a92",
+      "archive": "C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\YourPath_AlreadyPlanned_LampReview_render.mp4",
+      "archive_sha256": "f167b468e8e4498af00fa10ae47fa50a66a8f49c74308f8ff88deb1b44d1e379",
+      "streamhash": "0,v,SHA256=c918f7e9c0c28c554eb3e0f986adb107c1c59b2990f861dc5931c13628ca62fc\n1,a,SHA256=20d4633f091a8e039b92211ae9292c13859a01c134f344db19bda3afd005b663",
+      "reason": "Obsolete pre-metadata backup; video/audio packet bytes match retained corrected render"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_WideTravel_SMALL.mp4",
+      "bytes": 14647246,
+      "sha256": "5241d8d6a0080805a08d85cd9956b4520da8d63c1aa89d07c71d32af93f05b88",
+      "archive": "C:\\footage-reels\\output\\DonoJudeTujhsePiya_Final\\DonoJudeTujhsePiya_WideTravel_UPLOAD.mp4",
+      "archive_sha256": "0b1c96c27af3b864bc32968701b00b34000679ec83caac6334fbafec2f575fe3",
+      "reason": "Obsolete SMALL review export; completed UPLOAD and original renderer output retained"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\YourPath_StopStressing_SMALL.mp4",
+      "bytes": 11289351,
+      "sha256": "e9a57606d1af987beda9dfbbea2840f9d62a5ad0b40f3f4e8e4fd186ac52a19a",
+      "archive": "C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\YourPath_StopStressing_UPLOAD.mp4",
+      "archive_sha256": "26d4494782ba63629701ab1fd0727d2486454fcf5eb75206557cc93d07e79bc5",
+      "reason": "Obsolete SMALL review export; completed UPLOAD and original renderer output retained"
+    }
+  ],
+  "kept": [
+    {
+      "file": "C:\\Users\\shahi\\Downloads\\SnapReels.Net_AQMQUUWQcbMxtQHKH5aieRZw9hiaSDZLdFj-VwPCtfd9-ot2yOIcbd4tfA7C7rmyKdHRE9rruYolw_5zeSB1pEUp3qpu6Zi4_CQ4Eow.mp4",
+      "reason": "No verified library/audio/reference archive match"
+    },
+    {
+      "file": "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_before_metadata_817e9d340a.mp4",
+      "reason": "Packet hash differs; preserve"
+    }
+  ],
+  "total_candidate_bytes": 1298162074
+}

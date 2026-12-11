@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Dono Jude Tujhse Piya - Wide Kashmir-like Travel",
+  "duration": 27.609932,
+  "analysis": {
+    "meaning": "The light of the world and of love are tied to the beloved; the singer expresses distinctive enduring devotion.",
+    "lyrical_context": "New downloaded recording, dual hi/ur medium ASR completed. Roman text cross-checked against published song lyrics. Recording singer/version not independently matched; final closing word bala/bhala and held-note onsets need recheck before production text.",
+    "emotional_progression": "Warm recognition, connectedness, wandering, quiet certainty, enduring care, a peaceful close.",
+    "musical_intensity": "Sung phrases and held notes detected by dual ASR; cut boundaries are approximate segment onsets, not a completed vocal-energy/beat alignment or independent listening verdict. Avoid rushed micro-cuts.",
+    "nostalgia": "Ordinary ground-level travel memories from a Kashmir-like mountain trip.",
+    "romantic_melancholic_atmosphere": "Tender warm devotion inferred from verified lyrical meaning; not a breakup or grief story.",
+    "story": "A human traveller looks across open skies, green mountains and lake valleys; love feels as wide as the landscape."
+  },
+  "previous_reel": "YourPath_AlreadyPlanned_LampReview",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 4.8,
+      "lyrics": "Noor-e-jahaan aur noor-e-mohabbat",
+      "emotional_intent": "The light of the world and of love.",
+      "scene": "Wide green mountain valley with low clouds, viewed from a roadside or meadow; horizon low and sky open.",
+      "lighting": "Soft natural overcast or afternoon light.",
+      "palette": "Rich muted green slopes and pale blue-grey cloud sky.",
+      "perspective": "Ground-level stationary human travel viewpoint; no drone.",
+      "movement": "Real clouds and subtle hand-held breathing, no timelapse.",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.38
+      ],
+      "search_queries": [
+        "kashmir mountains valley",
+        "green mountains clouds",
+        "mountain valley landscape"
+      ],
+      "source_preference": "online",
+      "source_status": "NEW WIDE-TRAVEL REVISION; source selection pending",
+      "required_duration": 4.8,
+      "fingerprint": "dbe76f9d14bbdfca5e0ee396c2e7eb4e6c95b54f1c2ab37aa7c3f06a2cd4337f"
+    },
+    {
+      "id": "S02",
+      "start": 4.8,
+      "end": 9.26,
+      "lyrics": "Dono jude tujhse piya",
+      "emotional_intent": "Both are connected to you.",
+      "scene": "Wide meadow and distant green hills with a small traveller far from camera; landscape fills the frame.",
+      "lighting": "Natural diffuse daylight.",
+      "palette": "Soft green grass and cool grey-blue distant hills.",
+      "perspective": "Human eye-level from a path; person small within environment.",
+      "movement": "Slow natural walking far away or gentle grass movement.",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.38
+      ],
+      "search_queries": [
+        "green meadow mountains",
+        "hiking green valley",
+        "mountain meadow landscape"
+      ],
+      "source_preference": "online",
+      "source_status": "NEW WIDE-TRAVEL REVISION; source selection pending",
+      "required_duration": 4.46,
+      "fingerprint": "581305961c8aea309b806fa1efb7685c90a05835fcf0c7b2b12daad2648042e6"
+    },
+    {
+      "id": "S03",
+      "start": 9.26,
+      "end": 13.94,
+      "lyrics": "Paagal ya jogi mujhko kaho tum",
+      "emotional_intent": "Call me mad or a wanderer; love remains sincere.",
+      "scene": "Wide forward view from a passenger boat between distant lakeside houses and mountains; real boatman/traveller in environment, open sky for text.",
+      "lighting": "Cloudy soft daylight.",
+      "palette": "Muted green-blue water and cream distant houses.",
+      "perspective": "Real seated passenger viewpoint; no aerial or staged commercial pose.",
+      "movement": "Smooth natural passenger-boat movement.",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.38
+      ],
+      "search_queries": [
+        "boat lake houses mountains",
+        "kashmir lake boat",
+        "srinagar boat lake"
+      ],
+      "source_preference": "library",
+      "source_status": "NEW WIDE-TRAVEL REVISION; source selection pending",
+      "required_duration": 4.68,
+      "fingerprint": "9e2fa262cef35cdb4fc5f7fc74149a7d2a3edded95ee08701e29018f99fc0bf2"
+    },
+    {
+      "id": "S04",
+      "start": 13.94,
+      "end": 18.42,
+      "lyrics": "Haan mera ishq sabse juda",
+      "emotional_intent": "This love is unlike any other.",
+      "scene": "Broad clouds drifting above a green mountain ridge, filmed from the valley floor; large uncluttered sky.",
+      "lighting": "Natural cloud-filtered light.",
+      "palette": "Grey-white clouds, blue-grey sky and distant dark-green ridge.",
+      "perspective": "Stationary ground-level view across valley, no aerial or extreme zoom.",
+      "movement": "Real-time cloud drift or slight natural tree movement along edge, no timelapse.",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.38
+      ],
+      "search_queries": [
+        "clouds green mountains",
+        "mountain ridge clouds",
+        "cloudy mountain landscape"
+      ],
+      "source_preference": "online",
+      "source_status": "NEW WIDE-TRAVEL REVISION; source selection pending",
+      "required_duration": 4.48,
+      "fingerprint": "e674a65e7876bc20e888ce1585fecec1d27d44a5882e57922a34b65fea18df9e"
+    },
+    {
+      "id": "S05",
+      "start": 18.42,
+      "end": 22.84,
+      "lyrics": "Teri hi khaatir loon sau janam main",
+      "emotional_intent": "For you, I would return a hundred times.",
+      "scene": "Wide winding hillside path with small distant walkers and green mountain slopes beyond.",
+      "lighting": "Soft natural travel daylight.",
+      "palette": "Green slopes and muted earth path.",
+      "perspective": "Ground-level human view, wide landscape with people small.",
+      "movement": "Natural walking or stable slow forward camera drift, no drone.",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.38
+      ],
+      "search_queries": [
+        "hiking mountain green landscape",
+        "green hills walking path",
+        "mountain valley trail"
+      ],
+      "source_preference": "online",
+      "source_status": "NEW WIDE-TRAVEL REVISION; source selection pending",
+      "required_duration": 4.42,
+      "fingerprint": "6dddafc478780c21ae2b5b1e531f64174599e7e1509997fec1bde7fc752af4c7"
+    },
+    {
+      "id": "S06",
+      "start": 22.84,
+      "end": 27.609932,
+      "lyrics": "Chahe ho jo bhi... (closing phrase; final word to recheck)",
+      "emotional_intent": "Steady devotion regardless of what comes.",
+      "scene": "Wide layered mountain ridges and distant low cloud or haze, viewed naturally from a lookout, no close-up foreground.",
+      "lighting": "Quiet late-afternoon natural light.",
+      "palette": "Muted green/blue-grey layers and soft pale sky.",
+      "perspective": "Ground-level wide outlook; no aerial.",
+      "movement": "Real-time subtle cloud movement or stable natural view.",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.38
+      ],
+      "search_queries": [
+        "mountain layers clouds",
+        "mountain valley haze",
+        "mountains landscape sunset"
+      ],
+      "source_preference": "library",
+      "source_status": "NEW WIDE-TRAVEL REVISION; source selection pending",
+      "required_duration": 4.769932,
+      "fingerprint": "ff0c86c25cc10ec0a2d95e3ac5bca558c2614fcfb43629fe10ee1d4294b58f28"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

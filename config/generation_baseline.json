@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "version": "1.0.9",
+  "policy": "Update only for an explicitly approved generation/reference/quality rule change; retain history and snapshots.",
+  "configuration_fingerprints": {
+    "project": "878d914a0eb12143e6dd624aaf8c70ef1a3c6db0c263a560c87a44b858b7b7e3",
+    "visual": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+    "generation": "2cad32e3d2ca7eb653208803dc2b28d0f0b995a9088dde8c9aba3e4f01ec92c0",
+    "references": "c85542805103fc4dc3784b376f502d1f2688d02cf9a36f694e18ae53950523fd"
+  },
+  "files": {
+    "engine/render_aashiq.py": "52f91abff6290200b303ab23a065d424b0772e000cab01c503e1befef0c52ff5",
+    "engine/render_footage_ishq.py": "9a5f39e7835555027c5cef2263c69ac1a0f8894325cd9b58870ab1c99691420d",
+    "engine/render_gulab.py": "b3782b95534cd97357c8313bd337a45f1ac83b8d7d89ba1b663b9f7ce2313b26",
+    "engine/render_phirse.py": "393bd4e0ab620dd6639dc91308f8f165bf81091dfdec6f95420fcc463c219fb3",
+    "engine/render_terebadle.py": "9f1374fefc6425c371b6724e13d0e68c9866ec06e8a08a08bbda01607c08971a",
+    "engine/render_wohbaharein.py": "a454fc744d8dcb2f9bc97d7887ffc566c41ff45fd76d65f2721fda9e25464d81",
+    "engine/deliver_aashiq.py": "045ce194a21884904fe17a96e397117cccf6498c6c9c0a4a1eaea224ac2b6d79",
+    "engine/deliver_footage_ishq.py": "3b3c14f858dcea561a48b5962db00fdf08d3489f61a777887758fbff07434882",
+    "engine/deliver_gulab.py": "7da00a09bf5d8ae2d56d44fd6e60ddeb1b3cc2674c23711f6c2baa8e66b02c90",
+    "engine/deliver_phirse.py": "f11dd3fa252a91533172708f46f7d8698a15f747f89c4f772392875253d08523",
+    "engine/deliver_terebadle.py": "71dab09c946fcbf3db7645472ac618e15ee1cbca17aa320e088c0d3c03ab3c73",
+    "engine/deliver_watermarked.py": "4f3a40a6779737279c5646b6cc09041b894a056d0d927a4f7b9d254c0d412cbb",
+    "engine/deliver_wohbaharein.py": "b7eb09c94c2860ba0ae14d376c1d528debf171740255ccc7867a964700520b2d",
+    "engine/looks.py": "f2056b9c160fc8909a0171c83f3144d254442568349a31d5ec2cec6e30c85144",
+    "engine/watermark.py": "ee7e2c980ef5802eb8f7c2a4e583544be06ad9bcd27e887a9e79f42cb0f48b2f",
+    "engine/html_text.py": "d5515eb88fa05bb13cd31b3abb04311097918f46c6a5dcdd79ff358c01828b78",
+    "engine/snap_onsets.py": "9892ee24bdd08749a82b03ed1478e6bbc58bbc9fb8b731d908e3182ec5aabdef",
+    "engine/transcribe_clip.py": "8b8de9305c8022c6e133d6c2e55685675d2f432ff00e761eb4e17bee598fd3c2",
+    "engine/transcribe_prompted.py": "140101c938d42d71811457e559968492aef3e265d65561e02494a9ddb0f707de",
+    "engine/hook_check.py": "bdd09807feef5a348c021c35f223b291292ee58c8696e2b26a8b97b7986b7c67",
+    "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+    "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+    "C:/Windows/Fonts/segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e",
+    "engine/footage/shared_project.py": "a7d2f3249b834d37e95e39aee4632b78b247eaf8cc5fbe13054173ad1aeaab29",
+    "engine/footage/render_handoff.py": "fe2a726aacd76b0594275d9d507efaeb2d6cac18587ce0a556b8fb6da7b35af4"
+  },
+  "approved_changes": [
+    {
+      "date": "2026-12-06",
+      "configuration_version": "2026-12-06.2",
+      "authorization": "User: reuse only 2-3 matching existing-library shots per new reel; rest from online.",
+      "scope": "Project source allocation only. Existing visual/provider/generation fingerprints and all protected file hashes retained. Existing saved projects preserve their frozen selections."
+    },
+    {
+      "date": "2026-12-08",
+      "configuration_version": "2026-12-08.1",
+      "authorization": "User: use our best shots as the hook so people cannot swipe.",
+      "scope": "Editorial actual-source opening comparison and strongest eligible shot first. Numeric visual/provider/generation standards and protected render files unchanged. No guarantee of retention; saved project snapshots preserved."
+    },
+    {
+      "date": "2026-12-08",
+      "configuration_version": "2026-12-08.2",
+      "authorization": "User: write in the memory for both to search for these typr shots like a human have taken from phone.",
+      "scope": "Shared editorial phone-style sourcing preference. Only project configuration fingerprint updated; visual/generation/reference fingerprints and protected file hashes retained. Provider order, scores, thresholds, saved selections and sunset exception scope unchanged."
+    },
+    {
+      "date": "2026-12-08",
+      "configuration_version": "2026-12-08.3",
+      "authorization": "User: check this one too and make the final video and always sync to drive after build.",
+      "scope": "Standing automatic package/Drive sync authorization after QA, background copying with SHA256 checks. Only project/generation declarative policy fingerprints updated; protected code, visual/reference fingerprints, quality thresholds and frozen existing snapshots retained."
+    },
+    {
+      "date": "2026-12-08",
+      "configuration_version": "2026-12-08.4",
+      "authorization": "User: the shots should be indian.",
+      "scope": "Editorial India location preference and source-evidence requirement alongside phone-like footage sourcing. Only project fingerprint updated; visual/generation/reference fingerprints, protected code, numeric standards and prior approved project snapshots retained."
+    },
+    {
+      "date": "2026-12-09",
+      "configuration_version": "2026-12-09.1",
+      "authorization": "User: 'search only for these type of beautiful shot taken by a person phone' + 'update the memory to which type of shots we have to search for the videos'.",
+      "scope": "Editorial night-mood warm-light shot preference added to selection.phone_style_sourcing.prefer (VISUAL_STYLE 2026-12-09). Only project fingerprint updated; visual/generation/reference fingerprints, protected code, numeric standards and prior approved project snapshots retained."
+    },
+    {
+      "date": "2026-12-09",
+      "configuration_version": "2026-12-09.2",
+      "authorization": "User: from now on only render the upload version.",
+      "scope": "Future exports produce one direct9Mbps two-pass UPLOAD video; pass1 null/statistics only; no separate CRF15 master. Binding and render-manifest validation enforce upload flags; new bindings target _UPLOAD.mp4. Preserve all visual/audio rules, previous delivered bytes and frozen source selections; no cleanup. Existing project snapshots are untouched."
+    },
+    {
+      "date": "2026-12-10",
+      "configuration_version": "2026-12-10.1",
+      "authorization": "User: check the new video; wants that kind of shots for relaxed, pleasing reels that hold attention.",
+      "scope": "Supplementary sunset/sky/bird/water shot-type reference and editorial preference. Only project/reference fingerprints updated; protected code, visual/generation settings, scores, provider order, thresholds and existing states unchanged."
+    },
+    {
+      "date": "2026-12-10",
+      "configuration_version": "2026-12-10.2",
+      "authorization": "User: sometimes use night shots for sad heartbreak songs or ghazals; save for both.",
+      "scope": "Flexible song-mood editorial preference only. Project fingerprint updated; visual/generation/reference fingerprints, protected files, quality thresholds and saved projects retained."
+    },
+    {
+      "date": "2026-12-10",
+      "configuration_version": "2026-12-10.3",
+      "authorization": "User: after downloading keep clean; delete unnecessary Downloads and unused render files so space does not fill.",
+      "scope": "Scoped recycle-only storage cleanup after source/archive and delivery verification. Only project fingerprint updated; protected media/render rules, quality standards and existing snapshots unchanged."
+    }
+  ]
+}

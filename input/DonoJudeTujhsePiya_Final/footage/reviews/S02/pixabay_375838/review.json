@@ -1,0 +1,51 @@
+{
+  "evidence_id": "09a6dc2a977a23fc35442322ad794c27707d7459fd7a4fafbc8d6c997d766e7d",
+  "clip_sha256": "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b",
+  "shot_fingerprint": "4e09c64abebb03c8fa5b2737179b172e65aed9c20b86c3213626c5fef05ae72c",
+  "reviewer": "Codex actual context/crop/ordered-motion review plus13 rendered phone-size lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 13,
+    "composition": 12,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Identifiable cable-car passenger platform: coherent cables/tower, ordinary valley houses/trees, natural relative movement, not drone/studio.",
+    "reference_similarity": "Natural human travel, light and setting; exact source from user-approved moving preview.",
+    "emotional_relevance": "Wide mountain/cloud/travel world supports warm devotion and explicit user feedback.",
+    "composition": "Actual5.8/8.3s phone stills show large Roman/Urdu lyrics readable in sky/mountains; scenery remains wide.",
+    "framing_motion": "Full reviewed duration, native vertical crop, speed1; no added zoom/loop/artificial movers or close-ups."
+  },
+  "notes": "Final+sync authorized after four-source preview. Actually inspected five context/crop pairs and18 ordered temporal samples per source,13 lyric phone stills; corrected Mohabbat position rechecked. Full27.609932s source audio retained. No unverified Kashmir location claim."
+}

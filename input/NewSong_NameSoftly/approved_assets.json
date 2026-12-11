@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-08",
+  "authorization": "make the final video",
+  "scope": "Existing selected three native-portrait sources and full supplied audio. Final technical/visual review required; no delivery/sync/cleanup requested.",
+  "files": {
+    "song.mp3": "b57750324647fd1e14ea577070f013b2f7e406a474bcda3f5f13fc6c0abe84e7",
+    "lyrics_layout.json": "7c56ebab0f0dec2702719d2da1c05808c09f66c7eee13eeab1c59cba10af6b54",
+    "verified_lyrics.txt": "50ffb7872380958a65d6c5deba1d95de788eab183ed89b3aa8233a32f0b19856",
+    "shot_plan.json": "c6bd64fbd545b443ea0844f858482110a98cd6fad7765528cc7cb8f732112748",
+    "picks/01_sunset.mp4": "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c",
+    "picks/02_footprints.mp4": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+    "picks/03_surf.mp4": "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac"
+  },
+  "roman_colour_revision": {
+    "date": "2026-12-08",
+    "user_feedback": "the issue is why you are taking the roman in white color earlier we have took in dark color so it will be visilbe on the screen",
+    "instruction": "Force existing dark Roman setting for every English/Roman element. Actual visual contrast review is required; do not trust the automatic cloud-patch threshold.",
+    "roman_rgb": [
+      28,
+      26,
+      26
+    ],
+    "opacity": 0.72,
+    "elements": 20,
+    "urdu_contrast": "Retain reference white Urdu over dark Roman to prevent black-on-black intersections; phrase Urdu already white.",
+    "closing_placement": "Closing phrase/ghost block shifted0.205frame height down onto bright wet sand, away from dark wave band, to keep requested dark Roman readable. Loop hook positions retained."
+  }
+}

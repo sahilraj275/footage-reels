@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-07",
+  "status": "REJECTED_BY_USER_2026_12_07",
+  "audio": "C:\\footage-reels\\input\\RainQuote_OneShot\\song.mp3",
+  "audio_duration": 11.681043,
+  "video_rendered": false,
+  "quote": "Give it your all,\nAnd then let it go.",
+  "look": "real filmed night rain; existing moody_cinema grade",
+  "user_override": "One continuous rain shot and thin gold English handwriting from user reference; no lyric typography or cuts.",
+  "source": "C:\\footage-reels\\library\\rain_water\\rain_water_roof-rain_pixabay188929.mp4",
+  "source_url": "https://pixabay.com/videos/id-188929/",
+  "source_sha256": "99d3a4f5e7a77a03ac6dd271d06b10273929f05223ec7a8df4b23a94f7aa0cb8",
+  "crop_native": [
+    2458,
+    0,
+    1215,
+    2160
+  ],
+  "source_duration_approximately_seconds": 60,
+  "quote_font": "La Belle Aurore",
+  "font_size": 58,
+  "font_source": "https://github.com/google/fonts/tree/main/ofl/labelleaurore",
+  "quote_rgb": [
+    229,
+    185,
+    97
+  ],
+  "text_position_y": [
+    742,
+    811
+  ],
+  "sheet_sample_times": [
+    3,
+    8,
+    14
+  ],
+  "full_interval_visual_review": "not yet completed; only stills for requested image sheet",
+  "source_in_point": 3.0,
+  "source_speed": 1.0,
+  "next": "Get user shot/typography approval; then verify source interval/motion and render full unchanged audio.",
+  "rejection": "Rain not heavy enough; font does not match reference."
+}

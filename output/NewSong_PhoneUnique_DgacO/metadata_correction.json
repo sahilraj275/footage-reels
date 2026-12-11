@@ -1,0 +1,33 @@
+{
+  "operation": "Lossless H264 VUI/container metadata correction",
+  "input_sha256": "7da40e0663f3c8b4532a049168488ef1a7897761650d537d5b7a6fe849436597",
+  "output_sha256": "0f5c02a923360e6af0c3a527409b5e11a0a879ca659c6bfbafeb96e1e76959bc",
+  "backup": "C:\\footage-reels\\output\\NewSong_PhoneUnique_DgacO\\NewSong_PhoneUnique_DgacO_before_metadata_7da40e0663.mp4",
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-threads",
+    "2",
+    "-i",
+    "C:\\footage-reels\\output\\NewSong_PhoneUnique_DgacO\\NewSong_PhoneUnique_DgacO_render.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c",
+    "copy",
+    "-bsf:v",
+    "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "C:\\footage-reels\\output\\NewSong_PhoneUnique_DgacO\\NewSong_PhoneUnique_DgacO_metadata_fixed.mp4"
+  ]
+}

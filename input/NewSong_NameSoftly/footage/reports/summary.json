@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "total_required_shots": 3,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 1,
+    "library": 2,
+    "approved": 3,
+    "rejected_candidates": 0,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "RUNNING",
+    "render_inputs_id": "232bb4213178367e4e6729ec10913facdc6fac6eefd77eec6bc3f9fcd633b436",
+    "selection_id": "d6188d407c078834a7f0a97b7c2f402cf2c5a87731176fc36168d2c4889fcdd1",
+    "output": "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_dark_roman_render.mp4",
+    "pid": 20692,
+    "qa": {
+      "status": "PENDING_USER_COLOUR_CORRECTION",
+      "previous_report": "C:\\footage-reels\\output\\NewSong_NameSoftly\\qa_master\\report.json",
+      "previous_final": "C:\\footage-reels\\output\\NewSong_NameSoftly\\TuMeraNaamLe_FINAL.mp4"
+    }
+  }
+}

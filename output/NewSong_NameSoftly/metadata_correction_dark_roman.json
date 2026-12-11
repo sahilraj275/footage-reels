@@ -1,0 +1,33 @@
+{
+  "operation": "Lossless H264 VUI/container metadata correction",
+  "input_sha256": "817e9d340aa128b18e0e83b3a61d05eaa32cde5fc7e1319b7d77eeaf9c9c0f17",
+  "output_sha256": "07b43cf82530538fd148d3bf310db6da2a3ca91d4042c3734e4b1906e70ce1c1",
+  "backup": "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_before_metadata_817e9d340a.mp4",
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-threads",
+    "2",
+    "-i",
+    "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_dark_roman_render.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c",
+    "copy",
+    "-bsf:v",
+    "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_metadata_fixed.mp4"
+  ]
+}

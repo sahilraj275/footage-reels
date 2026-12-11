@@ -1,0 +1,22 @@
+{
+  "authorization": "Build with6downloaded videos; reject shot4; dark Roman and smaller thin Urdu reference",
+  "files": {
+    "song.mp3": "f40c24ca380f40c00770b08c8a4b9df81e10337a696d2d9120f21a72279c1a11",
+    "lyrics_layout.json": "b4df4d46d2210670af4e380f0ac423d95187ede359c9e9105bcff29ff43cf530",
+    "verified_lyrics.txt": "2b18fc2afc26dbd4ce73df11d68c03b02d11205c7f36e48d5226b5ded7a9d95e",
+    "shot_plan.json": "34f673b8c4167d2ca5fdbc2926d0cf7995e1b8404e4fd81539f35834c2c3f623",
+    "picks/01_sunset.mp4": "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+    "picks/02_pink.mp4": "c223f01aa0c136a4aa1bddfa86792179f49913bffd2b0279b9d4a883089afb11",
+    "picks/03_wires.mp4": "7c16668fe3de2cb58b0eb79f672985e06c6008e0c580be54c30c7a449ac417f1",
+    "picks/04_moon.mp4": "f6d58051d6914404a6e60b44bfa8d30b57d2c9aec27fac9317fb07d240d81968",
+    "picks/05_lamp.mp4": "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d",
+    "picks/06_palms.mp4": "c26ba9593a217968dccaeba97055a2dda8bca73359d095bdba7c0420974a51da"
+  },
+  "typography": {
+    "roman": "Pinned dark grey; restrained charcoal88/86/82on darker moon sky matches reference rather than white",
+    "urdu_size": 58,
+    "urdu_weight": 400,
+    "urdu_shadow": 0.25
+  },
+  "visual_qa": "Required before render"
+}

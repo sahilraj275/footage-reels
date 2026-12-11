@@ -1,0 +1,45 @@
+{
+  "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\AashiqDil_LookingUp\\AashiqDil_LookingUp_UPLOAD.mp4",
+  "source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\AashiqDil_LookingUp\\AashiqDil_LookingUp_UPLOAD.mp4",
+  "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\AashiqDil_LookingUp\\AashiqDil_LookingUp_UPLOAD.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 730,
+  "duration": 24.333333,
+  "audio_hash": "SHA256=a94993c492c0a88af37ff30dd95c04357d3c4af7697b494d200984b2beacd741",
+  "audio_unchanged": true,
+  "decode_passed": true,
+  "sha256": "7396da0e9455c7dd25471b235e554878283c9fd80216044d2b504d289e294d63",
+  "source_sha256": "53f30844cbb5830ffaabc876b613435ef426293cb14cc00a9d2e04442535d67d",
+  "audio_source_sha256": "53f30844cbb5830ffaabc876b613435ef426293cb14cc00a9d2e04442535d67d",
+  "watermark": {
+    "text": "© @scenebysahil",
+    "opacity": 0.38,
+    "center": [
+      540,
+      1470
+    ],
+    "font": "segoeui.ttf",
+    "font_size": 32,
+    "color": [
+      248,
+      247,
+      243
+    ],
+    "shadow_opacity": 0.12,
+    "placement": [
+      [
+        0.0,
+        1470
+      ]
+    ]
+  },
+  "hook": "AashiqDil_LookingUp_UPLOAD\n  frame0: brightness 49, contrast 34, colourfulness 26\n  motion: first 1 s 3.9%  |  first 3 s 4.7%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\AashiqDil_LookingUp\\qa\\AashiqDil_LookingUp_UPLOAD_hook.jpg\n",
+  "timing": {
+    "audio_start_time": 0.0,
+    "audio_duration": 24.312708,
+    "start_and_duration_unchanged": true,
+    "video_duration_unchanged": true
+  }
+}

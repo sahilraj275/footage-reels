@@ -1,0 +1,74 @@
+{
+  "method": "Saved Hindi/Urdu transcripts plus existing saved vocal-onset refinements; no new listening claimed.",
+  "uncertain_pronoun": "Us/Use in line four omitted from on-screen text. Previous SAKTA holds through the brief pickup until NAFRAT at 19.12s. Full source audio preserved.",
+  "opening_full_urdu": "تمہیں روکوں تو کس حق سے",
+  "wafa_pickup": 47.99,
+  "shots": [
+    [
+      0.0,
+      "1_pixabay_367601.mp4",
+      1.0,
+      1.0,
+      0.5,
+      0.68
+    ],
+    [
+      5.92,
+      "2_pixabay_221787.mp4",
+      1.0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      12.34,
+      "3_pexels_9354232.mp4",
+      1.0,
+      1.0,
+      0.5,
+      0.9
+    ],
+    [
+      18.6,
+      "4_pixabay_137702.mp4",
+      1.0,
+      1.0,
+      0.5,
+      1.1
+    ],
+    [
+      23.87,
+      "5_pixabay_169826.mp4",
+      2.0,
+      1.0,
+      0.5,
+      1.15
+    ],
+    [
+      29.87,
+      "6_pixabay_361058.mp4",
+      1.0,
+      1.0,
+      0.5,
+      1.05
+    ],
+    [
+      35.87,
+      "7_pexels_16516145.mp4",
+      1.0,
+      1.0,
+      0.5,
+      0.92
+    ],
+    [
+      42.45,
+      "8_pixabay_63970.mp4",
+      1.0,
+      1.0,
+      0.5,
+      0.95
+    ]
+  ],
+  "render_template": "Phir Se visual style; unchanged Baarish streaming/PTS decoder",
+  "authorization": "User: make the final video and sync to the drive"
+}

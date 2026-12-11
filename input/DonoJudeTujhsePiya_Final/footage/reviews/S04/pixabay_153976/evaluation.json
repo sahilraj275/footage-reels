@@ -1,0 +1,218 @@
+{
+  "candidate_id": "pixabay:153976",
+  "source_id": "pixabay:153976",
+  "shot_id": "S04",
+  "shot_fingerprint": "07811fac36af3afa3dc445655ee2da7e1941f7aea974e933f9d614ef9f4c777a",
+  "candidate": {
+    "candidate_id": "pixabay:153976",
+    "source_id": "pixabay:153976",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\rain_water\\rain_water_sun-setting-horizon-sea_pixabay153976.mp4",
+    "md5": "48ccbdbf80d9a48c65d0dcafc2033a5e",
+    "width": 3840,
+    "height": 2160,
+    "duration": 21.386667,
+    "tags": "sunset, sea, sun, evening atmosphere, nature, landscape",
+    "description": "sun setting horizon sea",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://pixabay.com/videos/id-153976/",
+    "author": "adege",
+    "licence": "Pixabay Content License",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "sun setting horizon sea",
+    "source_provider": "library",
+    "sha256": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1215.0,
+    "query_matches": [
+      "landscape",
+      "sunset"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 9.125,
+    "visual_score": null
+  },
+  "score": 92,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\library\\rain_water\\rain_water_sun-setting-horizon-sea_pixabay153976.mp4",
+    "clip_sha256": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+    "shot_id": "S04",
+    "shot_fingerprint": "07811fac36af3afa3dc445655ee2da7e1941f7aea974e933f9d614ef9f4c777a",
+    "source_info": {
+      "width": 3840,
+      "height": 2160,
+      "duration": 21.386667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.0,
+    "speed": 1.0,
+    "crop": [
+      0.341796875,
+      0.0,
+      0.658203125,
+      1.0
+    ],
+    "required_duration": 9.029932,
+    "native_crop_width": 1215.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\00_context.jpg",
+        "sha256": "9deb35b2a6816b0eb4295b30a1fb1b0c95eafb74ab6a5004ef7f3149cd3b9119",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\00_crop.jpg",
+        "sha256": "4904f132218416377e09802f03cfd775ee1b905b5bff16b85d3adc760da2c8c1",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\01_context.jpg",
+        "sha256": "df37a194125be0b583269a70de28e8315ea3b1efcf39dbaa427c498887589f31",
+        "time": 2.274983
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\01_crop.jpg",
+        "sha256": "b674866a3cea7d9d7a86311195acc2ab22248125b5f2aa6533d623c8a7c1e82e",
+        "time": 2.274983
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\02_context.jpg",
+        "sha256": "05355c785c015b10e09ca4403852bcc3f6362bb5a355e86263ec31eda873b630",
+        "time": 4.509966
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\02_crop.jpg",
+        "sha256": "858c1f617c4a1aed7ce6b4a576f5986fd7aa3a82d44da1b712589da1663bf09f",
+        "time": 4.509966
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\03_context.jpg",
+        "sha256": "61e2b785df2fd6447d41a472d922cf9a44cf8bf985d61d4bfa2ad8ca990a4953",
+        "time": 6.744949
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\03_crop.jpg",
+        "sha256": "82bef8d862b09682ff89488fd8580421b5ed12ddd8554d76318fc81a28e1e36e",
+        "time": 6.744949
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\04_context.jpg",
+        "sha256": "06dbf0008569655c4e779370d2329dfc874f48c752bffc40837c2a6242dc9300",
+        "time": 8.979932
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\04_crop.jpg",
+        "sha256": "4888b46cf972f56333396c99934d3dee71ac1aad4d6cc4921228363ac7781795",
+        "time": 8.979932
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\motion.jpg",
+      "sha256": "81d37d5ae7694b7e2ef1d6596e518d4ac22b936402e918c56f2f587d23c14afa",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S04\\pixabay_153976\\frames.jpg",
+      "sha256": "e91944cb0b30f1a964d9a6a8284ffde038251f4dab57bd76631c87569d647c5e"
+    },
+    "statistics": {
+      "luminance": 0.3756,
+      "temperature": 0.0448,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.078,
+      "lyric_edge_density": 0.0152,
+      "sampled_motion_difference": 0.0099
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "10eaa9e74f4afb9f8176af95d1f7016689c924174e775bd008dfd864c0ac4217"
+  },
+  "review": {
+    "evidence_id": "10eaa9e74f4afb9f8176af95d1f7016689c924174e775bd008dfd864c0ac4217",
+    "clip_sha256": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+    "shot_fingerprint": "07811fac36af3afa3dc445655ee2da7e1941f7aea974e933f9d614ef9f4c777a",
+    "reviewer": "Codex actual context/crop/ordered-motion review plus13 rendered phone-size lyric stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "Wide ridges/sky, natural slow camera drift and cloud movement, small sun highlight; full9.03s review interval.",
+      "reference_similarity": "Natural human travel, light and setting; exact source from user-approved moving preview.",
+      "emotional_relevance": "Wide mountain/cloud/travel world supports warm devotion and explicit user feedback.",
+      "composition": "Actual19.9/21.8/25.5s phone stills: Urdu phrases clearly shaped and readable over ghost words in open sky.",
+      "framing_motion": "Full reviewed duration, native vertical crop, speed1; no added zoom/loop/artificial movers or close-ups."
+    },
+    "notes": "Final+sync authorized after four-source preview. Actually inspected five context/crop pairs and18 ordered temporal samples per source,13 lyric phone stills; corrected Mohabbat position rechecked. Full27.609932s source audio retained. No unverified Kashmir location claim."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "shot_id": "S02",
+  "shot_fingerprint": "248daba6f89aa40faece37e87b2c4978c0eed9c4be0e08d08a73acfd2bfde3ae",
+  "catalog_sha256": "b5660c859270ba706091ee6527b993f7b43b14458e77ae505a6bb35db2826869",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual eight library contact sheets plus twelve extracted unused stills",
+  "approved_index_fingerprint": "da90da351fb81f92859c58027dd8b391bfacc9e9cc5defabf38ff230d5844acd",
+  "inspected_sheets": [
+    "1e65fc50fb9eba8f3ed5823f0c6a9aea0c765330b91f9fb23d3ee230d5bff374",
+    "9b8d15273c8a4e02829aa883767250131277685e675eb9e318a15e2ff948e537"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "1e65fc50fb9eba8f3ed5823f0c6a9aea0c765330b91f9fb23d3ee230d5bff374"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "9b8d15273c8a4e02829aa883767250131277685e675eb9e318a15e2ff948e537"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:110092": "Actual library contact-sheet screening: Black-and-white urban construction/crane walking view on road sheet; wrong palette and composition. Not selected; no new full-interval approval claimed.",
+    "pixabay:197828": "Actual library contact-sheet screening: Crowded underground stairs with travellers/red backpack on road sheet and extracted unused frame; busy and dark, unlike quiet selected scenes. Not selected; no new full-interval approval claimed.",
+    "manual:8697b87284790788e36c9a1a2424723d": "Actual library contact-sheet screening: Small birds and wires in grey sky: source is the immediately preceding Tera Mera Rishta wires clip, already inspected in that reel. Excluded from this fresh non-sky sequence. Not selected; no new full-interval approval claimed.",
+    "pixabay:24603": "Actual library contact-sheet screening: Busy lit shopping street on lamp sheet; commercial signs/crowd dominate the small personal scene. Not selected; no new full-interval approval claimed.",
+    "pixabay:345986": "Actual library contact-sheet screening: Downward dirt/leaf path on road sheet and previously extracted unused source still; not the selected sunlit hand scene. Not selected; no new full-interval approval claimed.",
+    "pixabay:132058": "Actual library contact-sheet screening: Overhead commercial complex at night on road sheet; aerial/commercial composition unsuitable. Not selected; no new full-interval approval claimed.",
+    "pixabay:190482": "Actual library contact-sheet screening: Elevated night traffic view on road sheet; broad night traffic mood conflicts with this warm personal afternoon. Not selected; no new full-interval approval claimed.",
+    "pixabay:19627": "Actual library contact-sheet screening: Wide night traffic/building on road sheet; not an interior passenger window observation. Not selected; no new full-interval approval claimed."
+  },
+  "required_candidate_ids": [
+    "pixabay:110092",
+    "pixabay:197828",
+    "manual:8697b87284790788e36c9a1a2424723d",
+    "pixabay:24603",
+    "pixabay:345986",
+    "pixabay:132058",
+    "pixabay:190482",
+    "pixabay:19627"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "Online slots deliberately require fresh footage under user request for unique everyday shots; user downloaded these six selections. Broad library themes exist but no substitute is forced. Actual sheet observations recorded; no library source selected.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

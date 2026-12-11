@@ -1,0 +1,45 @@
+{
+  "shot_id": "S03",
+  "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+  "catalog_sha256": "86bdab472e759fe32cafc95f48fe7f6a39a10bf98e33ba5e844f01fba3a98e3f",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual six library contact sheets; shortlist screening only",
+  "approved_index_fingerprint": "37c31a572063b25bba67933c5e3f4a90875b7deecd8cea7a58767a545c78f429",
+  "inspected_sheets": [
+    "f28b1e33dfc1714dff0263da2c515d4ac9fa1bda6464fd4f22963e1cea4a8f75",
+    "da5d85d1a0f706174bca1ab5c628203099fb763f01e4def703cad24fa951591f"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "f28b1e33dfc1714dff0263da2c515d4ac9fa1bda6464fd4f22963e1cea4a8f75"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "da5d85d1a0f706174bca1ab5c628203099fb763f01e4def703cad24fa951591f"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:84910": "Actual contact-sheet screening: Blue window covered in raindrops; generic close glass texture, lacks selected cafe table/street context.",
+    "pixabay:212726": "Actual contact-sheet screening: Rain on an Indian tree-lined park path; credible everyday option but current slot explicitly requires a fresh user-selected cafe/chai source.",
+    "pixabay:94680": "Actual contact-sheet screening: Raindrops on glass with soft green backdrop; lacks the new selected cafe window setting.",
+    "pixabay:367164": "Actual contact-sheet screening: Pastel sky and a bridge across water; repeats recent sky themes, not the selected travelling train or cafe/chai moment.",
+    "pixabay:172759": "Actual contact-sheet screening: Close bright green wet leaves; filler close-up rather than personal seated scene.",
+    "pixabay:168313": "Actual contact-sheet screening: Pale blue raindrop window; less situated everyday view than cafe table, window and scooter.",
+    "pixabay:189189": "Actual contact-sheet screening: Dark raindrop glass with blurred warm lights; old abstract texture, not chosen fresh Indian cafe.",
+    "pixabay:189290": "Actual contact-sheet screening: Isolated purple water droplets against black; overly abstract for current everyday memory scene."
+  },
+  "required_candidate_ids": [
+    "pixabay:84910",
+    "pixabay:212726",
+    "pixabay:94680",
+    "pixabay:367164",
+    "pixabay:172759",
+    "pixabay:168313",
+    "pixabay:189189",
+    "pixabay:189290"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "All current slots allocated fresh online footage under user request for unique Indian shots. User downloaded the final four choices and requested build; retain choices. These library contacts were screened, no new full-interval library approval claimed.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

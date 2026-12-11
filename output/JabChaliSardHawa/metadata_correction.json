@@ -1,0 +1,33 @@
+{
+  "operation": "Lossless H264 VUI/container metadata correction",
+  "input_sha256": "661d5fda1f420c298247523557cc8ecd830418d006cf9382d0c5a36a35199f03",
+  "output_sha256": "ed5ce5dc970642ea9b76682ad4b55635e92fb9cab84fcda1e336d6ca914752d3",
+  "backup": "C:\\footage-reels\\output\\JabChaliSardHawa\\JabChaliSardHawa_before_metadata_661d5fda1f.mp4",
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-threads",
+    "2",
+    "-i",
+    "C:\\footage-reels\\output\\JabChaliSardHawa\\JabChaliSardHawa_render.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c",
+    "copy",
+    "-bsf:v",
+    "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "C:\\footage-reels\\output\\JabChaliSardHawa\\JabChaliSardHawa_metadata_fixed.mp4"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "video": "output\\RainQuote_OneShot\\RainQuote_OneShot_render.mp4",
+  "sha256": "d7b88f95629dcc902caeeea12b032882f26f657bf8989263a8356445d5e79a53",
+  "label": "master",
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "complete_decode": true,
+    "audio_zero_delay": true,
+    "audio_correlation": true,
+    "source_audio_not_truncated": true,
+    "audio_gain": true,
+    "matches_approved_first_image": true,
+    "loop_no_brightness_flash": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 560691,
+    "output_samples_48k": 560691,
+    "source_decoded_seconds": 11.6810625,
+    "output_decoded_seconds": 11.6810625,
+    "delay_samples": 0,
+    "correlation": 0.999729443632202,
+    "gain_db": -0.0239718028546624,
+    "extra_tail_samples": 0
+  },
+  "video_frames": 351,
+  "approved_frame_rgb_mean_difference": 1.8037598966720343,
+  "loop_mean_luma_jump": 2.512512488136572,
+  "hook_exit_code": 1,
+  "hook_output": "RainQuote_OneShot_render\n  frame0: brightness 25, contrast 14, colourfulness 17\n  motion: first 1 s 4.0%  |  first 3 s 4.6%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is flat (contrast 14 < 30): reads as an empty screen\n  FAIL: frame 0 is dull (colourfulness 17 < 25)\n  sheet: C:\\footage-reels\\output\\RainQuote_OneShot\\qa_master\\RainQuote_OneShot_render_hook.jpg\n",
+  "manual_status": "PASSED",
+  "user_approved_look": "Exact review02 dark filmed rain and fixed small gold quote. Do not brighten/retype to satisfy a generic hook score.",
+  "manual_observations": {
+    "phone_size": "Actually inspected six encoded390px phone-size stills: quote fully visible and stationary, same thin gold handwriting and framing as approved; fixed lower watermark.",
+    "motion": "Actually inspected all18 encoded tiles across opening/middle/ending. Natural wind-driven rain and stable lamp framing retained, no cutout seams or invented motion; source focus softening consistent with the approved sheet.",
+    "loop": "Last and first encoded frames inspected: quote holds, no black frame or brightness flash; natural clean cut in the live rain.",
+    "colour": "First encoded image meanRGB difference1.8038/255 from approved still excluding watermark. BT709 tags now all correct via lossless VUI metadata repair.",
+    "audio": "Exact560691/560691 samples at48k, measured zero delay, correlation0.999729; no trim or fade."
+  },
+  "hook_verdict": "Generic hook warnings contrast14<30 and colourfulness17<25 retained for the explicitly approved dark rain image/colour treatment. Motion4.0percent passes. User approval great make the final video selects this exact look; no thresholds or grade altered, no numbers OK claim."
+}

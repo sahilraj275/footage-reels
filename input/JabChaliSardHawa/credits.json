@@ -1,0 +1,30 @@
+{
+  "shot_01.mp4": {
+    "source": "https://www.pexels.com/video/quiet-night-street-with-soft-lamplight-35010963/",
+    "author": "Raaj Ugar",
+    "licence": "Pexels License",
+    "query": "Quiet night street with soft lamplight",
+    "tags": "India; source-page evidence in shotlist.json"
+  },
+  "shot_02.mp4": {
+    "source": "https://www.pexels.com/video/nighttime-rain-on-bustling-city-streets-40316687/",
+    "author": "Thanzeena Husain",
+    "licence": "Pexels License",
+    "query": "Nighttime rain on bustling city streets",
+    "tags": "India; source-page evidence in shotlist.json"
+  },
+  "shot_03.mp4": {
+    "source": "https://www.pexels.com/video/serene-sunset-over-dal-lake-in-kashmir-29284005/",
+    "author": "TheLadOfAlps",
+    "licence": "Pexels License",
+    "query": "Sunset over Dal Lake in Kashmir",
+    "tags": "India; source-page evidence in shotlist.json"
+  },
+  "shot_04.mp4": {
+    "source": "https://www.pexels.com/video/tranquil-boat-ride-on-ganges-river-sunset-35622767/",
+    "author": "Gaurav Rajit Maurya",
+    "licence": "Pexels License",
+    "query": "Boat on the Ganges at Varanasi",
+    "tags": "India; source-page evidence in shotlist.json"
+  }
+}

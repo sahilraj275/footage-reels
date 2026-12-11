@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Baarish Mein Phir - Thehro Na",
+  "duration": 28.352971,
+  "analysis": {
+    "meaning": "The speaker asks someone to stay as lightly as raindrops on eyelashes. A lingering wish becomes an invitation to answer through the eyes, ending with breath suspended on the user-confirmed Chalein Na.",
+    "lyrical_context": "Use the saved, hash-matched vocal intake and seven refined line boundaries. There is no song-specific reference; the shared reference supplies ordinary viewpoints and restraint. Recording singer/version remains unconfirmed.",
+    "emotional_progression": "Hold still at the glass; notice rain slipping away; turn toward a small light in an empty home; wait for an answer; look outside; let a curtain breathe; return to the same glass without resolution.",
+    "musical_intensity": "The supplied asset is vocals only. Use the saved vocal-band cut refinement, with a long 7.23-14.10 phrase held over one calm shot, then four shorter phrases. This plan uses saved transcription/timing evidence, not a claim of new audio playback or new ASR.",
+    "nostalgia": "Familiar rain, a balcony and domestic light suggest an evening someone remembers living, with no staged couple or illustrative fantasy.",
+    "romantic_melancholic_atmosphere": "Tender anticipation and quiet absence, rather than spectacle. Natural cool rain connects to one restrained warm practical light; the established moody_cinema grade unifies the sources.",
+    "story": "One rainy evening at home: a wish waits for an answer, and the last raindrop brings us back to the first."
+  },
+  "previous_reel": "WohBaharein",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 3.62,
+      "lyrics": "Thehro na palkon pe, boondon si tum",
+      "emotional_intent": "Ask the moment to stay; immediate visible rain movement.",
+      "scene": "rain moving down a home window with soft distant evening lights",
+      "lighting": "cool evening with small practical lights",
+      "palette": "muted blue green glass and restrained warm bokeh",
+      "perspective": "inside at eye level looking through glass",
+      "movement": "stationary camera, rain moving naturally",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.58
+      ],
+      "search_queries": [
+        "rain window night",
+        "window raindrops evening",
+        "rain glass home"
+      ],
+      "required_duration": 3.62,
+      "fingerprint": "fa861859b07ed9dd58e8d5085caa6feba888b66e5a41b5262754b9605c506c03"
+    },
+    {
+      "id": "S02",
+      "start": 3.62,
+      "end": 7.23,
+      "lyrics": "Boondon ki aadat hai, behko na tum",
+      "emotional_intent": "Drops slip away even while the speaker asks someone to stay.",
+      "scene": "rain striking a balcony ledge and railing outside a home",
+      "lighting": "overcast late evening",
+      "palette": "cool natural grey green",
+      "perspective": "standing just inside a balcony doorway",
+      "movement": "still frame with drops and small ripples",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.48
+      ],
+      "search_queries": [
+        "balcony rain",
+        "rain balcony railing",
+        "raindrops balcony ledge"
+      ],
+      "required_duration": 3.61,
+      "fingerprint": "4426646a6d5ffdb523cc588c2e0681ccef95516bf4c11da5d260169a3757401d"
+    },
+    {
+      "id": "S03",
+      "start": 7.23,
+      "end": 14.1,
+      "lyrics": "Thehri jo palkon pe, khwahish ho tum",
+      "emotional_intent": "Hold the long wish in a lived-in space with a single light left on.",
+      "scene": "quiet empty room with a warm floor lamp beside a window",
+      "lighting": "night with one warm practical lamp",
+      "palette": "deep cool room and small amber light",
+      "perspective": "eye level from inside a home",
+      "movement": "stationary or very slow natural camera drift",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.58
+      ],
+      "search_queries": [
+        "lamp room night",
+        "floor lamp window",
+        "empty room lamp"
+      ],
+      "required_duration": 6.87,
+      "fingerprint": "8fa99f19d12594a2a8a98161b01c8cfa1e13140488be41ab1c9823a0293a46b8"
+    },
+    {
+      "id": "S04",
+      "start": 14.1,
+      "end": 17.67,
+      "lyrics": "Keh do na tum",
+      "emotional_intent": "A small warm light becomes the unspoken invitation to answer.",
+      "scene": "small candle or practical light on a real table with visible surrounding room or balcony",
+      "lighting": "warm low evening light",
+      "palette": "warm amber point against muted cool surroundings",
+      "perspective": "ordinary seated eye level beside a table",
+      "movement": "calm flame or gentle natural movement, no product showcase",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.58
+      ],
+      "search_queries": [
+        "candle table evening",
+        "candle balcony night",
+        "lamp table window"
+      ],
+      "required_duration": 3.57,
+      "fingerprint": "7ed00d5e5605b6cb0a88e3e25021b2ec34af63c9edace03eb2b780a9c019d311"
+    },
+    {
+      "id": "S05",
+      "start": 17.67,
+      "end": 21.31,
+      "lyrics": "Aankhon se tum",
+      "emotional_intent": "An unanswered look travels outside into a quiet wet street.",
+      "scene": "wet residential street with trees and a small street lamp",
+      "lighting": "night under a practical street lamp",
+      "palette": "cool wet pavement with warm lamp reflection",
+      "perspective": "eye level from the pavement",
+      "movement": "steady camera and light leaf or rain motion",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.53
+      ],
+      "search_queries": [
+        "wet street night",
+        "rain street lamp",
+        "wet leaves night"
+      ],
+      "required_duration": 3.64,
+      "fingerprint": "9ae316f433c9dfa133c2cf4c51d2bbd45cf0bf3b20ce7375ff428f4057dfa6fd"
+    },
+    {
+      "id": "S06",
+      "start": 21.31,
+      "end": 24.93,
+      "lyrics": "Saansein yeh kyun",
+      "emotional_intent": "The room takes a breath while the speaker cannot.",
+      "scene": "dark curtain moving beside an ordinary home window",
+      "lighting": "low natural window light",
+      "palette": "soft charcoal with muted window light",
+      "perspective": "inside a room at eye level",
+      "movement": "gentle continuous curtain movement",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.57
+      ],
+      "search_queries": [
+        "curtain window dark",
+        "curtain moving room",
+        "window curtain evening"
+      ],
+      "required_duration": 3.62,
+      "fingerprint": "5d9a3eda1739fccc493d23b393b60d76212b5eb54b19a890296c15e1e8fdf8a2"
+    },
+    {
+      "id": "S07",
+      "start": 24.93,
+      "end": 28.352971,
+      "lyrics": "Chalein na, chalein na",
+      "emotional_intent": "The feeling remains suspended; return to the opening glass for the loop.",
+      "scene": "the same rain-covered home window seen in the opening",
+      "lighting": "same cool evening practical light as opening",
+      "palette": "same blue green glass and warm bokeh as opening",
+      "perspective": "same inside eye-level viewpoint as opening",
+      "movement": "natural drops; end source time meets opening source time",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.58
+      ],
+      "search_queries": [
+        "rain window night",
+        "window rain evening",
+        "raindrops glass home"
+      ],
+      "required_duration": 3.422971,
+      "fingerprint": "0843d11d21614c290fbeb93b6d397bccfe5c1202b6a6de58757bfeee3f73a26b"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

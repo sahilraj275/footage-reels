@@ -1,0 +1,53 @@
+{
+  "evidence_id": "ea8501787ff819b7933832b4ae59c59d3476f51788c1650246f81b095a796116",
+  "clip_sha256": "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+  "shot_fingerprint": "ecac475b29a0c03b1d782922681efa9c98da9f0df0e23f9925c544115a9d388e",
+  "reviewer": "Codex actual5context/crop pairs+18ordered temporal frames per source and16final phone lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [
+    "source_time_compression"
+  ],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": false,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Real rooftops/aerials anchor the warm cloud sky; the sun and cloud shapes advance too fast for real-time, visibly time-compressed. This is explicitly user-approved in sunset_exception.json, not an unqualified natural-motion pass.",
+    "reference_similarity": "Personal neighbourhood roof/street/sky world, connected to supplied reference and explicit phone-feel feedback.",
+    "emotional_relevance": "Fits the current sung phrase and private memory/restlessness arc; source chosen by user, rainy window excluded.",
+    "composition": "Actual phone typography previews checked: full small Urdu sentence through dark Roman, readable sky area, fixed watermark reserved. Moon Roman is restrained charcoal grey rather than white.",
+    "framing_motion": "Actual1080x1920portrait bytes, speed1sourcein0.15, full required duration covered. Five context/crop pairs+18motion samples actually inspected."
+  },
+  "notes": "All six user-selected clips retained. S01time-compression is an explicitly approved single-source exception; other gates and scores unchanged. Typography58px/400with fractional stroke thinning; exact screenshot font unverified, appearance matched. Sparse samples cannot certify provenance or all brief defects."
+}

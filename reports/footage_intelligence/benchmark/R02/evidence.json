@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\VisualReference\\reference.mp4",
+  "clip_sha256": "c38e4641b9faeeb52e9fc59153544203ea8240c0d98a78feb25c93389f7f65ae",
+  "shot_id": "R02",
+  "shot_fingerprint": "e819ef798ccebe33b3ded7510f12a1f860aebdcc961984e22b300d183e7c5a22",
+  "source_info": {
+    "width": 720,
+    "height": 1280,
+    "duration": 20.733333,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 3.5,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 2.4,
+  "native_crop_width": 720.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\00_context.jpg",
+      "sha256": "0bf7ed07283200afeb2fd95ed34b9d7f3c48a9b12b3e67d9e0483e75e29450ff",
+      "time": 3.54
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\00_crop.jpg",
+      "sha256": "0bf7ed07283200afeb2fd95ed34b9d7f3c48a9b12b3e67d9e0483e75e29450ff",
+      "time": 3.54
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\01_context.jpg",
+      "sha256": "bc20fb901f2f9a562d178c69566716e39686980afbea55bb27d9189a5a6f9c73",
+      "time": 4.1175
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\01_crop.jpg",
+      "sha256": "bc20fb901f2f9a562d178c69566716e39686980afbea55bb27d9189a5a6f9c73",
+      "time": 4.1175
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\02_context.jpg",
+      "sha256": "a8b4a8e7a5d6863d0b4502dd175d4d4e650ad3108ef89649de36407aa0e7dab8",
+      "time": 4.695
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\02_crop.jpg",
+      "sha256": "a8b4a8e7a5d6863d0b4502dd175d4d4e650ad3108ef89649de36407aa0e7dab8",
+      "time": 4.695
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\03_context.jpg",
+      "sha256": "c66cf2781dbb991cf9c6b463b5df06cdb08c3f7e21b26bcc5c33fbdd1307c9dd",
+      "time": 5.2725
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\03_crop.jpg",
+      "sha256": "c66cf2781dbb991cf9c6b463b5df06cdb08c3f7e21b26bcc5c33fbdd1307c9dd",
+      "time": 5.2725
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\04_context.jpg",
+      "sha256": "898a1109ef96eacc50dca0939d1813939ee314bdef8e4a91c9bd72b269b1519b",
+      "time": 5.85
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\04_crop.jpg",
+      "sha256": "898a1109ef96eacc50dca0939d1813939ee314bdef8e4a91c9bd72b269b1519b",
+      "time": 5.85
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\motion.jpg",
+    "sha256": "f58b34c4a7dce7379e631c5efcf298da330d3a444645cb913f21b9738a554a7b",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\frames.jpg",
+    "sha256": "7b4889e4c2cc5f549c5649720478b66a7d36712d8dc04a805caab51e08488787"
+  },
+  "statistics": {
+    "luminance": 0.3207,
+    "temperature": 0.1848,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.0862,
+    "lyric_edge_density": 0.0574,
+    "sampled_motion_difference": 0.009
+  },
+  "warnings": [],
+  "status": "benchmark_only",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "19c2861fbdb93cc3ba89c64ccb736aa3e8eee453792c8f35124769286a569611"
+}

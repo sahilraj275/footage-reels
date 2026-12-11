@@ -1,0 +1,6 @@
+{
+  "same_source_shots_and_intervals": true,
+  "same_full_audio_hash": true,
+  "same_frozen_configuration": true,
+  "same_source_approvals": true
+}

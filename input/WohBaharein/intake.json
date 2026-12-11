@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-06",
+  "source": "C:\\Users\\shahi\\Downloads\\some-songs-dont-just-play-they-make-you-feel-som-DeTqMq6yCaX.mp3",
+  "sha256": "8abf7f68d7fb99e18e6b666e7cb12d78740f8c543c0ffdf4f361f184809f4442",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "mp3",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2
+      }
+    ],
+    "format": {
+      "duration": "30.535646",
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2mp41",
+        "encoder": "Lavf61.7.103"
+      }
+    }
+  },
+  "user_direction": "understand the new audio and pitch; clouds and dark night shots allowed",
+  "sourcing_order": "existing library first, Pixabay only for remaining gaps",
+  "audio": "complete source; no trim or fade",
+  "reference": null,
+  "song_key": "WohBaharein",
+  "working_reel_title": "Woh Baharein, Woh Chandni Raatein",
+  "likely_original_composition": "Tum Mujhe Yun Bhula Na Paoge",
+  "recording_singer": "unknown; no singer credit inferred",
+  "lyric_comparison_url": "https://www.allthelyrics.com/es/lyrics/mohammad_rafi/tum_mujhe_yun_bhula_na_paoge-lyrics-1218449.html"
+}

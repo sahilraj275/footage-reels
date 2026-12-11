@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:361058",
+  "source_id": "pixabay:361058",
+  "provider": "pixabay",
+  "footage_id": "361058",
+  "title": "Pixabay video 361058",
+  "description": "",
+  "tags": "branches, sunset, trees, forest, nature, woods, leaves, africa",
+  "preview_url": "https://cdn.pixabay.com/video/2026/06/28/361058_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2026/06/28/361058_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-361058/",
+  "duration": 14.1,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "BlenderTimer",
+  "creator": {
+    "name": "BlenderTimer",
+    "id": 9538909
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_361058.mp4",
+  "md5": "b3a854b2a4fe6b89b459442eb27b0ce4",
+  "sha256": "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4"
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-08",
+  "selected_source_and_catalog_matches": {
+    "28212369": [],
+    "35112180": [],
+    "34728475": [],
+    "40764758": []
+  },
+  "country_requirement": "User requires Indian scenes; all selected clips have source-level India/city evidence, not creator nationality alone.",
+  "providers": "Four India-specific Pixabay searches then four Coverr searches. Portrait Pixabay hits were Japan, religious/staged scenes or flagged drone footage; Coverr zero hits. No qualifying unused library source substituted.",
+  "review": "Five actual linked source stills inspected; green-fields train28212369chosen over littered-track train28441320. No new full-motion approval or recording-device claim."
+}

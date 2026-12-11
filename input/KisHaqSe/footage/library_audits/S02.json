@@ -1,0 +1,55 @@
+{
+  "shot_id": "S02",
+  "shot_fingerprint": "e954a37804815ff084c695d12a85ba9dc374e7b05e1198728f8df366cb406a93",
+  "catalog_sha256": "5e2d1fa3699bbb016b18d4067c26ec133382565cb94da73ed9db9f0ad1e9cb70",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "OpenAI Codex actual library-sheet triage and two sampled candidate intervals, 2026-12-07",
+  "approved_index_fingerprint": "71a73eb1695ae188ba72ef57987b0ffcd0ff28c7583aa46bbbe8a0b5b868b60b",
+  "inspected_sheets": [
+    "37db640a137f6c265ecc0f868ace5d4643c9e7784cfee63c7b5dec27b3ce95f9",
+    "d9870d302611a6f14932c00cb00abda725a90ada532596e247ca651a9a94bd64",
+    "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec",
+    "c8a9ac5fd833bf4d335549a1c1d085497981c02451453574a374f8419078f04f"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\flowers.jpg",
+      "sha256": "37db640a137f6c265ecc0f868ace5d4643c9e7784cfee63c7b5dec27b3ce95f9"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\home_window.jpg",
+      "sha256": "d9870d302611a6f14932c00cb00abda725a90ada532596e247ca651a9a94bd64"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "c8a9ac5fd833bf4d335549a1c1d085497981c02451453574a374f8419078f04f"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:131330": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: curtain. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:367164": "Actual sheet is a river/railway bridge at dusk, not rain-window footage despite its old name. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:122354": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: curtain window. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:53347": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: petals falling. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:172759": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: balcony rain. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:168313": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: rain window. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:128321": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: curtain window. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation.",
+    "pixabay:156279": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: night clouds. No interval/crop/motion approval claimed. Existing holding is outside this shot's fresh-source allocation."
+  },
+  "required_candidate_ids": [
+    "pixabay:131330",
+    "pixabay:367164",
+    "pixabay:122354",
+    "pixabay:53347",
+    "pixabay:172759",
+    "pixabay:168313",
+    "pixabay:128321",
+    "pixabay:156279"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "This shot is allocated fresh online footage under the user-approved 2-library/6-new source mix; existing holdings may fit but are deliberately excluded.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

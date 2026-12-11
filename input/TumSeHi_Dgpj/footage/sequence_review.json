@@ -1,0 +1,23 @@
+{
+  "sequence_id": "f15684f5bbec385edb65832a68c0480d04b4a4aee1ef393c93ff968a5a0e509d",
+  "reviewer": "Codex actual4source context sheets,4motion sheets and20revised phone stills",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Everyday passenger street, observed festive pavement, hazy open sea and ground-level shore carry inward romantic quiet.",
+    "colour_temperature": "Intentional cool practical night to warmer water memory; accepted moody_cinema grade and gamma1.7water preserve readable typography.",
+    "emotional_progression": "Noise becomes intimate, lights become dreamlike, sea opens space and shore lingers through the musical tail.",
+    "scene_connections": "Cuts0/3.92/7.3follow sung lines;17.8moves through music without invented lyrics. Full35.783356s audio retained, no source looping. Frame-zero phrase returns at loop.",
+    "quality": "All first video streams1080x1920; actual five context/crop pairs and18ordered motion samples per shot inspected. No embedded editorial text/branding; physical distant shop signs remain ordinary environment.",
+    "repetition": "Four distinct sources; no source from immediately previous JabChaliSardHawa. S01is one intentional older library reuse. Two waterfront views differ in quiet open horizon vs city/shore/wave action.",
+    "lyric_framing": "Saved Roman210deep-red180/8/8@.90 and fine white Urdu92 unchanged. S02lower pavement placement.655/.68cx.42; water.18/.205above sun/skyline. Actual20revised phone stills inspected; watermark fixed. Last opening words return before seam."
+  },
+  "warning_resolutions": {}
+}

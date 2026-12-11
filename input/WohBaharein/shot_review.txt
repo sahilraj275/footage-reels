@@ -1,0 +1,40 @@
+WOH BAHAAREIN - APPROVED AND RENDERED SHOT SELECTION
+Story: You will find me in the nights we shared.
+Five clips reused from the existing protected library. One missing cloud clip sourced from Pixabay.
+The new cloud shot is an open-sky view with a small crescent; it has no rooftop in frame. This is the framing variation from the pitch.
+New original verified 3840x2160, 50 fps, 16.681667 s. Portrait crop is 1215x2160 before scaling to 1080x1920.
+Three times inspected in each shortlisted original; a graded portrait check was made for the new cloud clip.
+API marks the selected cloud film as isAiGenerated=false; no AI / time-lapse tags. Large telescope views, aerials, stylised shots and the visibly time-compressed daytime 83531 clip were rejected during review.
+All six source-to-pick MD5s match. No library original removed or renamed.
+All six picks approved on 2026-12-06: make the final video. Full export complete; encoded QA passed.
+Opening in-point refined to 3.5 s, gamma .62, saturation 1.8 after layout review; other approved sources unchanged.
+
+1. Woh bahaarein | 0.00-2.93s | Existing library
+   input\WohBaharein\picks\1_baharein_lamp leaves.mp4
+   https://www.pexels.com/video/11964603/ | (user download) | Pexels License
+
+2. Woh chaandni raatein | 2.93-7.83s | Existing library
+   input\WohBaharein\picks\2_chandni_moon tree.mp4
+   https://www.pexels.com/video/6316944/ | (user download) | Pexels License
+
+3. Humne ki thi jo pyaar ki baatein | 7.83-14.77s | Existing library
+   input\WohBaharein\picks\3_baatein_hanging bulbs.mp4
+   https://www.pexels.com/video/16516145/ | (user download) | Pexels License
+
+4. Un nazaaron ki | 14.77-17.87s | New Pixabay 4K
+   input\WohBaharein\picks\4_nazaaron_night clouds.mp4
+   https://pixabay.com/videos/id-156279/ | RuslanSikunov | Pixabay Content License
+
+5. Yaad aayegi | 17.87-23.03s | Existing library
+   input\WohBaharein\picks\5_yaad_empty lane.mp4
+   https://pixabay.com/videos/id-94978/ | Kmeel_com | Pixabay Content License
+
+6. Jab khayaalon mein mujhko paaoge | 23.03-30.54s | Existing library
+   input\WohBaharein\picks\6_khayalon_moon branches.mp4
+   https://www.pexels.com/video/14590791/ | (user download) | Pexels License
+
+
+Master: output/WohBaharein/WohBaharein_render.mp4
+QA passed: 917 frames, full-length audio with zero delay, opening hook, encoded cuts and loop visual review.
+
+Delivered and verified 2026-12-06: Footage Reels/WohBaharein_NightsWeShared (9 Mbps upload + two covers), Desktop and Drive copies SHA256-identical. Library now 200 clips; all 198 prior files preserved.

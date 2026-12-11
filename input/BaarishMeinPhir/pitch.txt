@@ -1,0 +1,51 @@
+BAARISH MEIN PHIR / THEHRO NA - revised shot pitch, 2026-12-06
+STORY: One rainy evening at home: a wish waits for an answer, and the last raindrop brings us back to the first.
+28.352971 seconds | full vocals | 851 frames at 30 fps
+Source audio hash matches the newest Downloads MP3 and the saved intake.
+The confirmed ending remains CHALEIN NA. Recording singer/version stays unconfirmed.
+
+TIME | SUNG LINE | SHOT | SCORE | SOURCE / TRIM
+0.00-3.62 | Thehro na palkon pe, boondon si tum | Rain on the window | 92/100 | pixabay:263333 @ 7.000000s, speed 1.0
+WHY: Ask the moment to stay; immediate visible rain movement.
+SEARCH (only if the selected local source later fails QA): rain window night / window raindrops evening / rain glass home
+3.62-7.23 | Boondon ki aadat hai, behko na tum | Drops on the balcony ledge | 94/100 | pixabay:134054 @ 7.500000s, speed 1.0
+WHY: Drops slip away even while the speaker asks someone to stay.
+SEARCH (only if the selected local source later fails QA): balcony rain / rain balcony railing / raindrops balcony ledge
+7.23-14.10 | Thehri jo palkon pe, khwahish ho tum | One lamp left on in an empty room | 90/100 | pexels:19193293 @ 2.000000s, speed 1.0
+WHY: Hold the long wish in a lived-in space with a single light left on.
+SEARCH (only if the selected local source later fails QA): lamp room night / floor lamp window / empty room lamp
+14.10-17.67 | Keh do na tum | Candle beside a real doorway | 91/100 | pixabay:215086 @ 2.300000s, speed 1.0
+WHY: A small warm light becomes the unspoken invitation to answer.
+SEARCH (only if the selected local source later fails QA): candle table evening / candle balcony night / lamp table window
+17.67-21.31 | Aankhon se tum | Wet street under a lamp | 87/100 | pixabay:190805 @ 1.000000s, speed 1.0
+WHY: An unanswered look travels outside into a quiet wet street.
+SEARCH (only if the selected local source later fails QA): wet street night / rain street lamp / wet leaves night
+21.31-24.93 | Saansein yeh kyun | Curtain taking a breath | 85/100 | pexels:10531277 @ 2.000000s, speed 1.0
+WHY: The room takes a breath while the speaker cannot.
+SEARCH (only if the selected local source later fails QA): curtain window dark / curtain moving room / window curtain evening
+24.93-28.35 | Chalein na, chalein na | Return to the opening window | 92/100 | pixabay:263333 @ 3.577029s, speed 1.0
+WHY: The feeling remains suspended; return to the opening glass for the loop.
+SEARCH (only if the selected local source later fails QA): rain window night / window rain evening / raindrops glass home
+
+SELECTION: Seven reviewed shots, six distinct existing library sources. Balcony, candle/table and wet-street sources were previously unused candidates. No immediately previous-reel source is selected.
+The old moon cutaway is replaced by a real room lamp to keep the story inside one rainy evening.
+The actual candle context is a table, doorway and plants, rather than an isolated black-background candle.
+No remaining source gap: no provider request or manual download is needed for this selection. Provider order is unchanged.
+Opening/ending repeat is intentional: the last interval ends at the opening source in-point. The existing 0.07 per-shot push still resets at the seam; do not describe this as a pixel-identical seam.
+TEXT: Word pairs until 14.10s, then fixed Urdu phrases and changing Roman words. Full opening Urdu context at frame 0. Existing font, pop, cut, loop, grade, watermark and export settings retained.
+QA FRAMING: Room text above the window grille; street text in upper sky; curtain text in the dark top area. Fixed watermark stays at (540,1470).
+STATUS: Completed local master and actual encoded QA passed: 851 frames, 1080x1920, 30 fps, full decoded audio length, zero measured delay, waveform correlation 0.9999903, full decode and hook pass. First/last SAT 1.25. All seven decoder counts pass, including the fractional final trim. Delivery/cleanup are not requested.
+
+SOURCE CREDITS:
+S01: https://pixabay.com/videos/id-263333/ | mootlak | Pixabay Content License
+S02: https://pixabay.com/videos/id-134054/ | Matias_Luge | Pixabay Content License
+S03: https://www.pexels.com/video/19193293/ | (user download) | Pexels License
+S04: https://pixabay.com/videos/id-215086/ | u_mv4esujzr4 | Pixabay Content License
+S05: https://pixabay.com/videos/id-190805/ | fxzh | Pixabay Content License
+S06: https://www.pexels.com/video/10531277/ | (user download) | Pexels License
+S07: https://pixabay.com/videos/id-263333/ | mootlak | Pixabay Content License
+
+CURRENT MASTER: C:\footage-reels\output\BaarishMeinPhir\BaarishMeinPhir_render.mp4
+SHA256: fa08cbf9f252e6703118cb0461c03b1582cf83dda677c106c3f0cfe9c07428f7
+QA RECEIPT: reports/BaarishMeinPhir/qa.json
+NEXT: User watches. Deliver/sync only on explicit request; no cleanup requested.

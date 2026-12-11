@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "errors": [],
+  "configuration_version": "2026-12-06.2",
+  "protected_artifacts": 23,
+  "primary_reference": "C:\\footage-reels\\references\\real_world_cinematic\\reference.mp4",
+  "project": {
+    "name": "BaarishMeinPhir",
+    "state_exists": true,
+    "snapshot_id": "3f6bc3ff44adcef8d8a37d544077211e998d0e9288a86658953885337e6b8fdd",
+    "shots": {
+      "S01": "APPROVED",
+      "S02": "APPROVED",
+      "S03": "APPROVED",
+      "S04": "APPROVED",
+      "S05": "APPROVED",
+      "S06": "APPROVED",
+      "S07": "APPROVED"
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "candidate_id": "pixabay:169826",
+  "source_id": "pixabay:169826",
+  "shot_id": "S05",
+  "shot_fingerprint": "4cd3e3a4780006315e082de8b1771ee3b5ff54a95d7a492e792afc1a67f0dcb3",
+  "candidate": {
+    "candidate_id": "pixabay:169826",
+    "source_id": "pixabay:169826",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\night_road_city\\night_road_city_train-window_pixabay169826.mp4",
+    "md5": "6cfaf77a232e940b76fc9c36891fa2f5",
+    "width": 1080,
+    "height": 1920,
+    "duration": 14.433333,
+    "tags": "train, window, rain, journey",
+    "description": "train window",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://pixabay.com/videos/id-169826/",
+    "author": "u_1n0fyfzdff",
+    "licence": "Pixabay Content License",
+    "prior_reels": [
+      "PhirSeJaaneWala"
+    ],
+    "catalog_status": "USED",
+    "legacy_search": "rain window",
+    "sha256": "c101aa89282ca1a6c6aac744841813ad2707e49ac9d6394b14ee3d81f229984a",
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "journey",
+      "train",
+      "window"
+    ],
+    "personal_context": [
+      "train",
+      "window"
+    ],
+    "retrieval_priority": 17.0,
+    "visual_score": null
+  },
+  "score": 94,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\library\\night_road_city\\night_road_city_train-window_pixabay169826.mp4",
+    "clip_sha256": "c101aa89282ca1a6c6aac744841813ad2707e49ac9d6394b14ee3d81f229984a",
+    "shot_id": "S05",
+    "shot_fingerprint": "4cd3e3a4780006315e082de8b1771ee3b5ff54a95d7a492e792afc1a67f0dcb3",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 14.433333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 2.0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 6.0,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\00_context.jpg",
+        "sha256": "df9490c24813c67484969520a264ed7bb249ca2c04d249957645d123d4124507",
+        "time": 2.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\00_crop.jpg",
+        "sha256": "df9490c24813c67484969520a264ed7bb249ca2c04d249957645d123d4124507",
+        "time": 2.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\01_context.jpg",
+        "sha256": "e8348583c05ddb77cedbe849ea779815f2db56e8e4e4f7f1906ac8b350fd4e7a",
+        "time": 3.5175
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\01_crop.jpg",
+        "sha256": "e8348583c05ddb77cedbe849ea779815f2db56e8e4e4f7f1906ac8b350fd4e7a",
+        "time": 3.5175
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\02_context.jpg",
+        "sha256": "edbb2dbd467b553459aa825d918324011c92bc4ef6ab0e5693f2fe57fd697e17",
+        "time": 4.995
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\02_crop.jpg",
+        "sha256": "edbb2dbd467b553459aa825d918324011c92bc4ef6ab0e5693f2fe57fd697e17",
+        "time": 4.995
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\03_context.jpg",
+        "sha256": "973b7fc025c9e1afeaae08c3f40a36f6679318707055108520d22d2382692d3f",
+        "time": 6.4725
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\03_crop.jpg",
+        "sha256": "973b7fc025c9e1afeaae08c3f40a36f6679318707055108520d22d2382692d3f",
+        "time": 6.4725
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\04_context.jpg",
+        "sha256": "bc885053ad7defe95f714df4518728db7312d9a9387dd621781987808c219511",
+        "time": 7.95
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\04_crop.jpg",
+        "sha256": "bc885053ad7defe95f714df4518728db7312d9a9387dd621781987808c219511",
+        "time": 7.95
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\motion.jpg",
+      "sha256": "b2e91c34ddd9d0101136dcd4ab92889d80f7044e2ecdb99e8f6cec06d6bd3556",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S05\\pixabay_169826\\frames.jpg",
+      "sha256": "eb325ffe029c4c34fb597c71dbfefaa3466020af44d474a694c57ed656baa93e"
+    },
+    "statistics": {
+      "luminance": 0.2335,
+      "temperature": -0.1525,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.2058,
+      "lyric_edge_density": 0.1199,
+      "sampled_motion_difference": 0.0322
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "cf62f641e8b7939af476476f52084f65c5ba50928097b8e656f2d5560f35731c"
+  },
+  "review": {
+    "evidence_id": "cf62f641e8b7939af476476f52084f65c5ba50928097b8e656f2d5560f35731c",
+    "clip_sha256": "c101aa89282ca1a6c6aac744841813ad2707e49ac9d6394b14ee3d81f229984a",
+    "shot_fingerprint": "4cd3e3a4780006315e082de8b1771ee3b5ff54a95d7a492e792afc1a67f0dcb3",
+    "reviewer": "OpenAI Codex, actual vision review, 2026-12-07",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 34,
+      "reference_similarity": 24,
+      "emotional_relevance": 15,
+      "composition": 12,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Rain-streaked train window bars, wet tracks, signals and passing practical lights stay physically coherent.",
+      "reference_similarity": "Passenger viewpoint and imperfect wet metal strongly match the reference vehicle context.",
+      "emotional_relevance": "Directly supports the unfinished shared journey, with personal travel rather than an aerial establishing view.",
+      "composition": "Window bars are busy; use lower darker track area for fixed white Urdu with Roman changes. Distant ordinary sign is not legibly distracting in the viewed crop.",
+      "framing_motion": "Natural passenger movement and lights pass progressively through all three bursts; source remains sharp enough at native 1080x1920."
+    },
+    "notes": "Actually inspected all five context/crop columns and all three ordered six-frame motion bursts. Compared to shared reference overview. This is editorial evidence, not proof of provenance or an external AI detector. Final encoded typography and cuts still require QA."
+  },
+  "scores": {
+    "authenticity": 34,
+    "reference_similarity": 24,
+    "emotional_relevance": 15,
+    "composition": 12,
+    "framing_motion": 9
+  }
+}

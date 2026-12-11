@@ -1,0 +1,26 @@
+{
+  "status": "PASSED",
+  "checks": "Instagram5hashtags/2200chars;YouTube3hashtags/title100chars/description5000chars;recordingcreditunverified;stockattributionandhandlepreserved",
+  "files": [
+    {
+      "file": "Captions\\Instagram_Reels.txt",
+      "sha256": "b4c99b866bc37c71c61d3365da4165f988cc68e2a28a29e1978b2fdf54ae38e5",
+      "hashtags": [
+        "#JabChaliSardHawa",
+        "#UrduPoetry",
+        "#GhazalLyrics",
+        "#JoshMalihabadi",
+        "#NightAesthetic"
+      ]
+    },
+    {
+      "file": "Captions\\YouTube_Shorts.txt",
+      "sha256": "136d3f60011d2e3931681c00435134d665095901a0823859c3f86734c7db9030",
+      "hashtags": [
+        "#JabChaliSardHawa",
+        "#UrduPoetry",
+        "#GhazalLyrics"
+      ]
+    }
+  ]
+}

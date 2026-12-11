@@ -1,0 +1,33 @@
+{
+  "status": "DESKTOP_PACKAGE_SHA256_VERIFIED",
+  "video_sha256": "e9a9710b7605da98a4e65075f36d77a2b447913e3cbdfecebaa9c9c9fa651315",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\KyaYehMumkinHai_SunsetHope",
+  "files": [
+    {
+      "file": "KyaYehMumkinHai_UPLOAD.mp4",
+      "bytes": 34716983,
+      "sha256": "e9a9710b7605da98a4e65075f36d77a2b447913e3cbdfecebaa9c9c9fa651315"
+    },
+    {
+      "file": "KyaYehMumkinHai_cover1_railing.jpg",
+      "bytes": 171328,
+      "sha256": "3b84f3ff440db4589cc4ab9e2b9a2ee0b56af6576f2fce5310ac202b6cbf4c0f"
+    },
+    {
+      "file": "KyaYehMumkinHai_cover2_sea.jpg",
+      "bytes": 209937,
+      "sha256": "195d78aad3f07cec0850570f716ed3d0177f8289340a7effd4a1c3d71bb7e605"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1209,
+      "sha256": "41517e736d55e735c2b554a7d3ad6d44e04aa46b66a9fcc5fc485da4886808c4"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1170,
+      "sha256": "8cc6bf59a9647630a08f5c73fd60acd8e116cd4c0c7433e8cacd780b71fefd01"
+    }
+  ],
+  "authorization": "User requested final; standing automatic Drive delivery2026-12-08; upload-only2026-12-10"
+}

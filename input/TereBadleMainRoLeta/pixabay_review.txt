@@ -1,0 +1,44 @@
+PIXABAY SEARCH REVIEW - 2026-12-05
+User requested Pixabay search using the configured project key. No new key needed.
+Eight originals downloaded; first video stream ffprobed, true vertical >=1080 wide or landscape 4K. Beginning, middle and end frame seeks passed.
+32 candidate thumbnails reviewed by eye; three-frame checks and Moody Cinema previews made for all eight originals.
+AI-flagged API results excluded; glossy / CGI-like skyline clips rejected by eye even when the API flag was false.
+All six proposed matches approved by user on 2026-12-06: good make the final video. Final render and QA complete.
+
+STORY remains: You stay in the warm light; I will carry the rain.
+User accepted the labelled substitutions in slots 2, 4 and 5. Slot 6 has a neutral reflection rather than the pitch amber colour.
+
+1. khushi se apni aankhon ko | Close match; crop removes writing
+   input\TereBadleMainRoLeta\clips\rain_roof_night_188929.mp4
+   https://pixabay.com/videos/id-188929/ | bambooart2030 | Pixabay Content License
+   3840x2160 | 60.000s | crop center 0.84
+
+2. main ashkon mein bhigo leta | Alternative: overcast daylight
+   input\TereBadleMainRoLeta\clips\hands_catching_rain_179544.mp4
+   https://pixabay.com/videos/id-179544/ | MurrrPhoto | Pixabay Content License
+   3840x2160 | 10.858s | crop center 0.55
+
+3. tere badle main ro leta | Close match; 16.1 seconds available
+   input\TereBadleMainRoLeta\clips\rain_window_night_263333.mp4
+   https://pixabay.com/videos/id-263333/ | mootlak | Pixabay Content License
+   3840x2160 | 16.120s | crop center 0.58
+
+4. mere badle tu hans leti | Alternative: single lamp at blue hour
+   input\TereBadleMainRoLeta\clips\warm_hanging_lamp_232937.mp4
+   https://pixabay.com/videos/id-232937/ | Engin_Akyurt | Pixabay Content License
+   3840x2160 | 14.348s | crop center 0.53
+
+5. mujhe ae kaash tera dard | Alternative to the empty balcony chair
+   input\TereBadleMainRoLeta\clips\wet_lane_night_154401.mp4
+   https://pixabay.com/videos/id-154401/ | BINGIL | Pixabay Content License
+   1080x1920 | 19.300s | crop center 0.50
+
+6. saara mil gaya hota | Close match; neutral rather than amber
+   input\TereBadleMainRoLeta\clips\rain_puddle_dark_217710.mp4
+   https://pixabay.com/videos/id-217710/ | YanaHD | Pixabay Content License
+   3840x2160 | 36.103s | crop center 0.60
+
+Backups: wet_leaves_night_190805.mp4 and rain_stairs_night_223552.mp4.
+The original Pexels list is now a fallback only for exact shot types still wanted after this review.
+All eight source files remain in clips/ with credits.json. Preserve them; run build_library.py after delivery as the project workflow requires.
+No Downloads files removed. Audio unchanged. No watermark or recording-singer credits added.

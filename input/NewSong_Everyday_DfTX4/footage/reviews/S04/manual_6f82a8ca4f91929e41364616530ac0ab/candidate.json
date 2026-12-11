@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+  "source_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+  "provider": "manual",
+  "footage_id": "6f82a8ca4f91929e41364616530ac0ab",
+  "title": "Chai being poured at an Indian street stall",
+  "description": "Chai being poured at an Indian street stall",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/",
+  "duration": 21.6,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_04.mp4",
+  "md5": "6f82a8ca4f91929e41364616530ac0ab",
+  "sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

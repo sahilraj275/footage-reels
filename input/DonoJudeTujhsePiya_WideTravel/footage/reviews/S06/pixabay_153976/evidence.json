@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\library\\rain_water\\rain_water_sun-setting-horizon-sea_pixabay153976.mp4",
+  "clip_sha256": "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+  "shot_id": "S06",
+  "shot_fingerprint": "ff0c86c25cc10ec0a2d95e3ac5bca558c2614fcfb43629fe10ee1d4294b58f28",
+  "source_info": {
+    "width": 3840,
+    "height": 2160,
+    "duration": 21.386667,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.0,
+  "speed": 1.0,
+  "crop": [
+    0.341796875,
+    0.0,
+    0.658203125,
+    1.0
+  ],
+  "required_duration": 4.769932,
+  "native_crop_width": 1215.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\00_context.jpg",
+      "sha256": "9deb35b2a6816b0eb4295b30a1fb1b0c95eafb74ab6a5004ef7f3149cd3b9119",
+      "time": 0.04
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\00_crop.jpg",
+      "sha256": "4904f132218416377e09802f03cfd775ee1b905b5bff16b85d3adc760da2c8c1",
+      "time": 0.04
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\01_context.jpg",
+      "sha256": "08fccee587be012354ed91e6b0b2c8dc61b6c2b7d3eefe9e249a8276be1c042f",
+      "time": 1.209983
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\01_crop.jpg",
+      "sha256": "1bf73e9f26cd7475aee9a32f711bb4b9d72939f0867fd44ac123612796f3899b",
+      "time": 1.209983
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\02_context.jpg",
+      "sha256": "44ec88684d44c5afe3e15e6973f1cb4569e51ff339f545c6a2ae457f94d6b7a4",
+      "time": 2.379966
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\02_crop.jpg",
+      "sha256": "330898dd3f2cfd2eab2e158b7f2c0e0131f21b19b450ed636a262292f94e86af",
+      "time": 2.379966
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\03_context.jpg",
+      "sha256": "ffa391a08b9f2117c28f432ce17293efd290f19e5666243c9f428a8c3d7eca5c",
+      "time": 3.549949
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\03_crop.jpg",
+      "sha256": "69c8649aa7a7a6498027d33c7d34e7394e35410d25a538f5b380225a6c1b1310",
+      "time": 3.549949
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\04_context.jpg",
+      "sha256": "bb7c1d4636b12b9672761f4cc572fba066bbcfb40c63ab7ddea3df9f268c4307",
+      "time": 4.719932
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\04_crop.jpg",
+      "sha256": "3d697839c821d855959c13cea452cb8132e776ab022ff4018458b3f73504d891",
+      "time": 4.719932
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\motion.jpg",
+    "sha256": "fb4280c78ee6f00a7ef3df0bcaf639fd4d7f1d33627cdd8bd31ca28224bbb4f0",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\reviews\\S06\\pixabay_153976\\frames.jpg",
+    "sha256": "9e4cb7ff8a9664ebd3a957f6ecca84caae800607324b52a4f3ab38ae73aad488"
+  },
+  "statistics": {
+    "luminance": 0.3924,
+    "temperature": 0.0502,
+    "clipped_white_fraction": 0.0001,
+    "lyric_region_contrast": 0.0321,
+    "lyric_edge_density": 0.0037,
+    "sampled_motion_difference": 0.011
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "8191e5a41f38f464befecb4bfaad11ca2f9c7b712a3f9bab931583928a3ad87e"
+}

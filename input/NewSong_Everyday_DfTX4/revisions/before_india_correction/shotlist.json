@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-08",
+  "title": "Saiyaara - Yaadon Ke Taare - Everyday Memories",
+  "duration": 23.151701,
+  "previous_reel": "NewSong_PhoneUnique_DgacO",
+  "analysis": {
+    "song_identification": "Saiyaara, verse Yaadon ke taare tootenge kaise; both medium hi and ur transcripts identify four lines, with ASR spelling corrections from published lyrics.",
+    "recording_artist_version": "Unverified; original composition identified, not the downloaded recording version.",
+    "lyric_source": "https://www.lyricswiz.com/saiyaara-title-song-lyrics-hindi-translation-tanishk-bagchi-faheem-abdullah/",
+    "meaning": "The singer holds on to shared memories and cannot forget the days that have passed.",
+    "story": "Familiar places and an ordinary journey bring someone back to mind.",
+    "mood": "Tender, nostalgic longing; four calm observations rather than a new sky montage."
+  },
+  "novelty": "Four selected source IDs have no matches in prior selected_sources.json files or current233-entry catalog. Previous hand/pigeon-pair/swing/bus/stairs/chime and roof-cloud/moon sources excluded. No global exclusivity claim.",
+  "opening_review": {
+    "selected_candidate": "pexels:37771386",
+    "status": "PROVISIONAL_STILL_COMPARISON_ACTUAL_OPENING_MOTION_PENDING",
+    "reason": "Crossing barrier and passing yellow train offer an ordinary recognisable action and clear upper sky for the hook. Compare downloaded opening intervals before finalising; page thumbnail alone does not approve motion."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 5.92,
+      "lyrics": "Yaadon ke taare tootenge kaise",
+      "scene": "A yellow train passing a real railway crossing",
+      "source_url": "https://www.pexels.com/video/dutch-railway-crossing-with-speeding-train-37771386/",
+      "source_id": "pexels:37771386",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait per source page or provider metadata",
+      "source_duration_page_or_api_seconds": 9,
+      "source_preference": "online",
+      "preview": "search/pexels_37771386.jpg",
+      "observations": "Ordinary roadside observer position, barrier, tracks and wires; natural movement of a passing train offers an opening hook. Actual linked still reviewed; final opening interval/motion and timebase unverified.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    },
+    {
+      "id": "S02",
+      "start": 5.92,
+      "end": 11.28,
+      "lyrics": "Mere hain jo woh roothenge kaise",
+      "scene": "Quiet residential lane with a blue scooter outside a home",
+      "source_url": "https://pixabay.com/videos/id-250847/",
+      "source_id": "pixabay:250847",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait per source page or provider metadata",
+      "source_duration_page_or_api_seconds": 54,
+      "source_preference": "online",
+      "preview": "search/pixabay_250847_preview.jpg",
+      "observations": "Actual provider preview inspected: ordinary white houses, parked blue scooter, paving, plants and wires. Eighteen temporal preview samples inspected at0-1/20-21/40-41s; a bird crosses around20s while plants move subtly. Suggest preview interval18.8s onward; final native source still needs probe/full-interval review.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    },
+    {
+      "id": "S03",
+      "start": 11.28,
+      "end": 17.48,
+      "lyrics": "Beete dinon ki kholi kitaabein",
+      "scene": "Following someone through a narrow, warm library aisle",
+      "source_url": "https://www.pexels.com/video/a-man-walking-down-a-long-hallway-in-a-library-19231459/",
+      "source_id": "pexels:19231459",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait per source page or provider metadata",
+      "source_duration_page_or_api_seconds": 13,
+      "source_preference": "online",
+      "preview": "search/pexels_19231459.jpg",
+      "observations": "Actual linked still inspected: tall shelves, books, patterned floor and a person walking away. Familiar study/library memory rather than staged couple performance. Shelves are busy; actual phone lyric placement/readability remains required before approval.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    },
+    {
+      "id": "S04",
+      "start": 17.48,
+      "end": 23.151701,
+      "lyrics": "Guzre palon ko kaise bhula dein",
+      "scene": "A tea glass on a ferry table beside a window",
+      "source_url": "https://www.pexels.com/video/turkish-tea-on-table-14017665/",
+      "source_id": "pexels:14017665",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait per source page or provider metadata",
+      "source_duration_page_or_api_seconds": 9,
+      "source_preference": "online",
+      "preview": "search/pexels_14017665.jpg",
+      "observations": "Actual linked still inspected: glass of tea, real table, curved window, water and an ordinary passenger in background. Personal seated viewpoint provides a quiet closing moment. No recording-device verification or final motion approval claimed.",
+      "status": "WEBSITE_SHORTLIST_NOT_FINAL_MOTION_APPROVAL"
+    }
+  ]
+}

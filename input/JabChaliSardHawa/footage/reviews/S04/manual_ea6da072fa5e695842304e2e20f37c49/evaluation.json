@@ -1,0 +1,237 @@
+{
+  "candidate_id": "manual:ea6da072fa5e695842304e2e20f37c49",
+  "source_id": "manual:ea6da072fa5e695842304e2e20f37c49",
+  "shot_id": "S04",
+  "shot_fingerprint": "936429b5c6ddd6972326e6408cf5c5aad88f5d296e127bcb05e0b4a9601032b8",
+  "candidate": {
+    "candidate_id": "manual:ea6da072fa5e695842304e2e20f37c49",
+    "source_id": "manual:ea6da072fa5e695842304e2e20f37c49",
+    "provider": "manual",
+    "footage_id": "ea6da072fa5e695842304e2e20f37c49",
+    "title": "Boat on the Ganges at Varanasi",
+    "description": "Boat on the Ganges at Varanasi",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/tranquil-boat-ride-on-ganges-river-sunset-35622767/",
+    "duration": 13.133333,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "Gaurav Rajit Maurya",
+    "creator": {
+      "name": "Gaurav Rajit Maurya"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Gaurav Rajit Maurya"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_04.mp4",
+    "md5": "ea6da072fa5e695842304e2e20f37c49",
+    "sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "boat",
+      "ganges",
+      "varanasi"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 13.0,
+    "visual_score": null
+  },
+  "score": 90,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_04.mp4",
+    "clip_sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+    "shot_id": "S04",
+    "shot_fingerprint": "936429b5c6ddd6972326e6408cf5c5aad88f5d296e127bcb05e0b4a9601032b8",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 13.133333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 1.0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 7.475374,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\00_context.jpg",
+        "sha256": "13f56230ad4a9735857eca306f9003569961720e320514cefbb9f4adc534b1c9",
+        "time": 1.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\00_crop.jpg",
+        "sha256": "13f56230ad4a9735857eca306f9003569961720e320514cefbb9f4adc534b1c9",
+        "time": 1.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\01_context.jpg",
+        "sha256": "0a1db9e67ab8c30b136f52174ef872e2c604102ad1a33a3f7087925123aed514",
+        "time": 2.886344
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\01_crop.jpg",
+        "sha256": "0a1db9e67ab8c30b136f52174ef872e2c604102ad1a33a3f7087925123aed514",
+        "time": 2.886344
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\02_context.jpg",
+        "sha256": "adf6035105565c8ec5378d385301153f6b77286059b95902f530d889920ce031",
+        "time": 4.732687
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\02_crop.jpg",
+        "sha256": "adf6035105565c8ec5378d385301153f6b77286059b95902f530d889920ce031",
+        "time": 4.732687
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\03_context.jpg",
+        "sha256": "990c003993c45bd9294ddd662c0c84d1d4fbef51dbe2f04ebd76b335be509d17",
+        "time": 6.579031
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\03_crop.jpg",
+        "sha256": "990c003993c45bd9294ddd662c0c84d1d4fbef51dbe2f04ebd76b335be509d17",
+        "time": 6.579031
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\04_context.jpg",
+        "sha256": "94a532997c1b9e80dc74e3278e1a8501b21131f6029f32d07e8bf91c8b17e7b0",
+        "time": 8.425374
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\04_crop.jpg",
+        "sha256": "94a532997c1b9e80dc74e3278e1a8501b21131f6029f32d07e8bf91c8b17e7b0",
+        "time": 8.425374
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\motion.jpg",
+      "sha256": "139458bbb4febaa9b3d041d6e59650a0ca5928b123d06cee32032bb78db8bf40",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\reviews\\S04\\manual_ea6da072fa5e695842304e2e20f37c49\\frames.jpg",
+      "sha256": "a6d25c2bf9baef7e93971fd8791bb2064de0f49e1d5006b10b2c658b8361d9ab"
+    },
+    "statistics": {
+      "luminance": 0.5651,
+      "temperature": 0.3198,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0976,
+      "lyric_edge_density": 0.0276,
+      "sampled_motion_difference": 0.0075
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "f3b3e5f15796be7d3e8b6626e4713567f2509c85d9cebbed46e65f94a0eb12d6"
+  },
+  "review": {
+    "evidence_id": "f3b3e5f15796be7d3e8b6626e4713567f2509c85d9cebbed46e65f94a0eb12d6",
+    "clip_sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+    "shot_fingerprint": "936429b5c6ddd6972326e6408cf5c5aad88f5d296e127bcb05e0b4a9601032b8",
+    "reviewer": "Codex actual context/crop/motion and phone composition inspection 2026-12-09",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 22,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Boat and people remain coherent; birds cross naturally, water and rope move continuously. Native detail check confirms bright small mark below is floating debris/reflection, not text or watermark.",
+      "reference_similarity": "Observed from a nearby boat with rope context and ordinary hazy exposure; not detached aerial or commercial panorama.",
+      "emotional_relevance": "Small distant people and broad quiet water close the regret phrase.",
+      "composition": "Broad sky above boat holds red Roman and white Urdu; rope/debris below text and fixed watermark band. Warm sky darkened using existing per-shot gamma1.7 after phone inspection.",
+      "framing_motion": "Native1080x1920, stable slight camera movement and continuous birds/rowing/water; source1-8.475374s. Haze/soft exposure band retained as natural imperfection, not fabricated detail."
+    },
+    "notes": "Actual inspected evidence, sparse-sample limits retained; no provenance certification or full playback claim."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

@@ -1,0 +1,6 @@
+NewSong_Clouds_Dgfqt_render
+  frame0: brightness 79, contrast 37, colourfulness 76
+  motion: first 1 s 1.3%  |  first 3 s 1.2%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  FAIL: almost nothing moves in the first second (1.3% of pixels/frame)
+  sheet: C:\footage-reels\output\NewSong_Clouds_Dgfqt\qa_master\NewSong_Clouds_Dgfqt_render_hook.jpg

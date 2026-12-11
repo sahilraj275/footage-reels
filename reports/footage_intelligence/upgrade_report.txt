@@ -1,0 +1,115 @@
+FOOTAGE INTELLIGENCE UPGRADE - 2026-12-06
+
+Implemented REAL_WORLD_CINEMATIC as the permanent sourcing standard.
+
+EXISTING PROBLEMS
+- The old fetcher used resolution, duration, likes and substring keyword matches as
+  one score, then took the top API results. That score could not establish realism.
+- Drone, time-lapse and polished stock were sometimes penalties rather than strict
+  rejections. Metadata flags/aliases were inconsistently retained across workflows.
+- One middle frame was insufficient to evaluate movement, crop, embedded signs and
+  lyric space across a shot. No mandatory evidence-backed visual approval existed.
+- Online retrieval did not enforce a recorded library-first gap, cross-query duplicate
+  checks, or whole-sequence editorial approval.
+- Library names came from old queries and sometimes describe the wrong subject.
+  All 200 library videos are retained; unsuitable material was never deleted.
+
+CHANGES
+- Reusable JSON profile: threshold 80/100; weights 35 authenticity, 25 reference
+  similarity, 15 emotion, 15 composition/readability, 10 vertical framing/motion.
+  Strict metadata/visual failures reject at any score. Broad moon/sky/stars are allowed.
+- Editorial song analysis and complete timed shot plans, with three to five physical
+  search variations per shot. No fixed subject list or song-independent source palette.
+- Separate planning, metadata filtering, visual evidence, ranking and sequence modules.
+- Library scout/audit required before Pixabay gap retrieval. Cached result reuse,
+  provider-ID/MD5 duplicate checks, streaming downloads, actual first-video-stream
+  probing, full provenance and append-only decision logs.
+- Full-context and proposed-crop evidence at five times, plus three ordered six-frame
+  motion bursts. Reviewer observations and component scores are mandatory. Reviews
+  bind to exact clip bytes, shot, in-point, speed, crop and evidence hashes.
+- Unverified footage has no fabricated visual score and cannot become an eligible
+  pick. Rejected footage records reasons; visually evaluated rejects retain scores.
+- Re-ranking and sequence checks re-evaluate evidence instead of trusting an edited
+  stored score/status. Sequence review checks atmosphere, temperature, story,
+  connections, quality, repetition and lyric space. Missing shots remain gaps.
+- AGENTS.md and CLAUDE.md now establish this workflow for every future reel and remain
+  identical UTF-8 files without BOM. The existing render and delivery workflow stays.
+
+MODIFIED EXISTING FILES
+- engine/footage_fetch.py
+- AGENTS.md
+- CLAUDE.md
+
+ADDED CODE / WORKFLOW FILES
+- engine/footage/__init__.py
+- engine/footage/config.py
+- engine/footage/planning.py
+- engine/footage/metadata.py
+- engine/footage/visual.py
+- engine/footage/ranking.py
+- engine/footage/sourcing.py
+- engine/footage/profiles/REAL_WORLD_CINEMATIC.json
+- engine/footage_intelligence.py
+- engine/tests/test_footage_intelligence.py
+- engine/FOOTAGE_INTELLIGENCE.md
+
+QUALITY VERIFICATION
+- 29 regression tests passed; compile checks passed; five CLI smoke checks passed.
+- SHA256 comparison: all 27 pre-existing engine Python files outside the fetcher are
+  byte-for-byte unchanged. This covers all render, export, audio, synchronization,
+  typography, watermark, grading and existing QA/library code.
+- All 200 saved library paths, byte sizes and nanosecond mtimes are unchanged. This
+  is a preservation/stat check, not a full rehash of every video.
+- Supplied reference SHA256 matched the already preserved reference file exactly.
+  Inspected all six scene types at five times and three ordered motion bursts each.
+  Cuts observed at 3.5, 5.9, 8.2, 10.1667 and 16.3 seconds. Benchmark is 720x1280 and
+  contains a creator handle/lyrics, so it cannot pass as production source footage.
+- Actual library visual validation against reference-derived shot intent:
+    pexels:6316944 moon/tree     91/100  eligible for selection
+    pixabay:215086 courtyard    88/100  eligible for selection
+    pixabay:157352 moon/trees   20/100  REJECTED, suspected synthesis and motion
+  The last clip has ordinary moon/trees/stars/night tags and passed metadata; actual
+  images revealed a large fixed moon amid rotating/converging trunks. Suspected
+  compositing is sufficient to reject; generation provenance is not claimed proven.
+- Milky Way 232408 and galaxy-tagged 209264 were rejected on metadata. No invented
+  visual scores were assigned to those metadata-only evaluations.
+- Unfilled review templates, unplanned old fetch calls, and incomplete sequences
+  correctly block. The partial validation sequence is deliberately blocked because
+  four shots lack reviewed candidates. No fallback selected footage below threshold.
+- No paid AI service, new dependency, API request or new online download was used.
+
+REMAINING LIMITATIONS
+- This is an evidence-backed editorial selection system, not an automated AI-authenticity
+  classifier. A human or available vision-capable agent must actually inspect samples.
+  Song understanding comes from actual listening/reading by that editor or agent;
+  the code validates the analysis rather than pretending keywords understand a song.
+- Sparse motion/frame samples can miss brief defects, signs and generated details.
+  They are not full video playback and do not prove source provenance. Uncertainty
+  blocks approval; preview the full proposed interval when needed.
+- Scores are subjective rubric judgments calibrated to observed reference frames,
+  not model probabilities or statistically validated detector accuracy.
+- Live Pixabay/CDN behaviour and licences were not exercised; cached/provider failures
+  were tested locally. Coverr has no new adapter; existing access/quota rules remain.
+- Local review records are attestations with hash integrity, not signed identities.
+  Cached results need an explicit cache-entry refresh when freshness is important.
+- The old fetch CLI now requires --plan, --shot and --library-audit. This intentionally
+  prevents unplanned searches and bypassing the library review.
+- Existing renderers do not import this sourcing layer; deliberate manual staging
+  outside the documented workflow cannot be technically prevented without changing
+  the protected rendering pipeline. Agent instructions require the sourcing gates.
+
+No existing reel picks, audio, renders or deliveries were changed. Baarish Mein Phir
+selection remains reopened and awaits a separate task. No cleanup was performed.
+
+ARTIFACTS (relative to C:/footage-reels)
+- engine/FOOTAGE_INTELLIGENCE.md: commands, brief fields and exact review workflow
+- reports/footage_intelligence/reference_calibration.json: six observed scenes/rubric
+- reports/footage_intelligence/reference_brief.json and reference_plan.json
+- reports/footage_intelligence/benchmark/: six full/crop + motion evidence bundles
+- reports/footage_intelligence/library_validation/: actual candidate reviews/decisions
+- reports/footage_intelligence/validation_comparison.jpg: two eligible / one rejected
+- reports/footage_intelligence/validation_results.json and validation_ranking.json
+- reports/footage_intelligence/validation_sequence_blocked.json
+- reports/footage_intelligence/test_output.txt and cli_smoke_checks.json
+- reports/footage_intelligence/verification.json and protected_after.json
+- reports/footage_intelligence/originals/: original fetcher and both instruction files

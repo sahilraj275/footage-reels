@@ -1,0 +1,124 @@
+Footage progress: 0/6 approved (0.0%)
+Place manual downloads in: C:\footage-reels\input\ExampleSong\footage\manual
+Add each original Pexels video URL and optional creator name to sources.csv. Then run resume.
+Awaiting visual verification: none
+
+SHOT 01 — MISSING FOOTAGE (R01)
+Timeline: 00:00.00–00:03.50
+Lyrics: Kis tarah
+Duration: 3.500 seconds
+Emotion: quiet admiration
+Visual: moon behind electrical wires
+Lighting: night
+Palette: muted charcoal sky and warm moon
+Perspective: looking up from street
+Movement: stationary slight human drift
+Orientation/resolution: Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.
+Save as: shot_01.mp4
+Reason: pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches
+1. moon power lines
+   https://www.pexels.com/search/videos/moon%20power%20lines/
+2. moon residential wires
+   https://www.pexels.com/search/videos/moon%20residential%20wires/
+3. moon rooftop night
+   https://www.pexels.com/search/videos/moon%20rooftop%20night/
+
+SHOT 02 — MISSING FOOTAGE (R02)
+Timeline: 00:03.50–00:05.90
+Lyrics: Ishq muhabbat tumse hui
+Duration: 2.400 seconds
+Emotion: affection and warmth
+Visual: sunset behind trees
+Lighting: sunset
+Palette: dusty orange and dark foliage
+Perspective: ground level looking up
+Movement: stationary
+Orientation/resolution: Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.
+Save as: shot_02.mp4
+Reason: pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches
+1. sunset tree branches
+   https://www.pexels.com/search/videos/sunset%20tree%20branches/
+2. evening sun trees
+   https://www.pexels.com/search/videos/evening%20sun%20trees/
+3. sunset residential garden
+   https://www.pexels.com/search/videos/sunset%20residential%20garden/
+
+SHOT 03 — MISSING FOOTAGE (R03)
+Timeline: 00:05.90–00:08.20
+Lyrics: Dil ka khasara mera hua (visible text label)
+Duration: 2.300 seconds
+Emotion: an open moment becoming uncertain
+Visual: clouds above streetlight
+Lighting: late afternoon
+Palette: natural blue grey and soft sunlight
+Perspective: looking up from roadside
+Movement: gentle handheld
+Orientation/resolution: Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.
+Save as: shot_03.mp4
+Reason: pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches
+1. clouds streetlight
+   https://www.pexels.com/search/videos/clouds%20streetlight/
+2. sun behind clouds
+   https://www.pexels.com/search/videos/sun%20behind%20clouds/
+3. sky residential trees
+   https://www.pexels.com/search/videos/sky%20residential%20trees/
+
+SHOT 04 — MISSING FOOTAGE (R04)
+Timeline: 00:08.20–00:10.17
+Lyrics: Ek tarfa tha pyaar mera (visible text label)
+Duration: 1.967 seconds
+Emotion: distance and solitude
+Visual: small moon above residential roof
+Lighting: dusk
+Palette: quiet grey sky and dark roof
+Perspective: looking up beside house
+Movement: stationary
+Orientation/resolution: Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.
+Save as: shot_04.mp4
+Reason: pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches
+1. moon residential rooftop
+   https://www.pexels.com/search/videos/moon%20residential%20rooftop/
+2. moon house roof
+   https://www.pexels.com/search/videos/moon%20house%20roof/
+3. evening moon building
+   https://www.pexels.com/search/videos/evening%20moon%20building/
+
+SHOT 05 — MISSING FOOTAGE (R05)
+Timeline: 00:10.17–00:16.30
+Lyrics: Tune kabhi socha na tha
+Duration: 6.133 seconds
+Emotion: waiting and reflection
+Visual: lamp under courtyard roof
+Lighting: night
+Palette: warm practical lamp in natural darkness
+Perspective: eye level from courtyard
+Movement: near stationary
+Orientation/resolution: Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.
+Save as: shot_05.mp4
+Reason: pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches
+1. courtyard lamp night
+   https://www.pexels.com/search/videos/courtyard%20lamp%20night/
+2. outdoor lamp roof
+   https://www.pexels.com/search/videos/outdoor%20lamp%20roof/
+3. warm garden light
+   https://www.pexels.com/search/videos/warm%20garden%20light/
+
+SHOT 06 — MISSING FOOTAGE (R06)
+Timeline: 00:16.30–00:20.73
+Lyrics: Toote ga dil har dafa
+Duration: 4.433 seconds
+Emotion: moving on while the feeling remains
+Visual: night road through windshield
+Lighting: night
+Palette: dark road with sparse warm lights and blue dashboard
+Perspective: inside passenger seat
+Movement: smooth vehicle motion
+Orientation/resolution: Vertical preferred, native 9:16 crop at least 1080x1920; landscape normally needs 4K. No AI, drone, time-lapse, embedded text/logos or distracting motion.
+Save as: shot_06.mp4
+Reason: pixabay: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches | coverr: 1 search attempts, 0 rejected candidates; no verified suitable candidate; 1 successful empty searches
+1. night drive windshield
+   https://www.pexels.com/search/videos/night%20drive%20windshield/
+2. car interior night road
+   https://www.pexels.com/search/videos/car%20interior%20night%20road/
+3. passenger view night
+   https://www.pexels.com/search/videos/passenger%20view%20night/

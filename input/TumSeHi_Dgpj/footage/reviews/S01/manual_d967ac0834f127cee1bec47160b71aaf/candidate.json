@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:d967ac0834f127cee1bec47160b71aaf",
+  "source_id": "manual:d967ac0834f127cee1bec47160b71aaf",
+  "provider": "manual",
+  "footage_id": "d967ac0834f127cee1bec47160b71aaf",
+  "title": "Bustling Night Street in Urban India",
+  "description": "Bustling Night Street in Urban India",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/bustling-night-street-in-urban-india-34759747/",
+  "duration": 11.233333,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Raaj Ugar",
+  "creator": {
+    "name": "Raaj Ugar"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Raaj Ugar"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_01.mp4",
+  "md5": "d967ac0834f127cee1bec47160b71aaf",
+  "sha256": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

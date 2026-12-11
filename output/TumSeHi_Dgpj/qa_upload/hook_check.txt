@@ -1,0 +1,6 @@
+TumSeHi_Dgpj_UPLOAD
+  frame0: brightness 22, contrast 19, colourfulness 34
+  motion: first 1 s 7.1%  |  first 3 s 6.1%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  FAIL: frame 0 is flat (contrast 19 < 30): reads as an empty screen
+  sheet: C:\footage-reels\output\TumSeHi_Dgpj\qa_upload\TumSeHi_Dgpj_UPLOAD_hook.jpg

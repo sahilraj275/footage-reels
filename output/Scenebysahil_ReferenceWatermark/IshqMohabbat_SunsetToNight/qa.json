@@ -1,0 +1,45 @@
+{
+  "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\IshqMohabbat_SunsetToNight\\IshqMohabbat_SunsetToNight_UPLOAD.mp4",
+  "source": "C:\\footage-reels\\output\\IshqMohabbat\\IshqMohabbat_render.mp4",
+  "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\IshqMohabbat_SunsetToNight\\IshqMohabbat_SunsetToNight_UPLOAD.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 623,
+  "duration": 20.766667,
+  "audio_hash": "SHA256=dbb7f8b11befcb5c0e00c38114d5f3181f756239b54ad25ccf36a0987f5abcc4",
+  "audio_unchanged": true,
+  "decode_passed": true,
+  "sha256": "0f362e28b7bb2bcb7dd093fd36564fad90a24f2681d9957f573002cbd483d753",
+  "source_sha256": "22797064091c8e6e785a8a9f30a8adf0cdc7fdda3997919dd511543ca5239bd0",
+  "audio_source_sha256": "44076a65f4f8629dbffa492e9f69dcb2663b901443f2db3619ece5f8596505ed",
+  "watermark": {
+    "text": "© @scenebysahil",
+    "opacity": 0.38,
+    "center": [
+      540,
+      1470
+    ],
+    "font": "segoeui.ttf",
+    "font_size": 32,
+    "color": [
+      248,
+      247,
+      243
+    ],
+    "shadow_opacity": 0.12,
+    "placement": [
+      [
+        0.0,
+        1470
+      ]
+    ]
+  },
+  "hook": "IshqMohabbat_SunsetToNight_UPLOAD\n  frame0: brightness 135, contrast 59, colourfulness 89\n  motion: first 1 s 9.2%  |  first 3 s 10.6%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\IshqMohabbat_SunsetToNight\\qa\\IshqMohabbat_SunsetToNight_UPLOAD_hook.jpg\n",
+  "timing": {
+    "audio_start_time": 0.0,
+    "audio_duration": 20.736833,
+    "start_and_duration_unchanged": true,
+    "video_duration_unchanged": true
+  }
+}

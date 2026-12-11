@@ -1,0 +1,9 @@
+{"at": "2026-12-08T14:14:29.921967+00:00", "stage": "evidence_ready", "shot_id": "S01", "candidate_id": "pixabay:216199", "folder": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S01\\pixabay_216199"}
+{"at": "2026-12-08T14:15:35.817223+00:00", "stage": "evidence_ready", "shot_id": "S03", "candidate_id": "pixabay:227567", "folder": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S03\\pixabay_227567"}
+{"at": "2026-12-08T14:15:51.347147+00:00", "stage": "evidence_ready", "shot_id": "S02", "candidate_id": "manual:c0c1df1a62db64269b6222772e9d2190", "folder": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\reviews\\S02\\manual_c0c1df1a62db64269b6222772e9d2190"}
+{"at": "2026-12-08T14:16:16.506718+00:00", "stage": "visual_evaluation", "shot_id": "S01", "candidate_id": "pixabay:216199", "status": "eligible_for_selection", "score": 94, "reasons": ["visually_reviewed_above_threshold"]}
+{"at": "2026-12-08T14:16:16.808213+00:00", "stage": "shot_approved", "shot_id": "S01", "candidate_id": "pixabay:216199", "score": 94}
+{"at": "2026-12-08T14:16:17.009972+00:00", "stage": "visual_evaluation", "shot_id": "S02", "candidate_id": "manual:c0c1df1a62db64269b6222772e9d2190", "status": "eligible_for_selection", "score": 92, "reasons": ["visually_reviewed_above_threshold"]}
+{"at": "2026-12-08T14:16:17.080252+00:00", "stage": "shot_approved", "shot_id": "S02", "candidate_id": "manual:c0c1df1a62db64269b6222772e9d2190", "score": 92}
+{"at": "2026-12-08T14:16:18.773428+00:00", "stage": "visual_evaluation", "shot_id": "S03", "candidate_id": "pixabay:227567", "status": "eligible_for_selection", "score": 92, "reasons": ["visually_reviewed_above_threshold"]}
+{"at": "2026-12-08T14:16:20.298171+00:00", "stage": "shot_approved", "shot_id": "S03", "candidate_id": "pixabay:227567", "score": 92}

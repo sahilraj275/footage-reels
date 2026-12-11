@@ -1,0 +1,51 @@
+{
+  "evidence_id": "95fc038daadbf396541f55acaffc9511892b5eee73cff027755cc09ba6400b54",
+  "clip_sha256": "f6d58051d6914404a6e60b44bfa8d30b57d2c9aec27fac9317fb07d240d81968",
+  "shot_fingerprint": "cbbee7a55a525a4a13159e7cc2088e20a6519b161ef23a61eb4e70b4b8c1f291",
+  "reviewer": "Codex actual5context/crop pairs+18ordered temporal frames per source and16final phone lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Natural small moon above real leafy branches; mild hand-held wobble, rigid leaf silhouettes and plausible moon scale. No composited giant moon or synthetic appearance in inspected samples.",
+    "reference_similarity": "Personal neighbourhood roof/street/sky world, connected to supplied reference and explicit phone-feel feedback.",
+    "emotional_relevance": "Fits the current sung phrase and private memory/restlessness arc; source chosen by user, rainy window excluded.",
+    "composition": "Actual phone typography previews checked: full small Urdu sentence through dark Roman, readable sky area, fixed watermark reserved. Moon Roman is restrained charcoal grey rather than white.",
+    "framing_motion": "Actual1080x1920portrait bytes, speed1sourcein0.15, full required duration covered. Five context/crop pairs+18motion samples actually inspected."
+  },
+  "notes": "All six user-selected clips retained. S01time-compression is an explicitly approved single-source exception; other gates and scores unchanged. Typography58px/400with fractional stroke thinning; exact screenshot font unverified, appearance matched. Sparse samples cannot certify provenance or all brief defects."
+}

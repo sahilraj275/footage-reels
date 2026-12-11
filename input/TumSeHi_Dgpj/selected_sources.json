@@ -1,0 +1,62 @@
+[
+  {
+    "shot_id": "S01",
+    "file": "shot_01.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\14736145_1080_1920_30fps.mp4",
+    "source_id": "pexels:34759747",
+    "source_url": "https://www.pexels.com/video/bustling-night-street-in-urban-india-34759747/",
+    "creator": "Raaj Ugar",
+    "what": "Bustling Night Street in Urban India",
+    "country": "Source description explicitly identifies urban India; source tags Indian Street and India Street. Exact city unverified.",
+    "native": "1080x1920 first video stream",
+    "duration": 11.233333,
+    "sha256": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+    "identity_evidence": "Actual .2s download frame visually matched to official source-page preview; not filename order.",
+    "source_preference": "library"
+  },
+  {
+    "shot_id": "S02",
+    "file": "shot_02.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\14961557_1080_1920_30fps.mp4",
+    "source_id": "pexels:35314761",
+    "source_url": "https://www.pexels.com/video/enchanting-christmas-lights-on-kolkata-streets-35314761/",
+    "creator": "Souhityo Das",
+    "what": "Enchanting Christmas Lights on Kolkata Streets",
+    "country": "Source title and description explicitly identify Kolkata; original indexed tags include India and Eastern India.",
+    "native": "1080x1920 first video stream",
+    "duration": 10.833333,
+    "sha256": "9b5c26282c0bce9baa436c11ffa75f9f2659342bd281bd2b864c58f89f8a467d",
+    "identity_evidence": "Actual .2s download frame visually matched to official source-page preview; not filename order.",
+    "source_preference": "online"
+  },
+  {
+    "shot_id": "S03",
+    "file": "shot_03.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\20700988-hd_1080_1920_60fps.mp4",
+    "source_id": "pexels:20700988",
+    "source_url": "https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/",
+    "creator": "Sphotoedit",
+    "what": "Sunset Sea View | Mumbai",
+    "country": "Source title Mumbai and description explicitly identify Mumbai's coast.",
+    "native": "1080x1920 first video stream",
+    "duration": 11.526667,
+    "sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+    "identity_evidence": "Actual .2s download frame visually matched to official source-page preview; not filename order.",
+    "source_preference": "online"
+  },
+  {
+    "shot_id": "S04",
+    "file": "shot_04.mp4",
+    "download": "C:\\Users\\shahi\\Downloads\\12527568_1080_1920_30fps.mp4",
+    "source_id": "pexels:28955423",
+    "source_url": "https://www.pexels.com/video/sunset-over-mumbai-s-iconic-coastline-28955423/",
+    "creator": "Deepti Parmar",
+    "what": "Sunset Over Mumbai's Iconic Coastline",
+    "country": "Source title and description explicitly identify Mumbai skyline/coastline; linked preview filename includes Bandra Worli Sea Link.",
+    "native": "1080x1920 first video stream",
+    "duration": 24.3,
+    "sha256": "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7",
+    "identity_evidence": "Actual .2s download frame visually matched to official source-page preview; not filename order.",
+    "source_preference": "online"
+  }
+]

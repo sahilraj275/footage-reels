@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:225b48a6606b01ebf30575bb983ddc1b",
+  "source_id": "manual:225b48a6606b01ebf30575bb983ddc1b",
+  "provider": "manual",
+  "footage_id": "225b48a6606b01ebf30575bb983ddc1b",
+  "title": "Orange clouds and setting sun above ordinary rooftops",
+  "description": "Orange clouds and setting sun above ordinary rooftops",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/stunning-urban-sunset-silhouette-video-36744509/",
+  "duration": 25.033333,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_01.mp4",
+  "md5": "225b48a6606b01ebf30575bb983ddc1b",
+  "sha256": "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

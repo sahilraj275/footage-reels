@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:282995",
+  "source_id": "pixabay:282995",
+  "provider": "pixabay",
+  "footage_id": "282995",
+  "title": "Pixabay video 282995",
+  "description": "Consider donating at buy me a coffee (https://buymeacoffee.com/mpsgroenevk) to help me grown and get access to all of my premium content.",
+  "tags": "hiking, walking, trail, man, alone, single, middle-aged, adult, human, forest, landscape, path, environment, fog, winter, frost, woodlands, wood, mist, sunbeams",
+  "preview_url": "https://cdn.pixabay.com/video/2025/06/01/282995_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2025/06/01/282995_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-282995/",
+  "duration": 14.1141,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "Matthias_Groeneveld",
+  "creator": {
+    "name": "Matthias_Groeneveld",
+    "id": 4535957
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya\\footage\\pixabay\\pixabay_282995.mp4",
+  "md5": "0bdb66602d815308ff19d25ac93c00e4",
+  "sha256": "3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465"
+}

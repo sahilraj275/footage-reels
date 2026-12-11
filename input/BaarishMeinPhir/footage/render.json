@@ -1,0 +1,198 @@
+{
+  "renderer": "C:\\footage-reels\\engine\\render_baarish.py",
+  "renderer_sha256": "100c70ff2d75bcc6bd37388c0f78de27cb8dbb48ec34a59272a00cf3bfa0040e",
+  "plan_fingerprint": "eb06397e8d6608b6c2d354cdac6b5fc06e8e1f875724854a0c710206c687703d",
+  "project": "C:\\footage-reels\\input\\BaarishMeinPhir",
+  "audio_sha256": "e231069b7537e5fb0946ff8e64c9e5e29dba1fa3afb06c356d0a8032de19a990",
+  "shots": [
+    [
+      0.0,
+      "1_thehro_rain_window.mp4",
+      7.0,
+      1.0,
+      0.5,
+      0.88
+    ],
+    [
+      3.62,
+      "2_boondon_balcony_rain.mp4",
+      7.5,
+      1.0,
+      0.5,
+      1.08
+    ],
+    [
+      7.23,
+      "3_khwahish_room_lamp.mp4",
+      2.0,
+      1.0,
+      0.5,
+      0.8
+    ],
+    [
+      14.1,
+      "4_kehdo_candle_table.mp4",
+      2.3,
+      1.0,
+      0.5,
+      0.88
+    ],
+    [
+      17.67,
+      "5_aankhon_wet_street.mp4",
+      1.0,
+      1.0,
+      0.5,
+      1.03
+    ],
+    [
+      21.31,
+      "6_saansein_curtain.mp4",
+      2.0,
+      1.0,
+      0.5,
+      1.35
+    ],
+    [
+      24.93,
+      "7_chalein_window_return.mp4",
+      3.577029,
+      1.0,
+      0.5,
+      0.88
+    ]
+  ],
+  "output": "C:\\footage-reels\\output\\BaarishMeinPhir\\BaarishMeinPhir_render.mp4",
+  "shared": {
+    "configuration_snapshot_id": "3f6bc3ff44adcef8d8a37d544077211e998d0e9288a86658953885337e6b8fdd",
+    "configuration_version": "2026-12-06.1",
+    "parameters": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "look": "moody_cinema",
+      "seeds": [
+        7
+      ],
+      "flags": {
+        "-v": [
+          "error",
+          "error",
+          "error",
+          "error"
+        ],
+        "-threads": [
+          "2",
+          "2"
+        ],
+        "-filter_threads": [
+          "1"
+        ],
+        "-map": [
+          "0:v:0",
+          "0:v",
+          "1:a"
+        ],
+        "-an": [
+          "-sn"
+        ],
+        "-sn": [
+          "-dn"
+        ],
+        "-dn": [
+          "-vf"
+        ],
+        "-f": [
+          "rawvideo",
+          "rawvideo"
+        ],
+        "-pix_fmt": [
+          "rgb24",
+          "rgb24",
+          "yuv420p"
+        ],
+        "-show_entries": [
+          "format=duration",
+          "stream=width,height"
+        ],
+        "-of": [
+          "csv=p=0",
+          "csv=p=0"
+        ],
+        "-y": [
+          "-threads"
+        ],
+        "-i": [
+          "-"
+        ],
+        "-": [
+          "-i"
+        ],
+        "-c:v": [
+          "libx264"
+        ],
+        "-crf": [
+          "15"
+        ],
+        "-preset": [
+          "slow"
+        ],
+        "-colorspace": [
+          "bt709"
+        ],
+        "-color_primaries": [
+          "bt709"
+        ],
+        "-color_trc": [
+          "bt709"
+        ],
+        "-c:a": [
+          "aac"
+        ],
+        "-b:a": [
+          "256k"
+        ],
+        "-threads:v": [
+          "2"
+        ],
+        "-select_streams": [
+          "v:0"
+        ]
+      },
+      "saved_effects": {
+        "PUSH": 0.07,
+        "SAT": {
+          "0": 1.25,
+          "6": 1.25
+        },
+        "LOOP_OUT": 0.36,
+        "LOOP_IN": 0.2
+      }
+    },
+    "runtime": {
+      "python": "3.10.7",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.2.6",
+        "Pillow": "11.1.0",
+        "opencv-python": null,
+        "opencv-python-headless": "5.0.0.93",
+        "faster-whisper": "1.2.1"
+      },
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+      "fonts": {
+        "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+        "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+        "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+      },
+      "text_browser": {
+        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+        "installed_version_directories": [
+          "158.0.4370.61"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "operation": "Lossless H264 VUI/container metadata correction",
+  "input_sha256": "3b1dd2e2c5c943968b94e3874d70324d46eb3126fd8b52c1bd92bab0e6f57a92",
+  "output_sha256": "f167b468e8e4498af00fa10ae47fa50a66a8f49c74308f8ff88deb1b44d1e379",
+  "backup": "C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\YourPath_AlreadyPlanned_LampReview_before_metadata_3b1dd2e2c5.mp4",
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-threads",
+    "2",
+    "-i",
+    "C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\YourPath_AlreadyPlanned_LampReview_render.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c",
+    "copy",
+    "-bsf:v",
+    "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "C:\\footage-reels\\output\\YourPath_AlreadyPlanned_LampReview\\YourPath_AlreadyPlanned_LampReview_metadata_fixed.mp4"
+  ]
+}

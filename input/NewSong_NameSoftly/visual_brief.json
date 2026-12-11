@@ -1,0 +1,125 @@
+{
+  "title": "Tu Mera Naam Le — Phir Se Pyaar",
+  "duration": 15.024717,
+  "previous_reel": "DonoJudeTujhsePiya_Final",
+  "status": "FINAL_AUTHORIZED_2026_12_08",
+  "analysis": {
+    "meaning": "The speaker wants to hear their name from the beloved and fall in love again, every time they see them.",
+    "context": "Tender romantic address to a beloved, not a breakup or absence story.",
+    "emotional_progression": "Soft invitation, renewed affection, an everyday view that remains beautiful, a returning refrain.",
+    "musical_intensity": "Gentle sung phrases. Existing dual-language word timings refined against 300-3000Hz energy; cuts at sustained vocal rises6.12 and11.98. No independent direct-listening claim.",
+    "atmosphere": "Warm coastal dusk; familiar, peaceful and affectionate.",
+    "story": "A seaside evening so beautiful you would happily live it again; nature-only three-shot revision.",
+    "timing_status": "Final cuts6.12/11.98 from Urdu segmentation plus measured dip/rise. Frame quantization occurs atceil(t*30).",
+    "lyrical_context": "Dual medium Hindi/Urdu transcripts agree on all three sung lines. Recording singer/version remains unverified. No new ASR needed on resume.",
+    "nostalgia": "A familiar coastal evening and footprints on the shore, a place worth revisiting.",
+    "romantic_melancholic_atmosphere": "Tender invitation addressed to a beloved; warmth and renewed affection, not heartbreak."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 6.12,
+      "lyrics": "Tu mera naam le aise ki phir se pyaar ho jaaye",
+      "emotional_intent": "soft invitation and falling in love again",
+      "scene": "wide sunset shoreline with surf, wet sand and warm clouds",
+      "lighting": "sunset",
+      "palette": "warm clouds and restrained sand reflections",
+      "perspective": "human shore-level wide view",
+      "movement": "natural surf spreading and receding",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.62
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "sunset waves wet beach",
+        "sea sunset shore",
+        "waves sand dusk"
+      ],
+      "proposed_candidate": "pixabay:216199",
+      "approval": "Explicit user final request; actual final-interval source and lyric/sequence review required",
+      "source_url": "https://pixabay.com/videos/id-216199/",
+      "source_dimensions": [
+        2160,
+        3840
+      ],
+      "proposed_source_in_point": 0.15
+    },
+    {
+      "id": "S02",
+      "start": 6.12,
+      "end": 11.98,
+      "lyrics": "Tujhe har roz dekhun aur mujhe har baar ho jaaye",
+      "emotional_intent": "a familiar view that remains beautiful",
+      "scene": "wide sunset beach with footprints, natural surf and open clouded sky",
+      "lighting": "sunset",
+      "palette": "peach sky, natural dark blue water, warm sand",
+      "perspective": "human eye-level from the beach",
+      "movement": "real shore surf",
+      "lyric_region": [
+        0.08,
+        0.1,
+        0.92,
+        0.62
+      ],
+      "source_preference": "online",
+      "search_queries": [
+        "sunset beach footprints",
+        "beach sunset waves",
+        "shore waves dusk"
+      ],
+      "proposed_candidate": "pexels:35625491",
+      "approval": "Explicit user final request; actual final-interval source and lyric/sequence review required",
+      "source_url": "https://www.pexels.com/video/serene-sunset-beach-with-waves-and-footprints-35625491/",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "proposed_source_in_point": 0.15
+    },
+    {
+      "id": "S03",
+      "start": 11.98,
+      "end": 15.024717,
+      "lyrics": "Phir se pyaar ho jaaye",
+      "emotional_intent": "warm returning refrain",
+      "scene": "small waves wash over wet sand with warm reflected sunlight",
+      "lighting": "sunset",
+      "palette": "soft amber pink sky and dark blue water",
+      "perspective": "human low shore-level view",
+      "movement": "restrained natural small waves",
+      "lyric_region": [
+        0.08,
+        0.14,
+        0.92,
+        0.55
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "sea wet sand sunset",
+        "shore waves dusk",
+        "beach sunset waves"
+      ],
+      "proposed_candidate": "pixabay:227567",
+      "approval": "Explicit user final request; actual final-interval source and lyric/sequence review required",
+      "source_url": "https://pixabay.com/videos/id-227567/",
+      "source_dimensions": [
+        2160,
+        3840
+      ],
+      "proposed_source_in_point": 0.15
+    }
+  ],
+  "orientation_requirement": {
+    "native_portrait_only": true,
+    "aspect_ratio": "9:16",
+    "minimum_width": 1080,
+    "reason": "User rejected landscape source links on2026-12-08; applies to this corrected shotlist."
+  },
+  "hook_review": "hook_comparison.json",
+  "revision_reason": "User confirmed the couple file is the highest format offered. That downloaded source is still720x1280. Retire this source and use the three already-held sharp clips, one per sung phrase; no repeated download request, source upscaling or lowered acceptance threshold.",
+  "render_authorized_in_this_update": true
+}

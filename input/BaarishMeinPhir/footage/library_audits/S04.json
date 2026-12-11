@@ -1,0 +1,52 @@
+{
+  "shot_id": "S04",
+  "shot_fingerprint": "7ed00d5e5605b6cb0a88e3e25021b2ec34af63c9edace03eb2b780a9c019d311",
+  "catalog_sha256": "3325a446ed5125692e61e9fac47ad79f68e511dc30e9b735165795903f4ae855",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "OpenAI Codex, actual library sheets plus selected interval evidence, 2026-12-06",
+  "approved_index_fingerprint": "absent",
+  "inspected_sheets": [
+    "eaf90038f9127b628ea591625d4722f4769fa75f27539f05aa2781da5d255aaf",
+    "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec",
+    "3c76612c31eb6c30e0e8c0d2cf32a2b569758ef233461554098a059cb660b08f"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "eaf90038f9127b628ea591625d4722f4769fa75f27539f05aa2781da5d255aaf"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "3c76612c31eb6c30e0e8c0d2cf32a2b569758ef233461554098a059cb660b08f"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:233390": "Contact sheet: posed commercial-looking woman/phone/candle setup; not the quiet unoccupied room/table viewpoint sought.",
+    "pixabay:215086": "Actually inspected S04 full context/crops/motion, including refreshed top-aligned renderer crop. Real table, doorway, window and hanging plants; selected, not an isolated candle.",
+    "pixabay:120944": "Contact sheet: isolated candle flame on black; reject studio/isolation look.",
+    "pixabay:192011": "Contact sheet: isolated candle on black; reject studio/isolation look.",
+    "pixabay:232937": "Contact sheet: outdoor wicker lamp against blue-hour sky; no table/room context and less direct connection to this shot.",
+    "pixabay:367164": "Contact sheet: open river/bridge at dusk, rather than a rain-covered home window. Filename is misleading.",
+    "pixabay:254617": "Contact sheet: high city overview with traffic; fails the close domestic ground-level direction.",
+    "pixabay:84910": "Contact sheet: blue glass close-up with little home context; not a night drive despite the old query name."
+  },
+  "required_candidate_ids": [
+    "pixabay:233390",
+    "pixabay:215086",
+    "pixabay:120944",
+    "pixabay:192011",
+    "pixabay:232937",
+    "pixabay:367164",
+    "pixabay:254617",
+    "pixabay:84910"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit.",
+  "coverage_reason": "Selected local candidate passes the separate actual interval/crop/motion review. No online search or false remaining-gap audit is needed. Notes explicitly distinguish contact-sheet triage from interval approval.",
+  "selected_interval_reviews": "input\\BaarishMeinPhir\\footage\\reviews\\S04"
+}

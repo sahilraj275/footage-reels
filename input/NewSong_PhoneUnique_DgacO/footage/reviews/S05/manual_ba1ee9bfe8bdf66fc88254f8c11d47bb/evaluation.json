@@ -1,0 +1,236 @@
+{
+  "candidate_id": "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+  "source_id": "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+  "shot_id": "S05",
+  "shot_fingerprint": "88f6429e34418c29c8bc29fced02a8882e81712a31d0afc6b30b9af685068383",
+  "candidate": {
+    "candidate_id": "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+    "source_id": "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+    "provider": "manual",
+    "footage_id": "ba1ee9bfe8bdf66fc88254f8c11d47bb",
+    "title": "Sunlight crossing a quiet staircase",
+    "description": "Sunlight crossing a quiet staircase",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/elegant-vintage-staircase-with-sunlit-shadows-37410234/",
+    "duration": 10.01,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "",
+    "creator": {
+      "name": ""
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": ""
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_05.mp4",
+    "md5": "ba1ee9bfe8bdf66fc88254f8c11d47bb",
+    "sha256": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "staircase",
+      "sunlight"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 9.0,
+    "visual_score": null
+  },
+  "score": 93,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_05.mp4",
+    "clip_sha256": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+    "shot_id": "S05",
+    "shot_fingerprint": "88f6429e34418c29c8bc29fced02a8882e81712a31d0afc6b30b9af685068383",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 10.01,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.15,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 2.48,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\00_context.jpg",
+        "sha256": "4a5a0f924b10e3170e6570d5eded0d76d49ef40d01de797c3ef76a0b4962e07f",
+        "time": 0.19
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\00_crop.jpg",
+        "sha256": "4a5a0f924b10e3170e6570d5eded0d76d49ef40d01de797c3ef76a0b4962e07f",
+        "time": 0.19
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\01_context.jpg",
+        "sha256": "6fb5443a2b2ab33aec7cc01eb6d49c90e38700859f838bcae39d525bdf614f6d",
+        "time": 0.7875
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\01_crop.jpg",
+        "sha256": "6fb5443a2b2ab33aec7cc01eb6d49c90e38700859f838bcae39d525bdf614f6d",
+        "time": 0.7875
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\02_context.jpg",
+        "sha256": "071eeeea2084528dddd11ecef07cb722e734645705496f9ff8da0e839e7d247f",
+        "time": 1.385
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\02_crop.jpg",
+        "sha256": "071eeeea2084528dddd11ecef07cb722e734645705496f9ff8da0e839e7d247f",
+        "time": 1.385
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\03_context.jpg",
+        "sha256": "e6b3880997c91ce477036ef329edfce832acf2f3025585f61c32ad6160ce3769",
+        "time": 1.9825
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\03_crop.jpg",
+        "sha256": "e6b3880997c91ce477036ef329edfce832acf2f3025585f61c32ad6160ce3769",
+        "time": 1.9825
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\04_context.jpg",
+        "sha256": "c7515f3f83b385ffa48410a61fb097bf0aa9b5d3826da850f1cd58ed1b389022",
+        "time": 2.58
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\04_crop.jpg",
+        "sha256": "c7515f3f83b385ffa48410a61fb097bf0aa9b5d3826da850f1cd58ed1b389022",
+        "time": 2.58
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\motion.jpg",
+      "sha256": "82571f0743d42742e79a3a5471dea65009277c261fc0424525bd7cef3d46595e",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\reviews\\S05\\manual_ba1ee9bfe8bdf66fc88254f8c11d47bb\\frames.jpg",
+      "sha256": "2f97f72c7ba4cfba6c15a7eef8476c11c6c92a1b7aba7b90ac743d80717fea7d"
+    },
+    "statistics": {
+      "luminance": 0.2228,
+      "temperature": 0.0815,
+      "clipped_white_fraction": 0.0001,
+      "lyric_region_contrast": 0.1331,
+      "lyric_edge_density": 0.0852,
+      "sampled_motion_difference": 0.0051
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "231ab678d8b2b0c29c86968f26b453fe24d9525d0595e138683a25fbe5908255"
+  },
+  "review": {
+    "evidence_id": "231ab678d8b2b0c29c86968f26b453fe24d9525d0595e138683a25fbe5908255",
+    "clip_sha256": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+    "shot_fingerprint": "88f6429e34418c29c8bc29fced02a8882e81712a31d0afc6b30b9af685068383",
+    "reviewer": "Codex actual5context/crop pairs+18ordered motion samples and final phone-size text previews",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Sunlight falls diagonally on an ornate stair rail and floor, with consistent wall lamps and doorway. Small camera breathing rather than static-image or synthetic effects. No fly-through or time-lapse seen.",
+      "reference_similarity": "Human eye-level/personal home/passenger framing, everyday physical context and natural light. Same intimacy principles as reference; fresh subjects rather than sky/roof repeats.",
+      "emotional_relevance": "Tender devotion and small details of an ordinary day, matching the Ishq bhi tu verse. All six actual sources chosen/downloaded by user.",
+      "composition": "Moved block to .53 over lit cream stair railing; previous dark-door placement rejected internally. Final positions in lyrics_layout.json/text_placement_review.json supersede initial proposed lyric-region estimate. Fine white Urdu over pinned dark Roman, watermark fixed at1470; actual21phone stills plus revised11samples checked.",
+      "framing_motion": "Actual1080x1920first video stream, sourcein.15/speed1, no loop or missing duration. Five source/crop pairs plus three six-frame motion bursts actually inspected."
+    },
+    "notes": "No exception to hard gates. Samples do not certify recording device or exhaustive provenance. Gentle real camera motion retained, no artificial shake added. Initial aa retained with full hook visible at0; full supplied audio unchanged."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  }
+}

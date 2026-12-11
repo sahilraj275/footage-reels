@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "scope": "Catch-up copy of the exact previously delivered final only; no re-encode or new upload package.",
+  "source": "C:\\footage-reels\\output\\NewSong_Clouds_Dgfqt\\TeraMeraRishta_PhoneViews_FINAL.mp4",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TeraMeraRishta_PhoneViews\\TeraMeraRishta_PhoneViews_FINAL.mp4",
+  "drive": "H:\\My Drive\\Footage Reels\\TeraMeraRishta_PhoneViews\\TeraMeraRishta_PhoneViews_FINAL.mp4",
+  "bytes": 200082183,
+  "sha256": "8cc38d01169756f317410c107d329b41e888f7cbde4cf783d533f82d1e23245c",
+  "robocopy_exit_code": 1,
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "cloud_upload_confirmed": false,
+  "existing_qa": "Technical and actual encoded visual QA passed; original opening-motion hook warning remains unchanged. No new QA approval or threshold exception claimed."
+}

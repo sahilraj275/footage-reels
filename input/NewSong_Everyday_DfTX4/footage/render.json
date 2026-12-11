@@ -1,0 +1,174 @@
+{
+  "renderer": "C:\\footage-reels\\engine\\render_saiyaara_memories.py",
+  "renderer_sha256": "dc505bc7b211f2b3d116816fa1879322fa9be69c44958eb4800e44a1645146cb",
+  "plan_fingerprint": "34671da08a079a04614ffca54f3324d672fa9add227f059a75d20f21ed3eb5eb",
+  "project": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4",
+  "audio_sha256": "77f43054542718d86f56c3603ad5c3b79b3fbe01396b8870e5844a6bccaba4e4",
+  "shots": [
+    [
+      0,
+      "01_train.mp4",
+      0.15,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      5.92,
+      "02_boats.mp4",
+      0.15,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      11.28,
+      "03_cafe.mp4",
+      0.15,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      17.48,
+      "04_chai.mp4",
+      0.15,
+      1.0,
+      0.5,
+      1.0
+    ]
+  ],
+  "output": "C:\\footage-reels\\output\\NewSong_Everyday_DfTX4\\NewSong_Everyday_DfTX4_render.mp4",
+  "shared": {
+    "configuration_snapshot_id": "e9b251c6ca0fd2f4687844869bb60b2ce2b6a1125aae925d4159a69bac68a431",
+    "configuration_version": "2026-12-08.4",
+    "parameters": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "look": "moody_cinema",
+      "seeds": [
+        7
+      ],
+      "flags": {
+        "-v": [
+          "error",
+          "error",
+          "error",
+          "error"
+        ],
+        "-threads": [
+          "2",
+          "2"
+        ],
+        "-filter_threads": [
+          "1"
+        ],
+        "-map": [
+          "0:v:0",
+          "0:v",
+          "1:a"
+        ],
+        "-an": [
+          "-sn"
+        ],
+        "-sn": [
+          "-dn"
+        ],
+        "-dn": [
+          "-vf"
+        ],
+        "-f": [
+          "rawvideo",
+          "rawvideo"
+        ],
+        "-pix_fmt": [
+          "rgb24",
+          "rgb24",
+          "yuv420p"
+        ],
+        "-show_entries": [
+          "format=duration",
+          "stream=width,height"
+        ],
+        "-of": [
+          "csv=p=0",
+          "csv=p=0"
+        ],
+        "-y": [
+          "-threads"
+        ],
+        "-i": [
+          "-"
+        ],
+        "-": [
+          "-i"
+        ],
+        "-vf": [
+          "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+        ],
+        "-c:v": [
+          "libx264"
+        ],
+        "-crf": [
+          "15"
+        ],
+        "-preset": [
+          "slow"
+        ],
+        "-colorspace": [
+          "bt709"
+        ],
+        "-color_primaries": [
+          "bt709"
+        ],
+        "-color_trc": [
+          "bt709"
+        ],
+        "-c:a": [
+          "aac"
+        ],
+        "-b:a": [
+          "256k"
+        ],
+        "-threads:v": [
+          "2"
+        ],
+        "-select_streams": [
+          "v:0"
+        ]
+      },
+      "saved_effects": {
+        "PUSH": 0.07,
+        "SAT": {},
+        "LOOP_OUT": 0.36,
+        "LOOP_IN": 0.2
+      }
+    },
+    "runtime": {
+      "python": "3.10.7",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.2.6",
+        "Pillow": "11.1.0",
+        "opencv-python": null,
+        "opencv-python-headless": "5.0.0.93",
+        "faster-whisper": "1.2.1"
+      },
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+      "fonts": {
+        "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+        "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+        "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+      },
+      "text_browser": {
+        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+        "installed_version_directories": [
+          "158.0.4370.61"
+        ]
+      }
+    }
+  }
+}

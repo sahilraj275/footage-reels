@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:6efd4be93280a2c1f0beb383ec129674",
+  "source_id": "manual:6efd4be93280a2c1f0beb383ec129674",
+  "provider": "manual",
+  "footage_id": "6efd4be93280a2c1f0beb383ec129674",
+  "title": "Pink cloud streaks above roof edges and TV aerials",
+  "description": "Pink cloud streaks above roof edges and TV aerials",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/glowing-sky-6353206/",
+  "duration": 15.9159,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_02.mp4",
+  "md5": "6efd4be93280a2c1f0beb383ec129674",
+  "sha256": "c223f01aa0c136a4aa1bddfa86792179f49913bffd2b0279b9d4a883089afb11",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

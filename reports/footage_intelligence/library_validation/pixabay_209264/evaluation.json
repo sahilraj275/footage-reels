@@ -1,0 +1,50 @@
+{
+  "candidate_id": "pixabay:209264",
+  "source_id": "pixabay:209264",
+  "shot_id": "R01",
+  "shot_fingerprint": "5385112dcb15d7fa30cbe2f8c763dc12204c3b9788542264db399042a9626b0a",
+  "candidate": {
+    "candidate_id": "pixabay:209264",
+    "source_id": "pixabay:209264",
+    "provider": "library",
+    "path": "C:\\footage-reels\\library\\moon_stars\\moon_stars_moon-night-sky_pixabay209264.mp4",
+    "md5": "b33cd42c0815f819ee5f6c27d35e70c1",
+    "width": 2160,
+    "height": 3840,
+    "duration": 5.0,
+    "tags": "moon, clouds, stars, sky, night, space, galaxy, universe, cosmos, constellation",
+    "description": "moon night sky",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "https://pixabay.com/videos/id-209264/",
+    "author": "43413641",
+    "licence": "Pixabay Content License",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "moon night sky"
+  },
+  "metadata": {
+    "status": "rejected",
+    "reasons": [
+      "prohibited_metadata:space_fantasy"
+    ],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 2160.0,
+    "query_matches": [
+      "moon",
+      "night"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 10.0,
+    "visual_score": null
+  },
+  "score": null,
+  "status": "rejected",
+  "reasons": [
+    "prohibited_metadata:space_fantasy"
+  ],
+  "profile_fingerprint": "01c5d011a1b582f5ea0842266d6081ca2262d19d26a8981427c7bebd73babea9",
+  "threshold": 80
+}

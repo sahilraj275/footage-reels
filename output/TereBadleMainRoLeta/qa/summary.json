@@ -1,0 +1,36 @@
+{
+  "video": "C:\\footage-reels\\output\\TereBadleMainRoLeta\\TereBadleMainRoLeta_render.mp4",
+  "frames": 1236,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "video_decode": "passed",
+  "audio": {
+    "source_seconds": 41.170375,
+    "rendered_seconds": 41.170375,
+    "delay_seconds": 0.0,
+    "correlation": 0.9999866668357414,
+    "gain_db": -0.004272670486735935,
+    "first_half_second_gain_db": -0.01928354418075529,
+    "last_half_second_gain_db": -0.006191028418694379
+  },
+  "hook_exit_code": 0,
+  "cut_and_loop_sheets": [
+    "C:\\footage-reels\\output\\TereBadleMainRoLeta\\qa\\cuts_loop_1.jpg",
+    "C:\\footage-reels\\output\\TereBadleMainRoLeta\\qa\\cuts_loop_2.jpg"
+  ],
+  "visual_review": "passed: encoded cut frames, opening hook and loop-return frames inspected",
+  "visual_notes": [
+    "Visible text from the first encoded frame at every cut; no black cut frames.",
+    "Full Urdu opening line readable on frame zero.",
+    "Roof crop excludes the source writing; lamp text clears the fringe.",
+    "Opening Urdu phrase and KHUSHI pair return on the final encoded frame."
+  ],
+  "hook_metrics_reported": {
+    "brightness": 44,
+    "contrast": 46,
+    "colourfulness": 37,
+    "first_second_motion_percent": 5.2,
+    "first_three_seconds_motion_percent": 5.8
+  },
+  "video_sha256": "1622a40e3711bbdaf0ef447fe6ec056623c1cde5d4edabb92181fc852d24aede"
+}

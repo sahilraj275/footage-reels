@@ -1,0 +1,51 @@
+{
+  "evidence_id": "a4d14c7ba997e7cc56f7b85634c8ccb6305c40cbc0fc138c43e2db9ebf2ad8e3",
+  "clip_sha256": "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+  "shot_fingerprint": "b30591afd420d8e160652bab9ad37ab1be1cd67d3945d17eff87c3b62f0d33f7",
+  "reviewer": "OpenAI Codex, actual vision review, 2026-12-07",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 34,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 12,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Stable domestic window frame, vase, table, outdoor trees and rainfall remain coherent across all samples.",
+    "reference_similarity": "Dark home interior and damp exterior give the intimate lived-in reference perspective.",
+    "emotional_relevance": "Dried flowers beside the wet window connect a relationship that cannot remain to a personal memory.",
+    "composition": "Use upper glazing for pairs; retain vase and chair context below without covering the fixed watermark.",
+    "framing_motion": "Small rain/foliage changes and calm framing across three bursts; no jumps, motion effects or timelapse signs. Native 1080x1920."
+  },
+  "notes": "Actually inspected all five context/crop columns and all three ordered six-frame motion bursts. Compared to shared reference overview. This is editorial evidence, not proof of provenance or an external AI detector. Final encoded typography and cuts still require QA."
+}

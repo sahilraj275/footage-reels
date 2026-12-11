@@ -1,0 +1,37 @@
+{
+  "shot_id": "S03",
+  "shot_fingerprint": "db6de1384bd13e17283701740734a44bc7d229420d5ff7df1124fb725fc1ccad",
+  "catalog_sha256": "391973960c250f485efca86f36bfe4f680335fa3c701a2461608a0b52f9be8eb",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "",
+  "approved_index_fingerprint": "eb3083d05a2dd48867cf5fd5ae3f79acba8b70b9c21205c94092cc6e2634e295",
+  "inspected_sheets": [],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "0b4b55464deeba828267af5f8eee5758916387b903a08a2152d6835da3021cae"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\sunset_sun.jpg",
+      "sha256": "57c23b2cc0dfccf7a556f8c30f78de83aec924f82c32db5b9bfe7cd6d78b0c4e"
+    }
+  ],
+  "candidates_reviewed": {},
+  "required_candidate_ids": [
+    "pixabay:140111",
+    "manual:7947b4f92d27d6caaa2164e7dae79f29",
+    "pixabay:338627",
+    "pixabay:220753",
+    "pixabay:264197",
+    "pixabay:264963",
+    "pixabay:359535",
+    "pixabay:367164"
+  ],
+  "library_sufficient": null,
+  "gap_reason": "",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

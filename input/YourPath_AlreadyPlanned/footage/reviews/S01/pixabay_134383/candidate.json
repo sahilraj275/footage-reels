@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:134383",
+  "source_id": "pixabay:134383",
+  "provider": "pixabay",
+  "footage_id": "134383",
+  "title": "Pixabay video 134383",
+  "description": "",
+  "tags": "grass, breeze, wind, autumn, forest, woods, nature",
+  "preview_url": "https://cdn.pixabay.com/video/2022/10/11/134383-759233748_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2022/10/11/134383-759233748_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-134383/",
+  "duration": 30.096667,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "OneGod_TheFather",
+  "creator": {
+    "name": "OneGod_TheFather",
+    "id": 30350591
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned\\footage\\pixabay\\pixabay_134383.mp4",
+  "md5": "600fe6f322ded8d3cb3f3195053f5365",
+  "sha256": "4000e6b92d9bbbf3475cae1784abaf336b0b4ffe3533383df437c05e6edfa37b"
+}

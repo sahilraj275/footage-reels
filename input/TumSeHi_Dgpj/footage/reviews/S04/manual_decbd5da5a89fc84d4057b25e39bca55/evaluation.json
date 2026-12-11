@@ -1,0 +1,236 @@
+{
+  "candidate_id": "manual:decbd5da5a89fc84d4057b25e39bca55",
+  "source_id": "manual:decbd5da5a89fc84d4057b25e39bca55",
+  "shot_id": "S04",
+  "shot_fingerprint": "c3bdb069e8d51153a9c43860d43007d4140d3442c24abb9fe5635b86a818a524",
+  "candidate": {
+    "candidate_id": "manual:decbd5da5a89fc84d4057b25e39bca55",
+    "source_id": "manual:decbd5da5a89fc84d4057b25e39bca55",
+    "provider": "manual",
+    "footage_id": "decbd5da5a89fc84d4057b25e39bca55",
+    "title": "Sunset Over Mumbai's Iconic Coastline",
+    "description": "Sunset Over Mumbai's Iconic Coastline",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/sunset-over-mumbai-s-iconic-coastline-28955423/",
+    "duration": 24.3,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "Deepti Parmar",
+    "creator": {
+      "name": "Deepti Parmar"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Deepti Parmar"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_04.mp4",
+    "md5": "decbd5da5a89fc84d4057b25e39bca55",
+    "sha256": "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "mumbai",
+      "sunset"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 9.0,
+    "visual_score": null
+  },
+  "score": 91,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_04.mp4",
+    "clip_sha256": "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7",
+    "shot_id": "S04",
+    "shot_fingerprint": "c3bdb069e8d51153a9c43860d43007d4140d3442c24abb9fe5635b86a818a524",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 24.3,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.3,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 17.983356,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\00_context.jpg",
+        "sha256": "4230f7401e79820dc8db4633992213892e99c0d90ab06fd846aab46d146393bb",
+        "time": 0.34
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\00_crop.jpg",
+        "sha256": "4230f7401e79820dc8db4633992213892e99c0d90ab06fd846aab46d146393bb",
+        "time": 0.34
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\01_context.jpg",
+        "sha256": "5ea21c295ec72b09a1b762b999f3be09603ffcb001c410e96583a8d8d85fdf65",
+        "time": 4.813339
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\01_crop.jpg",
+        "sha256": "5ea21c295ec72b09a1b762b999f3be09603ffcb001c410e96583a8d8d85fdf65",
+        "time": 4.813339
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\02_context.jpg",
+        "sha256": "38d2b61d7b5cd1a037a2b570d3eff7b6e10f19729999221beffdecaa9111beb1",
+        "time": 9.286678
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\02_crop.jpg",
+        "sha256": "38d2b61d7b5cd1a037a2b570d3eff7b6e10f19729999221beffdecaa9111beb1",
+        "time": 9.286678
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\03_context.jpg",
+        "sha256": "4bba8799a7ac5c09848ac75905bb6ffe54f34d39cfd916a2eb25496c7f0c23ab",
+        "time": 13.760017
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\03_crop.jpg",
+        "sha256": "4bba8799a7ac5c09848ac75905bb6ffe54f34d39cfd916a2eb25496c7f0c23ab",
+        "time": 13.760017
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\04_context.jpg",
+        "sha256": "f991d99527c7d78f85d611e7f83da4b39767a111317c95df912842c30ad67012",
+        "time": 18.233356
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\04_crop.jpg",
+        "sha256": "f991d99527c7d78f85d611e7f83da4b39767a111317c95df912842c30ad67012",
+        "time": 18.233356
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\motion.jpg",
+      "sha256": "db43c2ee94a896cf206188ca4c3f835dc9b71e438b74a4853553f40b403b3cef",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S04\\manual_decbd5da5a89fc84d4057b25e39bca55\\frames.jpg",
+      "sha256": "d16dedad18d3c73a98858abcaa7186c4734968f573308c0c2c67a7ada056dae8"
+    },
+    "statistics": {
+      "luminance": 0.4424,
+      "temperature": 0.1164,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.2737,
+      "lyric_edge_density": 0.1043,
+      "sampled_motion_difference": 0.0288
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "0e0da9d67e2a05b91c796654bda253dbd3f422cd42df0a6b2d562f36906f140b"
+  },
+  "review": {
+    "evidence_id": "0e0da9d67e2a05b91c796654bda253dbd3f422cd42df0a6b2d562f36906f140b",
+    "clip_sha256": "4589d54f2ddb6b90005e85bcb16f0e9293971094a75222accc533ceb7f1301a7",
+    "shot_fingerprint": "c3bdb069e8d51153a9c43860d43007d4140d3442c24abb9fe5635b86a818a524",
+    "reviewer": "Codex actual five context/crop pairs,18ordered motion samples and revised composed phone previews2026-12-09",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 22,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Normal-speed advancing/receding waves, foam and shoreline changes are coherent; skyline and clouds stable, slight genuine hand movement. Five pairs and18burst frames inspected.",
+      "reference_similarity": "Ground-level Mumbai shore with wet sand and ordinary small debris establishes a personal observer rather than polished aerial postcard footage.",
+      "emotional_relevance": "Warm waves and city silhouette sustain the instrumental memory and gentle romantic ending.",
+      "composition": "Initial.28text crossed skyline/sun and was rejected. Revised.18/.205text uses upper cloud space, preserving buildings, wave action and fixed watermark. Gamma1.7same as accepted prior water treatment.",
+      "framing_motion": "Native1080x1920, source.3-18.283356s at speed1. Close samples show natural wave rate, no time compression or cuts. Page-related timelapse tag did not establish actual motion; actual reviewed interval resolves this concern."
+    },
+    "notes": "Actual frame/motion-sheet inspection only; sparse-sample limitations retained. No provenance certification/full-playback claim. Final text positions checked in composed phone frames; initial plan statistics region is only a screening aid."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  }
+}

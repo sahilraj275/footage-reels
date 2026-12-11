@@ -1,0 +1,25 @@
+{
+  "video": "C:\\footage-reels\\output\\WohBaharein\\WohBaharein_render.mp4",
+  "frames": 917,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "video_decode": "passed",
+  "audio": {
+    "source_seconds": 30.5356875,
+    "rendered_seconds": 30.5356875,
+    "delay_seconds": 0.0,
+    "correlation": 0.9999929457909278,
+    "gain_db": -0.003666725996525582,
+    "first_half_second_gain_db": -0.0011916172380268494,
+    "last_half_second_gain_db": -0.002334400282206095
+  },
+  "hook_exit_code": 0,
+  "cut_and_loop_sheets": [
+    "C:\\footage-reels\\output\\WohBaharein\\qa\\cuts_loop_1.jpg",
+    "C:\\footage-reels\\output\\WohBaharein\\qa\\cuts_loop_2.jpg"
+  ],
+  "visual_review": "passed: encoded opening, five cuts at adjacent frames, and closing loop samples inspected; readable Urdu, clear subjects, correct clip changes and opening words return",
+  "sha256": "698dffcfd04dc6e03ef316555300c053fffcbaafa5b9e4a46b79fafc37f4a5a5",
+  "bytes": 133644431,
+  "source_audio_sha256": "8abf7f68d7fb99e18e6b666e7cb12d78740f8c543c0ffdf4f361f184809f4442"
+}

@@ -1,0 +1,480 @@
+[
+  [
+    0,
+    3.84,
+    [
+      {
+        "kind": "urp",
+        "text": "کیا یہ ممکن ہے کبھی",
+        "cx": 0.5,
+        "cy": 0.43,
+        "size": 64,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "KYA",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 0,
+        "end": 0.72,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "YEH",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 0.72,
+        "end": 0.94,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MUMKIN",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 0.94,
+        "end": 1.98,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HAI",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 1.98,
+        "end": 2.5,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KABHI",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 2.5,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    3.84,
+    7.5,
+    [
+      {
+        "kind": "urp",
+        "text": "تم میرے ہو پاؤ گے",
+        "cx": 0.5,
+        "cy": 0.43,
+        "size": 64,
+        "on": 3.84,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TUM",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 3.84,
+        "end": 4.34,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MERE",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 4.34,
+        "end": 5.08,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HO",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 5.08,
+        "end": 5.8,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "PAAOGE",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 5.8,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    7.5,
+    11.42,
+    [
+      {
+        "kind": "urp",
+        "text": "میں یہ بانہیں کھول دوں گا",
+        "cx": 0.5,
+        "cy": 0.43,
+        "size": 64,
+        "on": 7.5,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MAIN",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 7.5,
+        "end": 8.1,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "YEH",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 8.1,
+        "end": 8.34,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "BAAHEIN",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 8.34,
+        "end": 9.52,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KHOL",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 9.52,
+        "end": 10.22,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DOONGA",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 10.22,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    11.42,
+    15.08,
+    [
+      {
+        "kind": "urp",
+        "text": "تم گلے لگ جاؤ گے",
+        "cx": 0.5,
+        "cy": 0.43,
+        "size": 64,
+        "on": 11.42,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TUM",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 11.42,
+        "end": 11.88,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "GALE",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 11.88,
+        "end": 12.68,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "LAG",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 12.68,
+        "end": 13.18,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "JAAOGE",
+        "cx": 0.5,
+        "cy": 0.455,
+        "size": 210,
+        "on": 13.18,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    15.08,
+    18.82,
+    [
+      {
+        "kind": "urp",
+        "text": "جس طرح امید سے",
+        "cx": 0.5,
+        "cy": 0.15,
+        "size": 64,
+        "on": 15.08,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "JIS",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 15.08,
+        "end": 15.72,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TARAH",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 15.72,
+        "end": 16.4,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "UMMEED",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 16.4,
+        "end": 17.64,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SE",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 17.64,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    18.82,
+    22.64,
+    [
+      {
+        "kind": "urp",
+        "text": "دیکھتا ہوں میں تمہیں",
+        "cx": 0.5,
+        "cy": 0.15,
+        "size": 64,
+        "on": 18.82,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "DEKHTA",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 18.82,
+        "end": 20.36,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HOON",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 20.36,
+        "end": 20.84,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MAIN",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 20.84,
+        "end": 21.32,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TUMHEIN",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 21.32,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    22.64,
+    26.4,
+    [
+      {
+        "kind": "urp",
+        "text": "تم مجھے بھی اُس نظر سے",
+        "cx": 0.5,
+        "cy": 0.15,
+        "size": 64,
+        "on": 22.64,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TUM",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 22.64,
+        "end": 23.2,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MUJHE",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 23.2,
+        "end": 23.9,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "BHI",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 23.9,
+        "end": 24.56,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "US",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 24.56,
+        "end": 25.02,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "NAZAR",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 25.02,
+        "end": 25.66,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SE",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 25.66,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    26.4,
+    null,
+    [
+      {
+        "kind": "urp",
+        "text": "دیکھنے لگ جاؤ گے",
+        "cx": 0.5,
+        "cy": 0.15,
+        "size": 64,
+        "on": 26.4,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "DEKHNE",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 26.4,
+        "end": 27.58,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "LAG",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 27.58,
+        "end": 28.2,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "JAAOGE",
+        "cx": 0.5,
+        "cy": 0.175,
+        "size": 210,
+        "on": 28.2,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ]
+]

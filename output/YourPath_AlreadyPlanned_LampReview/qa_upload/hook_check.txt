@@ -1,0 +1,6 @@
+YourPath_StopStressing_UPLOAD
+  frame0: brightness 27, contrast 32, colourfulness 22
+  motion: first 1 s 3.2%  |  first 3 s 3.1%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  FAIL: frame 0 is dull (colourfulness 22 < 25)
+  sheet: C:\footage-reels\output\YourPath_AlreadyPlanned_LampReview\qa_upload\YourPath_StopStressing_UPLOAD_hook.jpg

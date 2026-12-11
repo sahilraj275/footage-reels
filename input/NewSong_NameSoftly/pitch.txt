@@ -1,0 +1,23 @@
+TU MERA NAAM LE / PHIR SE PYAAR — FINAL THREE PORTRAIT SHOTS
+2026-12-08 | user: make the final video
+Full supplied audio15.024717s,451frames1080x1920/30
+
+0.00-6.12 | Tu mera naam le aise ki phir se pyaar ho jaaye
+Golden sunset/shore/surf:Pixabay216199, native2160x3840, source0.15-6.27
+6.12-11.98 | Tujhe har roz dekhun aur mujhe har baar ho jaaye
+Clouded sunset beach/footprints:Pexels35625491, actual1080x1920, source0.15-6.01
+11.98-15.024717 | Phir se pyaar ho jaaye
+Warm reflected sunlight/small surf:Pixabay227567, native2160x3840, source0.15-3.194717
+
+Exact selected originals preserved;2library+1fresh, speed1, no source looping.
+Actual five context/crop pairs+18ordered motion samples per source inspected;
+formal sources94/92/92and actual sequence passed.17phone lyric stills checked.
+Existing moody_cinema, standard7percent push, grey Roman Bebas/white shaped Urdu
+phrases, background-responsive word Urdu, fixed watermark, full audio retained.
+FINAL LOCAL QA PASSED: output/NewSong_NameSoftly/TuMeraNaamLe_DarkRoman_FINAL.mp4
+Full decode/audio/BT709/hook and actual encoded phone/motion/cut/loop review passed.
+No delivery pack, Drive sync or cleanup requested/performed.
+Prior proposal states preserved in archive/. Retired720p couple needs no retry.
+Recording singer/version remains unverified.
+
+2026-12-08 correction: dark RomanRGB28/26/26at0.72locked, white Urdu, closing block moved down0.205height to bright wet sand. V1light Roman rejected; same3sources/full audio, actual encoded contrast QA passed.

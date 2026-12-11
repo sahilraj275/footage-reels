@@ -1,0 +1,33 @@
+KYA YEH MUMKIN HAI ? working lyric title; exact song/performer/version unverified
+Full audio 29.653288 seconds, preserved as song.mp3.
+Look outward with hope, travel quietly, watch light on water, settle into a peaceful horizon.
+
+S01 0.00-7.28s: Kya yeh mumkin hai kabhi tum mere ho paaoge
+Small birds around a boat, warm sun and its reflection on a hazy river
+https://www.pexels.com/video/tranquil-boat-ride-at-sunrise-on-river-34765509/
+native portrait 9:16, [1080, 1920], page 21s. Clip page tags Ganga/Banaras/Varanasi/Ganges River; exact stretch unverified
+Birds and distant people around boat beneath warm sun; broad upper sky. Boat lettering visible: exact crop/interval must avoid distracting readable signage.
+online; full interval review pending.
+
+S02 7.28-14.90s: Main yeh baahein khol doonga tum gale lag jaaoge
+Soft peach sky and water behind silhouetted train-side railing
+https://www.pexels.com/video/sunset-captured-from-train-in-mumbai-18294277/
+native portrait 9:16, [1080, 1920], page 30s. Page title explicitly Mumbai; Marine Drive Mumbai tags
+Personal passenger perspective like reference railing shot; foreground may sweep quickly, so full-motion review must check distraction.
+online; full interval review pending.
+
+S03 14.90-22.64s: Jis tarah ummeed se dekhta hoon main tumhe
+Sun and a shimmering path of light on gentle shore waves
+https://www.pexels.com/video/serene-sunset-over-gentle-ocean-waves-35462024/
+native portrait 9:16, [1080, 1920], page 12s. Clip page Goa Beach and Goa Beaches tags (not creator residence); exact beach unverified
+Wide shore view with warm pale sky, small horizon boats and reflection. Avoid bright sun/reflection for lyrics.
+online; full interval review pending.
+
+S04 22.64-29.65s: Tum mujhe bhi us nazar se dekhne lag jaaoge
+Small low sun above calm sea and a distant shoreline
+https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/
+native portrait 9:16 (source page); existing library file 1080x1920, [2160, 3840], page 11s. Page title Mumbai and description Mumbai coast
+Actual library frame at2s inspected: subdued peach hazy sky, tiny sun, natural-textured sea; restrained closer.
+library; full interval review pending.
+
+All timings provisional. No render/source approval.

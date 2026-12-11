@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TuBhiTadpe_NightLights",
+  "drive": "H:\\My Drive\\Footage Reels\\TuBhiTadpe_NightLights",
+  "files": [
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1857,
+      "sha256": "8d699f8a6f6b0c05a4afdb784217fbef87e8fbf2e48bb317bb0d43e71a4ae3f6"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1820,
+      "sha256": "608c095ca3a357024dc6fb81a96d09f58e3f06ee88d1ab4942c9b07062659f84"
+    },
+    {
+      "file": "TuBhiTadpe_cover1_bonfire.jpg",
+      "bytes": 325512,
+      "sha256": "2de61d73150a7aabbeb9e73a86a8b64b1db9f3d47283225432898b12cdcda030"
+    },
+    {
+      "file": "TuBhiTadpe_cover2_lamp_DIL.jpg",
+      "bytes": 173574,
+      "sha256": "aff1416f41eec3c471fdb52d3227f5ea50cb3a01ce0496e7219ca42123afae28"
+    },
+    {
+      "file": "TuBhiTadpe_NightLights_UPLOAD.mp4",
+      "bytes": 19332441,
+      "sha256": "af484f4511ed55580fbf17362955c168e077a4716ada64a6f572745a6231d6cc"
+    }
+  ],
+  "robocopy_exit_code": 1,
+  "audio": "AAC payload copied byte-for-byte from checked master",
+  "cloud_upload_confirmed": false,
+  "cloud_note": "SHA256-verified mounted Drive-folder copies; independent cloud upload completion not available from this check.",
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED"
+}

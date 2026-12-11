@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:217947",
+  "source_id": "pixabay:217947",
+  "provider": "pixabay",
+  "footage_id": "217947",
+  "title": "Pixabay video 217947",
+  "description": "",
+  "tags": "grass, field, plants, meadow, lush, green, foliage, outdoor, growth, vegetation, countryside, tranquility, summer, sunlight, breeze, rural, scenic, peaceful, windy, wind, cinematic, blade of grass, nature",
+  "preview_url": "https://cdn.pixabay.com/video/2024/06/23/217947_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2024/06/23/217947_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-217947/",
+  "duration": 72.105367,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "YanaHD",
+  "creator": {
+    "name": "YanaHD",
+    "id": 13823158
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\YourPath_AlreadyPlanned\\footage\\pixabay\\pixabay_217947.mp4",
+  "md5": "cb8496adf1402e8cb77d841836f236c7",
+  "sha256": "10258a7b870e06268021bba502484ec3fe5fce09443c2704dfd488c5e7aa9921"
+}

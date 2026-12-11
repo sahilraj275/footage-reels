@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "sources": [
+    {
+      "shot": "S01",
+      "start": 0,
+      "end": 6.12,
+      "source_id": "pixabay:216199",
+      "public_source_url": "https://pixabay.com/videos/id-216199/",
+      "source_path": "C:\\footage-reels\\library\\rain_water\\rain_water_sunset-sea_pixabay216199.mp4",
+      "source_sha256": "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native portrait9:16",
+      "source_in": 0.15,
+      "source_end": 6.2700000000000005,
+      "speed": 1.0,
+      "score": 94,
+      "evidence_id": "97f1e0814539e1c2751f8bf919eb39966c46a37482bb25cb2e0cc0572c460a03",
+      "creator": "suniljoseph",
+      "license": "Pixabay Content License"
+    },
+    {
+      "shot": "S02",
+      "start": 6.12,
+      "end": 11.98,
+      "source_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+      "public_source_url": "https://www.pexels.com/video/serene-sunset-beach-with-waves-and-footprints-35625491/",
+      "source_path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\manual\\shot_02.mp4",
+      "source_sha256": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native portrait9:16",
+      "source_in": 0.15,
+      "source_end": 6.010000000000001,
+      "speed": 1.0,
+      "score": 92,
+      "evidence_id": "002d34e84903f759332e1d6727bde8409aed9ad268309c67268754aada336d62",
+      "creator": "unverified",
+      "license": "Pexels License"
+    },
+    {
+      "shot": "S03",
+      "start": 11.98,
+      "end": 15.024717,
+      "source_id": "pixabay:227567",
+      "public_source_url": "https://pixabay.com/videos/id-227567/",
+      "source_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_door-light_pixabay227567.mp4",
+      "source_sha256": "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native portrait9:16",
+      "source_in": 0.15,
+      "source_end": 3.194717,
+      "speed": 1.0,
+      "score": 92,
+      "evidence_id": "cbc50077bf62fc8f8ade4392981f72c8193cb62809898c81885d0fd1434ef6ac",
+      "creator": "TatianaTz",
+      "license": "Pixabay Content License"
+    }
+  ],
+  "provenance_note": "Pexels selected page35625491visually matches downloaded asset15097174; original filename mismatch retained in download_intake.json. Sparse visual review is not provenance certification. All sources user-supplied or pre-existing library, no new network download."
+}

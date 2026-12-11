@@ -1,0 +1,241 @@
+{
+  "candidate_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+  "source_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+  "shot_id": "S03",
+  "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+  "candidate": {
+    "candidate_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+    "source_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+    "provider": "manual",
+    "footage_id": "01c7b933c4ab567dae4a73abd875a1c2",
+    "title": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+    "description": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+    "duration": 19.633333,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "Surya Selvi",
+    "creator": {
+      "name": "Surya Selvi"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Surya Selvi"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_03.mp4",
+    "md5": "01c7b933c4ab567dae4a73abd875a1c2",
+    "sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "cafe",
+      "mumbai",
+      "rain"
+    ],
+    "personal_context": [
+      "table"
+    ],
+    "retrieval_priority": 15.0,
+    "visual_score": null
+  },
+  "score": 93,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_03.mp4",
+    "clip_sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+    "shot_id": "S03",
+    "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 19.633333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.15,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 6.2,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\00_context.jpg",
+        "sha256": "2035d4546e505d72f5976298ca03de3c7ba2ed4e0a0e28c3176b2a4f72725410",
+        "time": 0.19
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\00_crop.jpg",
+        "sha256": "2035d4546e505d72f5976298ca03de3c7ba2ed4e0a0e28c3176b2a4f72725410",
+        "time": 0.19
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\01_context.jpg",
+        "sha256": "f4b9799a54ca20b58a319e2259e32406c8fae226a15f5e81a79bc55f8a8ea33a",
+        "time": 1.7175
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\01_crop.jpg",
+        "sha256": "f4b9799a54ca20b58a319e2259e32406c8fae226a15f5e81a79bc55f8a8ea33a",
+        "time": 1.7175
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\02_context.jpg",
+        "sha256": "cc80a2978b5d21ec05217e1e56be2b7ae993e2d23d085b5c20a90d0de8bdb438",
+        "time": 3.245
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\02_crop.jpg",
+        "sha256": "cc80a2978b5d21ec05217e1e56be2b7ae993e2d23d085b5c20a90d0de8bdb438",
+        "time": 3.245
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\03_context.jpg",
+        "sha256": "fc5cb7e379ca198f6df505db016d360ba1e496037d7f57238427ba0f6643a72a",
+        "time": 4.7725
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\03_crop.jpg",
+        "sha256": "fc5cb7e379ca198f6df505db016d360ba1e496037d7f57238427ba0f6643a72a",
+        "time": 4.7725
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\04_context.jpg",
+        "sha256": "d8c44a09adb7c16f2f05901708d97e70b5b3e1bbe8ea743db265c2d2e9d9e411",
+        "time": 6.3
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\04_crop.jpg",
+        "sha256": "d8c44a09adb7c16f2f05901708d97e70b5b3e1bbe8ea743db265c2d2e9d9e411",
+        "time": 6.3
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\motion.jpg",
+      "sha256": "ec1584c0ed4e3306f7e7fef45d9ec13197139e30df94cdf0d5f018449b6e4bf9",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\frames.jpg",
+      "sha256": "980d6acba38d2dde6a6ca7d0c2464ad7391aaf714919cb3eb2c85be3116466fd"
+    },
+    "statistics": {
+      "luminance": 0.1715,
+      "temperature": 0.0598,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1173,
+      "lyric_edge_density": 0.1944,
+      "sampled_motion_difference": 0.0047
+    },
+    "warnings": [
+      "Busy proposed lyric region; inspect readability"
+    ],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "4d11db3af1ae45a60a77e8791c94aff8472debca45ab5c6d29f593db4b2d6fde"
+  },
+  "review": {
+    "evidence_id": "4d11db3af1ae45a60a77e8791c94aff8472debca45ab5c6d29f593db4b2d6fde",
+    "clip_sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+    "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+    "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Crockery, window grid, wet street and scooter remain solid while real umbrellas/pedestrians pass.",
+      "reference_similarity": "Casual seated table viewpoint inside an ordinary cafe, with weather/street context.",
+      "emotional_relevance": "Rain seen from indoors evokes opening old memories during Beete dinon.",
+      "composition": "Fine white Urdu/red Roman over darker window scene; no source crop, no band. Real-world storefront writing is part of the filmed street, not an embedded caption or watermark.",
+      "framing_motion": "Five full/crop pairs and eighteen motion samples: small real people/umbrella changes outside; mostly steady framing. No camera-shake simulation."
+    },
+    "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "evidence_id": "cf62f641e8b7939af476476f52084f65c5ba50928097b8e656f2d5560f35731c",
+  "clip_sha256": "c101aa89282ca1a6c6aac744841813ad2707e49ac9d6394b14ee3d81f229984a",
+  "shot_fingerprint": "4cd3e3a4780006315e082de8b1771ee3b5ff54a95d7a492e792afc1a67f0dcb3",
+  "reviewer": "OpenAI Codex, actual vision review, 2026-12-07",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 34,
+    "reference_similarity": 24,
+    "emotional_relevance": 15,
+    "composition": 12,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Rain-streaked train window bars, wet tracks, signals and passing practical lights stay physically coherent.",
+    "reference_similarity": "Passenger viewpoint and imperfect wet metal strongly match the reference vehicle context.",
+    "emotional_relevance": "Directly supports the unfinished shared journey, with personal travel rather than an aerial establishing view.",
+    "composition": "Window bars are busy; use lower darker track area for fixed white Urdu with Roman changes. Distant ordinary sign is not legibly distracting in the viewed crop.",
+    "framing_motion": "Natural passenger movement and lights pass progressively through all three bursts; source remains sharp enough at native 1080x1920."
+  },
+  "notes": "Actually inspected all five context/crop columns and all three ordered six-frame motion bursts. Compared to shared reference overview. This is editorial evidence, not proof of provenance or an external AI detector. Final encoded typography and cuts still require QA."
+}

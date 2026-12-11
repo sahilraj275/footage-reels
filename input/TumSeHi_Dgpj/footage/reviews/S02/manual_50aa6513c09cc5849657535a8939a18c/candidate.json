@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:50aa6513c09cc5849657535a8939a18c",
+  "source_id": "manual:50aa6513c09cc5849657535a8939a18c",
+  "provider": "manual",
+  "footage_id": "50aa6513c09cc5849657535a8939a18c",
+  "title": "Enchanting Christmas Lights on Kolkata Streets",
+  "description": "Enchanting Christmas Lights on Kolkata Streets",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/enchanting-christmas-lights-on-kolkata-streets-35314761/",
+  "duration": 10.833333,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Souhityo Das",
+  "creator": {
+    "name": "Souhityo Das"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Souhityo Das"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_02.mp4",
+  "md5": "50aa6513c09cc5849657535a8939a18c",
+  "sha256": "9b5c26282c0bce9baa436c11ffa75f9f2659342bd281bd2b864c58f89f8a467d",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

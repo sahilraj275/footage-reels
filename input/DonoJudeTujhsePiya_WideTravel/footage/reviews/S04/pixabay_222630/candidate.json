@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:222630",
+  "source_id": "pixabay:222630",
+  "provider": "pixabay",
+  "footage_id": "222630",
+  "title": "Pixabay video 222630",
+  "description": "",
+  "tags": "mountains, land, sky, grass, environment, clouds, green, cloudy, atmosphere, highlands, scenery, scotland, nature, landscape",
+  "preview_url": "https://cdn.pixabay.com/video/2024/07/23/222630_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2024/07/23/222630_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-222630/",
+  "duration": 11.166667,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "NT_BIH",
+  "creator": {
+    "name": "NT_BIH",
+    "id": 45014107
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_222630.mp4",
+  "md5": "97d01d687fb3908f41257ec0ecbee6fd",
+  "sha256": "ba97000b3b077180711809337944a71108a445431668db2a73b06345c2a45456"
+}

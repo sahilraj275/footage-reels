@@ -1,0 +1,97 @@
+[
+  {
+    "provider": "pixabay",
+    "status": "success",
+    "results": 30,
+    "fields": [
+      "acceptance_reason",
+      "ai_flag",
+      "attribution_requirements",
+      "author",
+      "candidate_id",
+      "creator",
+      "description",
+      "download_url",
+      "duration",
+      "footage_id",
+      "height",
+      "licence",
+      "license_info",
+      "orientation",
+      "preview_url",
+      "prior_reels",
+      "provider",
+      "quality_score",
+      "rejection_reason",
+      "source_id",
+      "source_url",
+      "tags",
+      "title",
+      "visual_verification_status",
+      "watermarked",
+      "width"
+    ],
+    "samples": [
+      {
+        "id": "pixabay:28236",
+        "width": 1920,
+        "height": 1080,
+        "seconds": 15.0,
+        "ai_flag": false,
+        "premium": null,
+        "has_download_url": true,
+        "has_preview_url": true,
+        "source_url": "https://pixabay.com/videos/id-28236/"
+      },
+      {
+        "id": "pixabay:11722",
+        "width": 1920,
+        "height": 1080,
+        "seconds": 33.0,
+        "ai_flag": false,
+        "premium": null,
+        "has_download_url": true,
+        "has_preview_url": true,
+        "source_url": "https://pixabay.com/videos/id-11722/"
+      }
+    ]
+  },
+  {
+    "provider": "coverr",
+    "status": "success",
+    "results": 0,
+    "fields": [],
+    "samples": []
+  },
+  {
+    "provider": "coverr",
+    "query": "night",
+    "orientation": "any",
+    "status": "success",
+    "results": 30,
+    "samples": [
+      {
+        "id": "coverr:f7eTFXQbvz",
+        "width": 1920,
+        "height": 1080,
+        "seconds": 26.28,
+        "ai_flag": false,
+        "premium": false,
+        "has_download_url": true,
+        "has_preview_url": true,
+        "source_url": "https://coverr.co/videos/a-city-at-night-f7etfxqbvz"
+      },
+      {
+        "id": "coverr:J3yrAYllJn",
+        "width": 1920,
+        "height": 1080,
+        "seconds": 10.01,
+        "ai_flag": false,
+        "premium": false,
+        "has_download_url": true,
+        "has_preview_url": true,
+        "source_url": "https://coverr.co/videos/piccadilly-circus-j3yraylljn"
+      }
+    ]
+  }
+]

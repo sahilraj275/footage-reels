@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-09",
+  "status": "SHORTLIST_ONLY",
+  "request": "Find suitable shots for newest downloaded audio and provide links; no new build requested.",
+  "audio": {
+    "path": "input/TumSeHi_Dgpj/song.mp3",
+    "original": "C:/Users/shahi/Downloads/tum-se-hi-viewverse-tumsehi-tumsehidinhotahai-mo-DgpjJ8FOSKC.mp3",
+    "duration": 35.783356,
+    "sha256": "8b4c5f7d47df16713567463ba3c04e8ebc014b2281f8daa3e7351c69c6c2e601"
+  },
+  "analysis": {
+    "evidence": "Offline medium Hindi and Urdu ASR plus published Tum Se Hi lyric reference. No direct-listening claim.",
+    "first_phrase": "Shor mein khamoshi hai / Thodi si behoshi hai / Tum se hi, tum se hi",
+    "first_phrase_interval": [
+      0,
+      11.38
+    ],
+    "mood": "Romantic absorption: the remembered person makes noise feel quiet and the ordinary city feel intimate.",
+    "story": "An ordinary evening street opens into a quieter waterfront memory.",
+    "recording_credit": "UNVERIFIED performer/version; original-song identity does not authenticate this downloaded recording.",
+    "remaining_audio": "ASR gives no reliable sung continuation after 11.38s; the 30.3-33.16s result is incoherent and is not accepted as lyrics. Further listening/timing required if a final is requested.",
+    "lyric_reference": "https://www.lyricdown.com/lrc/irshad-kamil-mohit-chauhan-pritam-tum-se-hi-16854217"
+  },
+  "previous_reel": "JabChaliSardHawa",
+  "excluded_consecutive_ids": [
+    "35010963",
+    "40316687",
+    "29284005",
+    "35622767"
+  ],
+  "source_mix": {
+    "library_catalog_count": 254,
+    "inventory_sha256": "8b98dfe5964e47a939e84675ec0e3c0222e85a241f787c5af1ecdbc4c4965572",
+    "proposed_library_shots": 1,
+    "proposed_online_shots": 3,
+    "audit": "Primary reference overview plus lamps_lights and night_road_city library sheets inspected. One supported Indian night street fits; no forced lamp/fire reuse with weak country evidence. Source page 34759747 is saved under legacy file ID14744463 in catalog; preserve existing bytes and prior identity evidence."
+  },
+  "provider_search": "search/provider_search.json: six scoped Pixabay searches followed by six Coverr searches through implemented clients/cache/quota. Portrait Pixabay hits lacked clip-specific India evidence or had foreign tags; Coverr returned five empty queries and one nonmatching result. No provider/threshold changes.",
+  "opening_review": {
+    "status": "PROVISIONAL_STILL_COMPARISON_ONLY",
+    "compared": [
+      "34759747: strongest dark mid-frame lyric space and everyday trees/autos context.",
+      "35314761: brightest immediate street energy but decorative lights/headlights compete with words.",
+      "28955423: attractive gold shore, brighter sky and motion mode unresolved.",
+      "20700988: gentle hazy water, better quiet closer than immediate opening hook."
+    ],
+    "recommended": "34759747",
+    "source_in": null,
+    "next": "Compare actual downloaded intervals and composed phone previews before freezing any opener/order."
+  },
+  "sources": [
+    {
+      "id": "34759747",
+      "title": "Bustling Night Street in Urban India",
+      "slug": "bustling-night-street-in-urban-india",
+      "page_seconds": 11,
+      "fps": 30,
+      "creator": "Raaj Ugar",
+      "source_preference": "library",
+      "library_path": "library/night_road_city/night_road_city_night-street_pexels14744463.mp4",
+      "country_evidence": "Source description explicitly identifies urban India; source tags Indian Street and India Street. Exact city unverified.",
+      "preview": "https://images.pexels.com/videos/34759747/pexels-photo-34759747.jpeg",
+      "observations": "Dark tree canopy and street seen at ordinary eye level; autos and scooter low in frame, warm streetlight on leaves. Best dark lyric space among these stills. Forward movement suggested by framing must be checked in actual file.",
+      "role": "Provisional opener; existing library reuse from AashiqDil/TuBhiTadpe, not the immediately preceding reel.",
+      "source_url": "https://www.pexels.com/video/bustling-night-street-in-urban-india-34759747/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native portrait 9:16 (source-page metadata)",
+      "status": "SHORTLIST_ONLY",
+      "score": null,
+      "motion_review": "UNVERIFIED for this project; linked still inspected, not full-motion approval",
+      "source_in": null,
+      "local_preview": "search/34759747.jpg"
+    },
+    {
+      "id": "35314761",
+      "title": "Enchanting Christmas Lights on Kolkata Streets",
+      "slug": "enchanting-christmas-lights-on-kolkata-streets",
+      "page_seconds": 10,
+      "fps": 30,
+      "creator": "Souhityo Das",
+      "source_preference": "online",
+      "country_evidence": "Source title and description explicitly identify Kolkata; original indexed tags include India and Eastern India.",
+      "preview": "https://images.pexels.com/videos/35314761/beautiful-streets-beautiful-winter-christmas-2025-christmas-ambiance-35314761.jpeg",
+      "observations": "Street-level view under hanging star/string lights; scooter and headlights below. Everyday viewpoint with some dark road space, but cool purple lights and bright decorations can compete with lyrics. Conditional on phone-text and full-motion review.",
+      "role": "Fresh street-light scene; warmer emotional bridge from everyday city noise.",
+      "source_url": "https://www.pexels.com/video/enchanting-christmas-lights-on-kolkata-streets-35314761/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native portrait 9:16 (source-page metadata)",
+      "status": "SHORTLIST_ONLY",
+      "score": null,
+      "motion_review": "UNVERIFIED for this project; linked still inspected, not full-motion approval",
+      "source_in": null,
+      "local_preview": "search/35314761.jpg"
+    },
+    {
+      "id": "28955423",
+      "title": "Sunset Over Mumbai's Iconic Coastline",
+      "slug": "sunset-over-mumbai-s-iconic-coastline",
+      "page_seconds": 24,
+      "fps": 30,
+      "creator": "Deepti Parmar",
+      "source_preference": "online",
+      "country_evidence": "Source title and description explicitly identify Mumbai skyline/coastline; linked preview filename includes Bandra Worli Sea Link.",
+      "preview": "https://images.pexels.com/videos/28955423/bandra-worli-sea-link-beach-beach-sunset-cityscape-28955423.jpeg",
+      "observations": "Ground-level shore viewpoint, small wave, wet sand and city silhouette, gold cloud opening. Ordinary shore context is stronger than a glossy aerial. Bright sky needs composed lyric review. Related tags include timelapse, so genuine real-time motion must be verified, not assumed.",
+      "role": "Fresh city-to-water transition; use only if actual motion is real-time and natural.",
+      "source_url": "https://www.pexels.com/video/sunset-over-mumbai-s-iconic-coastline-28955423/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native portrait 9:16 (source-page metadata)",
+      "status": "SHORTLIST_ONLY",
+      "score": null,
+      "motion_review": "UNVERIFIED for this project; linked still inspected, not full-motion approval",
+      "source_in": null,
+      "local_preview": "search/28955423.jpg"
+    },
+    {
+      "id": "20700988",
+      "title": "Sunset Sea View | Mumbai",
+      "slug": "sunset-sea-view-mumbai",
+      "page_seconds": 11,
+      "fps": 59.94,
+      "creator": "Sphotoedit",
+      "source_preference": "online",
+      "country_evidence": "Source title Mumbai and description explicitly identify Mumbai's coast.",
+      "preview": "https://images.pexels.com/videos/20700988/above-sea-beach-bharat-gateway-of-india-20700988.jpeg",
+      "observations": "Hazy small red sun, subdued distant horizon and textured sea seen from shore. Quiet open-water closer; bright upper sky and lack of dark mid-band need actual red/white lyric preview. Not a lone-boat shot and not claimed as one.",
+      "role": "Fresh quiet closer, or alternative to the other waterfront scene if two sea views feel repetitive.",
+      "source_url": "https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native portrait 9:16 (source-page metadata)",
+      "status": "SHORTLIST_ONLY",
+      "score": null,
+      "motion_review": "UNVERIFIED for this project; linked still inspected, not full-motion approval",
+      "source_in": null,
+      "local_preview": "search/20700988.jpg"
+    }
+  ],
+  "novelty": {
+    "35314761": {
+      "catalog_matches": [],
+      "saved_shortlist_or_selection_matches": []
+    },
+    "28955423": {
+      "catalog_matches": [],
+      "saved_shortlist_or_selection_matches": []
+    },
+    "20700988": {
+      "catalog_matches": [],
+      "saved_shortlist_or_selection_matches": []
+    }
+  },
+  "preview": "search/shortlist_preview.jpg",
+  "next_action": "User can download the three fresh Pexels source files from these exact source pages. If final build is requested, preserve approved choices, verify file identity/native dimensions, full motion/real-time footage, India evidence, lyrics/tail and composed red Roman + white Urdu phone readability before initializing/freezing/rendering. Follow saved upload-only export policy and automatic delivery after QA.",
+  "performed": "Search, source-page metadata verification, linked-still visual comparison and shared handoff only. No final video, Drive copy, cleanup or social publication."
+}

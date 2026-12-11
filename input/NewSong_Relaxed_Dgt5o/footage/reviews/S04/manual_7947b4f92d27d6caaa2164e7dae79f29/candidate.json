@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+  "source_id": "manual:7947b4f92d27d6caaa2164e7dae79f29",
+  "provider": "manual",
+  "footage_id": "7947b4f92d27d6caaa2164e7dae79f29",
+  "title": "Small low sun above calm sea and a distant shoreline",
+  "description": "Small low sun above calm sea and a distant shoreline",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/",
+  "duration": 11.526667,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Sphotoedit",
+  "creator": {
+    "name": "Sphotoedit"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Sphotoedit"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_04.mp4",
+  "md5": "7947b4f92d27d6caaa2164e7dae79f29",
+  "sha256": "ca3bd2d17fe2b6c4dbe8588f1c348a829facd28cc8ef7e08efa296e812f103b3",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

@@ -1,0 +1,51 @@
+{
+  "evidence_id": "51e80f27d9ffe95aaeae76382487826449fd87e4e8c0d29b555045f2cc610879",
+  "clip_sha256": "3d5ce40a75020dc2f18c7b4e91c484c920664ec3d53290bd9a7736029c45af78",
+  "shot_fingerprint": "e954a37804815ff084c695d12a85ba9dc374e7b05e1198728f8df366cb406a93",
+  "reviewer": "OpenAI Codex, actual vision review, 2026-12-07",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 21,
+    "emotional_relevance": 12,
+    "composition": 12,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Plausible willow leaves and branches silhouette a continuous naturally graded dusk sky.",
+    "reference_similarity": "Ordinary upward-looking vegetation echoes the quiet environmental reference; no glossy commercial staging.",
+    "emotional_relevance": "Wind and remaining evening light support a gentle release, with lower literal specificity.",
+    "composition": "Right-side leaves are busy; lower central sky offers clearer text space. Force dark Roman ghosts here and verify shaped Urdu at phone size.",
+    "framing_motion": "Ordered bursts show soft leaf sway, not a time-compressed sky or a moving synthetic texture; native 1215px crop."
+  },
+  "notes": "Actually inspected all five context/crop columns and all three ordered six-frame motion bursts. Compared to shared reference overview. This is editorial evidence, not proof of provenance or an external AI detector. Final encoded typography and cuts still require QA."
+}

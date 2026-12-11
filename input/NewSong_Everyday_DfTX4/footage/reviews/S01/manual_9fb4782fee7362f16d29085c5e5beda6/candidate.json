@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+  "source_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+  "provider": "manual",
+  "footage_id": "9fb4782fee7362f16d29085c5e5beda6",
+  "title": "Indian train ride alongside green fields",
+  "description": "Indian train ride alongside green fields",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/railway-vibes-28212369/",
+  "duration": 19.135783,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_01.mp4",
+  "md5": "9fb4782fee7362f16d29085c5e5beda6",
+  "sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

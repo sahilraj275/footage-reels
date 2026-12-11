@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+  "source_id": "manual:327c6cfa30ab4dfaf1462723726c2cd9",
+  "provider": "manual",
+  "footage_id": "327c6cfa30ab4dfaf1462723726c2cd9",
+  "title": "Sun and a shimmering path of light on gentle shore waves",
+  "description": "Sun and a shimmering path of light on gentle shore waves",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/serene-sunset-over-gentle-ocean-waves-35462024/",
+  "duration": 12.266667,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Loveena Lopes",
+  "creator": {
+    "name": "Loveena Lopes"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Loveena Lopes"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_03.mp4",
+  "md5": "327c6cfa30ab4dfaf1462723726c2cd9",
+  "sha256": "dbaadb1d8ee200a86f4327064a6407176f4be00c8b67bd7df211e235e4e95b0b",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

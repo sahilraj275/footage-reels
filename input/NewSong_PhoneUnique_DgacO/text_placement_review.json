@@ -1,0 +1,8 @@
+{
+  "reason": "Actual21phone stills showed stair Roman over dark door; bus text over busy lower window. Move stair block to lit cream railing, bus block down onto simple seat, chime block down to brighter garden. Keep dark Roman, fine white Urdu, fonts/sizes/motion/source crops unchanged.",
+  "layout_authority": "lyrics_layout.json supersedes initial proposed lyric-region placement; initial source/crop evidence remains unchanged and final composition is checked from exact text-over-footage previews.",
+  "bus_cy": 0.66,
+  "stairs_cy": 0.53,
+  "chime_cy": 0.6,
+  "fixed_watermark_y": 1470
+}

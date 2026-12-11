@@ -1,0 +1,75 @@
+{
+  "status": "delivered and copied to Google Drive; QA passed",
+  "date": "2026-12-06",
+  "renderer": "engine/render_terebadle.py",
+  "video": "output/TereBadleMainRoLeta/TereBadleMainRoLeta_render.mp4",
+  "duration_source_ffprobe": 41.170385,
+  "frames": 1236,
+  "fps": 30,
+  "look": "moody_cinema",
+  "word_pairs_until": 24.03,
+  "shot_cut_frames": [
+    0,
+    201,
+    369,
+    721,
+    912,
+    1098
+  ],
+  "shot_cut_seconds": [
+    0,
+    6.7,
+    12.3,
+    24.0333333333,
+    30.4,
+    36.6
+  ],
+  "audio": "complete source, no trim, no fade or level adjustment; AAC encoding as project template",
+  "lyric_uncertainties": "ashkon mein/se preposition omitted from word pairs; low-confidence extra ye after mere omitted as an elongated syllable",
+  "recording_singer": "unconfirmed; no credits added",
+  "watermark": null,
+  "clip_approval": "user 2026-12-06: good make the final video",
+  "layout_sheet": "output/TereBadleMainRoLeta/layout_final.jpg",
+  "delivery": {
+    "date": "2026-12-06",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TereBadle_RainAndWarmth",
+    "drive": "H:\\My Drive\\Footage Reels\\TereBadle_RainAndWarmth",
+    "files": [
+      {
+        "file": "TereBadle_cover1_khushi_rain.jpg",
+        "bytes": 247437,
+        "sha256": "bfb12e36d2fd46efa42f2600a5e70707ad10c76740909b16b29fdfe8e745782b"
+      },
+      {
+        "file": "TereBadle_cover2_badle_lamp.jpg",
+        "bytes": 425124,
+        "sha256": "7ebb947831e2ad1cd76f5d44fd740ad752dffbe67379baed0fc04e9d525e0bd8"
+      },
+      {
+        "file": "TereBadle_RainAndWarmth_UPLOAD.mp4",
+        "bytes": 47780591,
+        "sha256": "954cbe0f662209df2706cb47c54fa135843dca499792dff3c9acf6bd5fd125d7"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "audio": "AAC stream copied directly from the checked master"
+  },
+  "qa_summary": "output\\TereBadleMainRoLeta\\qa\\summary.json",
+  "video_sha256": "1622a40e3711bbdaf0ef447fe6ec056623c1cde5d4edabb92181fc852d24aede",
+  "video_bytes": 200435088,
+  "audio_validation": {
+    "source_seconds": 41.170375,
+    "rendered_seconds": 41.170375,
+    "delay_seconds": 0.0,
+    "correlation": 0.9999866668357414,
+    "gain_db": -0.004272670486735935,
+    "first_half_second_gain_db": -0.01928354418075529,
+    "last_half_second_gain_db": -0.006191028418694379
+  },
+  "delivery_qa": "output/TereBadleMainRoLeta/delivery_qa.json",
+  "library": {
+    "catalog_clips": 198,
+    "new_source_clips": 8,
+    "previous_clips_preserved": 190
+  }
+}

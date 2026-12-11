@@ -1,0 +1,27 @@
+{
+  "candidate_id": "pexels:16516145",
+  "source_id": "pexels:16516145",
+  "provider": "library",
+  "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_bulbs_pexels16516145.mp4",
+  "md5": "79df6bdef500d05c3b5cdd8ffe22044f",
+  "width": 1080,
+  "height": 1920,
+  "duration": 21.7,
+  "tags": "",
+  "description": "bulbs",
+  "ai_flag": null,
+  "watermarked": null,
+  "source_url": "https://www.pexels.com/video/16516145/",
+  "author": "(user download)",
+  "licence": "Pexels License",
+  "prior_reels": [
+    "AashiqDil",
+    "WohBaharein"
+  ],
+  "catalog_status": "USED",
+  "legacy_search": "Warm hanging bulbs and plants at night",
+  "sha256": "5ca2e128a9cd165c878882a3269c4691bce9a0ad893e9c67d906c94d84f62594",
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null
+}

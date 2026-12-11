@@ -1,0 +1,5 @@
+{
+  "pid": 21976,
+  "master_pid": 1372,
+  "scope": "Wait for the existing master, then create QA evidence. No delivery until actual visual QA."
+}

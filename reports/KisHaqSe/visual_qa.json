@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "reviewer": "OpenAI Codex",
+  "master_sha256": "98eb435b0494ae103a0cbc1efa54bd8de45f82daa5a059a30dc4236e72bb6aac",
+  "inspected": [
+    "C:\\footage-reels\\output\\KisHaqSe\\qa\\cuts_loop_1.jpg",
+    "C:\\footage-reels\\output\\KisHaqSe\\qa\\cuts_loop_2.jpg",
+    "C:\\footage-reels\\output\\KisHaqSe\\qa\\cuts_loop_3.jpg",
+    "output/KisHaqSe/qa/KisHaqSe_render_hook.jpg"
+  ],
+  "observations": "Actual line cuts are hard and frame-contiguous; no blank/corrupt cuts. New-shot contrast choices hold in encoded output. Shaped Urdu remains above Roman ghosts. Fixed watermark stays at the same height. Final Wafa and incoming full opening Urdu/TUMHEIN show the expected loop. Earthy daytime bench and snowy ending retain their disclosed actual settings.",
+  "limitations": "Sampled encoded inspection and complete decoder/audio checks; no false claim of provenance certification or continuous human playback."
+}

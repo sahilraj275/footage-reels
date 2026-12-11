@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:355467",
+  "source_id": "pixabay:355467",
+  "provider": "pixabay",
+  "footage_id": "355467",
+  "title": "Pixabay video 355467",
+  "description": "",
+  "tags": "forest, trees, ferns, woods, misty, sky, trail, path, nature",
+  "preview_url": "https://cdn.pixabay.com/video/2026/05/29/355467_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2026/05/29/355467_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-355467/",
+  "duration": 29.029,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "McPix22",
+  "creator": {
+    "name": "McPix22",
+    "id": 26289376
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya\\footage\\pixabay\\pixabay_355467.mp4",
+  "md5": "106a2bbdb1fb4a35c8f6f89ea203f4ca",
+  "sha256": "705255c3e2d4e53cfc2ccdf8a6963b7a31f30e2510ff9693d706bc877503f34f"
+}

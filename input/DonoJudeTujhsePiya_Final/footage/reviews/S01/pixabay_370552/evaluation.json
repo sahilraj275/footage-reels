@@ -1,0 +1,235 @@
+{
+  "candidate_id": "pixabay:370552",
+  "source_id": "pixabay:370552",
+  "shot_id": "S01",
+  "shot_fingerprint": "df3e71055bdbd9ed3816458d4670a85ac7164d62e99162792707052b01239b04",
+  "candidate": {
+    "candidate_id": "pixabay:370552",
+    "source_id": "pixabay:370552",
+    "provider": "pixabay",
+    "footage_id": "370552",
+    "title": "Pixabay video 370552",
+    "description": "",
+    "tags": "scottish mountain, mountains, nature, landscape, summit, clouds, valley, sky, scenic",
+    "preview_url": "https://cdn.pixabay.com/video/2026/08/14/370552_tiny.mp4",
+    "download_url": "https://cdn.pixabay.com/video/2026/08/14/370552_large.mp4",
+    "source_url": "https://pixabay.com/videos/id-370552/",
+    "duration": 10.033333,
+    "width": 3840,
+    "height": 2160,
+    "orientation": "horizontal",
+    "author": "Jacko-007",
+    "creator": {
+      "name": "Jacko-007",
+      "id": 53104683
+    },
+    "licence": "Pixabay Content License",
+    "license_info": {
+      "name": "Pixabay Content License",
+      "url": "https://pixabay.com/service/license-summary/"
+    },
+    "attribution_requirements": {
+      "required_on_results": true,
+      "text": "Footage from Pixabay",
+      "url": "https://pixabay.com"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": false,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_370552.mp4",
+    "md5": "3757f7b34dd89c9c4b8335de0035c05b",
+    "sha256": "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [],
+    "crop_width": 1215.0,
+    "query_matches": [
+      "clouds",
+      "landscape",
+      "mountain",
+      "mountains",
+      "valley"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 21.125,
+    "visual_score": null
+  },
+  "score": 93,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_WideTravel\\footage\\pixabay\\pixabay_370552.mp4",
+    "clip_sha256": "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b",
+    "shot_id": "S01",
+    "shot_fingerprint": "df3e71055bdbd9ed3816458d4670a85ac7164d62e99162792707052b01239b04",
+    "source_info": {
+      "width": 3840,
+      "height": 2160,
+      "duration": 10.033333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.0,
+    "speed": 1.0,
+    "crop": [
+      0.341796875,
+      0.0,
+      0.658203125,
+      1.0
+    ],
+    "required_duration": 4.85,
+    "native_crop_width": 1215.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\00_context.jpg",
+        "sha256": "393f5b430667e82db8d9f09212d0fc973a33ffdef495d1b050b4cb83d78ed5d1",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\00_crop.jpg",
+        "sha256": "a1928a82f8c616dc33398928b638946f9d52fc45ded4e18749a9e145acf1bd38",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\01_context.jpg",
+        "sha256": "26e54cd007ec8d6cacc62c013e7bef8f2c6f15793dcf2b801145f354bdc94259",
+        "time": 1.23
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\01_crop.jpg",
+        "sha256": "3cf2b67b711aad5610259d15fa99dbe8416033f8cc6e63820f439e46414bb9cb",
+        "time": 1.23
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\02_context.jpg",
+        "sha256": "b86457705584b64230fae0e295cfec0ac3cf659d98db1773130482b3f7046a57",
+        "time": 2.42
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\02_crop.jpg",
+        "sha256": "067ee458965794b9eaee1f56239ae215588897748786da8f31f2bf96e8af8b79",
+        "time": 2.42
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\03_context.jpg",
+        "sha256": "074905d7069111f3b5aad084c872d52b9c02f77b06bb4f331fed5f2b3d9eb71e",
+        "time": 3.61
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\03_crop.jpg",
+        "sha256": "094b36ec9f7ff75aecaa7ca9aa31b68f91deed274ec043ba0a40b2ba6338b1c6",
+        "time": 3.61
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\04_context.jpg",
+        "sha256": "a5fea20c9e88adf9107f55ac0ff03a5e98036e23a565cec01f67cb81d523c2df",
+        "time": 4.8
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\04_crop.jpg",
+        "sha256": "7a7e1e134c8685f999e2e9c5e4989f379c7d5e8724e6eea1e5c4d2e8a5b00525",
+        "time": 4.8
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\motion.jpg",
+      "sha256": "4e12f7efd6ab31f950d7268715e864f7e71634ece2fa8b957194ab846c3cc52a",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya_Final\\footage\\reviews\\S01\\pixabay_370552\\frames.jpg",
+      "sha256": "c1d08c8353db718095129b0345dc7253059464676973dab415521e1c192cee60"
+    },
+    "statistics": {
+      "luminance": 0.4925,
+      "temperature": -0.0412,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1064,
+      "lyric_edge_density": 0.0103,
+      "sampled_motion_difference": 0.0233
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "d3ae36df115267cbaf32bf0ece35262f1b10960b529d85e4b666ef35aeab9eb5"
+  },
+  "review": {
+    "evidence_id": "d3ae36df115267cbaf32bf0ece35262f1b10960b529d85e4b666ef35aeab9eb5",
+    "clip_sha256": "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b",
+    "shot_fingerprint": "df3e71055bdbd9ed3816458d4670a85ac7164d62e99162792707052b01239b04",
+    "reviewer": "Codex actual context/crop/ordered-motion review plus13 rendered phone-size lyric stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 24,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "Ground-level mountain/forest view; coherent real cloud drift and natural light, no detached airborne camera or synthesis signs in inspected context/crop/motion.",
+      "reference_similarity": "Natural human travel, light and setting; exact source from user-approved moving preview.",
+      "emotional_relevance": "Wide mountain/cloud/travel world supports warm devotion and explicit user feedback.",
+      "composition": "Broad cloud sky supports dark Roman/Urdu text; actual phone review moved Mohabbat left into clear sky.",
+      "framing_motion": "Full reviewed duration, native vertical crop, speed1; no added zoom/loop/artificial movers or close-ups."
+    },
+    "notes": "Final+sync authorized after four-source preview. Actually inspected five context/crop pairs and18 ordered temporal samples per source,13 lyric phone stills; corrected Mohabbat position rechecked. Full27.609932s source audio retained. No unverified Kashmir location claim."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  }
+}

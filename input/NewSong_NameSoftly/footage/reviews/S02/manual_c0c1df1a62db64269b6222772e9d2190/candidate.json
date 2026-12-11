@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+  "source_id": "manual:c0c1df1a62db64269b6222772e9d2190",
+  "provider": "manual",
+  "footage_id": "c0c1df1a62db64269b6222772e9d2190",
+  "title": "wide sunset beach with footprints, natural surf and open clouded sky",
+  "description": "wide sunset beach with footprints, natural surf and open clouded sky",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/serene-sunset-beach-with-waves-and-footprints-35625491/",
+  "duration": 11.728383,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\footage\\manual\\shot_02.mp4",
+  "md5": "c0c1df1a62db64269b6222772e9d2190",
+  "sha256": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

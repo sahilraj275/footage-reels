@@ -1,0 +1,51 @@
+{
+  "evidence_id": "7b54e6d1fd2b442e944d8f7a4e90a1fa64e8fad09c5403b416dc711414f7307c",
+  "clip_sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+  "shot_fingerprint": "1dd79e3f30a4ca0428a9ca484bfe6dffb1c6c716da990d42bb1e25d8e6281de9",
+  "reviewer": "Codex actual context/crop/motion and phone composition inspection 2026-12-09",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Coherent approaching motorcycles, leaf edges, shadows and practical lamps across all five context/crop pairs and three motion bursts. Genuine gentle camera drift; no synthetic objects.",
+    "reference_similarity": "Eye-level neighbourhood pavement, tree canopy and imperfect low-light exposure closely follow ordinary observer reference principles.",
+    "emotional_relevance": "Night breeze, waiting and passing traffic support remembering a person.",
+    "composition": "Dark central band below lamps holds red/white text in actual phone stills. Lamp globes stay mostly above lettering; small distant headlights do not dominate.",
+    "framing_motion": "Native 1080x1920, stable slow drift, real-time approaching traffic. Reviewed source .2-9.2 seconds."
+  },
+  "notes": "Actual inspected evidence, sparse-sample limits retained; no provenance certification or full playback claim."
+}

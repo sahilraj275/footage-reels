@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:134098",
+  "source_id": "pixabay:134098",
+  "provider": "pixabay",
+  "footage_id": "134098",
+  "title": "Pixabay video 134098",
+  "description": "",
+  "tags": "leaves, fall, orange, light, sunlight, tree, autumn mood, autumn leaf, nature, autumn colors, fall season, branch",
+  "preview_url": "https://cdn.pixabay.com/video/2022/10/09/134098-758552394_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2022/10/09/134098-758552394_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-134098/",
+  "duration": 20.02,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "NickyPe",
+  "creator": {
+    "name": "NickyPe",
+    "id": 10327513
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\DonoJudeTujhsePiya\\footage\\pixabay\\pixabay_134098.mp4",
+  "md5": "1167adf1bc4efb652be80df2212b4c04",
+  "sha256": "145b314284ff7c88fdd5ec4567733a3f7536f7f8aa7da94bce69d6c566889127"
+}

@@ -1,0 +1,33 @@
+{
+  "shot_id": "S01",
+  "shot_fingerprint": "da5f025cc91031c2cc69418eb56c018674ee3af65e5b8ed8b12ea4779b69e3f2",
+  "catalog_sha256": "5f9d1df57667d9cd7e70f62bab17abae072ed239a5108b0eff569a00372093bb",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "",
+  "approved_index_fingerprint": "2b7e9f9dde9eee290e653f9879fab572c75ac805e7e98907f28d5a2810b4e3c9",
+  "inspected_sheets": [],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "193808afe1d887982f8c37e5e53a37c5248ac47d8ea58c0abeb397309d07ac56"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "da096a764ec00f34fab9df5ea4a763362e1c9d510d4f10963cb68ebb86b3214b"
+    }
+  ],
+  "candidates_reviewed": {},
+  "required_candidate_ids": [
+    "pixabay:217710",
+    "pixabay:94680",
+    "pixabay:390565",
+    "pixabay:111412",
+    "pixabay:63970",
+    "pixabay:168313",
+    "pixabay:188929",
+    "pixabay:189290"
+  ],
+  "library_sufficient": null,
+  "gap_reason": "",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

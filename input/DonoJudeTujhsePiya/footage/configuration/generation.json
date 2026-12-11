@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "count_rule": "ceil(audio_duration_seconds * fps)"
+  },
+  "audio": {
+    "full_source": true,
+    "trim_allowed": false,
+    "fade_allowed": false,
+    "master_codec": "aac",
+    "master_bitrate": "256k"
+  },
+  "typography": {
+    "roman_font": "input/fonts/BebasNeue-Regular.ttf",
+    "urdu_font": "input/fonts/NotoNastaliqUrdu.ttf",
+    "urdu_shaper": "engine/html_text.py",
+    "word_width_fraction": [
+      0.4,
+      0.66
+    ],
+    "first_half_mode": "word_pairs",
+    "second_half_mode": "fixed_urdu_phrase_changing_roman_word",
+    "opening_full_urdu_line": true,
+    "dark_band_allowed": false
+  },
+  "animation": {
+    "onset_opacity": 0.4,
+    "onset_rise_seconds": 0.12,
+    "slight_scale": true,
+    "loop_out_seconds": 0.36,
+    "loop_in_seconds": 0.2
+  },
+  "transitions": {
+    "shot_cuts": "hard_on_sung_lines",
+    "preserve_saved_timings": true,
+    "preserve_per_renderer_push": true
+  },
+  "watermark": {
+    "text": "© @scenebysahil",
+    "font": "C:/Windows/Fonts/segoeui.ttf",
+    "font_size": 32,
+    "center": [
+      540,
+      1470
+    ],
+    "opacity": 0.38,
+    "color": [
+      248,
+      247,
+      243
+    ],
+    "shadow_opacity": 0.12,
+    "fixed": true
+  },
+  "grading": {
+    "look": "moody_cinema",
+    "implementation": "engine/looks.py",
+    "source_palette": "song_specific",
+    "preserve_saved_gamma_saturation": true
+  },
+  "random_seed": 7,
+  "master": {
+    "video_codec": "libx264",
+    "crf": "15",
+    "preset": "slow",
+    "pixel_format": "yuv420p",
+    "colorspace": "bt709",
+    "faststart": false
+  },
+  "delivery": {
+    "two_pass": true,
+    "video_codec": "libx264",
+    "bitrate": "9M",
+    "maxrate": "12M",
+    "bufsize": "18M",
+    "gop": "60",
+    "preset": "slow",
+    "tune": "film",
+    "profile": "high",
+    "level": "4.2",
+    "covers": 2,
+    "preserve_per_deliverer_audio_policy": true,
+    "sha256_required": true,
+    "authorization": "explicit_delivery_or_sync_request"
+  },
+  "execution": {
+    "one_heavy_render": true,
+    "background_render": true,
+    "all_shots_approved": true,
+    "sequence_review_required": true,
+    "incomplete_preview_only_on_request": true,
+    "render_template": "engine/render_phirse.py",
+    "protected_artifacts": "config/generation_baseline.json"
+  },
+  "quality_checks": [
+    "native_dimensions_and_fps",
+    "ceil_frame_count",
+    "full_audio_no_delay",
+    "complete_decode",
+    "hook_check",
+    "encoded_cut_frames",
+    "loop_seam",
+    "phone_size_readability"
+  ],
+  "reproducibility": {
+    "freeze_configurations": true,
+    "freeze_source_hashes_trims_crops": true,
+    "freeze_renderer_and_fonts": true,
+    "record_runtime_versions": true,
+    "silent_runtime_change_allowed": false
+  },
+  "renderer_overrides": {
+    "engine/render_terebadle.py": {
+      "master": {
+        "faststart": true
+      }
+    },
+    "engine/render_wohbaharein.py": {
+      "master": {
+        "faststart": true
+      }
+    }
+  }
+}

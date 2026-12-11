@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\manual\\shot_01.mp4",
+  "clip_sha256": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+  "shot_id": "S01",
+  "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+  "source_info": {
+    "width": 3840,
+    "height": 1920,
+    "duration": 13.763333,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.0,
+  "speed": 1.0,
+  "crop": [
+    0.3802083333333333,
+    0,
+    0.6614583333333334,
+    1
+  ],
+  "required_duration": 11.681043,
+  "native_crop_width": 1080.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\00_context.jpg",
+      "sha256": "09766a53c7ed137c12e328c8ee6ba19e3244ad351e31c051f5976cb18deda521",
+      "time": 0.04
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\00_crop.jpg",
+      "sha256": "34a66a17d1979743954dd1a2d2e39bde899ad43a3e31b20ef5136604ddc7fe3b",
+      "time": 0.04
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\01_context.jpg",
+      "sha256": "b8222e1d7640b9fec3c3480c46662c98ed363bfaee0d4895504503d40714b70f",
+      "time": 2.937761
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\01_crop.jpg",
+      "sha256": "fc3f65f90f39cd394ce6393b285fe63655bbc86cf5c0debf2319f5c887b216c5",
+      "time": 2.937761
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\02_context.jpg",
+      "sha256": "f385b9740a72be4495d5f4823b61e537951ed5176486c44f3d91fad579affb2e",
+      "time": 5.835522
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\02_crop.jpg",
+      "sha256": "63c4d9b5ab1b3e9c92e41d4319352102c62f4265e1044f6c3368b5e851979202",
+      "time": 5.835522
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\03_context.jpg",
+      "sha256": "bd8f0d99143d4f19717f66ff912c6729fee188a436332bbd0298c14b7c23e4b8",
+      "time": 8.733282
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\03_crop.jpg",
+      "sha256": "e745546e1f3f10ab1572c89c2a010c5a7051ff3379c73c9747d6c862cfd7f345",
+      "time": 8.733282
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\04_context.jpg",
+      "sha256": "68d70eae7d8a97d4f6d4ef36c20af80860c13ad938e0d1e48a8850e79bed7d18",
+      "time": 11.631043
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\04_crop.jpg",
+      "sha256": "2216d28e4fd0effb8773beb0b45475e137573c9ede568a6ca443e72bb9936fe7",
+      "time": 11.631043
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\motion.jpg",
+    "sha256": "08767325cf0a11034803a81a22a7e12c41e14ad314fc9ca25f98fc339a5d73e0",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\reviews\\S01\\pexels_5765474\\frames.jpg",
+    "sha256": "eac2e4a1a4065181a02916d656a6a50bdc0de9b149acb12f80bac9d7b850365b"
+  },
+  "statistics": {
+    "luminance": 0.0852,
+    "temperature": -0.0314,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.0174,
+    "lyric_edge_density": 0.0136,
+    "sampled_motion_difference": 0.0209
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "5a9e44f6d597909672214737600ba11399cc965130258edc6fc6e181e8a8a6a9"
+}

@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "reviewer": "Codex actual image inspection",
+  "instruction": "User: put our best shots in the opening because the visual hook should discourage swiping.",
+  "selected_opening": {
+    "candidate_id": "pixabay:216199",
+    "in_point": 0.15,
+    "end": 6.27,
+    "reason": "Strongest immediate composition: warm sunset under structured clouds, a clear shore/horizon and active incoming surf in the first second. More visual depth and immediate impact than the muted footprints beach; broader lyric space than the close reflective water.",
+    "status": "FINAL_INTERVAL_SOURCE_AND_LYRIC_SEQUENCE_APPROVED",
+    "motion_sheet_available": true,
+    "motion_sheet_actually_inspected": true,
+    "evidence_id": "97f1e0814539e1c2751f8bf919eb39966c46a37482bb25cb2e0cc0572c460a03"
+  },
+  "comparisons": [
+    {
+      "candidate_id": "pexels:35625491",
+      "actual_resolution": [
+        1080,
+        1920
+      ],
+      "inspected": "Five context/crop pairs across source and three six-frame motion bursts, viewed as sheets.",
+      "observations": "Coherent handheld beach pan; waves change naturally, footprints remain anchored, clouds and horizon remain plausible. Muted orange-grey light and broad sand. Content matches the linked source-page reference despite the different downloaded filename asset ID.",
+      "opening_decision": "Good later context, less immediate visual contrast/depth than216199."
+    },
+    {
+      "candidate_id": "pexels:4603941",
+      "actual_resolution": [
+        720,
+        1280
+      ],
+      "inspected": "Actual file probe and identity-only2sframe.",
+      "observations": "Matches the small beach couple/palms scene, but source is720x1280despite1080_1920filename.",
+      "opening_decision": "Retired: user already supplied highest available format; no further download requested. Excluded from final edit."
+    },
+    {
+      "candidate_id": "pixabay:227567",
+      "actual_resolution": [
+        2160,
+        3840
+      ],
+      "inspected": "Five context/crop pairs across source and three six-frame motion bursts, viewed as sheets.",
+      "observations": "Natural small surf advancing and receding over wet sand; steady shoreline detail and plausible warm reflection. Gentle wave speed. Upper area has fine water texture; lyric layout needs a calmer dark patch.",
+      "opening_decision": "Warm closing texture, not the opener because the wide sky/shore composition reads more clearly."
+    },
+    {
+      "candidate_id": "pixabay:216199",
+      "actual_resolution": [
+        2160,
+        3840
+      ],
+      "inspected": "Five context/crop pairs viewed across0.09to7.18seconds, plus three six-frame ordered motion bursts actually inspected.",
+      "observations": "Structured warm sunset cloud field, real shore and foam, mild handheld pan. First-second foam visibly advances and recedes; sampled waves have a natural pace, with anchored sand texture and a coherent horizon. Strongest phone-size scenic composition. In-point0.15seconds holds the sun near the middle before the pan moves it toward the right.",
+      "opening_decision": "Preferred opener; existing source gate and final lyric preview still required."
+    }
+  ],
+  "limitations": "Sparse representative frames and motion bursts are not full playback/provenance certification, and no final shot-plan evaluation, text-layout approval or sequence gate has been passed.",
+  "blocking_source": null,
+  "final_render_started": true,
+  "cloud_sync_requested": false,
+  "retired_source": "pexels:4603941: highest offered download still720x1280; omitted from revised sequence.",
+  "remaining_work": "Corrected dark Roman local final ready for user viewing. No render or QA work remains."
+}

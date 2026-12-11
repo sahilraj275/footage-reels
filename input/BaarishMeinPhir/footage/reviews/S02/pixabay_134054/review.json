@@ -1,0 +1,51 @@
+{
+  "evidence_id": "1d5f1b0d6a364e46141ff92792ca0c294dbf9b489691faf9e3ff3c0069d79d92",
+  "clip_sha256": "5064673d97631ec067cefe4a09f2dde0c29dc8ddbe6a7e867efa7202bda7ee8d",
+  "shot_fingerprint": "4426646a6d5ffdb523cc588c2e0681ccef95516bf4c11da5d260169a3757401d",
+  "reviewer": "OpenAI Codex visual review, 2026-12-06",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 34,
+    "reference_similarity": 23,
+    "emotional_relevance": 15,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Five context views show an ordinary balcony railing, blurred neighbouring wall and a water-covered ledge. Irregular splashes and changing rings retain consistent real geometry.",
+    "reference_similarity": "The imperfect domestic viewpoint is much closer to the shared neighbourhood reference than polished rain textures or aerial scenes.",
+    "emotional_relevance": "Rain slipping off the rail supports the second plea while keeping the viewer at the same home.",
+    "composition": "The upper soft dark greenery and railing area gives space above the busier rippling ledge. No readable signs, logos or extensive clipped whites in the reviewed context.",
+    "framing_motion": "The 4K source supplies a native 1215-pixel vertical crop; all three bursts show natural drop impact and still camera framing."
+  },
+  "notes": "Actually inspected every context/crop column in frames.jpg and all three ordered bursts in motion.jpg. Sparse frames are not full playback or proof of provenance. Encoded stills/QA still required; shot-specific framing limitations are recorded above."
+}

@@ -1,0 +1,7 @@
+{
+  "previous_count": 212,
+  "current_count": 222,
+  "errors": [],
+  "status": "PASSED",
+  "scope": "All prior paths, sizes, mtimes and catalog MD5 preserved; no deletion."
+}

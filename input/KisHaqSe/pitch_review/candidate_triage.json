@@ -1,0 +1,62 @@
+{
+  "reviewer": "Codex",
+  "scope": "Actual sampled stills only, not full-interval motion/authenticity/crop approval.",
+  "shots": [
+    {
+      "shot": "S01",
+      "source_id": "pixabay:367601",
+      "observation": "Actual sampled frame: empty pedestrian path between hedges, ordinary lamps receding into dark sky. POV movement rather than a departing actor.",
+      "score": null,
+      "status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "shot": "S02",
+      "source_id": "pixabay:221787",
+      "observation": "Actual sampled frames: hanging willow branches silhouetted against natural dusk sky; no window or balcony.",
+      "score": null,
+      "status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "shot": "S03",
+      "source_id": "pexels:9354232",
+      "observation": "Actual sampled frames: dried flowers/vase inside a dark domestic window, wet grey outdoor view. Low light needs full-interval review.",
+      "score": null,
+      "status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "shot": "S04",
+      "source_id": "pixabay:137702",
+      "observation": "Actual sampled frames: empty wooden bench/table, fallen orange leaves and trees in foggy DAYLIGHT. Proposed explicit alternative, not night.",
+      "score": null,
+      "status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "shot": "S05",
+      "source_id": "pixabay:169826",
+      "observation": "Actual sampled frames: passenger-window bars frame wet railway tracks and dusk station view.",
+      "score": null,
+      "status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "shot": "S06",
+      "source_id": "pixabay:361058",
+      "observation": "Actual sampled frames: warm sun between fine branches and leaves. Highlight expansion and motion/time-lapse criteria remain unverified until full review.",
+      "score": null,
+      "status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "shot": "S07",
+      "source_id": "pexels:16516145",
+      "observation": "Actual samples at 1.0, 4.29 and 7.0 seconds: hanging bulbs, plants and discs; warm bulbs plus a conspicuous blue accent lamp. Not purely warm lighting.",
+      "score": null,
+      "status": "UNVERIFIED_CANDIDATE"
+    },
+    {
+      "shot": "S08",
+      "source_id": "pixabay:63970",
+      "observation": "Actual samples at 1.0, 4.31 and 7.0 seconds: falling snow, lamp-lit pedestrian street and light-wrapped trees. Bright shop displays at right in full context; proposed centre portrait crop largely excludes them. Full motion/crop review remains pending.",
+      "score": null,
+      "status": "UNVERIFIED_CANDIDATE"
+    }
+  ]
+}

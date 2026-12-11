@@ -1,0 +1,45 @@
+{
+  "candidate_id": "pixabay:63970",
+  "source_id": "pixabay:63970",
+  "provider": "library",
+  "footage_id": "63970",
+  "title": "Pixabay video 63970",
+  "description": "A donation is appreciated to cover the costs of making these free videos.",
+  "tags": "snow, cold, winter, dark, night, 4k, evening, snowing, city, urban, shops, street, empty, quiet, peaceful",
+  "source_url": "https://pixabay.com/videos/id-63970/",
+  "duration": 31.113333,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "Matthias_Groeneveld",
+  "creator": {
+    "name": "Matthias_Groeneveld",
+    "id": 4535957
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [
+    "KisHaqSe"
+  ],
+  "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\pixabay_63970_b4f0f664e5.mp4",
+  "md5": "367c1e132844a98f2894a9315548abd1",
+  "sha256": "b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934",
+  "source_provider": "pixabay",
+  "approved_library": true,
+  "prior_quality_score": 91,
+  "published_use_count": 1
+}

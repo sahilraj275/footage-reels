@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:143404",
+  "source_id": "pixabay:143404",
+  "provider": "pixabay",
+  "footage_id": "143404",
+  "title": "Pixabay video 143404",
+  "description": "",
+  "tags": "snowfall, snow, rain, rainfall, heavy, raining, winter, winter snow",
+  "preview_url": "https://cdn.pixabay.com/video/2022/12/18/143404-782186620_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2022/12/18/143404-782186620_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-143404/",
+  "duration": 27.4,
+  "width": 4094,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "FestiMania",
+  "creator": {
+    "name": "FestiMania",
+    "id": 17107587
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\RainQuote_OneShot\\footage\\pixabay\\pixabay_143404.mp4",
+  "md5": "caa16992708e5a6b0a90089729bb1ac7",
+  "sha256": "023c17ad49f2c824d0e336e1d5a2110c5d5f1a7e9fc767454dc14b22eedd8542"
+}

@@ -1,0 +1,242 @@
+[
+  [
+    0,
+    3.92,
+    [
+      {
+        "kind": "urp",
+        "text": "شور میں خاموشی ہے",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 92,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "SHOR",
+        "cx": 0.5,
+        "cy": 0.48500000000000004,
+        "size": 210,
+        "on": 0,
+        "end": 1.0,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MEIN",
+        "cx": 0.5,
+        "cy": 0.48500000000000004,
+        "size": 210,
+        "on": 1.0,
+        "end": 1.68,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "KHAMOSHI",
+        "cx": 0.5,
+        "cy": 0.48500000000000004,
+        "size": 210,
+        "on": 1.68,
+        "end": 2.98,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HAI",
+        "cx": 0.5,
+        "cy": 0.48500000000000004,
+        "size": 210,
+        "on": 2.98,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    3.92,
+    7.3,
+    [
+      {
+        "kind": "urp",
+        "text": "تھوڑی سی بے ہوشی ہے",
+        "cx": 0.5,
+        "cy": 0.57,
+        "size": 92,
+        "on": 3.92,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "THODI",
+        "cx": 0.5,
+        "cy": 0.595,
+        "size": 210,
+        "on": 3.92,
+        "end": 4.88,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SI",
+        "cx": 0.5,
+        "cy": 0.595,
+        "size": 210,
+        "on": 4.88,
+        "end": 5.28,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "BEHOSHI",
+        "cx": 0.5,
+        "cy": 0.595,
+        "size": 210,
+        "on": 5.28,
+        "end": 6.72,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HAI",
+        "cx": 0.5,
+        "cy": 0.595,
+        "size": 210,
+        "on": 6.72,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    7.3,
+    11.38,
+    [
+      {
+        "kind": "urp",
+        "text": "تم سے ہی",
+        "cx": 0.5,
+        "cy": 0.28,
+        "size": 92,
+        "on": 7.3,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TUM",
+        "cx": 0.5,
+        "cy": 0.30500000000000005,
+        "size": 210,
+        "on": 7.3,
+        "end": 7.74,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SE",
+        "cx": 0.5,
+        "cy": 0.30500000000000005,
+        "size": 210,
+        "on": 7.74,
+        "end": 8.52,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HI",
+        "cx": 0.5,
+        "cy": 0.30500000000000005,
+        "size": 210,
+        "on": 8.52,
+        "end": 9.06,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TUM",
+        "cx": 0.5,
+        "cy": 0.30500000000000005,
+        "size": 210,
+        "on": 9.06,
+        "end": 9.48,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SE",
+        "cx": 0.5,
+        "cy": 0.30500000000000005,
+        "size": 210,
+        "on": 9.48,
+        "end": 10.4,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HI",
+        "cx": 0.5,
+        "cy": 0.30500000000000005,
+        "size": 210,
+        "on": 10.4,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    11.38,
+    17.8,
+    [
+      {
+        "kind": "urp",
+        "text": "تم سے ہی",
+        "cx": 0.5,
+        "cy": 0.28,
+        "size": 92,
+        "on": 11.38,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TUM SE HI",
+        "cx": 0.5,
+        "cy": 0.30500000000000005,
+        "size": 210,
+        "on": 11.38,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    17.8,
+    null,
+    [
+      {
+        "kind": "urp",
+        "text": "تم سے ہی",
+        "cx": 0.5,
+        "cy": 0.28,
+        "size": 92,
+        "on": 17.8,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TUM SE HI",
+        "cx": 0.5,
+        "cy": 0.30500000000000005,
+        "size": 210,
+        "on": 17.8,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ]
+]

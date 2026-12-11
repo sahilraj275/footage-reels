@@ -1,0 +1,20 @@
+TU MERA NAAM LE — THREE SHARP PORTRAIT SHOTS
+2026-12-08 | full supplied audio15.024717s | strongest shot first
+
+User confirms the couple file was the highest format available. Actual downloaded
+bytes remain720x1280. It is retired from this proposed edit, not upscaled, and
+the user does not need to download it again. Original file and prior proposals kept.
+
+0.00-6.00 | Tu mera naam le aise ki phir se pyaar ho jaaye
+Golden sunset/shore/surf:Pixabay216199, actual2160x3840, sourcein0.15.
+6.00-11.90 | Tujhe har roz dekhun aur mujhe har baar ho jaaye
+Clouded sunset beach/footprints:Pexels35625491, actual1080x1920, sourcein0.15.
+11.90-15.024717 | Phir se pyaar ho jaaye
+Warm reflected sunlight/small surf:Pixabay227567, actual2160x3840, sourcein0.15.
+
+Two library shots and one fresh user download; every source is native portrait
+and covers its proposed duration without looping or source-resolution exceptions.
+Cut times approximate, to refine against vocal energy. Existing moody_cinema,
+grey Roman Bebas/white shaped Urdu, fixed watermark and full audio retained.
+No final render/sync in this update. Next:exact intervals, validated plan and
+actual lyric/sequence review. Source evidence and hook comparison already saved.

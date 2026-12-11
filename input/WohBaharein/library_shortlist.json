@@ -1,0 +1,127 @@
+[
+  {
+    "slot": 1,
+    "lyric": "Woh bahaarein",
+    "shot": "Night leaves in warm lamplight with faint drizzle",
+    "library_file": "library\\rain_water\\rain_water_lamp-rain_pexels11964603.mp4",
+    "suggested_in": 1.0,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "format": {
+        "duration": "8.066667"
+      }
+    },
+    "source": "https://www.pexels.com/video/11964603/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "used_in": "TereLayiGulab #6 PYAAR",
+    "approval": "pitch proposal; not final picks"
+  },
+  {
+    "slot": 2,
+    "lyric": "Woh chaandni raatein",
+    "shot": "Small moon above a neighbourhood tree",
+    "library_file": "library\\moon_stars\\moon_stars_moon-tree_pexels6316944.mp4",
+    "suggested_in": 0.6,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "format": {
+        "duration": "7.280000"
+      }
+    },
+    "source": "https://www.pexels.com/video/6316944/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "used_in": "AashiqDil #1 JAAN",
+    "approval": "pitch proposal; not final picks"
+  },
+  {
+    "slot": 3,
+    "lyric": "Humne ki thi jo pyaar ki baatein",
+    "shot": "Warm hanging bulbs and plants at night",
+    "library_file": "library\\lamps_lights\\lamps_lights_bulbs_pexels16516145.mp4",
+    "suggested_in": 2.0,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "format": {
+        "duration": "21.700000"
+      }
+    },
+    "source": "https://www.pexels.com/video/16516145/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "used_in": "AashiqDil #7 DEEWANA",
+    "approval": "pitch proposal; not final picks"
+  },
+  {
+    "slot": 5,
+    "lyric": "Yaad aayegi",
+    "shot": "Quiet lamplit lane with no one in it",
+    "library_file": "library\\night_road_city\\night_road_city_india-street-night_pixabay94978.mp4",
+    "suggested_in": 1.0,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 3840,
+          "height": 2160
+        }
+      ],
+      "format": {
+        "duration": "10.176833"
+      }
+    },
+    "source": "https://pixabay.com/videos/id-94978/",
+    "author": "Kmeel_com",
+    "licence": "Pixabay Content License",
+    "used_in": "",
+    "approval": "pitch proposal; not final picks"
+  },
+  {
+    "slot": 6,
+    "lyric": "Jab khayaalon mein mujhko paaoge",
+    "shot": "Moon glimpsed through a tree, buildings below",
+    "library_file": "library\\moon_stars\\moon_stars_moon-tree_pexels14590791.mp4",
+    "suggested_in": 0.5,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "format": {
+        "duration": "10.366667"
+      }
+    },
+    "source": "https://www.pexels.com/video/14590791/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "used_in": "PhirSeJaaneWala #5 FITRAT",
+    "approval": "pitch proposal; not final picks"
+  }
+]

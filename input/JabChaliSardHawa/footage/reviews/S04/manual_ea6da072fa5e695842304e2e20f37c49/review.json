@@ -1,0 +1,51 @@
+{
+  "evidence_id": "f3b3e5f15796be7d3e8b6626e4713567f2509c85d9cebbed46e65f94a0eb12d6",
+  "clip_sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+  "shot_fingerprint": "936429b5c6ddd6972326e6408cf5c5aad88f5d296e127bcb05e0b4a9601032b8",
+  "reviewer": "Codex actual context/crop/motion and phone composition inspection 2026-12-09",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Boat and people remain coherent; birds cross naturally, water and rope move continuously. Native detail check confirms bright small mark below is floating debris/reflection, not text or watermark.",
+    "reference_similarity": "Observed from a nearby boat with rope context and ordinary hazy exposure; not detached aerial or commercial panorama.",
+    "emotional_relevance": "Small distant people and broad quiet water close the regret phrase.",
+    "composition": "Broad sky above boat holds red Roman and white Urdu; rope/debris below text and fixed watermark band. Warm sky darkened using existing per-shot gamma1.7 after phone inspection.",
+    "framing_motion": "Native1080x1920, stable slight camera movement and continuous birds/rowing/water; source1-8.475374s. Haze/soft exposure band retained as natural imperfection, not fabricated detail."
+  },
+  "notes": "Actual inspected evidence, sparse-sample limits retained; no provenance certification or full playback claim."
+}

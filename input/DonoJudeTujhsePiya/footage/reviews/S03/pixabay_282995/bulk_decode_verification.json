@@ -1,0 +1,40 @@
+{
+  "source_sha256": "3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465",
+  "native_fps": 29.97002997002997,
+  "indices": [
+    90,
+    92,
+    96,
+    102,
+    108,
+    114,
+    120,
+    126,
+    146,
+    152,
+    158,
+    160,
+    164,
+    170,
+    176,
+    195,
+    201,
+    207,
+    213,
+    219,
+    225,
+    229
+  ],
+  "independent_seek_pixel_checks": [
+    {
+      "requested_second": 3.04,
+      "mean_rgb_difference": 0.0
+    },
+    {
+      "requested_second": 7.63,
+      "mean_rgb_difference": 0.0
+    }
+  ],
+  "same_standard_evidence_generator": true,
+  "profile_changed": false
+}

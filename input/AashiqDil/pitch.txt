@@ -1,0 +1,26 @@
+FOOTAGE REELS #3 - Aashiq Dil Tera Purana Hai Yeh (vocals-only clip, 24.31 s, audio untouched)
+Singer / credits: NOT confirmed (search finds two different "Aashiq Purana" songs, KAKA and Monu Meena, and neither
+listing shows these lines). Ask the user.
+REFERENCE: reference.mp4 (the user's SnapReels download, @ft.momna_), same audio, 8 shots, phrase mode all through.
+SHOT TYPE (user, 2026-12-05: "i want that type of shots"): LOOK UP AT NIGHT, phone in hand, from a street / gali /
+terrace: crescent moon through leaves, rain on a neighbour's roof, a jasmine bush, a street lamp with bare branches and a
+tiny moon, an iron lamp through a tree, a building against clouds, cafe ring lights, fairy lights on a terrace parapet.
+Calm, slow handheld drift, real neighbourhood, no stock gloss.
+STORY: "WALKING HOME, LOOKING UP" - one night walk, every shot is what he sees above him while he thinks of her.
+LOOK: moody_cinema (house look).
+SEARCH: "aashiq dil tera purana hai yeh" (frame-0 hook line candidate is line 1 since it is sung first) /
+"gire barsaat mein paani jaise" / "koi kahani jaise" / "deewana deewana samjhe na".
+
+ shot  time          line                                   meaning                              clip (reference -> ours)
+ 1     0.00- 4.02    Mujh mein woh aise jaise jaan          She lives in me like my own life     crescent moon through leaves
+ 2     4.02- 7.48    Gire barsaat mein paani jaise          like water falling in the rain       rain on a rooftop / balcony
+ 3     7.48-10.08    Koi kahani jaise                       like a story                         jasmine / white flowers at night
+ 4    10.08-13.82    Dil se ho dil tak jo bayaan            told from one heart to another       street lamp + bare branches + moon
+ 5    13.82-19.48    Aashiq dil tera purana hai yeh         this lover's heart of yours is old   iron lamp through a tree canopy
+ 6    19.48-20.70    Deewana                                crazy (for you)                      building against clouds, low angle
+ 7    20.70-21.66    deewana                                crazy                                ring / round lights
+ 8    21.66-24.31    samjhe na ho                           (you) don't understand               fairy lights on a terrace -> loop
+
+TEXT: phrase mode as in the reference: the small Urdu line fixed per sung line, the big grey Bebas word changing on each
+onset (MUJH MEIN / AISE / JAAN, BARSAAT / PAANI, KOI / KAHANI / JAISE, DIL SE / TAK / BAYAAN, AASHIQ / DIL / TERA /
+PURANA / YEH, DEEWANA, DEEWANA, SAMJHE / NAA).

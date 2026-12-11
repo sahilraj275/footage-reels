@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-10",
+  "version": "4.0.0-preview",
+  "user_choice": "Reject wine; return to original red and retain smaller thinner Urdu",
+  "scope": "Preview image and visual review only",
+  "roman": {
+    "rgb": [
+      180,
+      8,
+      8
+    ],
+    "hex": "#B40808",
+    "opacity": 0.9,
+    "size": 210
+  },
+  "urdu": {
+    "size": 64,
+    "thinning_base": 0.35,
+    "thinning_eroded": 0.65,
+    "colour": "warm white"
+  },
+  "inspected": [
+    "9actualcomposedstills covering all8Urdu phrases",
+    "OriginalRed_SmallUrdu_Preview.jpg",
+    "All_Phrases_Review.jpg"
+  ],
+  "observations": [
+    "Original red restores a clear dominant Roman word across the sampled sunset/river/water shots.",
+    "64px fine white Urdu remains a quieter secondary line with visible joins/dots at phone preview size.",
+    "Longer Urdu phrases fit without competing with the Roman word; inspected sun/reflection remains separated from type.",
+    "At this size do not thin/reduce further without checking phone readability.",
+    "The PAAOGE sample at its exact onset shows existing brief pop opacity; animation is unchanged."
+  ],
+  "limits": "Still composition review only; no new encoded video or motion QA claim.",
+  "preview": "output\\NewSong_Relaxed_Dgt5o\\typography_red_small_urdu_preview\\OriginalRed_SmallUrdu_Preview.jpg",
+  "preview_sha256": "ba308c9abe4b49f25c0b47459d49d2d47ec3fa6b67568ae1f33a97600d709a7f",
+  "next": "Present preview/review. Await user instruction for final upload rebuild; no wine render or footage reselection."
+}

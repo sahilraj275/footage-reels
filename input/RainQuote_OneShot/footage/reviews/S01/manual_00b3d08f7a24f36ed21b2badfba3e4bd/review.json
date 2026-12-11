@@ -1,0 +1,51 @@
+{
+  "evidence_id": "2430a48ffeda33352f1af3bb1baaa8f7174b4bd6cdc5d3fbe60060cd65e8bdcc",
+  "clip_sha256": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+  "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+  "reviewer": "Codex actual visual inspection; user approved image review02",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "All five full/crop pairs show coherent curved metal lamps and trees. Three ordered bursts show natural wind-driven water streaks and lens wetness, without observed synthetic geometry or repeated particle patterns.",
+    "reference_similarity": "Grounded look-up exterior rain/lamp viewpoint, dark negative space, natural low-light imperfections. User selected this different scene after rejecting roof runoff.",
+    "emotional_relevance": "Continuous outside rain supports the supplied letting-go quote; no invented acted plot or lyric interpretation.",
+    "composition": "Native1080x1920 crop keeps main lamp below the two-line gold quote. Trees remain behind the lettering, and bottom watermark region is clear of signs.",
+    "framing_motion": "Stationary camera and evolving rain gusts. Source focus softens near end as disclosed on approved sheet; stable lamp framing remains readable. Inpoint0.3 excludes source dark lead-in."
+  },
+  "notes": "Actually inspected five context/crop pairs and all18 motion tiles for0.3-11.981043s. Source13.780s covers interval. User explicitly approved exact sheet and lettering with great make the final video."
+}

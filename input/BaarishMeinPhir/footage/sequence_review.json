@@ -1,0 +1,25 @@
+{
+  "sequence_id": "c842f4261e54c889131b717caa45d407901d8cf527c9811bc93b249f7eb5e6a5",
+  "reviewer": "OpenAI Codex actual context/motion + 19 graded phone-size stills, 2026-12-06",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Actually compared the seven ordered shots in picks_storyboard.jpg and all 19 samples in output/BaarishMeinPhir/layout_review.jpg, after viewing the context/crop and ordered motion evidence. Rain, a ledge, practical room/table lights and a curtain keep an ordinary evening atmosphere.",
+    "colour_temperature": "Cool rain/balcony lead into teal-shadowed room/candle with small amber practical lights. The warm wet street bridges back to the reduced-colour curtain and cool rain. The established moody_cinema grade and saved gamma/SAT were inspected in the stills, not replaced. Reviewed the revised 19-still sheet after first/last saturation moved from 1.10 to 1.25 for the measured hook colour shortfall. The new first still measures colourfulness 28.08 and contrast 31.44. The same change on the return preserves source-palette continuity; room/table/street/curtain settings are unchanged.",
+    "emotional_progression": "Drops first hold then slip; the 6.87-second wish stays with a single room light; a small candle invites an answer; the gaze travels outside, the curtain breathes, and the last plea returns to the opening glass.",
+    "scene_connections": "Inside glass -> adjoining balcony -> quiet room -> outdoor table/doorway -> street -> inside curtain -> glass. These are editorial connections, not claims that all stock was filmed at one real address.",
+    "quality": "All chosen clips passed actual native-crop and interval review at 85-94. Five context/crop samples and three ordered bursts were viewed for each. Natural low-light imperfections remain. The curtain is an already-monochrome source; its dark top supports the breath phrase. Full encoded QA follows. Fractional-trim PTS normalization was fixed only in the new renderer. All seven real source decodes passed exact frame counts (109,108,206,108,109,108,103), total 851; no silent end-frame fill was added.",
+    "repetition": "Six distinct sources across seven lines. Rain-window source repeats only at the end as an intentional unresolved return; no source is from immediately preceding WohBaharein. Three selected candidates had no catalog publication use.",
+    "lyric_framing": "Inspected 19 actual shaped-text graded stills, including frame 0 and loop return. Full Urdu opening context is readable; upper wall/sky/dark curtain avoid the busy grille, street reflections and panes. The required watermark stays fixed at (540,1470); it crosses the candle glass in shot four and a pane in shot six, with no lyric collision. Keep its approved opacity/position unchanged."
+  },
+  "warning_resolutions": {
+    "repeated_clip_requires_story_reason:S07": "The window return is the story resolution, not a spare placeholder. Last source interval ends at 7.0s, the opening in-point. The established 0.07 shot push resets at the seam; only near-continuity of source motion is claimed, not identical graded pixels."
+  }
+}

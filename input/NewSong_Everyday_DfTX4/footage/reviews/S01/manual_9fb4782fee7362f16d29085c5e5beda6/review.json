@@ -1,0 +1,51 @@
+{
+  "evidence_id": "c03602ca583f543c20415766ece772b387174bbd5154ec828b31eaabf9b1c525",
+  "clip_sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+  "shot_fingerprint": "8763f7e97875674edea78e1fc75391bd8424f2174d0ebebca3e15f8ea416ab56",
+  "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Natural clouds, rails, train edge, bushes and poles retain coherent perspective while the train moves forward.",
+    "reference_similarity": "The coach edge and ground-level travel are an ordinary passenger view.",
+    "emotional_relevance": "A familiar journey opens memories, fitting Yaadon ke taare.",
+    "composition": "Red Roman is readable over green fields; white Urdu crosses through its centre. Native portrait retains train and landscape.",
+    "framing_motion": "Continuous real passenger travel across the five pairs and eighteen motion samples. Foreground moves quickly from real travel, framing remains steady; no artificial shake or time compression."
+  },
+  "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+}

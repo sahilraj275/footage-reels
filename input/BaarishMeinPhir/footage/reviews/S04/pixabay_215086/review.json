@@ -1,0 +1,51 @@
+{
+  "evidence_id": "ccce91950e45d11f795b27e5fa0ee092c2bb3c10bd292b85344cb4b286f6daf7",
+  "clip_sha256": "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f",
+  "shot_fingerprint": "7ed00d5e5605b6cb0a88e3e25021b2ec34af63c9edace03eb2b780a9c019d311",
+  "reviewer": "OpenAI Codex visual review, 2026-12-06",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Full context shows a candle on a table with plates, a window, doorway and hanging foliage. Flame flicker is small and surrounding architecture stays coherent.",
+    "reference_similarity": "This is a lived-in courtyard/table scene, rather than an isolated candle on black. Its practical light and rough surroundings echo the reference courtyard lamp.",
+    "emotional_relevance": "The warmer small candle continues the room lamp and makes Keh Do feel like an invitation to answer.",
+    "composition": "The reviewed top-aligned 1440x2560 crop keeps the real table/doorway context. The phrase sits on the dark middle wall with no lyric near the fixed watermark. The candle is at watermark height: still_14.20.jpg shows the required faint handle crossing part of its glass. Preserve the approved fixed handle; no broad clipped source area or readable embedded text was found.",
+    "framing_motion": "Native 1440-pixel crop has ample detail. Three motion rows show restrained flame/light fluctuations with a steady camera, not a product turntable or time-lapse."
+  },
+  "notes": "Actually inspected every context/crop column in frames.jpg and all three ordered bursts in motion.jpg. Sparse frames are not full playback or proof of provenance. Encoded stills/QA still required; shot-specific framing limitations are recorded above."
+}

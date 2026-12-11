@@ -1,0 +1,51 @@
+{
+  "evidence_id": "b277aaa41d86ee07963870fbbacfa57d36e4578bcadb25a3943c5bd25287a8d6",
+  "clip_sha256": "3ad5535315d48dd6e08e124f3c531099da26ff5838dec8c6f00a69fc8ff8308b",
+  "shot_fingerprint": "8fa99f19d12594a2a8a98161b01c8cfa1e13140488be41ab1c9823a0293a46b8",
+  "reviewer": "OpenAI Codex visual review, 2026-12-06",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 15,
+    "composition": 12,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Five context/crop columns retain the same real window grille, room corners, lamp shade and floor stand; exposure and light falloff are consistent.",
+    "reference_similarity": "A modest empty room with a practical light and visible window has the ordinary inhabited context required by the reference.",
+    "emotional_relevance": "One light left on holds the long wish phrase without a decorative moon cutaway or a staged person.",
+    "composition": "The lamp is low on the right. Keep the word pairs on the dark upper wall above the grille, whose horizontal bars would otherwise compete with text.",
+    "framing_motion": "Native 1080x1920; the sampled camera approaches and shifts gently, with consistent parallax/scaling of the lamp and window. No accelerated environmental change or distracting shake in the ordered bursts."
+  },
+  "notes": "Actually inspected every context/crop column in frames.jpg and all three ordered bursts in motion.jpg. Sparse frames are not full playback or proof of provenance. Encoded stills/QA still required; shot-specific framing limitations are recorded above."
+}

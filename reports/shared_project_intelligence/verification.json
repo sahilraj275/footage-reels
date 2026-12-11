@@ -1,0 +1,62 @@
+{
+  "test_exit": 0,
+  "syntax_exit": 0,
+  "repository": {
+    "status": "passed",
+    "errors": [],
+    "configuration_version": "2026-12-06.1",
+    "protected_artifacts": 23,
+    "primary_reference": "C:\\footage-reels\\references\\real_world_cinematic\\reference.mp4"
+  },
+  "cli_checks_passed": true,
+  "canonical_agent_files": [
+    "AGENTS.md"
+  ],
+  "claude_files": [
+    "CLAUDE.md"
+  ],
+  "claude_import": "@AGENTS.md",
+  "protected_generation_files": 20,
+  "changed_protected_generation_files": [],
+  "existing_visual_profile_unchanged": true,
+  "existing_provider_settings_unchanged": true,
+  "library_files_before": 200,
+  "library_files_after": 200,
+  "library_paths_sizes_mtimes_unchanged": true,
+  "modified_existing_files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "engine/FOOTAGE_INTELLIGENCE.md",
+    "engine/FOOTAGE_PROVIDERS.md",
+    "engine/footage/manual_reports.py",
+    "engine/footage/planning.py",
+    "engine/footage/providers/manual.py",
+    "engine/footage/ranking.py",
+    "engine/footage/render_handoff.py",
+    "engine/footage/workflow.py",
+    "engine/footage_fetch.py",
+    "engine/footage_intelligence.py",
+    "engine/tests/test_provider_workflow.py"
+  ],
+  "added_files": [
+    "config/PROJECT.json",
+    "config/VIDEO_GENERATION.json",
+    "config/generation_baseline.json",
+    "docs/FOOTAGE_WORKFLOW.md",
+    "docs/IMPLEMENTATION_STATUS.md",
+    "docs/PROJECT_HISTORY.md",
+    "docs/VIDEO_GENERATION.md",
+    "docs/VISUAL_STYLE.md",
+    "engine/check_project.py",
+    "engine/footage/shared_project.py",
+    "engine/tests/test_shared_project.py",
+    "references/README.md",
+    "references/aashiq_dil/reference.mp4",
+    "references/manifest.json",
+    "references/real_world_cinematic/overview.jpg",
+    "references/real_world_cinematic/reference.mp4"
+  ],
+  "network_requests": 0,
+  "production_render_or_delivery": false,
+  "passed": true
+}

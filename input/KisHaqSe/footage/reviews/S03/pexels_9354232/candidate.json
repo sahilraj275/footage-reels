@@ -1,0 +1,26 @@
+{
+  "candidate_id": "pexels:9354232",
+  "source_id": "pexels:9354232",
+  "provider": "library",
+  "path": "C:\\footage-reels\\library\\flowers\\flowers_dried-flowers-window_pexels9354232.mp4",
+  "md5": "397d1942832b90d239b369fdeb135f10",
+  "width": 1080,
+  "height": 1920,
+  "duration": 13.213806,
+  "tags": "",
+  "description": "dried flowers window",
+  "ai_flag": null,
+  "watermarked": null,
+  "source_url": "https://www.pexels.com/video/9354232/",
+  "author": "(user download)",
+  "licence": "Pexels License",
+  "prior_reels": [
+    "PhirSeJaaneWala"
+  ],
+  "catalog_status": "USED",
+  "legacy_search": "",
+  "sha256": "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null
+}

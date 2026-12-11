@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "total_required_shots": 1,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 1,
+    "library": 0,
+    "approved": 1,
+    "rejected_candidates": 51,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "FINISHED_QA_REQUIRED",
+    "render_inputs_id": "145866f76f808002c0064dd44b72bc36dbe5f8078097dbb90c0eb1849d3d8bab",
+    "selection_id": "e4fb7e49d26e2012506f3813c61eb205668ad660df33680e137be7e86e807e66",
+    "output": "C:\\footage-reels\\output\\RainQuote_OneShot\\RainQuote_OneShot_render.mp4",
+    "pid": 4100
+  }
+}

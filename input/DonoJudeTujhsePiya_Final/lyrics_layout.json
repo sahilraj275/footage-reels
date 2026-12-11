@@ -1,0 +1,632 @@
+[
+  [
+    0,
+    1.9,
+    [
+      {
+        "kind": "urp",
+        "text": "نورِ جہاں اور نورِ محبت",
+        "cx": 0.5,
+        "cy": 0.125,
+        "size": 78,
+        "on": 0,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "NOOR-E",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 0,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "نورِ",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 0,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "JAHAN",
+        "cx": 0.4,
+        "cy": 0.395,
+        "size": 240,
+        "on": 0.89,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "جہاں",
+        "cx": 0.64,
+        "cy": 0.45,
+        "size": 145,
+        "on": 0.89,
+        "end": null
+      }
+    ]
+  ],
+  [
+    1.9,
+    2.27,
+    [
+      {
+        "kind": "urp",
+        "text": "نورِ جہاں اور نورِ محبت",
+        "cx": 0.5,
+        "cy": 0.125,
+        "size": 78,
+        "on": 0,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "AUR",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 1.9,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "اور",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 1.9,
+        "end": null
+      }
+    ]
+  ],
+  [
+    2.27,
+    4.85,
+    [
+      {
+        "kind": "urp",
+        "text": "نورِ جہاں اور نورِ محبت",
+        "cx": 0.5,
+        "cy": 0.125,
+        "size": 78,
+        "on": 0,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "NOOR-E",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 2.27,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "نورِ",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 2.27,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "MOHABBAT",
+        "cx": 0.4,
+        "cy": 0.395,
+        "size": 240,
+        "on": 3.48,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "محبت",
+        "cx": 0.49,
+        "cy": 0.45,
+        "size": 145,
+        "on": 3.48,
+        "end": null
+      }
+    ]
+  ],
+  [
+    4.85,
+    7.12,
+    [
+      {
+        "kind": "en",
+        "text": "DONO",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 4.85,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "دونوں",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 4.85,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "JUDE",
+        "cx": 0.4,
+        "cy": 0.395,
+        "size": 240,
+        "on": 5.42,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "جڑے",
+        "cx": 0.64,
+        "cy": 0.45,
+        "size": 145,
+        "on": 5.42,
+        "end": null
+      }
+    ]
+  ],
+  [
+    7.12,
+    9.4,
+    [
+      {
+        "kind": "en",
+        "text": "TUJH SE",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 7.12,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "تجھ سے",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 7.12,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "PIYA",
+        "cx": 0.4,
+        "cy": 0.395,
+        "size": 240,
+        "on": 7.8,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "پیا",
+        "cx": 0.64,
+        "cy": 0.45,
+        "size": 145,
+        "on": 7.8,
+        "end": null
+      }
+    ]
+  ],
+  [
+    9.4,
+    10.36,
+    [
+      {
+        "kind": "en",
+        "text": "PAAGAL",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 9.4,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "پاگل",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 9.4,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "YA",
+        "cx": 0.4,
+        "cy": 0.395,
+        "size": 240,
+        "on": 10.1,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "یا",
+        "cx": 0.64,
+        "cy": 0.45,
+        "size": 145,
+        "on": 10.1,
+        "end": null
+      }
+    ]
+  ],
+  [
+    10.36,
+    11.7,
+    [
+      {
+        "kind": "en",
+        "text": "JOGI",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 10.36,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "جوگی",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 10.36,
+        "end": null
+      }
+    ]
+  ],
+  [
+    11.7,
+    13.2,
+    [
+      {
+        "kind": "en",
+        "text": "MUJHKO",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 11.7,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "مجھ کو",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 11.7,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "KAHO",
+        "cx": 0.4,
+        "cy": 0.395,
+        "size": 240,
+        "on": 12.28,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "کہو",
+        "cx": 0.64,
+        "cy": 0.45,
+        "size": 145,
+        "on": 12.28,
+        "end": null
+      }
+    ]
+  ],
+  [
+    13.2,
+    14.0,
+    [
+      {
+        "kind": "en",
+        "text": "TUM",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 13.2,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "تم",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 13.2,
+        "end": null
+      }
+    ]
+  ],
+  [
+    14,
+    15.28,
+    [
+      {
+        "kind": "en",
+        "text": "HAAN",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 14,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "ہاں",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 14,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "MERA",
+        "cx": 0.4,
+        "cy": 0.395,
+        "size": 240,
+        "on": 14.58,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "میرا",
+        "cx": 0.64,
+        "cy": 0.45,
+        "size": 145,
+        "on": 14.58,
+        "end": null
+      }
+    ]
+  ],
+  [
+    15.28,
+    16.4,
+    [
+      {
+        "kind": "en",
+        "text": "ISHQ",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 15.28,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "عشق",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 15.28,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "SAB",
+        "cx": 0.4,
+        "cy": 0.395,
+        "size": 240,
+        "on": 15.99,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "سب",
+        "cx": 0.64,
+        "cy": 0.45,
+        "size": 145,
+        "on": 15.99,
+        "end": null
+      }
+    ]
+  ],
+  [
+    16.4,
+    18.58,
+    [
+      {
+        "kind": "en",
+        "text": "SE",
+        "cx": 0.57,
+        "cy": 0.245,
+        "size": 230,
+        "on": 16.4,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "سے",
+        "cx": 0.34,
+        "cy": 0.3,
+        "size": 140,
+        "on": 16.4,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "JUDA",
+        "cx": 0.4,
+        "cy": 0.395,
+        "size": 240,
+        "on": 16.88,
+        "end": null
+      },
+      {
+        "kind": "ur",
+        "text": "جدا",
+        "cx": 0.64,
+        "cy": 0.45,
+        "size": 145,
+        "on": 16.88,
+        "end": null
+      }
+    ]
+  ],
+  [
+    18.58,
+    21.14,
+    [
+      {
+        "kind": "urp",
+        "text": "تیری ہی خاطر",
+        "cx": 0.5,
+        "cy": 0.245,
+        "size": 96,
+        "on": 18.58,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "TERI",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 18.58,
+        "end": 19.12
+      },
+      {
+        "kind": "en",
+        "text": "HI",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 19.12,
+        "end": 19.44
+      },
+      {
+        "kind": "en",
+        "text": "KHAATIR",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 19.44,
+        "end": null
+      }
+    ]
+  ],
+  [
+    21.14,
+    23.12,
+    [
+      {
+        "kind": "urp",
+        "text": "لوں سو جنم میں",
+        "cx": 0.5,
+        "cy": 0.245,
+        "size": 96,
+        "on": 21.14,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "LOON",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 21.14,
+        "end": 21.26
+      },
+      {
+        "kind": "en",
+        "text": "SAU",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 21.26,
+        "end": 21.48
+      },
+      {
+        "kind": "en",
+        "text": "JANAM",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 21.48,
+        "end": 22.25
+      },
+      {
+        "kind": "en",
+        "text": "MAIN",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 22.25,
+        "end": null
+      }
+    ]
+  ],
+  [
+    23.12,
+    null,
+    [
+      {
+        "kind": "urp",
+        "text": "چاہے ہو جو بھی بھلا",
+        "cx": 0.5,
+        "cy": 0.245,
+        "size": 96,
+        "on": 23.12,
+        "end": null
+      },
+      {
+        "kind": "en",
+        "text": "CHAAHE",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 23.12,
+        "end": 23.76
+      },
+      {
+        "kind": "en",
+        "text": "HO",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 23.76,
+        "end": 24.04
+      },
+      {
+        "kind": "en",
+        "text": "JO",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 24.04,
+        "end": 24.58
+      },
+      {
+        "kind": "en",
+        "text": "BHI",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 24.58,
+        "end": 24.85
+      },
+      {
+        "kind": "en",
+        "text": "BHALA",
+        "cx": 0.5,
+        "cy": 0.27,
+        "size": 250,
+        "on": 24.85,
+        "end": null
+      }
+    ]
+  ]
+]

@@ -1,0 +1,37 @@
+{
+  "sequence_id": "a879a661287623a255d2c9d43837a87d0fb8054710313214bf7f71b3e930da59",
+  "status": "ready_for_user_clip_approval",
+  "errors": [],
+  "warnings": [],
+  "selected": [
+    {
+      "shot_id": "S01",
+      "candidate_id": "pexels:19765526",
+      "score": 92
+    }
+  ],
+  "editorial_review_template": {
+    "sequence_id": "a879a661287623a255d2c9d43837a87d0fb8054710313214bf7f71b3e930da59",
+    "reviewer": "",
+    "checks": {
+      "atmosphere": null,
+      "colour_temperature": null,
+      "emotional_progression": null,
+      "scene_connections": null,
+      "quality": null,
+      "repetition": null,
+      "lyric_framing": null
+    },
+    "notes": {
+      "atmosphere": "",
+      "colour_temperature": "",
+      "emotional_progression": "",
+      "scene_connections": "",
+      "quality": "",
+      "repetition": "",
+      "lyric_framing": ""
+    },
+    "warning_resolutions": {}
+  },
+  "note": "Selection report only. Does not modify picks, render, deliver, or imply user approval."
+}

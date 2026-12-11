@@ -1,0 +1,55 @@
+{
+  "evidence_id": "32f376632954c347ec4a9a7a990e6ca3084f6dc1f6637231a42a58299a1c6863",
+  "clip_sha256": "4fcb3d6eb6ac008d3b388a718ef6f390db871795ef73cd634a94478c6ab5fbbf",
+  "shot_fingerprint": "5385112dcb15d7fa30cbe2f8c763dc12204c3b9788542264db399042a9626b0a",
+  "reviewer": "Codex vision inspection, 2026-12-06",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "rejected",
+  "violations": [
+    "suspected_synthetic_environment",
+    "implausible_moon_scale_and_composition",
+    "distracting_motion"
+  ],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": false,
+    "no_synthetic_signs": false,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": false,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": false
+  },
+  "scores": {
+    "authenticity": 5,
+    "reference_similarity": 4,
+    "emotional_relevance": 6,
+    "composition": 3,
+    "framing_motion": 2
+  },
+  "observations": {
+    "authenticity": "The large detailed moon is fixed at the exact convergence of radially arranged trunks; their changing orientation around it appears composited/synthetic. Suspicion is sufficient to reject; generation provenance is unproven.",
+    "reference_similarity": "An engineered skyward vortex differs from the incidental wires and rooftops of the reference.",
+    "emotional_relevance": "Moon/night tokens overlap, but the conspicuous construction distracts from intimate affection.",
+    "composition": "Converging branches fill the crop and proposed upper lyric region rather than providing calm sky.",
+    "framing_motion": "Trunks rotate/change orientation around a fixed central moon across ordered samples, giving a distracting manufactured movement."
+  },
+  "notes": "Actually inspected five full-context/crop samples and all three ordered six-frame motion bursts through view_image. Sparse samples; no full playback or provenance certification. Validation only, not a user-approved pick."
+}

@@ -1,0 +1,60 @@
+{
+  "shot_id": "S05",
+  "shot_fingerprint": "4cd3e3a4780006315e082de8b1771ee3b5ff54a95d7a492e792afc1a67f0dcb3",
+  "catalog_sha256": "5e2d1fa3699bbb016b18d4067c26ec133382565cb94da73ed9db9f0ad1e9cb70",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "OpenAI Codex actual library-sheet triage and two sampled candidate intervals, 2026-12-07",
+  "approved_index_fingerprint": "71a73eb1695ae188ba72ef57987b0ffcd0ff28c7583aa46bbbe8a0b5b868b60b",
+  "inspected_sheets": [
+    "d9870d302611a6f14932c00cb00abda725a90ada532596e247ca651a9a94bd64",
+    "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05",
+    "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec",
+    "c8a9ac5fd833bf4d335549a1c1d085497981c02451453574a374f8419078f04f",
+    "89d0a01f086810f1bb7177e4869e254c301e367bced6ec9be21cb1cef56644a5"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\home_window.jpg",
+      "sha256": "d9870d302611a6f14932c00cb00abda725a90ada532596e247ca651a9a94bd64"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "ef0210420ad7ce22703b39d711ae4a8783f81a9bd93880b9f197b1badc2e07ec"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "c8a9ac5fd833bf4d335549a1c1d085497981c02451453574a374f8419078f04f"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\sunset_sun.jpg",
+      "sha256": "89d0a01f086810f1bb7177e4869e254c301e367bced6ec9be21cb1cef56644a5"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:367164": "Actual sheet is a river/railway bridge at dusk, not rain-window footage despite its old name. Chosen library candidates still need full evidence review.",
+    "pixabay:169826": "Actually viewed source samples at 2,5,8s: train window bars, tracks, station lights and real passing detail at dusk. Promising S05 candidate; full visual approval pending. Chosen library candidates still need full evidence review.",
+    "pixabay:126924": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: room window dusk. No interval/crop/motion approval claimed. Chosen library candidates still need full evidence review.",
+    "pixabay:131330": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: curtain. No interval/crop/motion approval claimed. Chosen library candidates still need full evidence review.",
+    "pixabay:122354": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: curtain window. No interval/crop/motion approval claimed. Chosen library candidates still need full evidence review.",
+    "pixabay:84910": "Sheet shows blue glass/drop texture, not a contextual night drive. Chosen library candidates still need full evidence review.",
+    "pixabay:317868": "Sheet shows dark ocean/horizon/clouds; no porch or bench context. Chosen library candidates still need full evidence review.",
+    "pixabay:168313": "Viewed in the relevant theme sheet at contact-sheet level; catalog label: rain window. No interval/crop/motion approval claimed. Chosen library candidates still need full evidence review."
+  },
+  "required_candidate_ids": [
+    "pixabay:367164",
+    "pixabay:169826",
+    "pixabay:126924",
+    "pixabay:131330",
+    "pixabay:122354",
+    "pixabay:84910",
+    "pixabay:317868",
+    "pixabay:168313"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

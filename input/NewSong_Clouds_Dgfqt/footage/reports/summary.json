@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "total_required_shots": 6,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 4,
+    "library": 2,
+    "approved": 6,
+    "rejected_candidates": 0,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "RUNNING",
+    "render_inputs_id": "574f3ca9a13107a117a8295e77e4689e6dc3d53d745083fa14bfa7730a929ca2",
+    "selection_id": "acd504ca6c6c9a47f06ee2e18e4290497d5919a625e7b1f36676a23f9d773135",
+    "output": "C:\\footage-reels\\output\\NewSong_Clouds_Dgfqt\\NewSong_Clouds_Dgfqt_render.mp4",
+    "pid": 20620
+  }
+}

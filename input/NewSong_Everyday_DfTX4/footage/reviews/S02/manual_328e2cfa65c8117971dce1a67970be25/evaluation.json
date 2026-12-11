@@ -1,0 +1,238 @@
+{
+  "candidate_id": "manual:328e2cfa65c8117971dce1a67970be25",
+  "source_id": "manual:328e2cfa65c8117971dce1a67970be25",
+  "shot_id": "S02",
+  "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+  "candidate": {
+    "candidate_id": "manual:328e2cfa65c8117971dce1a67970be25",
+    "source_id": "manual:328e2cfa65c8117971dce1a67970be25",
+    "provider": "manual",
+    "footage_id": "328e2cfa65c8117971dce1a67970be25",
+    "title": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+    "description": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+    "duration": 13.416667,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "Arto Suraj",
+    "creator": {
+      "name": "Arto Suraj"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Arto Suraj"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_02.mp4",
+    "md5": "328e2cfa65c8117971dce1a67970be25",
+    "sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "birds",
+      "boats",
+      "ganges",
+      "varanasi"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 17.0,
+    "visual_score": null
+  },
+  "score": 93,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_02.mp4",
+    "clip_sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+    "shot_id": "S02",
+    "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 13.416667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.15,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 5.36,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\00_context.jpg",
+        "sha256": "97397d3c5f0e2f673841d037426cb184ac4043e3406f0a8a81b8698a61ced068",
+        "time": 0.19
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\00_crop.jpg",
+        "sha256": "97397d3c5f0e2f673841d037426cb184ac4043e3406f0a8a81b8698a61ced068",
+        "time": 0.19
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\01_context.jpg",
+        "sha256": "f1fa597e1cd955b3881f3b558a0367152bad20923299a85dd342f47f3ba29275",
+        "time": 1.5075
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\01_crop.jpg",
+        "sha256": "f1fa597e1cd955b3881f3b558a0367152bad20923299a85dd342f47f3ba29275",
+        "time": 1.5075
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\02_context.jpg",
+        "sha256": "2b0c0c2c8791709983cdfbcaccc30817328f14be06ad2771a0611ad5e95c361e",
+        "time": 2.825
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\02_crop.jpg",
+        "sha256": "2b0c0c2c8791709983cdfbcaccc30817328f14be06ad2771a0611ad5e95c361e",
+        "time": 2.825
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\03_context.jpg",
+        "sha256": "c4981d344ae30f08ccb888ecaf2df906a3a5aa1e4d9c5e0b0b432010b405981f",
+        "time": 4.1425
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\03_crop.jpg",
+        "sha256": "c4981d344ae30f08ccb888ecaf2df906a3a5aa1e4d9c5e0b0b432010b405981f",
+        "time": 4.1425
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\04_context.jpg",
+        "sha256": "16a0f47986e921283d75b66f74c3f8197cf42c728cfa3a0f295ea720b9c0263e",
+        "time": 5.46
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\04_crop.jpg",
+        "sha256": "16a0f47986e921283d75b66f74c3f8197cf42c728cfa3a0f295ea720b9c0263e",
+        "time": 5.46
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\motion.jpg",
+      "sha256": "800735ba8c3dce8d08c9c8b139b2a2d0ee44ad345212ff6959f7c63b419a2b06",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\frames.jpg",
+      "sha256": "c381817079589f437e789fa6bc654866bf6b13b7f45abaccc601f3c97a9c7c21"
+    },
+    "statistics": {
+      "luminance": 0.5646,
+      "temperature": -0.0462,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1028,
+      "lyric_edge_density": 0.0607,
+      "sampled_motion_difference": 0.0153
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "bff3c1eff27b916a68f46d8891f2606fa99e8c93e65f4847a587593feacf4eb5"
+  },
+  "review": {
+    "evidence_id": "bff3c1eff27b916a68f46d8891f2606fa99e8c93e65f4847a587593feacf4eb5",
+    "clip_sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+    "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+    "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Painted boats, ropes, river ripples and changing bird wing positions remain physically coherent.",
+      "reference_similarity": "An ordinary observer at Varanasi river edge, with boat foreground and open sky.",
+      "emotional_relevance": "Soft river light and passing birds keep the tender longing of Mere hain jo woh.",
+      "composition": "Phone preview initially put white Urdu on pale sky; final text moved down over water for improved readability, red Roman retained. Boats remain visible below.",
+      "framing_motion": "Eighteen ordered samples show birds entering/leaving and fluttering naturally with restrained water movement. No time-lapse/aerial view."
+    },
+    "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASSED",
+  "reviewer": "OpenAI Codex actual encoded-image inspection, 2026-12-06",
+  "master_sha256": "fa08cbf9f252e6703118cb0461c03b1582cf83dda677c106c3f0cfe9c07428f7",
+  "encoded_frame_indices": [
+    0,
+    15,
+    108,
+    109,
+    216,
+    217,
+    422,
+    423,
+    530,
+    531,
+    639,
+    640,
+    747,
+    748,
+    842,
+    846,
+    850
+  ],
+  "evidence": {
+    "cuts_and_loop": "output/BaarishMeinPhir/encoded_cut_loop_review.jpg",
+    "hook": "output/BaarishMeinPhir/BaarishMeinPhir_render_hook.jpg",
+    "phone_layouts": "output/BaarishMeinPhir/layout_review.jpg"
+  },
+  "checks": {
+    "opening_full_urdu_readable": true,
+    "word_pairs_then_phrase_mode": true,
+    "cut_frames_have_text": true,
+    "phone_size_readability": true,
+    "fixed_watermark_no_lyric_collision": true,
+    "loop_opening_words_return": true,
+    "source_continuity": true
+  },
+  "observations": [
+    "Actually viewed all 17 encoded frames: frame 0, frame 15, before/at each of six cuts, and three loop samples through frame 850. Viewed all seven encoded hook samples and the 19 revised graded layout samples.",
+    "Opening Urdu context and THEHRO read immediately. Every reviewed new-shot frame retains visible pop text; pairs precede the 14.10s phrase-mode change. Street phrases use upper sky, curtain phrases use the dark top.",
+    "The page handle remains at its fixed lower-centre position. It crosses candle glass and a bright pane in two shots; no lyric touches it and its approved position/opacity is retained.",
+    "The last words fade and the full opening Urdu/Thehro return by frame 850. Rain-source motion nearly meets the opener; the established per-shot push resets, so pixel-identical/seamless background continuity is not claimed."
+  ],
+  "limitations": "Actual sparse source/motion and encoded-frame review, not a claim of complete audiovisual playback or proof of original camera provenance."
+}

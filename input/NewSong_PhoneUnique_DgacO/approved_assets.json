@@ -1,0 +1,22 @@
+{
+  "authorization": "User selected six downloads and requested final video with Drive sync; dark Roman and small thin Urdu retained.",
+  "files": {
+    "song.mp3": "4c180047956bcc3b46ff0cdd3a730a5f682752276994b6030712eec17624f334",
+    "lyrics_layout.json": "44152a103ea0e8860c443afd1bd3ad0033afe4c46beedc127a8731c0507db0a2",
+    "verified_lyrics.txt": "99ed01830cdab0223317c0efcbc347e9de2aaa61e513e72c144fbb88ff510b01",
+    "shot_plan.json": "d8642bc23df02b681bd7666f5462ac52d88c684422699e41c6c4421be8178026",
+    "picks/01_hand.mp4": "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+    "picks/02_pigeons.mp4": "b70e45525fe9996b66ef3ca9efd16ce92fb440b3420f2d5ec28aa65f0bc96c4f",
+    "picks/03_swing.mp4": "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+    "picks/04_bus.mp4": "4d21ec3c187b18f2f0e6aff6a027b247d0de0424fdd041e4d9ccf50eb01a728a",
+    "picks/05_stairs.mp4": "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+    "picks/06_chime.mp4": "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d"
+  },
+  "typography": {
+    "roman": "Pinned dark grey RGB28/26/26 at .72",
+    "urdu_size": 58,
+    "urdu_weight": 400,
+    "urdu_shadow": 0.25
+  },
+  "visual_qa": "Required before render"
+}

@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "ig_length": true,
+    "ig_5_hashtags": true,
+    "yt_title_length": true,
+    "yt_description_length": true,
+    "yt_3_hashtags": true
+  },
+  "original_song_source": "https://www.youtube.com/watch?v=OXu6dgbUx1s",
+  "lyric_crosscheck": "https://www.raagabox.com/lyrics/?lid=1014341",
+  "recording_version": "UNVERIFIED",
+  "date": "2026-12-10"
+}

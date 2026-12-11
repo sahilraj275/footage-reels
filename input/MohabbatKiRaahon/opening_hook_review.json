@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-09",
+  "compared": [
+    {"source": "picks/03_tere_mumbai-night-rain-street.mp4 (pexels 12518558)", "interval": "2.0-5.54", "observed": "strongest literal motion (rain, approaching headlights) but red Roman sat on red/orange shop neon: weak readability at frame 0 (still reviewed)"},
+    {"source": "picks/01_mohabbat_diyas-glowing-night.mp4 (pexels 34579328 inferred)", "interval": "1.0-4.54", "observed": "dark warm frame, flames flicker from frame 0, red MOHABBAT + white Urdu fully readable; devotional fit"},
+    {"source": "picks/04_tujh_firepit-embers-night.mp4 (pixabay 385002)", "interval": "3.0-6.41", "observed": "readable, strong flame motion, but close-up fire and better suited to 'jaan doon'"}
+  ],
+  "selected": {"source": "picks/01_mohabbat_diyas-glowing-night.mp4", "in_point": 1.0, "reel_interval": "0-3.54"},
+  "reason": "Best composed and most readable opening with immediate natural flame motion; diya fits the devotional 'Mohabbat ki raahon mein'. Rain street moved to S03 with gamma 1.3, where text reads over the darker street.",
+  "outcome_guarantee": false
+}

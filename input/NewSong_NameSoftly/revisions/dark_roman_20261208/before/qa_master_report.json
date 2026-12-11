@@ -1,0 +1,52 @@
+{
+  "video": "C:\\footage-reels\\output\\NewSong_NameSoftly\\NewSong_NameSoftly_render.mp4",
+  "sha256": "ab5aedf716b0b31598a11c8ffa8621ecec0111503abd139448333cdedb362283",
+  "checks": {
+    "1080x1920": true,
+    "fps30": true,
+    "frames451": true,
+    "bt709": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "no_black_cut_or_loop_samples": true,
+    "ending_matches_checked_scene": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 721187,
+    "output_samples_48k": 721187,
+    "delay_samples": 0,
+    "correlation": 0.9999533233388352,
+    "gain_db": -0.005901458172955158
+  },
+  "frame_count": 451,
+  "first_frame_mean_rgb_difference": 2.252733571244856,
+  "ending_background_mean_rgb_difference": 5.167042328042328,
+  "loop_scene_mean_luma_change": 2.608344746656371,
+  "loop_note": "Intentional hard cut from golden shoreline to wide sunset surf. Opening full Urdu hook returns before seam; no inserted black frame. Source-scene appearance tested independently.",
+  "hook_exit_code": 0,
+  "hook_output": "NewSong_NameSoftly_render\n  frame0: brightness 95, contrast 42, colourfulness 62\n  motion: first 1 s 6.5%  |  first 3 s 9.0%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\NewSong_NameSoftly\\qa_master\\NewSong_NameSoftly_render_hook.jpg\n",
+  "manual_status": "PASSED",
+  "actual_encoded_visual_review": {
+    "reviewer": "Codex actual encoded phone/ordered-motion/cut/loop inspection",
+    "date": "2026-12-08",
+    "artifacts": [
+      "encoded_phone_sheet_1.jpg",
+      "encoded_phone_sheet_2.jpg",
+      "encoded_motion_sheet.jpg",
+      "NewSong_NameSoftly_render_hook.jpg"
+    ],
+    "observations": [
+      "Opening full Urdu hook legible against structured cloud sky, strongest sunset composition visible atframe0, natural waves move immediately.",
+      "Both hard cuts have coherent source scene and sung lyric changes; no black flash, crop edge or discontinuity inside a source.",
+      "Correct Urdu joins and diacritics; alternating pairs and fixed phrase mode remain phone-readable. Roman ghosts stay subordinate; source sunlight/shore and fixed watermark remain clear.",
+      "Closing real surf moves naturally; hook returns before deliberate source hard cut into opening. No synthetic motion or end card."
+    ],
+    "limitation": "Actual encoded sampled frames and ordered temporal bursts inspected; not a claim of full continuous playback."
+  },
+  "colour_metadata_correction": "C:\\footage-reels\\output\\NewSong_NameSoftly\\metadata_correction.json"
+}

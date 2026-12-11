@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:ea6da072fa5e695842304e2e20f37c49",
+  "source_id": "manual:ea6da072fa5e695842304e2e20f37c49",
+  "provider": "manual",
+  "footage_id": "ea6da072fa5e695842304e2e20f37c49",
+  "title": "Boat on the Ganges at Varanasi",
+  "description": "Boat on the Ganges at Varanasi",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/tranquil-boat-ride-on-ganges-river-sunset-35622767/",
+  "duration": 13.133333,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Gaurav Rajit Maurya",
+  "creator": {
+    "name": "Gaurav Rajit Maurya"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Gaurav Rajit Maurya"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\JabChaliSardHawa\\footage\\manual\\shot_04.mp4",
+  "md5": "ea6da072fa5e695842304e2e20f37c49",
+  "sha256": "1797854ebf2e1e111e2aeb03da37a718acc3db1df79fc41d32bd4980583ac6ec",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

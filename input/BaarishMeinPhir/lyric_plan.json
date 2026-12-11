@@ -1,0 +1,52 @@
+{
+  "title": "Baarish Mein Phir - Thehro Na",
+  "duration": 28.352971,
+  "frames": 851,
+  "lyrics": [
+    {
+      "start": 0.0,
+      "end": 3.62,
+      "roman": "Thehro na palkon pe, boondon si tum",
+      "meaning": "Stay, like raindrops resting on my eyelids."
+    },
+    {
+      "start": 3.62,
+      "end": 7.23,
+      "roman": "Boondon ki aadat hai, behko na tum",
+      "meaning": "Raindrops slip away; a plea for you to stay."
+    },
+    {
+      "start": 7.23,
+      "end": 14.1,
+      "roman": "Thehri jo palkon pe, khwahish ho tum",
+      "meaning": "You are the wish lingering on my eyelids."
+    },
+    {
+      "start": 14.1,
+      "end": 17.67,
+      "roman": "Keh do na tum",
+      "meaning": "Say what is unspoken."
+    },
+    {
+      "start": 17.67,
+      "end": 21.31,
+      "roman": "Aankhon se tum",
+      "meaning": "Say it through your eyes."
+    },
+    {
+      "start": 21.31,
+      "end": 24.93,
+      "roman": "Saansein yeh kyun",
+      "meaning": "A breath caught in anticipation."
+    },
+    {
+      "start": 24.93,
+      "end": 28.352971,
+      "roman": "Chalein na, chalein na",
+      "meaning": "Breath falters; the feeling remains suspended.",
+      "verification": "User explicitly confirmed spelling Chalein Na."
+    }
+  ],
+  "ending_confirmed_by_user": "Chalein Na",
+  "timings": "Draft cuts refined with vocal-band levels; check again with encoded text onsets."
+}

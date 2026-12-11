@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-10",
+  "reason": "User changed direction to dark wine and requested preview image. Stopped WineV2 orchestrator/renderer/exact child ffmpeg processes; restored original delivered render binding/state; all source bytes preserved.",
+  "stopped_pids": [
+    12112,
+    17704,
+    7360,
+    16152
+  ],
+  "final_render_authorization": "Await user instruction after dark-wine preview; no automatic full render for the preview request."
+}

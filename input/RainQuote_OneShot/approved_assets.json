@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07",
+  "user_approval": "great make the final video",
+  "approved_review_sha256": "eb129a8b2d2b2304e992a3e28ea5760772c9028f99932ad42f0490cb59bdb7e9",
+  "files": {
+    "song.mp3": "756769950c1855351fe5ac86b17c37d70b8ee5523b607eaf6ffb9653f90d8c81",
+    "footage/manual/shot_01.mp4": "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+    "approval_v2/quote_overlay_v2.png": "9c1f30236143f34ebfbd6d01bf9b035dcda0b0b567baa8eba32a4e1e60019c58",
+    "approval_v2/Rain_Quote_Shot_Image_Sheet_v2.jpg": "eb129a8b2d2b2304e992a3e28ea5760772c9028f99932ad42f0490cb59bdb7e9",
+    "fonts/Freehand_MJType/Freehand Signature.otf": "31386b45ef8d79d17ccbdfbc4a96b6014e3411df82bb0f4a8485ddabcc5efc22"
+  },
+  "source_in": 0.3,
+  "source_speed": 1.0,
+  "source_crop": [
+    1460,
+    0,
+    1080,
+    1920
+  ],
+  "quote": "Give it your all,\nAnd then let it go.",
+  "quote_animation": "fixed and fully visible throughout",
+  "camera": "approved static framing; natural rain motion only",
+  "watermark": "existing fixed scenebysahil watermark",
+  "audio": "full11.681043s without trim/fade/delay"
+}

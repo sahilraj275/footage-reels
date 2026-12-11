@@ -1,0 +1,41 @@
+[
+  {
+    "id": "S01",
+    "original": "C:\\Users\\shahi\\Downloads\\73c5a521494eb8f9150b4d529ff657e4.mp4",
+    "path": "input\\NewSong_ThreeClips_DfHl9\\picks\\shot_01.mp4",
+    "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+    "md5": "432ca6247389d8be2ad614df6de4df81",
+    "width": 720,
+    "height": 1280,
+    "duration": 24.101607,
+    "source_url": null,
+    "country": "UNVERIFIED",
+    "user_selected": true
+  },
+  {
+    "id": "S02",
+    "original": "C:\\Users\\shahi\\Downloads\\99aba749375c4d9719be880601671f85.mp4",
+    "path": "input\\NewSong_ThreeClips_DfHl9\\picks\\shot_02.mp4",
+    "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+    "md5": "3420b59a1901a2bd7e348937cd6db747",
+    "width": 576,
+    "height": 1024,
+    "duration": 22.8,
+    "source_url": null,
+    "country": "UNVERIFIED",
+    "user_selected": true
+  },
+  {
+    "id": "S03",
+    "original": "C:\\Users\\shahi\\Downloads\\46b73718caff2eb346791778fae56aa9_720w.mp4",
+    "path": "input\\NewSong_ThreeClips_DfHl9\\picks\\shot_03.mp4",
+    "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+    "md5": "7a2595c8f532a327edcf41aafd34e35e",
+    "width": 720,
+    "height": 1280,
+    "duration": 7.533008,
+    "source_url": null,
+    "country": "UNVERIFIED",
+    "user_selected": true
+  }
+]

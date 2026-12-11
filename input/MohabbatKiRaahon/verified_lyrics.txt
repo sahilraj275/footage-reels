@@ -1,0 +1,11 @@
+# Lyrics from faster-whisper (hi + ur), 2026-12-09. USER APPROVED 2026-12-09 ('lyrics look right'), incl. 'dekho' and 'Ishq hai, dillagi nahi hai'.
+# Line timings come from ASR word starts (may be ~0.3 s early); snap before cutting.
+0.00-6.44   Mohabbat ki raahon mein aakar to dekho      | محبت کی راہوں میں آکر تو دیکھو
+7.04-10.76  Tere liye main jiyun                       | تیرے لیے میں جیوں
+10.78-14.10 Tujh pe hi main jaan doon                  | تجھ پہ ہی میں جان دوں
+14.10-15.86 Dil ki kahun                               | دل کی کہوں
+16.02-17.18 Dil ki sunun                               | دل کی سنوں
+17.32-20.16 Ishq hai, dillagi nahi hai     | عشق ہے، دل لگی نہیں ہے
+# Uncertain: line 1 last word (ASR hi 'लिए' / ur 'دینے', p=0.30) -> 'dekho' from the known ghazal;
+# line 6 ASR 'ishq ha dil lagi nahin hai' / 'اسک ہا دل لگی نا' — exact ending (nahi / nahi hai) needs listening.
+# Snapped onsets (snap_onsets.py): 6.97, 10.76, 14.17, 17.22 s. Song ends 20.226 s.

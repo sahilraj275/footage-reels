@@ -1,0 +1,17 @@
+{
+  "authorization": "User downloaded six portrait shots + song and asked for the final video with the reference typography (2026-12-09).",
+  "files": {
+    "song.mp3": "4df87a621ce2aabdbb9aa1ffc6ad0b7cfe0617fe1c3272051da1d2e3e14a5800",
+    "lyrics_layout.json": "6d63d6b8ab000d003181f7105c29ca1020766f12ec989933c07af5101e96eb4c",
+    "verified_lyrics.txt": "46b1d207aed58176d47435bf7800a0d79b8bb03fad573d9f46e7dda4b22e7488",
+    "typography_override.json": "8a1c3b1c2daf9f87cff0e10c8f903236ed9920e96201c03a7c1b8e3114d2c05b",
+    "picks/01_tadpe_bonfire-sparks-night.mp4": "ff92717d360312aa941621dd5b7fa58d8004b9e619308e77567c32e4b04d460e",
+    "picks/02_tadpan_streetlamp-heavy-rain-balcony.mp4": "1939b448fc56c6b9bb53f5e6ff7d62c6bc1638ddcdd185832cdd26a5749ca14a",
+    "picks/03_dil_lamp-behind-orange-leaves-night.mp4": "d45a379d211ec67515fb123070818524cfc055493d465378a231426c347a7345",
+    "picks/04_bacheya_palm-trees-fairy-lights-dusk.mp4": "4984a8ab0079d24000c3cca45b59456932765ac36a88e1cdfd5cb7ff39fc7771",
+    "picks/05_kuch_india-night-street-autorickshaws.mp4": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+    "picks/06_dil_lone-boat-sunset-lake.mp4": "1a72179d22e703870cff4db775f45260247b16de29ce0a0533193faaf15c214e"
+  },
+  "typography": "Red Roman override local to this reel; shared defaults unchanged",
+  "visual_qa": "Required before render"
+}

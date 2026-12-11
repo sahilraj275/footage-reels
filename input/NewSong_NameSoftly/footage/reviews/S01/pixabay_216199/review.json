@@ -1,0 +1,51 @@
+{
+  "evidence_id": "97f1e0814539e1c2751f8bf919eb39966c46a37482bb25cb2e0cc0572c460a03",
+  "clip_sha256": "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c",
+  "shot_fingerprint": "c73ce21a391c73baad27c993cb11d0000755f62b3944865d6b955a21c1119ae3",
+  "reviewer": "Codex actual final-interval context/crop/ordered-motion plus17 rendered phone lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Coherent shoreline, wet-sand detail and advancing/receding foam in all five context/crop pairs and18 temporal samples. Natural handheld pan; no synthetic signs in inspected samples.",
+    "reference_similarity": "Human shore-level wide sunset, environmental context and restrained filmed movement. Structured cloud depth makes this the strongest selected opening.",
+    "emotional_relevance": "Warm coastal evening carries the invitation to fall in love again.",
+    "composition": "Open cloud field holds the full two-line Urdu hook atframe0 and alternating word pairs; phone stills0-5.4s inspected. Sun/shore remain visible below the main text.",
+    "framing_motion": "Native2160x3840portrait, exact0.15-6.27s source interval, speed1. Natural surf moves immediately; no looping. Standard7percent gentle template push retains shore framing."
+  },
+  "notes": "Actual five context/crop pairs and18 ordered temporal samples inspected across the exact final interval. Sparse sampling is not provenance certification or full playback. Three preselected sources preserved. User explicitly requested final video; full audio and established grade/type/watermark retained."
+}

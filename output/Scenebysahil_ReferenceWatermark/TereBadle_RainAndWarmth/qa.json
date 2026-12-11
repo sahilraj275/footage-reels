@@ -1,0 +1,46 @@
+{
+  "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\TereBadle_RainAndWarmth\\TereBadle_RainAndWarmth_UPLOAD.mp4",
+  "source": "C:\\footage-reels\\output\\TereBadleMainRoLeta\\TereBadleMainRoLeta_render.mp4",
+  "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TereBadle_RainAndWarmth\\TereBadle_RainAndWarmth_UPLOAD.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1236,
+  "duration": 41.2,
+  "audio_hash": "SHA256=56f4d8e807c7b1eef950ed08d23bcf8699f677f6f31c19c3a74cbc2c025a86a1",
+  "audio_unchanged": true,
+  "decode_passed": true,
+  "sha256": "f3dda2a090add19dd5697bf7a509e8168c101033d54cf615db8ba567ca3c296b",
+  "source_sha256": "1622a40e3711bbdaf0ef447fe6ec056623c1cde5d4edabb92181fc852d24aede",
+  "audio_source_sha256": "954cbe0f662209df2706cb47c54fa135843dca499792dff3c9acf6bd5fd125d7",
+  "watermark": {
+    "text": "© @scenebysahil",
+    "opacity": 0.38,
+    "center": [
+      540,
+      1470
+    ],
+    "font": "segoeui.ttf",
+    "font_size": 32,
+    "color": [
+      248,
+      247,
+      243
+    ],
+    "shadow_opacity": 0.12,
+    "placement": [
+      [
+        0.0,
+        1470
+      ]
+    ]
+  },
+  "hook": "TereBadle_RainAndWarmth_UPLOAD\n  frame0: brightness 44, contrast 46, colourfulness 37\n  motion: first 1 s 4.8%  |  first 3 s 5.4%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\TereBadle_RainAndWarmth\\qa\\TereBadle_RainAndWarmth_UPLOAD_hook.jpg\n",
+  "inherited_hook_warnings": [],
+  "timing": {
+    "audio_start_time": 0.0,
+    "audio_duration": 41.170385,
+    "start_and_duration_unchanged": true,
+    "video_duration_unchanged": true
+  }
+}

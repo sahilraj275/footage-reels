@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "configuration_snapshot_id": "3f6bc3ff44adcef8d8a37d544077211e998d0e9288a86658953885337e6b8fdd",
+  "configuration_version": "2026-12-06.1",
+  "plan_fingerprint": "eb06397e8d6608b6c2d354cdac6b5fc06e8e1f875724854a0c710206c687703d",
+  "renderer": "C:\\footage-reels\\engine\\render_baarish.py",
+  "renderer_sha256": "100c70ff2d75bcc6bd37388c0f78de27cb8dbb48ec34a59272a00cf3bfa0040e",
+  "audio_sha256": "e231069b7537e5fb0946ff8e64c9e5e29dba1fa3afb06c356d0a8032de19a990",
+  "audio_duration_seconds": 28.352971,
+  "frame_count": 851,
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "count_rule": "ceil(audio_duration_seconds * fps)"
+  },
+  "random_seed": 7,
+  "parameters": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "look": "moody_cinema",
+    "seeds": [
+      7
+    ],
+    "flags": {
+      "-v": [
+        "error",
+        "error",
+        "error",
+        "error"
+      ],
+      "-threads": [
+        "2",
+        "2"
+      ],
+      "-filter_threads": [
+        "1"
+      ],
+      "-map": [
+        "0:v:0",
+        "0:v",
+        "1:a"
+      ],
+      "-an": [
+        "-sn"
+      ],
+      "-sn": [
+        "-dn"
+      ],
+      "-dn": [
+        "-vf"
+      ],
+      "-f": [
+        "rawvideo",
+        "rawvideo"
+      ],
+      "-pix_fmt": [
+        "rgb24",
+        "rgb24",
+        "yuv420p"
+      ],
+      "-show_entries": [
+        "format=duration",
+        "stream=width,height"
+      ],
+      "-of": [
+        "csv=p=0",
+        "csv=p=0"
+      ],
+      "-y": [
+        "-threads"
+      ],
+      "-i": [
+        "-"
+      ],
+      "-": [
+        "-i"
+      ],
+      "-c:v": [
+        "libx264"
+      ],
+      "-crf": [
+        "15"
+      ],
+      "-preset": [
+        "slow"
+      ],
+      "-colorspace": [
+        "bt709"
+      ],
+      "-color_primaries": [
+        "bt709"
+      ],
+      "-color_trc": [
+        "bt709"
+      ],
+      "-c:a": [
+        "aac"
+      ],
+      "-b:a": [
+        "256k"
+      ],
+      "-threads:v": [
+        "2"
+      ],
+      "-select_streams": [
+        "v:0"
+      ]
+    },
+    "saved_effects": {
+      "PUSH": 0.07,
+      "SAT": {
+        "0": 1.25,
+        "6": 1.25
+      },
+      "LOOP_OUT": 0.36,
+      "LOOP_IN": 0.2
+    }
+  },
+  "runtime": {
+    "python": "3.10.7",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "Pillow": "11.1.0",
+      "opencv-python": null,
+      "opencv-python-headless": "5.0.0.93",
+      "faster-whisper": "1.2.1"
+    },
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "fonts": {
+      "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+      "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+    },
+    "text_browser": {
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+      "installed_version_directories": [
+        "158.0.4370.61"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 3.62,
+      "candidate_id": "pixabay:263333",
+      "source_id": "pixabay:263333",
+      "source_path": "C:\\footage-reels\\library\\rain_water\\rain_water_rain-window_pixabay263333.mp4",
+      "source_sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+      "in_point": 7.0,
+      "source_end": 10.620000000000001,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "evidence_id": "d388e2b97850c98d1c78ababd5818cd613a9f328c9755e9fa78585d2971c1612",
+      "score": 92
+    },
+    {
+      "id": "S02",
+      "start": 3.62,
+      "end": 7.23,
+      "candidate_id": "pixabay:134054",
+      "source_id": "pixabay:134054",
+      "source_path": "C:\\footage-reels\\library\\rain_water\\rain_water_balcony-rain_pixabay134054.mp4",
+      "source_sha256": "5064673d97631ec067cefe4a09f2dde0c29dc8ddbe6a7e867efa7202bda7ee8d",
+      "in_point": 7.5,
+      "source_end": 11.11,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "evidence_id": "1d5f1b0d6a364e46141ff92792ca0c294dbf9b489691faf9e3ff3c0069d79d92",
+      "score": 94
+    },
+    {
+      "id": "S03",
+      "start": 7.23,
+      "end": 14.1,
+      "candidate_id": "pexels:19193293",
+      "source_id": "pexels:19193293",
+      "source_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_lamp-room_pexels19193293.mp4",
+      "source_sha256": "3ad5535315d48dd6e08e124f3c531099da26ff5838dec8c6f00a69fc8ff8308b",
+      "in_point": 2.0,
+      "source_end": 8.870000000000001,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "b277aaa41d86ee07963870fbbacfa57d36e4578bcadb25a3943c5bd25287a8d6",
+      "score": 90
+    },
+    {
+      "id": "S04",
+      "start": 14.1,
+      "end": 17.67,
+      "candidate_id": "pixabay:215086",
+      "source_id": "pixabay:215086",
+      "source_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_candle-on-table_pixabay215086.mp4",
+      "source_sha256": "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f",
+      "in_point": 2.3,
+      "source_end": 5.869999999999999,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.937042459736457
+      ],
+      "evidence_id": "ccce91950e45d11f795b27e5fa0ee092c2bb3c10bd292b85344cb4b286f6daf7",
+      "score": 91
+    },
+    {
+      "id": "S05",
+      "start": 17.67,
+      "end": 21.31,
+      "candidate_id": "pixabay:190805",
+      "source_id": "pixabay:190805",
+      "source_path": "C:\\footage-reels\\library\\rain_water\\rain_water_wet-leaves-night_pixabay190805.mp4",
+      "source_sha256": "fbdb1283e356d568bfb19895304fea2e6fa6ab2923dab806cb6e132fa5ef4379",
+      "in_point": 1.0,
+      "source_end": 4.640000000000001,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "9c26136c37fa60ee01c7d9192ed5864d5676a9488ba21b9731867cceefe60686",
+      "score": 87
+    },
+    {
+      "id": "S06",
+      "start": 21.31,
+      "end": 24.93,
+      "candidate_id": "pexels:10531277",
+      "source_id": "pexels:10531277",
+      "source_path": "C:\\footage-reels\\library\\home_window\\home_window_dark-curtain_pexels10531277.mp4",
+      "source_sha256": "7d23ee20765a043de30c9e72c48a8221ca76f7a7071fa3f383f32b8f8c87cecb",
+      "in_point": 2.0,
+      "source_end": 5.62,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "56c2cc5cad44d763dfe144e8e7d782ea631751f294fdcb9807a1a9619f792701",
+      "score": 85
+    },
+    {
+      "id": "S07",
+      "start": 24.93,
+      "end": 28.352971,
+      "candidate_id": "pixabay:263333",
+      "source_id": "pixabay:263333",
+      "source_path": "C:\\footage-reels\\library\\rain_water\\rain_water_rain-window_pixabay263333.mp4",
+      "source_sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+      "in_point": 3.577029,
+      "source_end": 7.0,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "evidence_id": "98f2afe161470a9faacc57002d6c082db7bfd4c0c4d0a9c051180c7520f6277d",
+      "score": 92
+    }
+  ],
+  "render_inputs_id": "053caccd2ffeca1a0d7619b72ada417254e926a3a3f88a1d37889d22b4b62476"
+}

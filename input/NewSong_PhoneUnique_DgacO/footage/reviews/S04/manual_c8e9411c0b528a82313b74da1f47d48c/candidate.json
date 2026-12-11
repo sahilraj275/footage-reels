@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:c8e9411c0b528a82313b74da1f47d48c",
+  "source_id": "manual:c8e9411c0b528a82313b74da1f47d48c",
+  "provider": "manual",
+  "footage_id": "c8e9411c0b528a82313b74da1f47d48c",
+  "title": "Green bus seat and ordinary street through the window",
+  "description": "Green bus seat and ordinary street through the window",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/scenic-city-view-from-bus-window-36354856/",
+  "duration": 20.3,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_PhoneUnique_DgacO\\footage\\manual\\shot_04.mp4",
+  "md5": "c8e9411c0b528a82313b74da1f47d48c",
+  "sha256": "4d21ec3c187b18f2f0e6aff6a027b247d0de0424fdd041e4d9ccf50eb01a728a",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

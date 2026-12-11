@@ -1,0 +1,53 @@
+# Secrets and local runtime state
+.env
+.env.*
+!.env.example
+**/__pycache__/
+*.py[cod]
+**/.cache/
+**/cache/
+**/.runtime/
+*.log
+*.err
+*.lock
+*.db
+*.db-*
+*.sqlite*
+*.mbtree
+*.part
+*.tmp
+*.bak
+
+# Media lives in the verified local library and Desktop/Drive deliveries.
+# Keep source manifests, reviews, configuration snapshots and font assets in Git.
+*.mp4
+*.mp3
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.m4a
+*.aac
+*.wav
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+*.heic
+*.tif
+*.tiff
+
+# Retain encoded QA and delivery receipts without generated render assets.
+output/**
+!output/**/
+!output/**/*.json
+!output/**/*.txt
+output/_html_text/
+output/**/_text*/
+input/**/_text*/
+reports/provider_architecture/originals/
+reports/git_whitespace_check.txt

@@ -1,0 +1,45 @@
+{
+  "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\TereLayiGulab_RosesToStars\\TereLayiGulab_RosesToStars_UPLOAD.mp4",
+  "source": "C:\\footage-reels\\output\\TereLayiGulab\\TereLayiGulab_render.mp4",
+  "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TereLayiGulab_RosesToStars\\TereLayiGulab_RosesToStars_UPLOAD.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1287,
+  "duration": 42.9,
+  "audio_hash": "SHA256=e6d5ab8bf42d6a0d68b21cc5f7e1692aa5f8c5298b6220ddb979a70ad47054b8",
+  "audio_unchanged": true,
+  "decode_passed": true,
+  "sha256": "ec86205ff6ef062ca640beb714879be07507cd9bcdf433bab42bfd0ea55888da",
+  "source_sha256": "40bbd71b41b22b22961d0f4d417d4ded8fe2bf4c71d76caf6769401d3160e787",
+  "audio_source_sha256": "afc9f2250b14ad11d607fc506a8d2a3eac749358bf39c638826cb87d685be1a0",
+  "watermark": {
+    "text": "© @scenebysahil",
+    "opacity": 0.38,
+    "center": [
+      540,
+      1470
+    ],
+    "font": "segoeui.ttf",
+    "font_size": 32,
+    "color": [
+      248,
+      247,
+      243
+    ],
+    "shadow_opacity": 0.12,
+    "placement": [
+      [
+        0.0,
+        1470
+      ]
+    ]
+  },
+  "hook": "TereLayiGulab_RosesToStars_UPLOAD\n  frame0: brightness 56, contrast 41, colourfulness 42\n  motion: first 1 s 13.1%  |  first 3 s 15.9%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\TereLayiGulab_RosesToStars\\qa\\TereLayiGulab_RosesToStars_UPLOAD_hook.jpg\n",
+  "timing": {
+    "audio_start_time": 0.0,
+    "audio_duration": 42.888667,
+    "start_and_duration_unchanged": true,
+    "video_duration_unchanged": true
+  }
+}

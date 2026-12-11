@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:e0d0572f5b644281dffa35f82a2934aa",
+  "source_id": "manual:e0d0572f5b644281dffa35f82a2934aa",
+  "provider": "manual",
+  "footage_id": "e0d0572f5b644281dffa35f82a2934aa",
+  "title": "A roadside lamp and perched bird against the dusk sky",
+  "description": "A roadside lamp and perched bird against the dusk sky",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/serene-sunset-with-streetlight-silhouette-40818060/",
+  "duration": 14.5145,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "",
+  "creator": {
+    "name": ""
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": ""
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_05.mp4",
+  "md5": "e0d0572f5b644281dffa35f82a2934aa",
+  "sha256": "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

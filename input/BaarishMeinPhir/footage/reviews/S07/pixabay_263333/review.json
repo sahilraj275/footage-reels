@@ -1,0 +1,51 @@
+{
+  "evidence_id": "98f2afe161470a9faacc57002d6c082db7bfd4c0c4d0a9c051180c7520f6277d",
+  "clip_sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+  "shot_fingerprint": "0843d11d21614c290fbeb93b6d397bccfe5c1202b6a6de58757bfeee3f73a26b",
+  "reviewer": "OpenAI Codex visual review, 2026-12-06",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 15,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Five full views and crops show the same real wet glass and irregular drop trails as the opening, with stable distant bokeh and coherent refraction.",
+    "reference_similarity": "The inside-looking-out view remains grounded and restrained, with natural imperfections rather than designed rain particles.",
+    "emotional_relevance": "Returning to the same glass leaves the plea unresolved and gives the repeated source a precise story/loop reason.",
+    "composition": "The upper dark glass supports the fixed phrase near y=.30; light circles remain below. No embedded text or large blown area appears in the full contexts.",
+    "framing_motion": "The 4K source gives a native 1215-pixel crop; all three ordered motion rows show naturally running drops. Source end 7.0 seconds meets the opening in-point, before the established per-shot push reset."
+  },
+  "notes": "Actually inspected every context/crop column in frames.jpg and all three ordered bursts in motion.jpg. Sparse frames are not full playback or proof of provenance. Encoded stills/QA still required; shot-specific framing limitations are recorded above."
+}

@@ -1,0 +1,51 @@
+{
+  "evidence_id": "4b2c1a1f0ae91632e1dc57b4e3929e571f331360d25248708257ec3a22e4a3a9",
+  "clip_sha256": "026c1ed4880d77bfb7cb75b9eb4ef673c7d9eda55615232d9dca850f0910113e",
+  "shot_fingerprint": "25ae2365d5e617a3210f12d57e66d4cf93c8af61094f43c44763585d6c9750ae",
+  "reviewer": "Codex actual context/crop/motion and phone composition inspection 2026-12-09",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 21,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Small continuous water ripples, slight shikara drift and stable clouds; coherent normal-speed real landscape across five pairs/18 motion frames.",
+    "reference_similarity": "Personal lake-edge viewpoint with imperfectly clipped foreground shikara, no drone or synthetic travel montage.",
+    "emotional_relevance": "Remembered evening and still water hold the grief line.",
+    "composition": "Original centre text crossed the sun; actual revised phone frame places same red/white typography at .24/.265 above sun, within dark blue/cloud sky. Boat/sun remain unobstructed.",
+    "framing_motion": "Native1080x1920 portrait, quiet genuine motion; source .3-4.7s. No accelerated cloud/sun movement."
+  },
+  "notes": "Actual inspected evidence, sparse-sample limits retained; no provenance certification or full playback claim."
+}

@@ -1,0 +1,23 @@
+{
+  "sequence_id": "e7c1fbf0de29269583bdf86c9616d98992b1e064fc0aa1edfdbb86c3370ee23f",
+  "reviewer": "Codex actual 4 source sheets, 4 motion sheets and 15 composed phone frames, revised Dal Lake placement",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Personal night street, shelter-side rain and two quiet water viewpoints carry remembrance.",
+    "colour_temperature": "Cool practical night to warm remembered dusk intentional; actual phone previews reviewed with protected moody_cinema and gamma1.7 on water shots.",
+    "emotional_progression": "Remembering in ordinary night, rain for grief, Dal Lake for heartbreak, distant rowing boat for lingering regret.",
+    "scene_connections": "Cuts9/14.62/19.02 follow phrasing; snap_onsets rises checked. Full audio continuous. Final opening lyric returns for loop.",
+    "quality": "All four first streams native1080x1920; source five context/crop pairs and18 motion samples per shot reviewed. No watermarks or embedded overlays.",
+    "repetition": "Four distinct sources not used in previous MohabbatKiRaahon. Two water views differ: nearby shikara/reflection vs distant boat and birds.",
+    "lyric_framing": "Same previous 210px deep-red Roman and92px white Urdu. Dal Lake words moved upward above sun after actual phone review; others retain .46/.485 positions. Watermark at established position."
+  },
+  "warning_resolutions": {}
+}

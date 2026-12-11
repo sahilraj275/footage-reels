@@ -1,0 +1,16 @@
+{
+  "authorization": "give me the final video with lyrics on the screen and sync to the drive",
+  "from_project": "input\\DonoJudeTujhsePiya_WideTravel",
+  "from_preview": "motion_review/review_manifest.json",
+  "reason": "Finalize four user-previewed wide travel scenes across full unchanged audio; retain prior six-shot plans and rejected source history in original projects.",
+  "cuts": [
+    0,
+    4.85,
+    9.4,
+    18.58,
+    27.609932
+  ],
+  "cut_basis": "Prompted hi/ur audio alignment plus vocal-band dip/rise at4.85,9.40,18.58",
+  "audio_untouched": true,
+  "no_reselection": true
+}

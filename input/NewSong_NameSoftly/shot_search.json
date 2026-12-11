@@ -1,0 +1,1889 @@
+[
+  {
+    "query": "beach sunset waves",
+    "hits": [
+      {
+        "id": 22183,
+        "pageURL": "https://pixabay.com/videos/id-22183/",
+        "type": "film",
+        "tags": "ocean, sea, wave, shoreline, beach, sunset, seascape, coast, water, seafoam, sand, horizon, twilight, evening, calm, nature, landscape, gentle wave, surf, pastel color",
+        "duration": 31,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2019/03/21/22183-712840599_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 22092689,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/03/21/22183-712840599_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2019/03/21/22183-712840599_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 11104547,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/03/21/22183-712840599_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2019/03/21/22183-712840599_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 6091855,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/03/21/22183-712840599_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2019/03/21/22183-712840599_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 3056466,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/03/21/22183-712840599_tiny.jpg"
+          }
+        },
+        "views": 1169155,
+        "downloads": 583964,
+        "likes": 4538,
+        "comments": 1062,
+        "user_id": 11951133,
+        "user": "Artvan93",
+        "userImageURL": "https://cdn.pixabay.com/user/2019/03/21/11-22-53-269_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/11951133/",
+        "name": "ocean, sea, wave",
+        "heading": "Gentle ocean waves at sunset Video",
+        "description": "Gentle waves roll onto the shore at a tranquil sunset."
+      },
+      {
+        "id": 138588,
+        "pageURL": "https://pixabay.com/videos/id-138588/",
+        "type": "film",
+        "tags": "sea, ocean, beach, waves, sun, dusk, sunset, nature, rest, meditation",
+        "duration": 29,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2022/11/11/138588-770315514_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 70408888,
+            "thumbnail": "https://cdn.pixabay.com/video/2022/11/11/138588-770315514_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2022/11/11/138588-770315514_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 33086561,
+            "thumbnail": "https://cdn.pixabay.com/video/2022/11/11/138588-770315514_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2022/11/11/138588-770315514_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 19898422,
+            "thumbnail": "https://cdn.pixabay.com/video/2022/11/11/138588-770315514_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2022/11/11/138588-770315514_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 9659953,
+            "thumbnail": "https://cdn.pixabay.com/video/2022/11/11/138588-770315514_tiny.jpg"
+          }
+        },
+        "views": 392845,
+        "downloads": 216538,
+        "likes": 3359,
+        "comments": 411,
+        "user_id": 30639570,
+        "user": "Natures_Embrace",
+        "userImageURL": "https://cdn.pixabay.com/user/2025/08/30/13-30-33-793_250x250.jpeg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/30639570/",
+        "name": "sea, ocean, beach",
+        "heading": "",
+        "description": "Shot of beach waves during sunset"
+      },
+      {
+        "id": 388064,
+        "pageURL": "https://pixabay.com/videos/id-388064/",
+        "type": "film",
+        "tags": "beach, sea, sunset, golden light, waves, shore, horizon, water",
+        "duration": 23,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2026/11/09/388064_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 97940631,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/11/09/388064_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2026/11/09/388064_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 55114856,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/11/09/388064_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2026/11/09/388064_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 36749760,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/11/09/388064_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2026/11/09/388064_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 16038944,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/11/09/388064_tiny.jpg"
+          }
+        },
+        "views": 19154,
+        "downloads": 8462,
+        "likes": 54,
+        "comments": 6,
+        "user_id": 34815979,
+        "user": "Mario_Krimer",
+        "userImageURL": "https://cdn.pixabay.com/user/2026/11/25/17-45-59-288_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/34815979/",
+        "name": "beach, sea, sunset",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 20451,
+        "pageURL": "https://pixabay.com/videos/id-20451/",
+        "type": "film",
+        "tags": "ocean, wave, rock, beach, sea, coast, seascape, surf, foam, spray, sunset, golden-hour, shoreline, water, volcanic-rock, island, horizon, sunlight, coastal-landscape, wave-motion",
+        "duration": 43,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2019/01/04/20451-309694501_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 30393974,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/01/04/20451-309694501_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2019/01/04/20451-309694501_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 15247192,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/01/04/20451-309694501_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2019/01/04/20451-309694501_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 8988534,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/01/04/20451-309694501_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2019/01/04/20451-309694501_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 3015195,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/01/04/20451-309694501_tiny.jpg"
+          }
+        },
+        "views": 215465,
+        "downloads": 124839,
+        "likes": 1420,
+        "comments": 285,
+        "user_id": 9869182,
+        "user": "ChristianBodhi",
+        "userImageURL": "https://cdn.pixabay.com/user/2018/08/25/02-25-27-822_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/9869182/",
+        "name": "ocean, wave, rock",
+        "heading": "Waves on a rocky coast at sunset Video",
+        "description": "Golden evening light illuminates waves breaking against a rocky coast."
+      },
+      {
+        "id": 198488,
+        "pageURL": "https://pixabay.com/videos/id-198488/",
+        "type": "film",
+        "tags": "beach, coast, ocean, wave, coastal, coastline, horizon, island, paradise, peaceful, sand, sea, seascape, seashore, seaside, shore, sun, sunlight, sunrise, sunset, sunshine",
+        "duration": 60,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/01/29/198488-907576442_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 41860327,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/01/29/198488-907576442_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/01/29/198488-907576442_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 20932063,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/01/29/198488-907576442_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/01/29/198488-907576442_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 10961675,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/01/29/198488-907576442_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/01/29/198488-907576442_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 5061743,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/01/29/198488-907576442_tiny.jpg"
+          }
+        },
+        "views": 237165,
+        "downloads": 108594,
+        "likes": 1579,
+        "comments": 196,
+        "user_id": 34815979,
+        "user": "Mario_Krimer",
+        "userImageURL": "https://cdn.pixabay.com/user/2026/11/25/17-45-59-288_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/34815979/",
+        "name": "beach, coast, ocean",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 275633,
+        "pageURL": "https://pixabay.com/videos/id-275633/",
+        "type": "film",
+        "tags": "sea, wave, beach, sunset, ocean, sunrise, sunlight, seascape, shore, coastline, island, cliff, coast, splashing, seacoast, light, coastal, splash, shining, stormy, rock, sun",
+        "duration": 54,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2025/04/29/275633_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 65844859,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/04/29/275633_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2025/04/29/275633_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 28282786,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/04/29/275633_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2025/04/29/275633_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 18655325,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/04/29/275633_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2025/04/29/275633_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 10101738,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/04/29/275633_tiny.jpg"
+          }
+        },
+        "views": 123013,
+        "downloads": 100423,
+        "likes": 1420,
+        "comments": 208,
+        "user_id": 34815979,
+        "user": "Mario_Krimer",
+        "userImageURL": "https://cdn.pixabay.com/user/2026/11/25/17-45-59-288_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/34815979/",
+        "name": "sea, wave, beach",
+        "heading": "",
+        "description": "Waves against rocks at golden sunrise, slow motion"
+      },
+      {
+        "id": 218714,
+        "pageURL": "https://pixabay.com/videos/id-218714/",
+        "type": "film",
+        "tags": "beach, ocean, sea, summer, holiday, wave, nature, beautiful, calm, peaceful, island, beautiful wallpaper, tourism, sunset, sunrise, palm, tree, leaves, canoe, boat, background",
+        "duration": 59,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/06/29/218714_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 349985567,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/29/218714_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/06/29/218714_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 193345715,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/29/218714_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/06/29/218714_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 131349949,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/29/218714_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/06/29/218714_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 51825695,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/29/218714_tiny.jpg"
+          }
+        },
+        "views": 110867,
+        "downloads": 83175,
+        "likes": 1176,
+        "comments": 125,
+        "user_id": 3656355,
+        "user": "Engin_Akyurt",
+        "userImageURL": "https://cdn.pixabay.com/user/2018/09/20/08-02-23-312_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/3656355/",
+        "name": "beach, ocean, sea",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 135658,
+        "pageURL": "https://pixabay.com/videos/id-135658/",
+        "type": "film",
+        "tags": "ocean, beach, sunset, sea, atmosphere, relaxing, relaxation, ocean waves, dream destination, 4k, golden sunset, nature",
+        "duration": 9,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2022/10/19/135658-764361528_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 21153906,
+            "thumbnail": "https://cdn.pixabay.com/video/2022/10/19/135658-764361528_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2022/10/19/135658-764361528_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 10226241,
+            "thumbnail": "https://cdn.pixabay.com/video/2022/10/19/135658-764361528_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2022/10/19/135658-764361528_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 6440760,
+            "thumbnail": "https://cdn.pixabay.com/video/2022/10/19/135658-764361528_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2022/10/19/135658-764361528_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 3235742,
+            "thumbnail": "https://cdn.pixabay.com/video/2022/10/19/135658-764361528_tiny.jpg"
+          }
+        },
+        "views": 740064,
+        "downloads": 321465,
+        "likes": 3911,
+        "comments": 555,
+        "user_id": 30639570,
+        "user": "Natures_Embrace",
+        "userImageURL": "https://cdn.pixabay.com/user/2025/08/30/13-30-33-793_250x250.jpeg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/30639570/",
+        "name": "ocean, beach, sunset",
+        "heading": "",
+        "description": "Sunset and its reflection on the sea"
+      },
+      {
+        "id": 4006,
+        "pageURL": "https://pixabay.com/videos/id-4006/",
+        "type": "film",
+        "tags": "sea, ocean, beach, shoreline, sand, wave, seawater, foam, surf, reflection, sunlight, golden-hour, sunset, water, ripple, tide, coast, wet-sand, tranquil, close-up",
+        "duration": 40,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 32514692,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 12518329,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 7392540,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 2470905,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_tiny.jpg"
+          }
+        },
+        "views": 2941894,
+        "downloads": 1319398,
+        "likes": 7290,
+        "comments": 2230,
+        "user_id": 1024927,
+        "user": "outlinez",
+        "userImageURL": "https://cdn.pixabay.com/user/2017/10/03/16-01-13-529_250x250.png",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/1024927/",
+        "name": "sea, ocean, beach",
+        "heading": "Golden waves washing ashore Video",
+        "description": "Golden sunlight reflects on gentle waves washing over a sandy beach."
+      },
+      {
+        "id": 365737,
+        "pageURL": "https://pixabay.com/videos/id-365737/",
+        "type": "film",
+        "tags": "sunset, ocean, waves, beach, shore, sand, sea, sun, foam, coast, seascape, horizon, sunlight, golden, reflection, sunset beach, water, ripples, tide, dawn, twilight, serene, calm, nature, landscape",
+        "duration": 59,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2026/07/23/365737_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 98447926,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/07/23/365737_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2026/07/23/365737_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 40426613,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/07/23/365737_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2026/07/23/365737_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 25675109,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/07/23/365737_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2026/07/23/365737_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 13295836,
+            "thumbnail": "https://cdn.pixabay.com/video/2026/07/23/365737_tiny.jpg"
+          }
+        },
+        "views": 21413,
+        "downloads": 26042,
+        "likes": 218,
+        "comments": 14,
+        "user_id": 34815979,
+        "user": "Mario_Krimer",
+        "userImageURL": "https://cdn.pixabay.com/user/2026/11/25/17-45-59-288_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/34815979/",
+        "name": "sunset, ocean, waves",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 204276,
+        "pageURL": "https://pixabay.com/videos/id-204276/",
+        "type": "film",
+        "tags": "beach, sunset, wave, seaside",
+        "duration": 30,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/03/15/204276-923827310_large.mp4",
+            "width": 2550,
+            "height": 1440,
+            "size": 33420622,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/03/15/204276-923827310_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/03/15/204276-923827310_medium.mp4",
+            "width": 1912,
+            "height": 1079,
+            "size": 14132323,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/03/15/204276-923827310_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/03/15/204276-923827310_small.mp4",
+            "width": 1276,
+            "height": 720,
+            "size": 7015434,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/03/15/204276-923827310_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/03/15/204276-923827310_tiny.mp4",
+            "width": 956,
+            "height": 539,
+            "size": 2587309,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/03/15/204276-923827310_tiny.jpg"
+          }
+        },
+        "views": 21592,
+        "downloads": 12599,
+        "likes": 256,
+        "comments": 33,
+        "user_id": 42482593,
+        "user": "pandachan2go",
+        "userImageURL": "https://cdn.pixabay.com/user/2024/03/15/12-46-11-172_250x250.jpeg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/42482593/",
+        "name": "beach, sunset, wave",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 186070,
+        "pageURL": "https://pixabay.com/videos/id-186070/",
+        "type": "film",
+        "tags": "ocean, waves, rocks, beach, dawn, dusk, evening, reflection, scenic, sea, seascape, seashore, summer, sunset, water",
+        "duration": 25,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2023/10/22/186070-876973719_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 14818857,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/10/22/186070-876973719_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2023/10/22/186070-876973719_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 7913032,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/10/22/186070-876973719_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2023/10/22/186070-876973719_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 5016223,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/10/22/186070-876973719_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2023/10/22/186070-876973719_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 2416021,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/10/22/186070-876973719_tiny.jpg"
+          }
+        },
+        "views": 97499,
+        "downloads": 52402,
+        "likes": 896,
+        "comments": 79,
+        "user_id": 34815979,
+        "user": "Mario_Krimer",
+        "userImageURL": "https://cdn.pixabay.com/user/2026/11/25/17-45-59-288_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/34815979/",
+        "name": "ocean, waves, rocks",
+        "heading": "",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "query": "coast sea walking",
+    "hits": [
+      {
+        "id": 4722,
+        "pageURL": "https://pixabay.com/videos/id-4722/",
+        "type": "film",
+        "tags": "beach, feet, sand, walking, vacation, holidays, summer, foot, travel, sea, water, tropical, barefoot, relaxation, relax, ocean, people, nature, leisure, coast, person, coastline, lifestyle, outdoor, legs, walk, seaside, footprint, seashore, landscape, surf",
+        "duration": 12,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 5508288,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 2359316,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 1548456,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 492781,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/08/22/4722-179738614_tiny.jpg"
+          }
+        },
+        "views": 450115,
+        "downloads": 197681,
+        "likes": 1178,
+        "comments": 274,
+        "user_id": 1281706,
+        "user": "Coverr-Free-Footage",
+        "userImageURL": "https://cdn.pixabay.com/user/2015/10/16/09-28-45-303_250x250.png",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/1281706/",
+        "name": "beach, feet, sand",
+        "heading": "Barefoot beach walk video",
+        "description": "A barefoot person walks along a sandy beach beside gentle ocean waves."
+      },
+      {
+        "id": 217407,
+        "pageURL": "https://pixabay.com/videos/id-217407/",
+        "type": "film",
+        "tags": "coast, ocean, sea, park, terrace, stone, walls, fortress, walk, walking, clouds, sun, summer, island, landscape, tenerife, sauzal",
+        "duration": 34,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/06/19/217407_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 216060952,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/19/217407_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/06/19/217407_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 105866460,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/19/217407_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/06/19/217407_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 64098807,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/19/217407_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/06/19/217407_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 23609668,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/19/217407_tiny.jpg"
+          }
+        },
+        "views": 2671,
+        "downloads": 1247,
+        "likes": 50,
+        "comments": 4,
+        "user_id": 9869182,
+        "user": "ChristianBodhi",
+        "userImageURL": "https://cdn.pixabay.com/user/2018/08/25/02-25-27-822_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/9869182/",
+        "name": "coast, ocean, sea",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 29876,
+        "pageURL": "https://pixabay.com/videos/id-29876/",
+        "type": "film",
+        "tags": "beach, shoreline, wave, rough sea, sea, sea foam, surf, coast, sand, wet sand, person, walking, overcast, stormy weather, gray sky, seascape, beach walk, horizon, nature, wide shot",
+        "duration": 44,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2019/12/06/29876-378294467_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 135608822,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/12/06/29876-378294467_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2019/12/06/29876-378294467_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 72240000,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/12/06/29876-378294467_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2019/12/06/29876-378294467_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 30468139,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/12/06/29876-378294467_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2019/12/06/29876-378294467_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 14107733,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/12/06/29876-378294467_tiny.jpg"
+          }
+        },
+        "views": 44176,
+        "downloads": 19056,
+        "likes": 159,
+        "comments": 57,
+        "user_id": 3656355,
+        "user": "Engin_Akyurt",
+        "userImageURL": "https://cdn.pixabay.com/user/2018/09/20/08-02-23-312_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/3656355/",
+        "name": "beach, shoreline, wave",
+        "heading": "Walk along a stormy beach Video",
+        "description": "Two people walk along a stormy beach beneath an overcast sky."
+      },
+      {
+        "id": 72989,
+        "pageURL": "https://pixabay.com/videos/id-72989/",
+        "type": "film",
+        "tags": "beach, ocean, sand, sea, coast, water, landscape, scenery, scenic, summer, seascape, nature, canada, beach walk, footsteps, walking, footprints, seashore, shore, journey",
+        "duration": 18,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2021/05/03/72989-546335876_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 55590951,
+            "thumbnail": "https://cdn.pixabay.com/video/2021/05/03/72989-546335876_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2021/05/03/72989-546335876_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 30061869,
+            "thumbnail": "https://cdn.pixabay.com/video/2021/05/03/72989-546335876_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2021/05/03/72989-546335876_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 12510919,
+            "thumbnail": "https://cdn.pixabay.com/video/2021/05/03/72989-546335876_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2021/05/03/72989-546335876_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 6382707,
+            "thumbnail": "https://cdn.pixabay.com/video/2021/05/03/72989-546335876_tiny.jpg"
+          }
+        },
+        "views": 6472,
+        "downloads": 3234,
+        "likes": 78,
+        "comments": 8,
+        "user_id": 21190972,
+        "user": "michaeleverson_1",
+        "userImageURL": "https://cdn.pixabay.com/user/2021/05/03/13-52-56-339_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/21190972/",
+        "name": "beach, ocean, sand",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 304357,
+        "pageURL": "https://pixabay.com/videos/id-304357/",
+        "type": "film",
+        "tags": "drone, footage, nature, camera, landscape, beach, videography, person, human, walking, coast, water, sea, waves, sand",
+        "duration": 40,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2025/09/15/304357_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 319821803,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/09/15/304357_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2025/09/15/304357_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 133574625,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/09/15/304357_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2025/09/15/304357_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 79599135,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/09/15/304357_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2025/09/15/304357_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 28750314,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/09/15/304357_tiny.jpg"
+          }
+        },
+        "views": 813,
+        "downloads": 347,
+        "likes": 11,
+        "comments": 0,
+        "user_id": 26930749,
+        "user": "TonyDias7",
+        "userImageURL": "https://cdn.pixabay.com/user/2026/05/07/01-12-29-167_250x250.png",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/26930749/",
+        "name": "drone, footage, nature",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 4746,
+        "pageURL": "https://pixabay.com/videos/id-4746/",
+        "type": "film",
+        "tags": "beach, footprint, sand, shoreline, sea, ocean, wave, coast, seashore, wet-sand, barefoot, track, travel, summer, vacation, nature, water, tide, tranquil, close-up, walking",
+        "duration": 12,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2016/08/22/4746-179738708_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 6548062,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/08/22/4746-179738708_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2016/08/22/4746-179738708_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 3189706,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/08/22/4746-179738708_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2016/08/22/4746-179738708_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 1918616,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/08/22/4746-179738708_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2016/08/22/4746-179738708_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 614288,
+            "thumbnail": "https://cdn.pixabay.com/video/2016/08/22/4746-179738708_tiny.jpg"
+          }
+        },
+        "views": 46874,
+        "downloads": 17154,
+        "likes": 171,
+        "comments": 30,
+        "user_id": 1281706,
+        "user": "Coverr-Free-Footage",
+        "userImageURL": "https://cdn.pixabay.com/user/2015/10/16/09-28-45-303_250x250.png",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/1281706/",
+        "name": "beach, footprint, sand",
+        "heading": "Footprints on a sandy beach Video",
+        "description": "Footprints in beach sand as gentle waves wash the shoreline."
+      },
+      {
+        "id": 1410,
+        "pageURL": "https://pixabay.com/videos/id-1410/",
+        "type": "film",
+        "tags": "scandinavia, arctic, landscape, coast, shore, ocean, sea, summer, person, beach, walking, sunset, evening, scenic, peaceful, nature, water, outdoor, nordic, fjord, polar, 146327723",
+        "duration": 27,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2015/11/27/1410-147170117_medium.mp4",
+            "width": 0,
+            "height": 0,
+            "size": 0,
+            "thumbnail": ""
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2015/11/27/1410-147170117_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 7106727,
+            "thumbnail": "https://cdn.pixabay.com/video/2015/11/27/1410-147170117_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2015/11/27/1410-147170117_small.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 1617164,
+            "thumbnail": "https://cdn.pixabay.com/video/2015/11/27/1410-147170117_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2015/11/27/1410-147170117_tiny.mp4",
+            "width": 480,
+            "height": 270,
+            "size": 1012047,
+            "thumbnail": "https://cdn.pixabay.com/video/2015/11/27/1410-147170117_tiny.jpg"
+          }
+        },
+        "views": 40033,
+        "downloads": 16772,
+        "likes": 142,
+        "comments": 31,
+        "user_id": 1283884,
+        "user": "Vimeo-Free-Videos",
+        "userImageURL": "https://cdn.pixabay.com/user/2015/08/09/12-33-44-788_250x250.png",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/1283884/",
+        "name": "scandinavia, arctic, landscape",
+        "heading": "Person walking on a rocky beach at sunset Video",
+        "description": "A lone walker crosses a rocky coastal beach as the sun sets over the sea and mountains."
+      },
+      {
+        "id": 223277,
+        "pageURL": "https://pixabay.com/videos/id-223277/",
+        "type": "film",
+        "tags": "man, walking, beach, ocean, tuscany, italy, rocky beach, coastal scene, waves, mediterranean sea, serene, tranquil, italian coast, seaside, shoreline, outdoors, water, nature",
+        "duration": 18,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/07/26/223277_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 113406357,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/07/26/223277_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/07/26/223277_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 60097562,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/07/26/223277_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/07/26/223277_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 38935213,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/07/26/223277_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/07/26/223277_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 15373542,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/07/26/223277_tiny.jpg"
+          }
+        },
+        "views": 5132,
+        "downloads": 2293,
+        "likes": 38,
+        "comments": 6,
+        "user_id": 17025299,
+        "user": "AttilaPergel",
+        "userImageURL": "https://cdn.pixabay.com/user/2021/09/27/20-06-43-108_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/17025299/",
+        "name": "man, walking, beach",
+        "heading": "",
+        "description": "A man walks along a rocky beach in Tuscany, Italy, and throws a stone into the sea. The waves crash gently on the shore, creating a serene coastal scene against the backdrop of the blue Mediterranean waters"
+      },
+      {
+        "id": 215709,
+        "pageURL": "https://pixabay.com/videos/id-215709/",
+        "type": "film",
+        "tags": "ocean, sea, coast, rocks, water, holiday, mountains, peace, relaxing, walk, sun, clouds, calm, castle, fortress, tenerife",
+        "duration": 29,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/06/07/215709_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 38669356,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/07/215709_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/06/07/215709_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 19588792,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/07/215709_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/06/07/215709_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 11997762,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/07/215709_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/06/07/215709_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 3897247,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/06/07/215709_tiny.jpg"
+          }
+        },
+        "views": 3228,
+        "downloads": 1721,
+        "likes": 79,
+        "comments": 5,
+        "user_id": 9869182,
+        "user": "ChristianBodhi",
+        "userImageURL": "https://cdn.pixabay.com/user/2018/08/25/02-25-27-822_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/9869182/",
+        "name": "ocean, sea, coast",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 29983,
+        "pageURL": "https://pixabay.com/videos/id-29983/",
+        "type": "film",
+        "tags": "people, walking, beach, black sand, ocean, wave, coast, rock formation, sea stack, Lion Rock, Piha Beach, New Zealand, landscape, shoreline, overcast, seascape, tourism, nature, group, coastal walk",
+        "duration": 30,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2019/12/08/29983-378308914_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 11077126,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/12/08/29983-378308914_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2019/12/08/29983-378308914_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 5223315,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/12/08/29983-378308914_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2019/12/08/29983-378308914_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 3329937,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/12/08/29983-378308914_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2019/12/08/29983-378308914_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 1407313,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/12/08/29983-378308914_tiny.jpg"
+          }
+        },
+        "views": 7672,
+        "downloads": 3449,
+        "likes": 52,
+        "comments": 14,
+        "user_id": 7862139,
+        "user": "Squirrel_photos",
+        "userImageURL": "https://cdn.pixabay.com/user/2018/01/29/10-57-00-739_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/7862139/",
+        "name": "people, walking, beach",
+        "heading": "Walk on Piha\u2019s black sand beach Video",
+        "description": "People walk along Piha\u2019s black sand beach beside the ocean, with Lion Rock in the distance."
+      },
+      {
+        "id": 261758,
+        "pageURL": "https://pixabay.com/videos/id-261758/",
+        "type": "film",
+        "tags": "beach, nature, sea, ocean, coast, sand, landscape, sky, water, waves, shore, people, walking, kite, surfer, surf, action, sport, man, wind, surfing, rock",
+        "duration": 40,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2025/03/01/261758_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 215252739,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/03/01/261758_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2025/03/01/261758_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 125218987,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/03/01/261758_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2025/03/01/261758_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 77697656,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/03/01/261758_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2025/03/01/261758_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 27171950,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/03/01/261758_tiny.jpg"
+          }
+        },
+        "views": 916,
+        "downloads": 333,
+        "likes": 16,
+        "comments": 0,
+        "user_id": 26930749,
+        "user": "TonyDias7",
+        "userImageURL": "https://cdn.pixabay.com/user/2026/05/07/01-12-29-167_250x250.png",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/26930749/",
+        "name": "beach, nature, sea",
+        "heading": "",
+        "description": ""
+      },
+      {
+        "id": 35421,
+        "pageURL": "https://pixabay.com/videos/id-35421/",
+        "type": "film",
+        "tags": "beach, sunset, ocean, sea, shoreline, wave, palm-tree, tropical, coast, sand, pebble, wet-sand, silhouette, walking, person, dusk, golden-hour, travel, tranquil, nature, tide",
+        "duration": 9,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2020/04/08/35421-407130863_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 5970804,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/04/08/35421-407130863_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2020/04/08/35421-407130863_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 3138301,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/04/08/35421-407130863_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2020/04/08/35421-407130863_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 1963853,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/04/08/35421-407130863_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2020/04/08/35421-407130863_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 688806,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/04/08/35421-407130863_tiny.jpg"
+          }
+        },
+        "views": 4873,
+        "downloads": 2543,
+        "likes": 54,
+        "comments": 4,
+        "user_id": 3757113,
+        "user": "JancickaL",
+        "userImageURL": "https://cdn.pixabay.com/user/2020/08/01/05-31-51-760_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/3757113/",
+        "name": "beach, sunset, ocean",
+        "heading": "Tropical beach at sunset Video",
+        "description": "Tropical beach at sunset with waves, palm trees and people walking along the shore."
+      }
+    ]
+  },
+  {
+    "query": "seaside promenade evening",
+    "hits": [
+      {
+        "id": 31633,
+        "pageURL": "https://pixabay.com/videos/id-31633/",
+        "type": "film",
+        "tags": "sunset, seaside promenade, boardwalk, sea, woman, silhouette, pedestrian, walking, photography, camera, crowd, tourist, twilight, pink sky, horizon, coastline, railing, evening, travel, waterfront, scenic",
+        "duration": 16,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2020/01/27/31633-387701991_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 11219773,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/01/27/31633-387701991_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2020/01/27/31633-387701991_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 5421684,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/01/27/31633-387701991_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2020/01/27/31633-387701991_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 2615751,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/01/27/31633-387701991_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2020/01/27/31633-387701991_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 973778,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/01/27/31633-387701991_tiny.jpg"
+          }
+        },
+        "views": 207683,
+        "downloads": 113040,
+        "likes": 822,
+        "comments": 182,
+        "user_id": 12802865,
+        "user": "caelan",
+        "userImageURL": "https://cdn.pixabay.com/user/2019/06/17/21-12-27-546_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/12802865/",
+        "name": "sunset, seaside promenade, boardwalk",
+        "heading": "Seaside promenade at sunset Video",
+        "description": "People walk along a seaside promenade at sunset as a woman photographs the view."
+      },
+      {
+        "id": 31632,
+        "pageURL": "https://pixabay.com/videos/id-31632/",
+        "type": "film",
+        "tags": "sunset, promenade, boardwalk, seaside, pedestrian, silhouette, crowd, walking, kiosk, waterfront, sea, horizon, mountain, twilight, dusk, pink sky, tourism, evening, couple, reflection",
+        "duration": 23,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2020/01/27/31632-387701989_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 15394794,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/01/27/31632-387701989_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2020/01/27/31632-387701989_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 5956898,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/01/27/31632-387701989_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2020/01/27/31632-387701989_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 3263862,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/01/27/31632-387701989_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2020/01/27/31632-387701989_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 1386925,
+            "thumbnail": "https://cdn.pixabay.com/video/2020/01/27/31632-387701989_tiny.jpg"
+          }
+        },
+        "views": 46567,
+        "downloads": 26859,
+        "likes": 291,
+        "comments": 58,
+        "user_id": 12802865,
+        "user": "caelan",
+        "userImageURL": "https://cdn.pixabay.com/user/2019/06/17/21-12-27-546_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/12802865/",
+        "name": "sunset, promenade, boardwalk",
+        "heading": "People walking on a seaside promenade at sunset Video",
+        "description": "People walk along a seaside promenade beneath a pink sunset sky."
+      },
+      {
+        "id": 10830,
+        "pageURL": "https://pixabay.com/videos/id-10830/",
+        "type": "film",
+        "tags": "beach, coast, cyclist, bicycle, promenade, sunset, grass, sky, cloud, person, pedestrian, sea, evening, leisure, vacation, outdoor, silhouette, low-angle, motion, seaside, pink-sky",
+        "duration": 14,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2017/07/23/10830-226624992_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 6490966,
+            "thumbnail": "https://cdn.pixabay.com/video/2017/07/23/10830-226624992_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2017/07/23/10830-226624992_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 2969408,
+            "thumbnail": "https://cdn.pixabay.com/video/2017/07/23/10830-226624992_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2017/07/23/10830-226624992_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 1907775,
+            "thumbnail": "https://cdn.pixabay.com/video/2017/07/23/10830-226624992_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2017/07/23/10830-226624992_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 803676,
+            "thumbnail": "https://cdn.pixabay.com/video/2017/07/23/10830-226624992_tiny.jpg"
+          }
+        },
+        "views": 6488,
+        "downloads": 2724,
+        "likes": 35,
+        "comments": 3,
+        "user_id": 1281706,
+        "user": "Coverr-Free-Footage",
+        "userImageURL": "https://cdn.pixabay.com/user/2015/10/16/09-28-45-303_250x250.png",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": true,
+        "userURL": "https://pixabay.com/users/1281706/",
+        "name": "beach, coast, cyclist",
+        "heading": "Cyclist rides along seaside promenade at sunset Video",
+        "description": "A cyclist rides along the seaside promenade at sunset."
+      },
+      {
+        "id": 20454,
+        "pageURL": "https://pixabay.com/videos/id-20454/",
+        "type": "film",
+        "tags": "silhouette, couple, walking, hand-holding, sunset, dusk, seaside, ocean, promenade, person, romance, travel, tourism, horizon, sky, twilight, backlight, stroll, love, tower",
+        "duration": 28,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 32828917,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 14069478,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 8590280,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 4018096,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_tiny.jpg"
+          }
+        },
+        "views": 553871,
+        "downloads": 255658,
+        "likes": 1370,
+        "comments": 309,
+        "user_id": 9869182,
+        "user": "ChristianBodhi",
+        "userImageURL": "https://cdn.pixabay.com/user/2018/08/25/02-25-27-822_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/9869182/",
+        "name": "silhouette, couple, walking",
+        "heading": "Seaside Couple at Sunset Video",
+        "description": "Silhouetted couple walks hand in hand along a seaside promenade at sunset."
+      },
+      {
+        "id": 7260,
+        "pageURL": "https://pixabay.com/videos/id-7260/",
+        "type": "film",
+        "tags": "New York City, Brooklyn Bridge, Manhattan, night, cityscape, skyline, suspension bridge, architecture, skyscraper, waterfront, East River, promenade, visitor, silhouette, illumination, urban, tourism, travel, evening, window light",
+        "duration": 15,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 8004335,
+            "thumbnail": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 4075413,
+            "thumbnail": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 2720944,
+            "thumbnail": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 1016858,
+            "thumbnail": "https://cdn.pixabay.com/video/2017/01/12/7260-199191197_tiny.jpg"
+          }
+        },
+        "views": 216277,
+        "downloads": 106775,
+        "likes": 948,
+        "comments": 136,
+        "user_id": 1281706,
+        "user": "Coverr-Free-Footage",
+        "userImageURL": "https://cdn.pixabay.com/user/2015/10/16/09-28-45-303_250x250.png",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/1281706/",
+        "name": "New York City, Brooklyn Bridge, Manhattan",
+        "heading": "Brooklyn Bridge and Manhattan at night Video",
+        "description": "Brooklyn Bridge and the Manhattan skyline at night, with visitors along the waterfront."
+      },
+      {
+        "id": 1272,
+        "pageURL": "https://pixabay.com/videos/id-1272/",
+        "type": "film",
+        "tags": "couple, romance, bride, groom, wedding, waterfront, promenade, Caspian-Sea, Baku, cityscape, skyline, Flame-Towers, yacht, boat, harbor, sunset, travel, seaside, railing, aerial, love, water",
+        "duration": 19,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2015/11/07/1272-145116900_medium.mp4",
+            "width": 0,
+            "height": 0,
+            "size": 0,
+            "thumbnail": ""
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2015/11/07/1272-145116900_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 6097073,
+            "thumbnail": "https://cdn.pixabay.com/video/2015/11/07/1272-145116900_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2015/11/07/1272-145116900_small.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 1793209,
+            "thumbnail": "https://cdn.pixabay.com/video/2015/11/07/1272-145116900_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2015/11/07/1272-145116900_tiny.mp4",
+            "width": 480,
+            "height": 270,
+            "size": 719016,
+            "thumbnail": "https://cdn.pixabay.com/video/2015/11/07/1272-145116900_tiny.jpg"
+          }
+        },
+        "views": 290941,
+        "downloads": 146213,
+        "likes": 842,
+        "comments": 263,
+        "user_id": 1283884,
+        "user": "Vimeo-Free-Videos",
+        "userImageURL": "https://cdn.pixabay.com/user/2015/08/09/12-33-44-788_250x250.png",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/1283884/",
+        "name": "couple, romance, bride",
+        "heading": "Romantic couple by Baku waterfront with yacht Video",
+        "description": "A romantic couple overlooks the Caspian Sea as a yacht cruises past Baku at sunset."
+      },
+      {
+        "id": 19609,
+        "pageURL": "https://pixabay.com/videos/id-19609/",
+        "type": "film",
+        "tags": "ocean, wave, sea-foam, spray, coastline, seafront, railing, promenade, sunset, cloud, horizon, seawater, coastal-landscape, seascape, nature, scenic, tide, surf, golden-hour, turbulent",
+        "duration": 30,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2018/11/28/19609-303404131_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 92544419,
+            "thumbnail": "https://cdn.pixabay.com/video/2018/11/28/19609-303404131_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2018/11/28/19609-303404131_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 49691935,
+            "thumbnail": "https://cdn.pixabay.com/video/2018/11/28/19609-303404131_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2018/11/28/19609-303404131_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 20866166,
+            "thumbnail": "https://cdn.pixabay.com/video/2018/11/28/19609-303404131_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2018/11/28/19609-303404131_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 10475628,
+            "thumbnail": "https://cdn.pixabay.com/video/2018/11/28/19609-303404131_tiny.jpg"
+          }
+        },
+        "views": 450622,
+        "downloads": 268336,
+        "likes": 2346,
+        "comments": 452,
+        "user_id": 9869182,
+        "user": "ChristianBodhi",
+        "userImageURL": "https://cdn.pixabay.com/user/2018/08/25/02-25-27-822_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/9869182/",
+        "name": "ocean, wave, sea-foam",
+        "heading": "Coastal waves at sunset Video",
+        "description": "Ocean waves break against a seaside railing beneath golden sunset clouds."
+      },
+      {
+        "id": 26451,
+        "pageURL": "https://pixabay.com/videos/id-26451/",
+        "type": "film",
+        "tags": "cat, tabby cat, domestic cat, feline, animal, sitting, seaside, coast, shoreline, seawall, pet, promenade, rock, boulder, sea, water, beach, walkway, outdoor, striped, pedestrian",
+        "duration": 13,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2019/09/01/26451-358778852_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 4880942,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/09/01/26451-358778852_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2019/09/01/26451-358778852_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 2400471,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/09/01/26451-358778852_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2019/09/01/26451-358778852_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 1606121,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/09/01/26451-358778852_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2019/09/01/26451-358778852_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 671151,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/09/01/26451-358778852_tiny.jpg"
+          }
+        },
+        "views": 32065,
+        "downloads": 11853,
+        "likes": 131,
+        "comments": 25,
+        "user_id": 13034296,
+        "user": "talipozer",
+        "userImageURL": "",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/13034296/",
+        "name": "cat, tabby cat, domestic cat",
+        "heading": "Seaside tabby cat video",
+        "description": "A striped tabby cat rests on a seaside seawall beside a rocky shoreline."
+      },
+      {
+        "id": 318540,
+        "pageURL": "https://pixabay.com/videos/id-318540/",
+        "type": "film",
+        "tags": "sun, heaven, clouds, evening sky, evening atmosphere, windmill, wind energy, rotate, power generation",
+        "duration": 18,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2025/11/28/318540_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 28017124,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/11/28/318540_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2025/11/28/318540_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 10864203,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/11/28/318540_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2025/11/28/318540_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 6312783,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/11/28/318540_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2025/11/28/318540_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 2118442,
+            "thumbnail": "https://cdn.pixabay.com/video/2025/11/28/318540_tiny.jpg"
+          }
+        },
+        "views": 38280,
+        "downloads": 36492,
+        "likes": 406,
+        "comments": 0,
+        "user_id": 19168820,
+        "user": "19168820",
+        "userImageURL": "",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/19168820/",
+        "name": "sun, heaven, clouds",
+        "heading": "",
+        "description": "Die Sonne geht, das Windrad dreht \ud83d\ude35\u200d\ud83d\udcab"
+      },
+      {
+        "id": 227567,
+        "pageURL": "https://pixabay.com/videos/id-227567/",
+        "type": "film",
+        "tags": "beach, sea, waves, sunrise, reflections, light, sand, light breeze, summer, holiday, dawn, dor\u00e9, luminous, mousse, foam, movement, twinkle, morning, promenade, ballad, contemplate, fire, the water, to flow",
+        "duration": 18,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2024/08/20/227567_large.mp4",
+            "width": 2160,
+            "height": 3840,
+            "size": 350327356,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/08/20/227567_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2024/08/20/227567_medium.mp4",
+            "width": 1440,
+            "height": 2560,
+            "size": 215856120,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/08/20/227567_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2024/08/20/227567_small.mp4",
+            "width": 1080,
+            "height": 1920,
+            "size": 143277682,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/08/20/227567_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2024/08/20/227567_tiny.mp4",
+            "width": 720,
+            "height": 1280,
+            "size": 63847334,
+            "thumbnail": "https://cdn.pixabay.com/video/2024/08/20/227567_tiny.jpg"
+          }
+        },
+        "views": 278603,
+        "downloads": 143927,
+        "likes": 1805,
+        "comments": 240,
+        "user_id": 42337274,
+        "user": "TatianaTz",
+        "userImageURL": "https://cdn.pixabay.com/user/2024/03/06/13-32-21-327_250x250.jpeg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/42337274/",
+        "name": "beach, sea, waves",
+        "heading": "",
+        "description": "Les rayons du soleil levant illuminent la mer l\u00e9g\u00e8rement agit\u00e9e par la brise matinale."
+      },
+      {
+        "id": 153976,
+        "pageURL": "https://pixabay.com/videos/id-153976/",
+        "type": "film",
+        "tags": "sunset, sea, sun, evening atmosphere, nature, landscape",
+        "duration": 21,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_large.mp4",
+            "width": 3840,
+            "height": 2160,
+            "size": 39707140,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_medium.mp4",
+            "width": 2560,
+            "height": 1440,
+            "size": 13119990,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_small.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 7646059,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_tiny.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 2804392,
+            "thumbnail": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_tiny.jpg"
+          }
+        },
+        "views": 896770,
+        "downloads": 514253,
+        "likes": 5251,
+        "comments": 602,
+        "user_id": 4994132,
+        "user": "adege",
+        "userImageURL": "https://cdn.pixabay.com/user/2022/04/26/15-17-47-992_250x250.jpg",
+        "noAiTraining": false,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/4994132/",
+        "name": "sunset, sea, sun",
+        "heading": "",
+        "description": "Cinematic sunset time-lapse showing crepuscular rays breaking through a dramatic cloud layer. The glowing sun drops slowly behind distant mountains, casting long sunbeams across an orange and blue twilight sky over a vast valley. Scenic evening transition in nature."
+      },
+      {
+        "id": 26562,
+        "pageURL": "https://pixabay.com/videos/id-26562/",
+        "type": "film",
+        "tags": "coast, sea, ocean, shoreline, rock, cliff, coastal-path, promenade, walkway, railing, wave, water, rocky-beach, landscape, seaside, sunlight, blue, scenic, pier, pedestrian",
+        "duration": 20,
+        "videos": {
+          "large": {
+            "url": "https://cdn.pixabay.com/video/2019/09/04/26562-358041209_large.mp4",
+            "width": 1920,
+            "height": 1080,
+            "size": 14546429,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/09/04/26562-358041209_large.jpg"
+          },
+          "medium": {
+            "url": "https://cdn.pixabay.com/video/2019/09/04/26562-358041209_medium.mp4",
+            "width": 1280,
+            "height": 720,
+            "size": 7601377,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/09/04/26562-358041209_medium.jpg"
+          },
+          "small": {
+            "url": "https://cdn.pixabay.com/video/2019/09/04/26562-358041209_small.mp4",
+            "width": 960,
+            "height": 540,
+            "size": 4526320,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/09/04/26562-358041209_small.jpg"
+          },
+          "tiny": {
+            "url": "https://cdn.pixabay.com/video/2019/09/04/26562-358041209_tiny.mp4",
+            "width": 640,
+            "height": 360,
+            "size": 1669728,
+            "thumbnail": "https://cdn.pixabay.com/video/2019/09/04/26562-358041209_tiny.jpg"
+          }
+        },
+        "views": 12350,
+        "downloads": 4195,
+        "likes": 65,
+        "comments": 4,
+        "user_id": 4535957,
+        "user": "Matthias_Groeneveld",
+        "userImageURL": "https://cdn.pixabay.com/user/2025/01/04/15-54-05-617_250x250.jpg",
+        "noAiTraining": true,
+        "isAiGenerated": false,
+        "isGRated": true,
+        "isLowQuality": false,
+        "userURL": "https://pixabay.com/users/4535957/",
+        "name": "coast, sea, ocean",
+        "heading": "Scenic rocky coast and seaside walkway Video",
+        "description": "Sunny coastal walkway beside calm water, a rocky shore, and a rugged cliff."
+      }
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_63970.mp4",
+  "clip_sha256": "b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934",
+  "shot_id": "S08",
+  "shot_fingerprint": "44418e89b26409c8f9d46b4c4ffe11e450fef8ade87a84a54772c7b9d1db7466",
+  "source_info": {
+    "width": 3840,
+    "height": 2160,
+    "duration": 31.113333,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 1.0,
+  "speed": 1.0,
+  "crop": [
+    0.341796875,
+    0.0,
+    0.658203125,
+    1.0
+  ],
+  "required_duration": 6.61517,
+  "native_crop_width": 1215.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\00_context.jpg",
+      "sha256": "4cfff6beb1c4ef1f76d09fae77854500d707e9e4880435ece06ddb234152aebe",
+      "time": 1.04
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\00_crop.jpg",
+      "sha256": "3da67bd9b920ad2d82a225cd32f3c4b747ec17ebdd6d6183cabab180cecca26a",
+      "time": 1.04
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\01_context.jpg",
+      "sha256": "ccb04353e3a4da58f00c4ea132fe3b91a4daee314db39f3baefbf3e44fb7b70c",
+      "time": 2.671292
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\01_crop.jpg",
+      "sha256": "a50d9b77ab5273bed6d54ca443e128e685f01134bd0b7ac5f4b9f1fbef79c043",
+      "time": 2.671292
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\02_context.jpg",
+      "sha256": "73f40876e3313dd0d7809efcf4a34ea72df6c72acdcf994ec7c88796411a7908",
+      "time": 4.302585
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\02_crop.jpg",
+      "sha256": "87d14ba53ca0d914015d3f927bee26b1a3876fb52cd4f29fe965bf1bb94f144d",
+      "time": 4.302585
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\03_context.jpg",
+      "sha256": "4188dd33e0c24675e49bd55d537203eee1f7b95861cce1cc1e8c1cba5d70ff2b",
+      "time": 5.933878
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\03_crop.jpg",
+      "sha256": "a4998ef45949e0abd67b6c2acd4aba3663893c87fe3e21980c08fb3071981091",
+      "time": 5.933878
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\04_context.jpg",
+      "sha256": "09ca177d8f03afb80ab979542bf41a2fdba5ec80ad77fd8230d0c4db13227b02",
+      "time": 7.56517
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\04_crop.jpg",
+      "sha256": "20f77e7f32808b39fe0863811bdf4faec17e0deb222b8ce3e1565cb4aefc1872",
+      "time": 7.56517
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\motion.jpg",
+    "sha256": "3461b11cdde04d5a7b5241850060cd6434eb231e53662ebc5a8e86c91a50f40d",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\reviews\\S08\\pixabay_63970\\frames.jpg",
+    "sha256": "25ab6fc104e7f6091f2452fa4eb09cba28fdfe19406a093ff6f26c3fb7ee4d16"
+  },
+  "statistics": {
+    "luminance": 0.2546,
+    "temperature": 0.1768,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.1413,
+    "lyric_edge_density": 0.135,
+    "sampled_motion_difference": 0.032
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "8e750be933a4e863fd57d1f7b78459a74371002c5fd036c4c94709d98b17c281"
+}

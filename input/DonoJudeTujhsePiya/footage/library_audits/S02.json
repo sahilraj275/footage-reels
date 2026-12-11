@@ -1,0 +1,55 @@
+{
+  "shot_id": "S02",
+  "shot_fingerprint": "b99ab31bd15d4aad6b18f416135d3cadec04f571b0fe789d823cd303b0b570f4",
+  "catalog_sha256": "e34be08f3bef09f3bbf99b4c56459a964ed1dc0ef60b10961443ab5ed66af28e",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual seven library contact-sheet inspection",
+  "approved_index_fingerprint": "a2b135d6a7c86ba2b33e67aeabdefe945a01607978127fbba640a153965c4955",
+  "inspected_sheets": [
+    "56600595c529a7277d41f7e6c1d31e53604b4f6b7e228f0a6e95364bde84a521",
+    "1f27bb1328b647711977c13e2c4e5b50fab30c745a1a55156474cc5ec10707b5",
+    "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05",
+    "da096a764ec00f34fab9df5ea4a763362e1c9d510d4f10963cb68ebb86b3214b"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\flowers.jpg",
+      "sha256": "56600595c529a7277d41f7e6c1d31e53604b4f6b7e228f0a6e95364bde84a521"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "1f27bb1328b647711977c13e2c4e5b50fab30c745a1a55156474cc5ec10707b5"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "da096a764ec00f34fab9df5ea4a763362e1c9d510d4f10963cb68ebb86b3214b"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:223352": "Contact sheet: magenta rose bush against green garden; relevant flowers, but no balcony framing and planned fresh slot.",
+    "pixabay:167009": "Contact sheet: orange-red rose close-up, not a flowering balcony environment.",
+    "pixabay:217947": "Contact sheet: green meadow grass against leafy blur, no flowering creeper or balcony.",
+    "pixabay:172759": "Contact sheet: bright rain-wet balcony leaves, not the warm sunbeam/flowered balcony/path/lake view required.",
+    "pixabay:233397": "Contact sheet: hands holding a rose bouquet by a window; not the planned quiet outdoor creeper.",
+    "pixabay:317868": "Contact sheet: moonlit sea and cloudy sky, wrong scene for these green nature slots.",
+    "pixabay:134053": "Contact sheet: close wet balcony railing, no flowering vine.",
+    "pixabay:134055": "Contact sheet: balcony rail and distant rainy hills, no flowering vine."
+  },
+  "required_candidate_ids": [
+    "pixabay:223352",
+    "pixabay:167009",
+    "pixabay:217947",
+    "pixabay:172759",
+    "pixabay:233397",
+    "pixabay:317868",
+    "pixabay:134053",
+    "pixabay:134055"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "Planned four fresh online slots and two library slots; keep this slot fresh. Sheet observations recorded without claiming full clip review.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

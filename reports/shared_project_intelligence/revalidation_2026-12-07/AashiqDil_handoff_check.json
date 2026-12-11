@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "errors": [],
+  "configuration_version": "2026-12-06.2",
+  "protected_artifacts": 23,
+  "primary_reference": "C:\\footage-reels\\references\\real_world_cinematic\\reference.mp4",
+  "project": {
+    "name": "AashiqDil",
+    "state_exists": false,
+    "snapshot_id": null,
+    "note": "Legacy draft: inspect intake/pitch/lyric_plan/picks manifests; do not invent approval or restart selection."
+  }
+}

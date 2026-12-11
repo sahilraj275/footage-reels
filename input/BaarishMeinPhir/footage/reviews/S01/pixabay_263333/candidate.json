@@ -1,0 +1,27 @@
+{
+  "candidate_id": "pixabay:263333",
+  "source_id": "pixabay:263333",
+  "provider": "library",
+  "path": "C:\\footage-reels\\library\\rain_water\\rain_water_rain-window_pixabay263333.mp4",
+  "md5": "89f1ad913733558b4c5e8f962503855e",
+  "width": 3840,
+  "height": 2160,
+  "duration": 16.12,
+  "tags": "showers, nature, water, dark, herb, leaves, bloom, rain, window, bokeh, glass",
+  "description": "rain window",
+  "ai_flag": null,
+  "watermarked": null,
+  "source_url": "https://pixabay.com/videos/id-263333/",
+  "author": "mootlak",
+  "licence": "Pixabay Content License",
+  "prior_reels": [
+    "TereBadleMainRoLeta"
+  ],
+  "catalog_status": "USED",
+  "legacy_search": "rain window night",
+  "source_provider": "library",
+  "sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null
+}

@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-09",
+  "compared": {
+    "01 bonfire (pexels 32271707)": "constant flame and spark motion from frame 0, warm high contrast, dark sky above the flames keeps the Urdu line readable; 'tadpe' (burning/longing) fits; also the user reference's own opener",
+    "02 rain streetlamp (pexels 35675329)": "strong mood, but the facade behind the text band is mid-grey and the motion is mostly the rain",
+    "06 sunset boat (pexels 35403119)": "beautiful but static and calm; the natural closer for 'main mar jaan'"
+  },
+  "selected": "01 bonfire, source 1.0-3.9 s, reel 0-2.9 s",
+  "frame0_text": "first Urdu line (تو بھی تڑپے) shown from frame 0; red Roman words start when sung at 2.9 s",
+  "note": "Aims to reduce swiping; no retention outcome promised."
+}

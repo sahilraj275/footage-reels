@@ -1,0 +1,94 @@
+{
+  "night_clouds_small_moon_156279.mp4": {
+    "query": "night clouds",
+    "source": "https://pixabay.com/videos/id-156279/",
+    "author": "RuslanSikunov",
+    "licence": "Pixabay Content License",
+    "duration": 16.681667,
+    "size": "3840x2160",
+    "crop_w": 1215,
+    "tags": "moon, clouds, evening, wind, sky, night",
+    "is_ai_generated": false,
+    "status": "used in shot 4; delivered 2026-12-06",
+    "date": "2026-12-06"
+  },
+  "night_clouds_backup_225775.mp4": {
+    "query": "night clouds",
+    "source": "https://pixabay.com/videos/id-225775/",
+    "author": "Kaffeesüchtig",
+    "licence": "Pixabay Content License",
+    "duration": 10.466667,
+    "size": "3840x2160",
+    "crop_w": 1215,
+    "tags": "clouds, sky, night, dark, summer",
+    "is_ai_generated": false,
+    "status": "unused backup retained for future library reuse",
+    "date": "2026-12-06"
+  },
+  "1_baharein_lamp leaves.mp4": {
+    "query": "Night leaves in warm lamplight with faint drizzle",
+    "source": "https://www.pexels.com/video/11964603/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "duration": 8.066667,
+    "size": "1080x1920",
+    "origin": "Existing library",
+    "status": "used in approved final reel; delivered 2026-12-06",
+    "md5": "faa1fe36a2734e4d5719dfbf403c45ea"
+  },
+  "2_chandni_moon tree.mp4": {
+    "query": "Small moon above a neighbourhood tree",
+    "source": "https://www.pexels.com/video/6316944/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "duration": 7.28,
+    "size": "1080x1920",
+    "origin": "Existing library",
+    "status": "used in approved final reel; delivered 2026-12-06",
+    "md5": "4d5fc7d7855c15f3a1b13ad5ce1be145"
+  },
+  "3_baatein_hanging bulbs.mp4": {
+    "query": "Warm hanging bulbs and plants at night",
+    "source": "https://www.pexels.com/video/16516145/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "duration": 21.7,
+    "size": "1080x1920",
+    "origin": "Existing library",
+    "status": "used in approved final reel; delivered 2026-12-06",
+    "md5": "79df6bdef500d05c3b5cdd8ffe22044f"
+  },
+  "4_nazaaron_night clouds.mp4": {
+    "query": "Soft clouds across an open evening / night sky, small crescent visible",
+    "source": "https://pixabay.com/videos/id-156279/",
+    "author": "RuslanSikunov",
+    "licence": "Pixabay Content License",
+    "duration": 16.681667,
+    "size": "3840x2160",
+    "origin": "New Pixabay 4K",
+    "status": "used in approved final reel; delivered 2026-12-06",
+    "md5": "1c1df4877d21ddd50e35a3de54926199"
+  },
+  "5_yaad_empty lane.mp4": {
+    "query": "Quiet lamplit lane with no one in it",
+    "source": "https://pixabay.com/videos/id-94978/",
+    "author": "Kmeel_com",
+    "licence": "Pixabay Content License",
+    "duration": 10.176833,
+    "size": "3840x2160",
+    "origin": "Existing library",
+    "status": "used in approved final reel; delivered 2026-12-06",
+    "md5": "c5ddfc8d329b194c76b7c9790a2bda16"
+  },
+  "6_khayalon_moon branches.mp4": {
+    "query": "Moon glimpsed through a tree, buildings below",
+    "source": "https://www.pexels.com/video/14590791/",
+    "author": "(user download)",
+    "licence": "Pexels License",
+    "duration": 10.366667,
+    "size": "1080x1920",
+    "origin": "Existing library",
+    "status": "used in approved final reel; delivered 2026-12-06",
+    "md5": "26b2852d04f56f1e7bcc96bfa973a508"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "candidate_id": "manual:6efd4be93280a2c1f0beb383ec129674",
+  "source_id": "manual:6efd4be93280a2c1f0beb383ec129674",
+  "shot_id": "S02",
+  "shot_fingerprint": "25f435c43209a637672959a7141c9e92c7b2416742525ce6a2d669c78ca2b20b",
+  "candidate": {
+    "candidate_id": "manual:6efd4be93280a2c1f0beb383ec129674",
+    "source_id": "manual:6efd4be93280a2c1f0beb383ec129674",
+    "provider": "manual",
+    "footage_id": "6efd4be93280a2c1f0beb383ec129674",
+    "title": "Pink cloud streaks above roof edges and TV aerials",
+    "description": "Pink cloud streaks above roof edges and TV aerials",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/glowing-sky-6353206/",
+    "duration": 15.9159,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "",
+    "creator": {
+      "name": ""
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": ""
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_02.mp4",
+    "md5": "6efd4be93280a2c1f0beb383ec129674",
+    "sha256": "c223f01aa0c136a4aa1bddfa86792179f49913bffd2b0279b9d4a883089afb11",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "pink",
+      "roof"
+    ],
+    "personal_context": [
+      "roof"
+    ],
+    "retrieval_priority": 11.0,
+    "visual_score": null
+  },
+  "score": 93,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_02.mp4",
+    "clip_sha256": "c223f01aa0c136a4aa1bddfa86792179f49913bffd2b0279b9d4a883089afb11",
+    "shot_id": "S02",
+    "shot_fingerprint": "25f435c43209a637672959a7141c9e92c7b2416742525ce6a2d669c78ca2b20b",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 15.9159,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.15,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 9.3,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\00_context.jpg",
+        "sha256": "7c6b17e8b94eb28924cc9bb7bf633a2c4d17dfcb561f8c37a2325bcc94b27530",
+        "time": 0.19
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\00_crop.jpg",
+        "sha256": "7c6b17e8b94eb28924cc9bb7bf633a2c4d17dfcb561f8c37a2325bcc94b27530",
+        "time": 0.19
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\01_context.jpg",
+        "sha256": "749636e48803329165adbd4d37caab987217a8fc4f55b4b78573856e952b0c72",
+        "time": 2.4925
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\01_crop.jpg",
+        "sha256": "749636e48803329165adbd4d37caab987217a8fc4f55b4b78573856e952b0c72",
+        "time": 2.4925
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\02_context.jpg",
+        "sha256": "acca6091d34c369788874c54e75222b6597b58d365f1426cda19b538c4dae528",
+        "time": 4.795
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\02_crop.jpg",
+        "sha256": "acca6091d34c369788874c54e75222b6597b58d365f1426cda19b538c4dae528",
+        "time": 4.795
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\03_context.jpg",
+        "sha256": "d1d56892958af21d0e43f7ad74436d3c6ad7b931e33b7522d3e378fe0a389cca",
+        "time": 7.0975
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\03_crop.jpg",
+        "sha256": "d1d56892958af21d0e43f7ad74436d3c6ad7b931e33b7522d3e378fe0a389cca",
+        "time": 7.0975
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\04_context.jpg",
+        "sha256": "7d8c05b2dfbd857c42e773fb0d901447ea7c7baafc3eb9236aa6d7f6d78a5ed6",
+        "time": 9.4
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\04_crop.jpg",
+        "sha256": "7d8c05b2dfbd857c42e773fb0d901447ea7c7baafc3eb9236aa6d7f6d78a5ed6",
+        "time": 9.4
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\motion.jpg",
+      "sha256": "f14a796f568b19a9c7f9e6e1c0117e202fd8b80ccbb71159a0a7b7a7d338066e",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S02\\manual_6efd4be93280a2c1f0beb383ec129674\\frames.jpg",
+      "sha256": "2d9c67c7e3474b6ae2998735dea179a1ccf620f1a4f7ee0a2e7ec7f3946eaf1f"
+    },
+    "statistics": {
+      "luminance": 0.4282,
+      "temperature": -0.066,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0285,
+      "lyric_edge_density": 0.0,
+      "sampled_motion_difference": 0.0065
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "8139f21e514e885c92efae23bf503252fbdc65ef580f5e7ac7484af926e5cf2e"
+  },
+  "review": {
+    "evidence_id": "8139f21e514e885c92efae23bf503252fbdc65ef580f5e7ac7484af926e5cf2e",
+    "clip_sha256": "c223f01aa0c136a4aa1bddfa86792179f49913bffd2b0279b9d4a883089afb11",
+    "shot_fingerprint": "25f435c43209a637672959a7141c9e92c7b2416742525ce6a2d669c78ca2b20b",
+    "reviewer": "Codex actual5context/crop pairs+18ordered temporal frames per source and16final phone lyric stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 24,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "Ordinary roof edges and TV antennas beneath pink cloud bands. Slow coherent handheld breathing; cloud pace subtle, no aerial movement or detached scenery.",
+      "reference_similarity": "Personal neighbourhood roof/street/sky world, connected to supplied reference and explicit phone-feel feedback.",
+      "emotional_relevance": "Fits the current sung phrase and private memory/restlessness arc; source chosen by user, rainy window excluded.",
+      "composition": "Actual phone typography previews checked: full small Urdu sentence through dark Roman, readable sky area, fixed watermark reserved. Moon Roman is restrained charcoal grey rather than white.",
+      "framing_motion": "Actual1080x1920portrait bytes, speed1sourcein0.15, full required duration covered. Five context/crop pairs+18motion samples actually inspected."
+    },
+    "notes": "All six user-selected clips retained. S01time-compression is an explicitly approved single-source exception; other gates and scores unchanged. Typography58px/400with fractional stroke thinning; exact screenshot font unverified, appearance matched. Sparse samples cannot certify provenance or all brief defects."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  }
+}

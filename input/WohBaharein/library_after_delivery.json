@@ -1,0 +1,19 @@
+{
+  "existing_clips_preserved": 198,
+  "catalog_before": 198,
+  "catalog_after": 200,
+  "new_clips": [
+    {
+      "file": "night_road_city/night_road_city_night-clouds_pixabay156279.mp4",
+      "source": "https://pixabay.com/videos/id-156279/",
+      "status": "USED"
+    },
+    {
+      "file": "night_road_city/night_road_city_night-clouds_pixabay225775.mp4",
+      "source": "https://pixabay.com/videos/id-225775/",
+      "status": "candidate"
+    }
+  ],
+  "all_six_uses_recorded": true,
+  "contact_sheets": "refresh complete"
+}

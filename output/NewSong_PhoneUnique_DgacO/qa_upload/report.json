@@ -1,0 +1,38 @@
+{
+  "video": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\EkDilEkJaan_IshqBhiTu\\EkDilEkJaan_IshqBhiTu_UPLOAD.mp4",
+  "sha256": "130da47e7024c356072185d01098a9b09756796fc100d894d5e4682123aa1b04",
+  "checks": {
+    "1080x1920": true,
+    "fps30": true,
+    "frames784": true,
+    "bt709": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "no_black_cut_or_loop_samples": true,
+    "ending_matches_checked_scene": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 1253946,
+    "output_samples_48k": 1253946,
+    "delay_samples": 0,
+    "correlation": 0.9995203340747597,
+    "gain_db": -0.025699635559623485
+  },
+  "frame_count": 784,
+  "first_frame_mean_rgb_difference": 2.135211226851852,
+  "ending_background_mean_rgb_difference": 4.406743386243386,
+  "loop_scene_mean_luma_change": 1.7328734246399193,
+  "loop_note": "Intentional porch-chime to warm-hand hard cut. Full opening Urdu phrase and dark ISHQ return before loop; no inserted black frame; ending compared with checked chime still.",
+  "hook_exit_code": 0,
+  "hook_output": "EkDilEkJaan_IshqBhiTu_UPLOAD\n  frame0: brightness 110, contrast 56, colourfulness 32\n  motion: first 1 s 9.6%  |  first 3 s 7.8%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\NewSong_PhoneUnique_DgacO\\qa_upload\\EkDilEkJaan_IshqBhiTu_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_reviewer": "Codex actual encoded20phone frames and36ordered motion tiles",
+  "manual_observations": "Upload preserves reviewed master framing, dark Roman, fine white Urdu, natural motion, fixed watermark and colour. All cut pairs and ending/loop visually inspected; no new compression artifacts that affect readability or appearance. No blank frames or missing sources. First-frame hook and hand action visible immediately.",
+  "hook_review_complete": true,
+  "hook_status": "PASSED"
+}

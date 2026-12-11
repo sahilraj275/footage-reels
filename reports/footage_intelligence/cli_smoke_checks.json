@@ -1,0 +1,37 @@
+[
+  {
+    "name": "unreviewed_template_blocks",
+    "exit_code": 2,
+    "expected_exit": 2,
+    "passed": true,
+    "output": "unverified -> reports\\footage_intelligence\\unreviewed_template_blocked.json"
+  },
+  {
+    "name": "ranking_keeps_missing_shots",
+    "exit_code": 2,
+    "expected_exit": 2,
+    "passed": true,
+    "output": "gaps_require_better_footage -> reports\\footage_intelligence\\validation_ranking.json"
+  },
+  {
+    "name": "incomplete_sequence_blocks",
+    "exit_code": 2,
+    "expected_exit": 2,
+    "passed": true,
+    "output": "blocked -> reports\\footage_intelligence\\validation_sequence_blocked.json"
+  },
+  {
+    "name": "legacy_unplanned_search_blocks",
+    "exit_code": 2,
+    "expected_exit": 2,
+    "passed": true,
+    "output": "usage: footage_fetch.py [-h] --plan PLAN --shot SHOT --library-audit\n                        LIBRARY_AUDIT [--profile PROFILE] [--per PER]\n                        [--get GET]\n                        project [queries ...]\nfootage_fetch.py: error: the following arguments are required: --plan, --shot, --library-audit"
+  },
+  {
+    "name": "actual_reviewed_clip_eligible",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "passed": true,
+    "output": "eligible_for_selection -> reports\\footage_intelligence\\library_validation\\pexels_6316944\\evaluation_cli.json"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "sequence_id": "516703f6306042022069709708f3dadf28731274f4270255027d2086ca17666f",
+  "reviewer": "Codex actual6source/16phone-still sequence review with explicit S01user exception",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Six personal roof/street sky views, soft late-day colours and natural handheld details; no rejected rain window or travel mountains.",
+    "colour_temperature": "Same protected moody_cinema grade throughout. Warm rooftop opening, pink memory, grey cloud restlessness, moon blue dusk, lamp, warm palms; actual16phone stills inspected.",
+    "emotional_progression": "Pain/memory/restlessness/question/inner chains/release tied to6sung lines.",
+    "scene_connections": "Cuts9.48,18.78,23.68,28.32,33.32on measured vocal rises or aligned legato phrase. All original source intervals and full37.780272s audio retained.",
+    "quality": "All6native1080x1920sources above80visual points. S01has separate actual False timelapse check and user-approved hash-bound exception; never misrepresented as ordinary natural-speed footage.",
+    "repetition": "Six unique chosen clips,2library+4fresh, no source looping or reuse within reel. No sources from immediately preceding NameSoftly reel.",
+    "lyric_framing": "Actual16phone previews: large dark Roman and small fine white58pxUrdu through its middle, lower shadow, fractional thinning keeps joins/dots. Positions avoid moon/poles/roof and watermark. Complete opening Urdu line fromframe0and returns forloop. Moon uses muted charcoal grey, no automatic white Roman."
+  },
+  "warning_resolutions": {
+    "temperature_jump:S01->S02": "Actual neighbouring phone stills checked; natural source light/colour differences suit the memory progression. Same house grade, no source loops or discarded-frame filling.",
+    "luminance_jump:S03->S04": "Actual neighbouring phone stills checked; natural source light/colour differences suit the memory progression. Same house grade, no source loops or discarded-frame filling."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "provider_order": ["pixabay", "coverr"],
+  "search_attempts": {"pixabay": 3, "coverr": 3},
+  "results_per_search": 30,
+  "candidates_per_search": 2,
+  "request_timeout_seconds": 30,
+  "download_timeout_seconds": 120,
+  "max_retries": 2,
+  "retry_backoff_seconds": 1,
+  "max_retry_wait_seconds": 8,
+  "max_download_bytes": 1073741824,
+  "pixabay_cache_seconds": 86400,
+  "coverr_cache_seconds": 3600,
+  "limits": {"pixabay": {"requests": 100, "window_seconds": 60}, "coverr": {"requests": 50, "window_seconds": 3600}},
+  "prefer_vertical": true
+}

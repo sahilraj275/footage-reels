@@ -1,0 +1,51 @@
+{
+  "evidence_id": "1a72d650ee9a8d4df68430e65431e6121ec1f698131bc365048507109e19deb8",
+  "clip_sha256": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+  "shot_fingerprint": "84f5c334e5645f07fb4268118761f37811c6d9215075dac3e2026cdcd0bb8832",
+  "reviewer": "Codex actual five context/crop pairs,18ordered motion samples and revised composed phone previews2026-12-09",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 24,
+    "emotional_relevance": 15,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Autos, scooters, trees, road edges and headlights remain coherent through all five context/crop pairs and three ordered motion bursts. Practical street exposure and ordinary passenger viewpoint; no synthetic signs.",
+    "reference_similarity": "Intimate eye-level passenger movement on a tree-lined Indian street with imperfect night exposure and visible everyday traffic.",
+    "emotional_relevance": "Real city noise and movement under a dark canopy support Shor mein khamoshi and the inward quiet of remembering someone.",
+    "composition": "Dark canopy above vehicles retains the full opening Urdu line and large red words at.46/.485 in actual phone previews. Traffic stays below lettering; fixed watermark retained.",
+    "framing_motion": "Native1080x1920, source.2-4.12s at speed1. Coherent forward passenger movement and small real handheld changes; no fast pan, synthetic shake or time compression."
+  },
+  "notes": "Actual frame/motion-sheet inspection only; sparse-sample limitations retained. No provenance certification/full-playback claim. Final text positions checked in composed phone frames; initial plan statistics region is only a screening aid."
+}

@@ -1,0 +1,88 @@
+{
+  "title": "Dil Ibaadat - Mujhe Dhoonde",
+  "duration": 12.934921,
+  "previous_reel": "NewSong_Relaxed_Dgt5o",
+  "analysis": {
+    "meaning": "The singer wishes to be found in a beloved's eyes and to share every breath.",
+    "lyrical_context": "Dual offline medium Hindi/Urdu ASR aligned; milun corrected by published lyric cross-check. Exact recording performer/version unverified.",
+    "emotional_progression": "Blue-hour intimacy opens into warm garden light, then a quiet moonlit sky.",
+    "musical_intensity": "Short sustained romantic vocal phrases, full13second downloaded audio retained; onsets from agreeing dual ASR, no independent auditory review claimed.",
+    "nostalgia": "Everyday balcony, tree and garden viewpoints observed at night.",
+    "romantic_melancholic_atmosphere": "Tender, calm, devoted.",
+    "story": "An upward glance at the moon becomes a shared breath beneath garden lights."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 6.42,
+      "lyrics": "Mujhe dhoonde jab koi, teri aankhon mein milun",
+      "emotional_intent": "Tender devotion and finding oneself in a loved one",
+      "scene": "Moon framed by leafy branches beside a glass balcony",
+      "lighting": "Natural blue hour or warm garden lights at night",
+      "palette": "Muted blue sky, deep green leaves, warm small lights",
+      "perspective": "Personal upward view from a balcony or garden",
+      "movement": "Genuine handheld drift and natural leaves and cloud movement",
+      "lyric_region": [
+        0.12,
+        0.4,
+        0.9,
+        0.59
+      ],
+      "search_queries": [
+        "moon balcony branches",
+        "garden hanging lights",
+        "moon clouds trees"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S02",
+      "start": 6.42,
+      "end": 9.6,
+      "lyrics": "Jo bhi saansein main bharun",
+      "emotional_intent": "Tender devotion and finding oneself in a loved one",
+      "scene": "Warm hanging lights and flowering tree in a quiet garden",
+      "lighting": "Natural blue hour or warm garden lights at night",
+      "palette": "Muted blue sky, deep green leaves, warm small lights",
+      "perspective": "Personal upward view from a balcony or garden",
+      "movement": "Genuine handheld drift and natural leaves and cloud movement",
+      "lyric_region": [
+        0.12,
+        0.4,
+        0.9,
+        0.59
+      ],
+      "search_queries": [
+        "moon balcony branches",
+        "garden hanging lights",
+        "moon clouds trees"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S03",
+      "start": 9.6,
+      "end": 12.934921,
+      "lyrics": "Unhein tere sang bharun",
+      "emotional_intent": "Tender devotion and finding oneself in a loved one",
+      "scene": "Small moon behind clouds above green neighbourhood trees",
+      "lighting": "Natural blue hour or warm garden lights at night",
+      "palette": "Muted blue sky, deep green leaves, warm small lights",
+      "perspective": "Personal upward view from a balcony or garden",
+      "movement": "Genuine handheld drift and natural leaves and cloud movement",
+      "lyric_region": [
+        0.12,
+        0.4,
+        0.9,
+        0.59
+      ],
+      "search_queries": [
+        "moon balcony branches",
+        "garden hanging lights",
+        "moon clouds trees"
+      ],
+      "source_preference": "online"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Tera Mera Rishta Purana - Six Phone Views",
+  "duration": 37.780272,
+  "analysis": {
+    "meaning": "Unexpected memory brings yearning, restlessness and a wish to be freed from oneself.",
+    "lyrical_context": "Dual medium hi/ur transcripts plus composition lyric cross-check; downloaded singer/mix remains unverified.",
+    "emotional_progression": "Pain, unexpected memory, restless days and nights, a question, inner chains, release.",
+    "musical_intensity": "Held soft vocal phrases; cuts9.48/23.68/28.32/33.32refined from vocal-band energy dips/rises;18.78from aligned dual ASR in legato singing.",
+    "nostalgia": "Everyday neighbourhood sky seen from roof, street and beneath branches.",
+    "romantic_melancholic_atmosphere": "Private wistful memory, not present couple romance.",
+    "story": "A person keeps looking up at the neighbourhood sky while a remembered name returns."
+  },
+  "previous_reel": "NewSong_NameSoftly",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 9.48,
+      "lyrics": "Hai kya tadap, hai yeh kaisi saza",
+      "scene": "Orange clouds and setting sun above ordinary rooftops",
+      "source_url": "https://www.pexels.com/video/stunning-urban-sunset-silhouette-video-36744509/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "phone_review/pexels_36744509.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED",
+      "emotional_intent": "Personal memory and restless longing moving toward release",
+      "lighting": "Natural neighbourhood dusk or overcast sky",
+      "palette": "Warm sunset and muted blue-grey sky",
+      "perspective": "Human ground-level or window/roof viewpoint, casual phone feel",
+      "movement": "Natural camera breathing, clouds/birds/leaves; actual interval review required",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.49
+      ],
+      "search_queries": [
+        "sunset rooftops clouds",
+        "sun above buildings",
+        "rooftop sky evening"
+      ],
+      "required_duration": 9.48,
+      "fingerprint": "ecac475b29a0c03b1d782922681efa9c98da9f0df0e23f9925c544115a9d388e"
+    },
+    {
+      "id": "S02",
+      "start": 9.48,
+      "end": 18.78,
+      "lyrics": "Tu kyun mujhe aaj yaad aa gaya",
+      "scene": "Pink cloud streaks above roof edges and TV aerials",
+      "source_url": "https://www.pexels.com/video/glowing-sky-6353206/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "phone_review/pexels_6353206.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED",
+      "emotional_intent": "Personal memory and restless longing moving toward release",
+      "lighting": "Natural neighbourhood dusk or overcast sky",
+      "palette": "Warm sunset and muted blue-grey sky",
+      "perspective": "Human ground-level or window/roof viewpoint, casual phone feel",
+      "movement": "Natural camera breathing, clouds/birds/leaves; actual interval review required",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.49
+      ],
+      "search_queries": [
+        "pink clouds rooftops",
+        "sky roof antennas",
+        "sunset roof sky"
+      ],
+      "required_duration": 9.3,
+      "fingerprint": "25f435c43209a637672959a7141c9e92c7b2416742525ce6a2d669c78ca2b20b"
+    },
+    {
+      "id": "S03",
+      "start": 18.78,
+      "end": 23.68,
+      "lyrics": "Bechain din mere, bechain raat hai",
+      "scene": "Looking up at grey clouds, wires and birds from a street",
+      "source_url": "https://www.pexels.com/video/dramatic-skyline-with-power-lines-and-birds-36688669/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "phone_review/pexels_36688669.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED",
+      "emotional_intent": "Personal memory and restless longing moving toward release",
+      "lighting": "Natural neighbourhood dusk or overcast sky",
+      "palette": "Warm sunset and muted blue-grey sky",
+      "perspective": "Human ground-level or window/roof viewpoint, casual phone feel",
+      "movement": "Natural camera breathing, clouds/birds/leaves; actual interval review required",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.49
+      ],
+      "search_queries": [
+        "clouds wires birds",
+        "birds power lines",
+        "cloudy sky pole"
+      ],
+      "required_duration": 4.9,
+      "fingerprint": "4c7dfc7e6d45dbab0e3fa1f8d459d926c0a1483b88278c65b72d46168e8939e1"
+    },
+    {
+      "id": "S04",
+      "start": 23.68,
+      "end": 28.32,
+      "lyrics": "Kya main karun, kuch bata",
+      "scene": "Small natural moon above leafy branches from ground level",
+      "source_url": "https://www.pexels.com/video/6316944/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "library",
+      "preview": "phone_review/library_6316944.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED",
+      "emotional_intent": "Personal memory and restless longing moving toward release",
+      "lighting": "Natural neighbourhood dusk or overcast sky",
+      "palette": "Warm sunset and muted blue-grey sky",
+      "perspective": "Human ground-level or window/roof viewpoint, casual phone feel",
+      "movement": "Natural camera breathing, clouds/birds/leaves; actual interval review required",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.49
+      ],
+      "search_queries": [
+        "moon tree branches",
+        "moon leaves dusk",
+        "moon above trees"
+      ],
+      "required_duration": 4.64,
+      "fingerprint": "cbbee7a55a525a4a13159e7cc2088e20a6519b161ef23a61eb4e70b4b8c1f291"
+    },
+    {
+      "id": "S05",
+      "start": 28.32,
+      "end": 33.32,
+      "lyrics": "Hain mere paon hi khud meri bediyaan",
+      "scene": "A roadside lamp and perched bird against the dusk sky",
+      "source_url": "https://www.pexels.com/video/serene-sunset-with-streetlight-silhouette-40818060/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "phone_review/pexels_40818060.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED",
+      "emotional_intent": "Personal memory and restless longing moving toward release",
+      "lighting": "Natural neighbourhood dusk or overcast sky",
+      "palette": "Warm sunset and muted blue-grey sky",
+      "perspective": "Human ground-level or window/roof viewpoint, casual phone feel",
+      "movement": "Natural camera breathing, clouds/birds/leaves; actual interval review required",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.49
+      ],
+      "search_queries": [
+        "streetlight bird sunset",
+        "lamp dusk sky",
+        "bird street lamp"
+      ],
+      "required_duration": 5.0,
+      "fingerprint": "7d070add1bb3e367bd084f48233676b5739508286f8b010f206cfaa9feb2c4e7"
+    },
+    {
+      "id": "S06",
+      "start": 33.32,
+      "end": 37.780272,
+      "lyrics": "Mujhse mujhe tu chhuda",
+      "scene": "Evening sky over neighbourhood palms, rooftops and wires",
+      "source_url": "https://pixabay.com/videos/id-371211/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait",
+      "source_preference": "library",
+      "preview": "previews/371211.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED",
+      "emotional_intent": "Personal memory and restless longing moving toward release",
+      "lighting": "Natural neighbourhood dusk or overcast sky",
+      "palette": "Warm sunset and muted blue-grey sky",
+      "perspective": "Human ground-level or window/roof viewpoint, casual phone feel",
+      "movement": "Natural camera breathing, clouds/birds/leaves; actual interval review required",
+      "lyric_region": [
+        0.1,
+        0.1,
+        0.9,
+        0.49
+      ],
+      "search_queries": [
+        "palms evening sky",
+        "rooftops wires sunset",
+        "neighbourhood sunset sky"
+      ],
+      "required_duration": 4.460272,
+      "fingerprint": "2798ded9bd4b254be3f55ce4f8bddead336e052b90dff781cca1a256c2ac0935"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

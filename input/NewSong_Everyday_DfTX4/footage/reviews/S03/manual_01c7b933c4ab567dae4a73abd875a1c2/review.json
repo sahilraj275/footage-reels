@@ -1,0 +1,51 @@
+{
+  "evidence_id": "4d11db3af1ae45a60a77e8791c94aff8472debca45ab5c6d29f593db4b2d6fde",
+  "clip_sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+  "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+  "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Crockery, window grid, wet street and scooter remain solid while real umbrellas/pedestrians pass.",
+    "reference_similarity": "Casual seated table viewpoint inside an ordinary cafe, with weather/street context.",
+    "emotional_relevance": "Rain seen from indoors evokes opening old memories during Beete dinon.",
+    "composition": "Fine white Urdu/red Roman over darker window scene; no source crop, no band. Real-world storefront writing is part of the filmed street, not an embedded caption or watermark.",
+    "framing_motion": "Five full/crop pairs and eighteen motion samples: small real people/umbrella changes outside; mostly steady framing. No camera-shake simulation."
+  },
+  "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+}

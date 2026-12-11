@@ -1,0 +1,49 @@
+{
+  "video": "C:\\footage-reels\\output\\NewSong_ThreeClips_DfHl9\\NewSong_ThreeClips_DfHl9_UPLOAD.mp4",
+  "sha256": "b85259178f998bed51e5ffa13c9a3f5ea83d6ad1d7b7367f54ef4eeb0698fc06",
+  "bytes": 14733133,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "no_black_cut_or_loop_samples": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 620877,
+    "output_samples_48k": 620877,
+    "delay_samples": 0,
+    "correlation": 0.9999974448084518,
+    "gain_db": -0.0026260921499224902
+  },
+  "frame_count": 389,
+  "first_frame_mean_rgb_difference": 1.7772775205761318,
+  "ending_background_mean_rgb_difference": 2.306067901234568,
+  "loop_note": "Intentional moon-clouds to balcony-moon hard cut; opening words return during final.20s, full source audio uninterrupted.",
+  "hook_exit_code": 1,
+  "hook_output": "NewSong_ThreeClips_DfHl9_UPLOAD\n  frame0: brightness 50, contrast 22, colourfulness 23\n  motion: first 1 s 1.8%  |  first 3 s 1.8%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is flat (contrast 22 < 30): reads as an empty screen\n  FAIL: almost nothing moves in the first second (1.8% of pixels/frame)\n  FAIL: frame 0 is dull (colourfulness 23 < 25)\n  sheet: C:\\footage-reels\\output\\NewSong_ThreeClips_DfHl9\\qa_upload\\NewSong_ThreeClips_DfHl9_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_review": {
+    "reviewer": "Codex",
+    "inspected": [
+      "encoded_phone_sheet_1.jpg",
+      "encoded_phone_sheet_2.jpg",
+      "encoded_phone_sheet_3.jpg",
+      "encoded_motion_sheet.jpg",
+      "NewSong_ThreeClips_DfHl9_UPLOAD_hook.jpg"
+    ],
+    "findings": "All15encodedcut/phrase/loopphoneframes and18temporal samples inspected. White handwritten phrases and warm-grey caps readable, no accidentalblackframes, source continuity retained, watermark fixed; incoming openingwords readable atending. Hookcontrast22colour23motion1.8remain factual failures, not silently waived.",
+    "delivery_status": "User2026-12-11 sync it after disclosed calm-opening warnings; exactbytehookauthorization saved"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "candidate_id": "manual:328e2cfa65c8117971dce1a67970be25",
+  "source_id": "manual:328e2cfa65c8117971dce1a67970be25",
+  "provider": "manual",
+  "footage_id": "328e2cfa65c8117971dce1a67970be25",
+  "title": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+  "description": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+  "tags": "",
+  "preview_url": "",
+  "download_url": "",
+  "source_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+  "duration": 13.416667,
+  "width": 1080,
+  "height": 1920,
+  "orientation": "vertical",
+  "author": "Arto Suraj",
+  "creator": {
+    "name": "Arto Suraj"
+  },
+  "licence": "Pexels License",
+  "license_info": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/"
+  },
+  "attribution_requirements": {
+    "text": "Creator information supplied in sources.csv",
+    "creator": "Arto Suraj"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": null,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_02.mp4",
+  "md5": "328e2cfa65c8117971dce1a67970be25",
+  "sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+  "source_provider": "pexels",
+  "provenance_complete": true,
+  "codec": "h264",
+  "stream_index": 0
+}

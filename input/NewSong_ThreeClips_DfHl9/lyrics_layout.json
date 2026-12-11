@@ -1,0 +1,146 @@
+[
+  [
+    0,
+    3.32,
+    [
+      {
+        "kind": "en",
+        "text": "DHOONDE",
+        "cx": 0.5,
+        "cy": 0.275,
+        "size": 78,
+        "on": 0,
+        "end": null,
+        "force": "dark"
+      },
+      {
+        "kind": "script",
+        "text": "Mujhe",
+        "cx": 0.245,
+        "cy": 0.252,
+        "size": 72,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "script",
+        "text": "Jab koi",
+        "cx": 0.765,
+        "cy": 0.29900000000000004,
+        "size": 72,
+        "on": 0,
+        "end": null,
+        "force": "white"
+      }
+    ]
+  ],
+  [
+    3.32,
+    6.42,
+    [
+      {
+        "kind": "en",
+        "text": "AANKHON",
+        "cx": 0.5,
+        "cy": 0.275,
+        "size": 78,
+        "on": 3.32,
+        "end": null,
+        "force": "dark"
+      },
+      {
+        "kind": "script",
+        "text": "Teri",
+        "cx": 0.245,
+        "cy": 0.252,
+        "size": 72,
+        "on": 3.32,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "script",
+        "text": "Mein milun",
+        "cx": 0.765,
+        "cy": 0.29900000000000004,
+        "size": 72,
+        "on": 3.32,
+        "end": null,
+        "force": "white"
+      }
+    ]
+  ],
+  [
+    6.42,
+    9.6,
+    [
+      {
+        "kind": "en",
+        "text": "SAANSEIN",
+        "cx": 0.5,
+        "cy": 0.305,
+        "size": 78,
+        "on": 6.42,
+        "end": null,
+        "force": "dark"
+      },
+      {
+        "kind": "script",
+        "text": "Jo bhi",
+        "cx": 0.245,
+        "cy": 0.282,
+        "size": 72,
+        "on": 6.42,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "script",
+        "text": "Main bharun",
+        "cx": 0.765,
+        "cy": 0.329,
+        "size": 72,
+        "on": 6.42,
+        "end": null,
+        "force": "white"
+      }
+    ]
+  ],
+  [
+    9.6,
+    null,
+    [
+      {
+        "kind": "en",
+        "text": "SANG",
+        "cx": 0.5,
+        "cy": 0.305,
+        "size": 78,
+        "on": 9.6,
+        "end": null,
+        "force": "dark"
+      },
+      {
+        "kind": "script",
+        "text": "Unhein tere",
+        "cx": 0.245,
+        "cy": 0.282,
+        "size": 72,
+        "on": 9.6,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "script",
+        "text": "Bharun",
+        "cx": 0.765,
+        "cy": 0.329,
+        "size": 72,
+        "on": 9.6,
+        "end": null,
+        "force": "white"
+      }
+    ]
+  ]
+]

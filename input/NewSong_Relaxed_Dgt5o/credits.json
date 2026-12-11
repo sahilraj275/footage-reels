@@ -1,0 +1,30 @@
+{
+  "shot_01.mp4": {
+    "source": "https://www.pexels.com/video/tranquil-boat-ride-at-sunrise-on-river-34765509/",
+    "author": "Shubh Agrawal",
+    "licence": "Pexels License",
+    "query": "Small birds around a boat, warm sun and its reflection on a hazy river",
+    "tags": "India; source-page evidence in shotlist.json"
+  },
+  "shot_02.mp4": {
+    "source": "https://www.pexels.com/video/sunset-captured-from-train-in-mumbai-18294277/",
+    "author": "Shrey Vartak",
+    "licence": "Pexels License",
+    "query": "Soft peach sky and water behind silhouetted train-side railing",
+    "tags": "India; source-page evidence in shotlist.json"
+  },
+  "shot_03.mp4": {
+    "source": "https://www.pexels.com/video/serene-sunset-over-gentle-ocean-waves-35462024/",
+    "author": "Loveena Lopes",
+    "licence": "Pexels License",
+    "query": "Sun and a shimmering path of light on gentle shore waves",
+    "tags": "India; source-page evidence in shotlist.json"
+  },
+  "shot_04.mp4": {
+    "source": "https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/",
+    "author": "Sphotoedit",
+    "licence": "Pexels License",
+    "query": "Small low sun above calm sea and a distant shoreline",
+    "tags": "India; source-page evidence in shotlist.json"
+  }
+}

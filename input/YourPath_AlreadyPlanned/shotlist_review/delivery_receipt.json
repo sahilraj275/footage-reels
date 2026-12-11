@@ -1,0 +1,15 @@
+{
+  "review_only": true,
+  "destination": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\_Reviews\\YourPath_AlreadyPlanned",
+  "verified_files": [
+    {
+      "file": "Shotlist_YourPath_AlreadyPlanned.jpg",
+      "sha256": "f250bb3ad0b10ca7a2c6f5aac0fe38db06d02789658664fa8d047e339411f8d0"
+    },
+    {
+      "file": "phone_preview.jpg",
+      "sha256": "730349d1a0cb9e80de3888afd2d0e18592a716e5678c540259fd2deb9b4f062a"
+    }
+  ],
+  "drive_sync": false
+}

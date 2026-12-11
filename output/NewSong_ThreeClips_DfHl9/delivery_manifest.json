@@ -1,0 +1,37 @@
+{
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "date": "2026-12-11",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\DilIbaadat_MujheDhoonde",
+  "drive": "H:\\My Drive\\Footage Reels\\DilIbaadat_MujheDhoonde",
+  "files": [
+    {
+      "file": "DilIbaadat_UPLOAD.mp4",
+      "bytes": 14733133,
+      "sha256": "b85259178f998bed51e5ffa13c9a3f5ea83d6ad1d7b7367f54ef4eeb0698fc06"
+    },
+    {
+      "file": "DilIbaadat_cover1_moon.jpg",
+      "bytes": 250571,
+      "sha256": "e50b21e381105b6dd72b092de884ce3454f6d229212fadaa56a51d65472ce658"
+    },
+    {
+      "file": "DilIbaadat_cover2_lights.jpg",
+      "bytes": 164997,
+      "sha256": "016e577aef38244eb6a25aaf3fa5cb77c175fcca0b36f638cc0c5209696b7957"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1144,
+      "sha256": "6e31075a4e225e25065d85064215ce9280d0e96b462e9dc2ecc9be243979473a"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1179,
+      "sha256": "a73ef052f855442280bc71350d11cf09e7d310a3f071a8deaedc33917d7b6b46"
+    }
+  ],
+  "robocopy_exit_code": 1,
+  "cloud_upload_confirmed": false,
+  "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+  "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+}

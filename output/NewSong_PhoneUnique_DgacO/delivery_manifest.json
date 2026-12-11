@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-08",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\EkDilEkJaan_IshqBhiTu",
+  "drive": "H:\\My Drive\\Footage Reels\\EkDilEkJaan_IshqBhiTu",
+  "files": [
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1568,
+      "sha256": "b7c4ea7f1fac083fe24d42dc3219a01c9c8b0ed3959c8ba8588f4f6745ec2de3"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1626,
+      "sha256": "0454c19abd1ccd34096042f89b2f429c59303238567e9b4041f6374817fb1e19"
+    },
+    {
+      "file": "EkDilEkJaan_cover1_ishq.jpg",
+      "bytes": 209541,
+      "sha256": "ab48d9884dc9f3dfc4c4fc58a99645086eb52ec4d4f0cf2d65fb6b9bd255573e"
+    },
+    {
+      "file": "EkDilEkJaan_cover2_jazbaat.jpg",
+      "bytes": 253776,
+      "sha256": "23642969fd4c77a50c4e32dcf0c136545225bca917ed08e58b42de2f93c0ee5d"
+    },
+    {
+      "file": "EkDilEkJaan_IshqBhiTu_UPLOAD.mp4",
+      "bytes": 30165499,
+      "sha256": "130da47e7024c356072185d01098a9b09756796fc100d894d5e4682123aa1b04"
+    }
+  ],
+  "robocopy_exit_code": 1,
+  "audio": "AAC payload copied byte-for-byte from checked master",
+  "cloud_upload_confirmed": false,
+  "cloud_note": "SHA256-verified mounted Drive-folder copies; independent cloud upload completion not available from this check.",
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED"
+}

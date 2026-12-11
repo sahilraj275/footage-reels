@@ -1,0 +1,90 @@
+[
+  {
+    "source": "birds",
+    "in_point": 0.2,
+    "brightness": 79.02325291763117,
+    "contrast": 24.177752942197575,
+    "colourfulness": 47.28982381212123,
+    "duration_available": 21.733333000000002
+  },
+  {
+    "source": "birds",
+    "in_point": 1.4,
+    "brightness": 78.04837928481868,
+    "contrast": 23.63150757926721,
+    "colourfulness": 45.53380777818106,
+    "duration_available": 20.533333000000002
+  },
+  {
+    "source": "birds",
+    "in_point": 3,
+    "brightness": 79.57173493682484,
+    "contrast": 23.69592831406628,
+    "colourfulness": 45.00415447759588,
+    "duration_available": 18.933333
+  },
+  {
+    "source": "birds",
+    "in_point": 4.6,
+    "brightness": 79.34506348620756,
+    "contrast": 22.356367422176042,
+    "colourfulness": 45.80107862107294,
+    "duration_available": 17.333333000000003
+  },
+  {
+    "source": "birds",
+    "in_point": 7,
+    "brightness": 76.5135026427469,
+    "contrast": 22.79547031623795,
+    "colourfulness": 44.99908785394723,
+    "duration_available": 14.933333000000001
+  },
+  {
+    "source": "birds",
+    "in_point": 10,
+    "brightness": 78.20367835648148,
+    "contrast": 23.19511566634081,
+    "colourfulness": 46.573761456812896,
+    "duration_available": 11.933333000000001
+  },
+  {
+    "source": "birds",
+    "in_point": 12,
+    "brightness": 76.690639298804,
+    "contrast": 23.414386434768602,
+    "colourfulness": 46.68937545354505,
+    "duration_available": 9.933333000000001
+  },
+  {
+    "source": "birds",
+    "in_point": 14,
+    "brightness": 79.26049396460262,
+    "contrast": 26.638246632374816,
+    "colourfulness": 48.90332002588351,
+    "duration_available": 7.933333000000001
+  },
+  {
+    "source": "railing",
+    "in_point": 0.2,
+    "brightness": 82.54808211564429,
+    "contrast": 57.6537626606198,
+    "colourfulness": 51.27536969004454,
+    "duration_available": 30.563333
+  },
+  {
+    "source": "waves",
+    "in_point": 0.2,
+    "brightness": 103.85006495707948,
+    "contrast": 63.99388541833532,
+    "colourfulness": 38.270127968973924,
+    "duration_available": 12.066667
+  },
+  {
+    "source": "sea",
+    "in_point": 0.2,
+    "brightness": 95.97205373263887,
+    "contrast": 48.757543557274055,
+    "colourfulness": 36.9509799361516,
+    "duration_available": 11.326667
+  }
+]

@@ -1,0 +1,237 @@
+{
+  "candidate_id": "manual:aa838fa1a677593804f25477f9bc908e",
+  "source_id": "manual:aa838fa1a677593804f25477f9bc908e",
+  "shot_id": "S01",
+  "shot_fingerprint": "1cd14ee9907a97b0b960729e3e8dd99dd9041cbd5443aed6758388451ca39f9a",
+  "candidate": {
+    "candidate_id": "manual:aa838fa1a677593804f25477f9bc908e",
+    "source_id": "manual:aa838fa1a677593804f25477f9bc908e",
+    "provider": "manual",
+    "footage_id": "aa838fa1a677593804f25477f9bc908e",
+    "title": "Soft peach sky and water behind silhouetted train-side railing",
+    "description": "Soft peach sky and water behind silhouetted train-side railing",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/sunset-captured-from-train-in-mumbai-18294277/",
+    "duration": 30.763333,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "Shrey Vartak",
+    "creator": {
+      "name": "Shrey Vartak"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Shrey Vartak"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_01.mp4",
+    "md5": "aa838fa1a677593804f25477f9bc908e",
+    "sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "railing"
+    ],
+    "personal_context": [
+      "train"
+    ],
+    "retrieval_priority": 7.0,
+    "visual_score": null
+  },
+  "score": 95,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\manual\\shot_01.mp4",
+    "clip_sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+    "shot_id": "S01",
+    "shot_fingerprint": "1cd14ee9907a97b0b960729e3e8dd99dd9041cbd5443aed6758388451ca39f9a",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.763333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 7.5,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\00_context.jpg",
+        "sha256": "3df6466a4a987c8ad7a46578a2aad8183a625037454734b03b2672921ad5916c",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\00_crop.jpg",
+        "sha256": "3df6466a4a987c8ad7a46578a2aad8183a625037454734b03b2672921ad5916c",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\01_context.jpg",
+        "sha256": "7bc57625ce82b765bfc42d03a756b423bf2e645d111b2fc26bc1a6dc97fc760f",
+        "time": 2.0925
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\01_crop.jpg",
+        "sha256": "7bc57625ce82b765bfc42d03a756b423bf2e645d111b2fc26bc1a6dc97fc760f",
+        "time": 2.0925
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\02_context.jpg",
+        "sha256": "a65b3cc257229cefe564e852b0224051b0960cb67b0ff25f045fd1f7052eb1d3",
+        "time": 3.945
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\02_crop.jpg",
+        "sha256": "a65b3cc257229cefe564e852b0224051b0960cb67b0ff25f045fd1f7052eb1d3",
+        "time": 3.945
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\03_context.jpg",
+        "sha256": "29c4e7cb361759fef35cc8e04ac9afd4290e4130e9df7c222b503792aceb4e50",
+        "time": 5.7975
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\03_crop.jpg",
+        "sha256": "29c4e7cb361759fef35cc8e04ac9afd4290e4130e9df7c222b503792aceb4e50",
+        "time": 5.7975
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\04_context.jpg",
+        "sha256": "5f40d59754d0f43176a99464b4deebb8cd785713e4aa010ded7c591b134e1de5",
+        "time": 7.65
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\04_crop.jpg",
+        "sha256": "5f40d59754d0f43176a99464b4deebb8cd785713e4aa010ded7c591b134e1de5",
+        "time": 7.65
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\motion.jpg",
+      "sha256": "279a51ab6f2a74966434fa97259cce4754f845521225d13955b490b11d60c134",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Relaxed_Dgt5o\\footage\\reviews\\S01\\manual_aa838fa1a677593804f25477f9bc908e\\frames.jpg",
+      "sha256": "3bef475aac26bf80ed6afe5a4e7fc0f949724c421c09438e3066a3337ac6b8b6"
+    },
+    "statistics": {
+      "luminance": 0.4769,
+      "temperature": 0.1226,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0694,
+      "lyric_edge_density": 0.0015,
+      "sampled_motion_difference": 0.0301
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "eae9bb14ada0e92bbd55f9bb80de56dd1dfc2e472a110d46b50b08b7dac6f7cf"
+  },
+  "review": {
+    "evidence_id": "eae9bb14ada0e92bbd55f9bb80de56dd1dfc2e472a110d46b50b08b7dac6f7cf",
+    "clip_sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+    "shot_fingerprint": "1cd14ee9907a97b0b960729e3e8dd99dd9041cbd5443aed6758388451ca39f9a",
+    "reviewer": "Codex actual5context/crop pairs and18ordered motion samples per shot plus25composed phone stills2026-12-10",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 24,
+      "emotional_relevance": 15,
+      "composition": 14,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Railing posts and wires move continuously in genuine passenger travel, while far horizon and sea remain coherent. Natural peach light and ordinary exposure. No synthesis or time compression observed in five pairs/eighteen burst frames.",
+      "reference_similarity": "Casual train-side railing grounds the sunset like the reference foreground railing; imperfect personal observer framing.",
+      "emotional_relevance": "Quiet travel across a warm horizon supports the invitation to come closer.",
+      "composition": "Upper-middle sky at.43/.455holds the opening Urdu and red words, above the railing and clear of the bright sunset band. Actual revised phone previews must be inspected before running this script.",
+      "framing_motion": "Native1080x1920 source.2-7.7s at speed1, real passenger parallax, no fake shake/time compression."
+    },
+    "notes": "Actual sampled evidence inspection, not a continuous-playback/device/provenance certification. Preserve sparse-sample limits; encoded visual and technical QA required."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 15,
+    "composition": 14,
+    "framing_motion": 9
+  }
+}

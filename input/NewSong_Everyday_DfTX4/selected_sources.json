@@ -1,0 +1,42 @@
+[
+  {
+    "shot_id": "S01",
+    "source_url": "https://www.pexels.com/video/railway-vibes-28212369/",
+    "source_id": "pexels:28212369",
+    "creator": "",
+    "download": "C:\\Users\\shahi\\Downloads\\12329205_1080_1920_60fps.mp4",
+    "file": "01_train.mp4",
+    "sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+    "identity_evidence": "Actual downloaded frame compared with the shortlisted source-page still; same scene/objects, not filename order."
+  },
+  {
+    "shot_id": "S02",
+    "source_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+    "source_id": "pexels:37298724",
+    "creator": "Arto Suraj",
+    "download": "C:\\Users\\shahi\\Downloads\\15799561_1080_1920_24fps.mp4",
+    "file": "02_boats.mp4",
+    "sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+    "identity_evidence": "Actual downloaded frame compared with the shortlisted source-page still; same scene/objects, not filename order."
+  },
+  {
+    "shot_id": "S03",
+    "source_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+    "source_id": "pexels:33741230",
+    "creator": "Surya Selvi",
+    "download": "C:\\Users\\shahi\\Downloads\\14325437_1080_1920_30fps.mp4",
+    "file": "03_cafe.mp4",
+    "sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+    "identity_evidence": "Actual downloaded frame compared with the shortlisted source-page still; same scene/objects, not filename order."
+  },
+  {
+    "shot_id": "S04",
+    "source_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/",
+    "source_id": "pexels:40764758",
+    "creator": "",
+    "download": "C:\\Users\\shahi\\Downloads\\17408507_1080_1920_100fps.mp4",
+    "file": "04_chai.mp4",
+    "sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+    "identity_evidence": "Actual downloaded frame compared with the shortlisted source-page still; same scene/objects, not filename order."
+  }
+]

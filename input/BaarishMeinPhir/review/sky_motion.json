@@ -1,0 +1,46 @@
+[
+  {
+    "source": "moon_stars/moon_stars_crescent-city_pixabay143565.mp4",
+    "sky_light_centroids": [
+      [
+        105.5,
+        122.78125
+      ],
+      [
+        106.76470588235294,
+        123.08823529411765
+      ]
+    ],
+    "foreground_shift": [
+      0.18621617610997987,
+      0.056785914372085244
+    ],
+    "foreground_response": 0.9641937461164263,
+    "residual_sky_motion": [
+      1.0784897062429621,
+      0.25019937974556683
+    ]
+  },
+  {
+    "source": "moon_stars/moon_stars_star-rooftops_pexels8035714.mp4",
+    "sky_light_centroids": [
+      [
+        236.68,
+        106.32
+      ],
+      [
+        279.6111111111111,
+        77.16666666666667
+      ]
+    ],
+    "foreground_shift": [
+      -0.05805853485537682,
+      -0.07406883661190022
+    ],
+    "foreground_response": 0.7642038377126058,
+    "residual_sky_motion": [
+      42.989169645966456,
+      -29.07926449672142
+    ]
+  }
+]

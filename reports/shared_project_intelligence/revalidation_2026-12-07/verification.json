@@ -1,0 +1,271 @@
+{
+  "status": "PASSED",
+  "date_local": "2026-12-07",
+  "scope": "Revalidated existing shared setup against both original master prompts and the shared-intelligence request; preserve architecture and completed work.",
+  "configuration_version": "2026-12-06.2",
+  "tests": {
+    "passed": 80,
+    "log": "test_output.txt"
+  },
+  "cli_handoff_checks": [
+    {
+      "project": "AashiqDil",
+      "status": "passed",
+      "state_exists": false
+    },
+    {
+      "project": "BaarishMeinPhir",
+      "status": "passed",
+      "state_exists": true
+    },
+    {
+      "project": "IshqMohabbat",
+      "status": "passed",
+      "state_exists": false
+    },
+    {
+      "project": "KisHaqSe",
+      "status": "passed",
+      "state_exists": true
+    },
+    {
+      "project": "PhirSeJaaneWala",
+      "status": "passed",
+      "state_exists": false
+    },
+    {
+      "project": "TereBadleMainRoLeta",
+      "status": "passed",
+      "state_exists": false
+    },
+    {
+      "project": "TereLayiGulab",
+      "status": "passed",
+      "state_exists": false
+    },
+    {
+      "project": "WohBaharein",
+      "status": "passed",
+      "state_exists": false
+    }
+  ],
+  "protected_artifacts": 23,
+  "preservation": {
+    "files_sha256_unchanged": 92,
+    "completed_projects_unchanged": true,
+    "root_agent_files_unchanged": true,
+    "configurations_unchanged": true
+  },
+  "requirements": {
+    "canonical_instructions": {
+      "instructions": "AGENTS.md",
+      "claude": "CLAUDE.md imports @AGENTS.md only",
+      "active_files": {
+        "AGENTS.md": [
+          "AGENTS.md"
+        ],
+        "CLAUDE.md": [
+          "CLAUDE.md"
+        ]
+      }
+    },
+    "visual_identity_rejection_scoring": {
+      "documentation": "docs/VISUAL_STYLE.md",
+      "configuration": "engine/footage/profiles/REAL_WORLD_CINEMATIC.json",
+      "code": [
+        "engine/footage/metadata.py",
+        "engine/footage/visual.py",
+        "engine/footage/ranking.py"
+      ],
+      "threshold": 80,
+      "weights": {
+        "authenticity": 35,
+        "reference_similarity": 25,
+        "emotional_relevance": 15,
+        "composition": 15,
+        "framing_motion": 10
+      }
+    },
+    "providers_manual_search_resume_library": {
+      "documentation": "docs/FOOTAGE_WORKFLOW.md",
+      "configuration": "engine/footage/provider_settings.json",
+      "source_mix": {
+        "preferred_library_shots_min": 2,
+        "max_library_shots": 3,
+        "require_relevant_match": true,
+        "remaining_shots": "new_online_footage",
+        "count_unit": "shot",
+        "freshness_baseline": "library_at_project_initialization",
+        "apply_to": "new_projects",
+        "preserve_existing_saved_selections": true
+      },
+      "automated_order": [
+        "pixabay",
+        "coverr"
+      ],
+      "manual_fallback": {
+        "directory": "footage/manual",
+        "filename_pattern": "shot_{number:02}.mp4",
+        "manifest": "sources.csv",
+        "search_base_url": "https://www.pexels.com/search/videos/",
+        "queries_per_missing_shot": 3,
+        "api_allowed": false,
+        "scraping_allowed": false,
+        "visual_review_required": true
+      },
+      "code": [
+        "engine/footage/workflow.py",
+        "engine/footage/providers",
+        "engine/footage/manual_reports.py",
+        "engine/footage/approved_library.py",
+        "engine/footage/source_mix.py"
+      ]
+    },
+    "video_identity_rendering": {
+      "documentation": "docs/VIDEO_GENERATION.md",
+      "configuration": "config/VIDEO_GENERATION.json",
+      "protection": "config/generation_baseline.json",
+      "renderers": [
+        {
+          "renderer": "engine\\render_aashiq.py",
+          "project": "AashiqDil",
+          "validated_parameters": true,
+          "seed": [
+            7
+          ]
+        },
+        {
+          "renderer": "engine\\render_baarish.py",
+          "project": "BaarishMeinPhir",
+          "validated_parameters": true,
+          "seed": [
+            7
+          ]
+        },
+        {
+          "renderer": "engine\\render_footage_ishq.py",
+          "project": "IshqMohabbat",
+          "validated_parameters": true,
+          "seed": [
+            7
+          ]
+        },
+        {
+          "renderer": "engine\\render_gulab.py",
+          "project": "TereLayiGulab",
+          "validated_parameters": true,
+          "seed": [
+            7
+          ]
+        },
+        {
+          "renderer": "engine\\render_kishaqse.py",
+          "project": "KisHaqSe",
+          "validated_parameters": true,
+          "seed": [
+            7
+          ]
+        },
+        {
+          "renderer": "engine\\render_phirse.py",
+          "project": "PhirSeJaaneWala",
+          "validated_parameters": true,
+          "seed": [
+            7
+          ]
+        },
+        {
+          "renderer": "engine\\render_terebadle.py",
+          "project": "TereBadleMainRoLeta",
+          "validated_parameters": true,
+          "seed": [
+            7
+          ]
+        },
+        {
+          "renderer": "engine\\render_wohbaharein.py",
+          "project": "WohBaharein",
+          "validated_parameters": true,
+          "seed": [
+            7
+          ]
+        }
+      ]
+    },
+    "references": {
+      "directory": "references",
+      "registry": "references/manifest.json",
+      "hash_verified_assets": [
+        "references/real_world_cinematic/reference.mp4",
+        "input/VisualReference/reference.mp4",
+        "references/real_world_cinematic/overview.jpg",
+        "references/aashiq_dil/reference.mp4",
+        "input/AashiqDil/reference.mp4"
+      ],
+      "scope": "Existing approved videos, aliases and overview; no fresh visual inspection claimed."
+    },
+    "progress_decisions_history": {
+      "implementation": "docs/IMPLEMENTATION_STATUS.md",
+      "deliveries": "docs/PROJECT_HISTORY.md",
+      "saved_state": {
+        "state": "footage/progress.json",
+        "configuration_snapshot": "footage/configuration/manifest.json",
+        "renderer_contract": "footage/render.json",
+        "render_input_manifest": "footage/render_inputs.json",
+        "resume_configuration_policy": "reuse_frozen_snapshot; reject_overrides",
+        "legacy_state_policy": "adopt_matching_plan_profile_without_reselection",
+        "shot_statuses": [
+          "PENDING",
+          "SEARCHING_PIXABAY",
+          "SEARCHING_COVERR",
+          "AWAITING_VISUAL_VERIFICATION",
+          "APPROVED",
+          "MISSING_FOOTAGE",
+          "MANUAL_FOOTAGE_RECEIVED",
+          "REJECTED"
+        ]
+      }
+    },
+    "consistency_reproducibility": {
+      "code": "engine/footage/shared_project.py",
+      "sorting": [
+        "score_descending",
+        "candidate_id_ascending"
+      ],
+      "random_seed": 7,
+      "saved_projects": [
+        {
+          "project": "BaarishMeinPhir",
+          "approved_shots": 7,
+          "configuration_version": "2026-12-06.1",
+          "snapshot_id": "3f6bc3ff44adcef8d8a37d544077211e998d0e9288a86658953885337e6b8fdd",
+          "sequence": "passed",
+          "saved_renderer_audio_source_hashes_trims_crops": "passed",
+          "render_status_preserved": "FINISHED_QA_REQUIRED"
+        },
+        {
+          "project": "KisHaqSe",
+          "approved_shots": 8,
+          "configuration_version": "2026-12-06.2",
+          "snapshot_id": "d654e3e04f3e800e8158db4b00d8b5f23784094021b342ae6033390b45668faf",
+          "sequence": "passed",
+          "saved_renderer_audio_source_hashes_trims_crops": "passed",
+          "render_status_preserved": "FINISHED_QA_REQUIRED"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Offline import and fresh-instance persistence tests; actual Codex and Claude app sessions were not launched.",
+    "Existing legacy renderers/manifests are preserved; five-field/dynamic/custom-crop adapters and configuration relocation/migration remain documented pending work.",
+    "Actual visual approval remains an identified editor/vision-agent task; sparse samples do not prove provenance.",
+    "Fixed inputs and seeds do not promise identical bytes across codec/hardware changes."
+  ],
+  "network_calls": 0,
+  "production_renders": 0,
+  "deliveries": 0,
+  "source_reselections": 0,
+  "remaining_required_setup_work": [],
+  "modified_shared_document": "docs/IMPLEMENTATION_STATUS.md",
+  "changes": "Refreshed current audit/test results, preserved the delivered-project handoff, joined the existing decision table, and recorded observed render-time limitation. Existing canonical rule docs/configurations were already complete and remain unchanged."
+}

@@ -1,0 +1,27 @@
+{
+  "candidate_id": "pixabay:217710",
+  "source_id": "pixabay:217710",
+  "provider": "library",
+  "path": "C:\\footage-reels\\library\\rain_water\\rain_water_rain-puddle_pixabay217710.mp4",
+  "md5": "4a8c3ecec027b1ff8ad7a77a44004ab8",
+  "width": 3840,
+  "height": 2160,
+  "duration": 36.102733,
+  "tags": "puddle, raindrops, beautiful wallpaper, rain, water, reflection, wet, closeup, pavement, downpour, wet ground, atmospheric, dark, melancholic, gloomy, rainy day, dim, background",
+  "description": "rain puddle",
+  "ai_flag": null,
+  "watermarked": null,
+  "source_url": "https://pixabay.com/videos/id-217710/",
+  "author": "YanaHD",
+  "licence": "Pixabay Content License",
+  "prior_reels": [
+    "TereBadleMainRoLeta"
+  ],
+  "catalog_status": "USED",
+  "legacy_search": "rain puddle dark",
+  "source_provider": "library",
+  "sha256": "731bfa1b7c7b7c6e58a6cbcd36bc968e86ab1ac14e18ee99ed1c384f8e632263",
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null
+}

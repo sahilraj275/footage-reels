@@ -1,0 +1,16 @@
+{
+  "review_only": true,
+  "destination": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\_Reviews\\DonoJudeTujhsePiya",
+  "files": [
+    {
+      "file": "Nature_Shotlist_DonoJudeTujhsePiya.jpg",
+      "sha256": "59c23e66ef3dd7bda9e7f44db69ed22f883fcfd2cfefdc44511c6a649693009e"
+    },
+    {
+      "file": "Shotlist.txt",
+      "sha256": "247cee732d180bb3aa18ee7151cee54018431b3fc3d62226610bcf60ed975fae"
+    }
+  ],
+  "drive_sync": false,
+  "background_only": true
+}

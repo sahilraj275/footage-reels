@@ -1,0 +1,28 @@
+TERA MERA HAI PYAR AMAR - VISUAL SHOTLIST
+Full27.609932s audio; approximate cuts; pending user approval.
+
+S01 0.00-4.80s | Sunlit autumn leaves
+Source: https://pixabay.com/videos/id-134098/ | NickyPe
+Source in: 0.0s; speed: 1.0; SHA256: 145b314284ff7c88fdd5ec4567733a3f7536f7f8aa7da94bce69d6c566889127
+
+S02 4.80-9.26s | Soft pink blossoms
+Source: https://pixabay.com/videos/id-343095/ | Kanenori
+Source in: 0.0s; speed: 1.0; SHA256: 3091b23bfbd76f98abb2c59ef16d12ddcee97e6c85e2dc7192a87374d231324b
+
+S03 9.26-13.94s | A quiet woodland walk
+Source: https://pixabay.com/videos/id-282995/ | Matthias_Groeneveld
+Source in: 3.0s; speed: 1.0; SHA256: 3778830dc6871e2bafce0af94c6fc8c1158d5c26d7ee23b163907754e4d85465
+
+S04 13.94-18.42s | Lake, reeds and waterbirds
+Source: https://pixabay.com/videos/id-309761/ | ValeriyPet-ko
+Source in: 0.0s; speed: 1.0; SHA256: acf9e415a8e81be234400ce1bdf31a02d7fe64d9a7fe11d196ba7a1cfb59a53d
+
+S05 18.42-22.84s | Mossy woodland stream
+Source: https://pixabay.com/videos/id-216134/ | JoshuaWoroniecki
+Source in: 0.0s; speed: 1.0; SHA256: a185b5174154045a6a4d0913741632ba40babfa1b7244fe5ee9571ac03802e0b
+
+S06 22.84-27.61s | Warm light through branches
+Source: https://pixabay.com/videos/id-361058/ | BlenderTimer
+Source in: 0.0s; speed: 1.0; SHA256: befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4
+
+Existing moody_cinema grade used; final lyric typography is a separate review. No final video or Drive sync.

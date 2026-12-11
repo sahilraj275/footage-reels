@@ -1,0 +1,53 @@
+{
+  "evidence_id": "5ea80e43e90fd348877071d1ea03ec3c7adbf060b1e02d00ad12bb461ab2b290",
+  "clip_sha256": "023c17ad49f2c824d0e336e1d5a2110c5d5f1a7e9fc767454dc14b22eedd8542",
+  "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+  "reviewer": "Codex actual visual inspection",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "uncertain",
+  "violations": [
+    "abstract_flakes_not_requested_outdoor_heavy_rain"
+  ],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": false,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": false,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 20,
+    "reference_similarity": 3,
+    "emotional_relevance": 3,
+    "composition": 5,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "White flake-like pieces and large defocused circles against dark background; no grounded neighbourhood context. Exact snow/water identity uncertain.",
+    "reference_similarity": "No roof, open-air rain curtain or ordinary look-up environment; isolated abstract flake closeup.",
+    "emotional_relevance": "Does not communicate the user-requested heavy rainfall outside.",
+    "composition": "Large bright circles pass through the quote region at all five time samples.",
+    "framing_motion": "Ordered bursts show falling irregular flakes and sweeping bokeh changes, not dense directional rain streaks."
+  },
+  "notes": "Inspected all five full-context/crop pairs and three ordered motion bursts; rejected for mismatch."
+}

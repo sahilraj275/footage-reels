@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "total_required_shots": 8,
+    "pixabay": 5,
+    "coverr": 0,
+    "manual": 0,
+    "library": 3,
+    "approved": 8,
+    "rejected_candidates": 362,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "FINISHED_QA_REQUIRED",
+    "render_inputs_id": "f0f228e3cf6f7231773b1340d3abcdda59c5185ceeace4a109c2e5f717b69dbf",
+    "selection_id": "a0428032e8b0b586cfad8418234187645588ff7095739c1751347bd6b2049975",
+    "output": "C:\\footage-reels\\output\\KisHaqSe\\KisHaqSe_render.mp4",
+    "pid": 1372
+  }
+}

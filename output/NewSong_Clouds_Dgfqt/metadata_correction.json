@@ -1,0 +1,33 @@
+{
+  "operation": "Lossless H264 VUI/container metadata correction",
+  "input_sha256": "6157836f8368520505e6b6e25488baea1bcdcbfa38d46afc268a6595d81e95d3",
+  "output_sha256": "8cc38d01169756f317410c107d329b41e888f7cbde4cf783d533f82d1e23245c",
+  "backup": "C:\\footage-reels\\output\\NewSong_Clouds_Dgfqt\\NewSong_Clouds_Dgfqt_before_metadata_6157836f83.mp4",
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-threads",
+    "2",
+    "-i",
+    "C:\\footage-reels\\output\\NewSong_Clouds_Dgfqt\\NewSong_Clouds_Dgfqt_render.mp4",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c",
+    "copy",
+    "-bsf:v",
+    "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "C:\\footage-reels\\output\\NewSong_Clouds_Dgfqt\\NewSong_Clouds_Dgfqt_metadata_fixed.mp4"
+  ]
+}

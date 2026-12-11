@@ -1,0 +1,136 @@
+{
+  "project": "NewSong_Relaxed_Dgt5o",
+  "scope": "search and source links only",
+  "audio_seconds": 29.653288,
+  "recording_artist_version": "UNVERIFIED; filename arijit-sir is not verification",
+  "reference": "references/relaxed_phone_20261210/reference.mp4",
+  "analysis_basis": "Offline medium Hindi/Urdu ASR, not a claimed auditory performance review",
+  "analysis": {
+    "lyrical_context": "Asking whether love may be reciprocated; offering an embrace, hoping to be seen with the same affection.",
+    "emotion": "Tender hopeful longing; sunset direction requested by user.",
+    "story": "Look outward with hope, travel quietly, watch light on water, settle into a peaceful horizon.",
+    "musical_intensity": "Not independently assessed by listening; verify before final cutting."
+  },
+  "shortlist": [
+    {
+      "id": "S01",
+      "source_id": "pexels:34765509",
+      "url": "https://www.pexels.com/video/tranquil-boat-ride-at-sunrise-on-river-34765509/",
+      "scene": "Small birds around a boat, warm sun and its reflection on a hazy river",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "orientation": "native portrait 9:16",
+      "page_duration": 21,
+      "country_evidence": "Clip page tags Ganga/Banaras/Varanasi/Ganges River; exact stretch unverified",
+      "creator": "Shubh Agrawal",
+      "source_preference": "online",
+      "start": 0,
+      "end": 7.28,
+      "lyric": "Kya yeh mumkin hai kabhi tum mere ho paaoge",
+      "still_observation": "Birds and distant people around boat beneath warm sun; broad upper sky. Boat lettering visible: exact crop/interval must avoid distracting readable signage.",
+      "preview_file": "34765509.jpg",
+      "existing_library_matches": [],
+      "previous_selected_manifest_matches": [],
+      "status": "SHORTLIST_ONLY",
+      "motion_review": "UNVERIFIED for this new sequence",
+      "in_point": null,
+      "timing": "provisional ASR phrase boundaries; not frozen",
+      "source_page_metadata_checked": "2026-12-10"
+    },
+    {
+      "id": "S02",
+      "source_id": "pexels:18294277",
+      "url": "https://www.pexels.com/video/sunset-captured-from-train-in-mumbai-18294277/",
+      "scene": "Soft peach sky and water behind silhouetted train-side railing",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "orientation": "native portrait 9:16",
+      "page_duration": 30,
+      "country_evidence": "Page title explicitly Mumbai; Marine Drive Mumbai tags",
+      "creator": "Shrey Vartak",
+      "source_preference": "online",
+      "start": 7.28,
+      "end": 14.9,
+      "lyric": "Main yeh baahein khol doonga tum gale lag jaaoge",
+      "still_observation": "Personal passenger perspective like reference railing shot; foreground may sweep quickly, so full-motion review must check distraction.",
+      "preview_file": "18294277.jpg",
+      "existing_library_matches": [],
+      "previous_selected_manifest_matches": [],
+      "status": "SHORTLIST_ONLY",
+      "motion_review": "UNVERIFIED for this new sequence",
+      "in_point": null,
+      "timing": "provisional ASR phrase boundaries; not frozen",
+      "source_page_metadata_checked": "2026-12-10"
+    },
+    {
+      "id": "S03",
+      "source_id": "pexels:35462024",
+      "url": "https://www.pexels.com/video/serene-sunset-over-gentle-ocean-waves-35462024/",
+      "scene": "Sun and a shimmering path of light on gentle shore waves",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "orientation": "native portrait 9:16",
+      "page_duration": 12,
+      "country_evidence": "Clip page Goa Beach and Goa Beaches tags (not creator residence); exact beach unverified",
+      "creator": "Loveena Lopes",
+      "source_preference": "online",
+      "start": 14.9,
+      "end": 22.64,
+      "lyric": "Jis tarah ummeed se dekhta hoon main tumhe",
+      "still_observation": "Wide shore view with warm pale sky, small horizon boats and reflection. Avoid bright sun/reflection for lyrics.",
+      "preview_file": "35462024.jpg",
+      "existing_library_matches": [],
+      "previous_selected_manifest_matches": [],
+      "status": "SHORTLIST_ONLY",
+      "motion_review": "UNVERIFIED for this new sequence",
+      "in_point": null,
+      "timing": "provisional ASR phrase boundaries; not frozen",
+      "source_page_metadata_checked": "2026-12-10"
+    },
+    {
+      "id": "S04",
+      "source_id": "pexels:20700988",
+      "url": "https://www.pexels.com/video/sunset-sea-view-mumbai-20700988/",
+      "scene": "Small low sun above calm sea and a distant shoreline",
+      "dimensions": [
+        2160,
+        3840
+      ],
+      "orientation": "native portrait 9:16 (source page); existing library file 1080x1920",
+      "page_duration": 11,
+      "country_evidence": "Page title Mumbai and description Mumbai coast",
+      "creator": "Sphotoedit",
+      "attribution_request": "Photo by Sphotoedit (source-page request; preserve appropriate footage credit if used)",
+      "source_preference": "library",
+      "start": 22.64,
+      "end": 29.653288,
+      "lyric": "Tum mujhe bhi us nazar se dekhne lag jaaoge",
+      "still_observation": "Actual library frame at2s inspected: subdued peach hazy sky, tiny sun, natural-textured sea; restrained closer.",
+      "preview_file": "20700988.jpg",
+      "existing_library_matches": [
+        "rain_water/rain_water_sunset-sea-view-mumbai_pexels20700988.mp4"
+      ],
+      "previous_selected_manifest_matches": [
+        "input\\TumSeHi_Dgpj\\selected_sources.json"
+      ],
+      "status": "SHORTLIST_ONLY",
+      "motion_review": "UNVERIFIED for this new sequence",
+      "in_point": null,
+      "timing": "provisional ASR phrase boundaries; not frozen",
+      "source_page_metadata_checked": "2026-12-10"
+    }
+  ],
+  "opening": "Bird/sun/river still is provisional candidate; compare actual candidate opening intervals before fixing order.",
+  "limits": [
+    "Actual linked stills inspected for fresh candidates; no new clip motion/source approval.",
+    "No dramatic orange-cloud Indian portrait clip verified; shortlist matches birds/water/railing and breathing room rather than exact reference palette.",
+    "One library reuse, three fresh; do not force a second unsuitable reuse.",
+    "No immutable plan, footage initialization, render or sync requested."
+  ]
+}

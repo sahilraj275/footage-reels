@@ -1,0 +1,21 @@
+{
+  "destination": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\_Reviews\\RainQuote_OneShot",
+  "files": [
+    {
+      "file": "Rain_Quote_Shot_Image_Sheet_v2.jpg",
+      "sha256": "eb129a8b2d2b2304e992a3e28ea5760772c9028f99932ad42f0490cb59bdb7e9",
+      "matches": true
+    },
+    {
+      "file": "phone_check_v2.jpg",
+      "sha256": "a4f97c8df4da4a1c1b97acde4a230d66ed495cb003940fc9c7c71311eb0fc192",
+      "matches": true
+    },
+    {
+      "file": "shot_0.3.jpg",
+      "sha256": "9c9ea85af768d337e61c3d9c333d07a15b054c6ede79e361b5707bc62affa0e9",
+      "matches": true
+    }
+  ],
+  "drive_sync": false
+}

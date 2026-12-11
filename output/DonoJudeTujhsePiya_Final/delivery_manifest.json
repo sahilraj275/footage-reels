@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "authorization": "give me the final video with lyrics on the screen and sync to the drive",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\DonoJudeTujhsePiya_WideTravel",
+  "files": [
+    {
+      "file": "DonoJudeTujhsePiya_WideTravel_UPLOAD.mp4",
+      "bytes": 32175849,
+      "sha256": "0b1c96c27af3b864bc32968701b00b34000679ec83caac6334fbafec2f575fe3"
+    },
+    {
+      "file": "Cover_1_NoorEJahaan.jpg",
+      "bytes": 210187,
+      "sha256": "9b721dcc549a070415ffcdbe68f3e06adffdc0817aad430ad120fffb9d3b1c4b"
+    },
+    {
+      "file": "Cover_2_DonoJude.jpg",
+      "bytes": 377889,
+      "sha256": "1da97851014f769e66796beb762fa72e1e4ddffde15c41bbc8800f82ba18dd5d"
+    },
+    {
+      "file": "DonoJudeTujhsePiya_WideTravel_SMALL.mp4",
+      "bytes": 14647246,
+      "sha256": "5241d8d6a0080805a08d85cd9956b4520da8d63c1aa89d07c71d32af93f05b88"
+    }
+  ],
+  "master_sha256": "60029079615daf8c1cb23a8456456e30f21ea11076e2d627794f9604e609fcb6",
+  "aac_packets_identical": true,
+  "drive_sync_requested": true,
+  "upload_visual_status": "PASSED"
+}

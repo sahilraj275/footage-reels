@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-08",
+  "source_transcripts": [
+    "transcription/transcript_hi.json",
+    "transcription/transcript_ur.json"
+  ],
+  "cuts": [
+    6.12,
+    11.98
+  ],
+  "method": "Existing dual-language medium ASR plus 300-3000Hz RMS energy dips/rises. Retain word timestamps unless a nearby rise supports refinement; no blanket maximum-rise resnap of held syllables.",
+  "full_audio_duration": 15.024717,
+  "frames": 451,
+  "lyrics_file": "verified_lyrics.txt",
+  "recording_artist": "unverified"
+}

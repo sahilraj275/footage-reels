@@ -1,0 +1,240 @@
+{
+  "candidate_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+  "source_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+  "shot_id": "S04",
+  "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+  "candidate": {
+    "candidate_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+    "source_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+    "provider": "manual",
+    "footage_id": "6f82a8ca4f91929e41364616530ac0ab",
+    "title": "Chai being poured at an Indian street stall",
+    "description": "Chai being poured at an Indian street stall",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/",
+    "duration": 21.6,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "",
+    "creator": {
+      "name": ""
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": ""
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_04.mp4",
+    "md5": "6f82a8ca4f91929e41364616530ac0ab",
+    "sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "chai",
+      "indian",
+      "stall",
+      "street"
+    ],
+    "personal_context": [
+      "street"
+    ],
+    "retrieval_priority": 19.0,
+    "visual_score": null
+  },
+  "score": 93,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_04.mp4",
+    "clip_sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+    "shot_id": "S04",
+    "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 21.6,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.15,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 5.671701,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\00_context.jpg",
+        "sha256": "d0267b0de84ef1687835c883787a209f25f23c667144a960d51fe2a1e212520e",
+        "time": 0.19
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\00_crop.jpg",
+        "sha256": "d0267b0de84ef1687835c883787a209f25f23c667144a960d51fe2a1e212520e",
+        "time": 0.19
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\01_context.jpg",
+        "sha256": "0d8eb67c95a32de76a5119b3f087506c53433c319a724b49a3d02fdaea78a1fc",
+        "time": 1.585425
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\01_crop.jpg",
+        "sha256": "0d8eb67c95a32de76a5119b3f087506c53433c319a724b49a3d02fdaea78a1fc",
+        "time": 1.585425
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\02_context.jpg",
+        "sha256": "6842f29dccb0dc20654c587b1a28e3d29d36be6f2832bf956194e3d0c1ca2692",
+        "time": 2.98085
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\02_crop.jpg",
+        "sha256": "6842f29dccb0dc20654c587b1a28e3d29d36be6f2832bf956194e3d0c1ca2692",
+        "time": 2.98085
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\03_context.jpg",
+        "sha256": "725c99c65c6f72b2244fa63913ed137f79e6690a4b2154ee20a86ccff092be6e",
+        "time": 4.376276
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\03_crop.jpg",
+        "sha256": "725c99c65c6f72b2244fa63913ed137f79e6690a4b2154ee20a86ccff092be6e",
+        "time": 4.376276
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\04_context.jpg",
+        "sha256": "6bd898ee59f74b2aa8fd665806552ab5321aa5a5b3aabb41bc5296294fb2d8e8",
+        "time": 5.771701
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\04_crop.jpg",
+        "sha256": "6bd898ee59f74b2aa8fd665806552ab5321aa5a5b3aabb41bc5296294fb2d8e8",
+        "time": 5.771701
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\motion.jpg",
+      "sha256": "b1797881eb7410bb157376a61c08646920126c5c01fc991032c4a2b1b2462a31",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\frames.jpg",
+      "sha256": "732b1988779d235189657db15eb2835feabbd4b56b8791135443eebfb59b1304"
+    },
+    "statistics": {
+      "luminance": 0.1652,
+      "temperature": 0.1128,
+      "clipped_white_fraction": 0.0038,
+      "lyric_region_contrast": 0.0958,
+      "lyric_edge_density": 0.064,
+      "sampled_motion_difference": 0.0653
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "adfcb0c74db953442d412eeb65bb5c61026576677c4f4ca00cc9fb2efcfa4729"
+  },
+  "review": {
+    "evidence_id": "adfcb0c74db953442d412eeb65bb5c61026576677c4f4ca00cc9fb2efcfa4729",
+    "clip_sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+    "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+    "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Hands lift and squeeze a cloth tea filter over a metal pot; tea stream and steam behave naturally.",
+      "reference_similarity": "Available-light chai stall with working counter and ordinary patrons.",
+      "emotional_relevance": "Warm chai preparation closes the sequence with a familiar remembered moment.",
+      "composition": "Red Roman and white Urdu remain separated from watermark at1470. Text crosses central action but leaves pot, pouring stream and hand gestures visible above/below.",
+      "framing_motion": "Continuous coherent lifting, pouring and squeezing in native100fps file played at its actual timebase, speed1. No invented slow-motion or acceleration."
+    },
+    "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 9
+  }
+}

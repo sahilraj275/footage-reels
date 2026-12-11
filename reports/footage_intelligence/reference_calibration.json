@@ -1,0 +1,270 @@
+{
+  "profile": "REAL_WORLD_CINEMATIC",
+  "profile_fingerprint": "01c5d011a1b582f5ea0842266d6081ca2262d19d26a8981427c7bebd73babea9",
+  "reference": {
+    "path": "input/VisualReference/reference.mp4",
+    "sha256": "c38e4641b9faeeb52e9fc59153544203ea8240c0d98a78feb25c93389f7f65ae",
+    "calibration": "reports/footage_intelligence/reference_calibration.json",
+    "principles": [
+      "Ground celestial subjects in visible wires, roofs, trees or a shoreline; no space imagery.",
+      "Prefer an ordinary person's eye level, looking up, or view from inside a vehicle.",
+      "Natural exposure imperfections and gentle camera movement are compatible with the look.",
+      "Keep simple areas available for lyrics; preserve the fixed watermark space at y=0.766.",
+      "Match intimacy, physical plausibility and restraint, not the reference's exact subjects or colours."
+    ],
+    "exclusions": "Benchmark has lyrics, a creator handle and 720p compression. These are not acceptable source-clip attributes."
+  },
+  "method": "Editorial calibration from observed physical contexts, composition, imperfections and sampled motion; not classifier training or measured detector accuracy.",
+  "reference_video_seconds": 20.7333333333,
+  "reference_dimensions": [
+    720,
+    1280
+  ],
+  "cuts": [
+    3.5,
+    5.9,
+    8.2,
+    10.1666666667,
+    16.3
+  ],
+  "cut_method": "Histogram scene changes over decoded frames, then verified against 0.5s timeline and per-shot samples. No rendering/timing code changed.",
+  "inspected_by": "Codex vision-capable agent, 2026-12-06",
+  "scenes": [
+    {
+      "id": "R01",
+      "subject": "Moon below wires, above a rough rooftop edge",
+      "strength": "Wires, wall and imperfect framing give a human vantage; large quiet sky permits lyric pairs.",
+      "motion": "Ordered samples show a slow change in moon position/size and slight frame drift. Do not infer provenance from this alone.",
+      "caution": "Moon is zoomed; the standard is contextual plausibility, not a numerical ban on moon size.",
+      "start": 0,
+      "end": 3.5,
+      "evidence_id": "5f23f8bf55f0aacf4f9691f2d9078811c6ab1bb529d504c291387eee4c36c5ef",
+      "frame_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R01\\frames.jpg",
+        "sha256": "2f39fba9d6ce4fcaf509f96dc1c2ee2f342d6a1eeddbf52bfb248fc0e5110511"
+      },
+      "motion_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R01\\motion.jpg",
+        "sha256": "b6a095d20450d6382d83ec1dd21831650a44a49cff2c5089547af8e41329bb5e",
+        "sampling": "3 bursts x 6 ordered frames; not full video playback"
+      },
+      "actual_inspection": "Codex vision inspection of full/crop frame sheet and all 3x6 ordered motion samples; no full video playback",
+      "statistics": {
+        "luminance": 0.1333,
+        "temperature": 0.0032,
+        "clipped_white_fraction": 0.002,
+        "lyric_region_contrast": 0.1019,
+        "lyric_edge_density": 0.0372,
+        "sampled_motion_difference": 0.0071
+      }
+    },
+    {
+      "id": "R02",
+      "subject": "Orange sun beside bare branches with birds",
+      "strength": "Natural haze, imperfect tree silhouette, small sun and unarranged birds make an ordinary view expressive.",
+      "motion": "Small bird/branch changes and almost stationary perspective in the sampled bursts.",
+      "caution": "Borrow the grounded scene, not a mandatory orange palette.",
+      "start": 3.5,
+      "end": 5.9,
+      "evidence_id": "19c2861fbdb93cc3ba89c64ccb736aa3e8eee453792c8f35124769286a569611",
+      "frame_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\frames.jpg",
+        "sha256": "7b4889e4c2cc5f549c5649720478b66a7d36712d8dc04a805caab51e08488787"
+      },
+      "motion_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R02\\motion.jpg",
+        "sha256": "f58b34c4a7dce7379e631c5efcf298da330d3a444645cb913f21b9738a554a7b",
+        "sampling": "3 bursts x 6 ordered frames; not full video playback"
+      },
+      "actual_inspection": "Codex vision inspection of full/crop frame sheet and all 3x6 ordered motion samples; no full video playback",
+      "statistics": {
+        "luminance": 0.3207,
+        "temperature": 0.1848,
+        "clipped_white_fraction": 0.0,
+        "lyric_region_contrast": 0.0862,
+        "lyric_edge_density": 0.0574,
+        "sampled_motion_difference": 0.009
+      }
+    },
+    {
+      "id": "R03",
+      "subject": "Sun behind a cloud over a streetlight and trees",
+      "strength": "Streetlight ties the sky to everyday ground-level experience; cool sky has unobtrusive space above the cloud.",
+      "motion": "Slight cloud/lighting change and small framing drift; no obvious accelerated cloud passage in the short samples.",
+      "caution": "Bright sun edge is localized; source clips with large blown areas still fail.",
+      "start": 5.9,
+      "end": 8.2,
+      "evidence_id": "2a165d1674ad003c0d952f0d501fb82906b31159f4684a4cdf382f012cfeed7b",
+      "frame_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R03\\frames.jpg",
+        "sha256": "9981137c2bab5dab1e71b632acd80582471ca92d29fd2d3914013337b8907299"
+      },
+      "motion_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R03\\motion.jpg",
+        "sha256": "ac96111e1b89a004003c3a943cee681ea0d265232403589526305ca7933772b4",
+        "sampling": "3 bursts x 6 ordered frames; not full video playback"
+      },
+      "actual_inspection": "Codex vision inspection of full/crop frame sheet and all 3x6 ordered motion samples; no full video playback",
+      "statistics": {
+        "luminance": 0.3561,
+        "temperature": 0.0081,
+        "clipped_white_fraction": 0.0001,
+        "lyric_region_contrast": 0.1299,
+        "lyric_edge_density": 0.0487,
+        "sampled_motion_difference": 0.013
+      }
+    },
+    {
+      "id": "R04",
+      "subject": "Small moon above a residential roof",
+      "strength": "Uneven roof/wall silhouette creates a familiar intimate frame with extensive empty sky.",
+      "motion": "Mild drift in the roof/moon geometry over the interval.",
+      "caution": "Visible words label the shot only; the plan is not a transcription or synchronization reference.",
+      "start": 8.2,
+      "end": 10.1666666667,
+      "evidence_id": "0024e57657364e07085d6a31cb3e14902687c69ce0bc25fd71fdd3ee71787c7c",
+      "frame_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R04\\frames.jpg",
+        "sha256": "62587a11ab8421e8f970aee21957ccef4eb9bbf42dd8ae2d5d948b123c162009"
+      },
+      "motion_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R04\\motion.jpg",
+        "sha256": "dc9c9a8ded86fd1fdad4e2aab3ab91d8b6fbfd812f1f747969dd9f055904f18e",
+        "sampling": "3 bursts x 6 ordered frames; not full video playback"
+      },
+      "actual_inspection": "Codex vision inspection of full/crop frame sheet and all 3x6 ordered motion samples; no full video playback",
+      "statistics": {
+        "luminance": 0.141,
+        "temperature": 0.0114,
+        "clipped_white_fraction": 0.0,
+        "lyric_region_contrast": 0.0745,
+        "lyric_edge_density": 0.0255,
+        "sampled_motion_difference": 0.0055
+      }
+    },
+    {
+      "id": "R05",
+      "subject": "Practical lamp under a corrugated courtyard roof",
+      "strength": "Low-light grain, imperfect light streak, foliage and ordinary building materials ground the scene.",
+      "motion": "Mostly fixed vantage with subtle changes in foliage/light in ordered samples.",
+      "caution": "Avoid placing lyrics across the lamp or bright streak; a still photo cannot establish motion quality.",
+      "start": 10.1666666667,
+      "end": 16.3,
+      "evidence_id": "f4474d19f91bad669de07c7317d04b9faac85e6b572d4322325f2ab36555377f",
+      "frame_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R05\\frames.jpg",
+        "sha256": "cbcc3a55fbd98ad7431a60bc2ecfd35ebd386c1400ea9be952a429bfd4be5b97"
+      },
+      "motion_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R05\\motion.jpg",
+        "sha256": "dc2927dd05a1038d080486b1e8d356515ee087940815433e858c756c40f0ebb8",
+        "sampling": "3 bursts x 6 ordered frames; not full video playback"
+      },
+      "actual_inspection": "Codex vision inspection of full/crop frame sheet and all 3x6 ordered motion samples; no full video playback",
+      "statistics": {
+        "luminance": 0.0713,
+        "temperature": 0.0062,
+        "clipped_white_fraction": 0.0008,
+        "lyric_region_contrast": 0.1216,
+        "lyric_edge_density": 0.0813,
+        "sampled_motion_difference": 0.0092
+      }
+    },
+    {
+      "id": "R06",
+      "subject": "Road seen from inside a car at night",
+      "strength": "Dashboard and windshield establish a real passenger perspective; sparse road lights connect to the quiet night.",
+      "motion": "Lights and road details advance while the dashboard remains stable across short bursts, consistent with smooth vehicle travel.",
+      "caution": "Dashboard displays and road signs in the benchmark are not permission for distracting readable signs in source footage.",
+      "start": 16.3,
+      "end": 20.7333333333,
+      "evidence_id": "9317b815fe6e88efcddf3d1ac8ad5e704b77e5b7699639072cb7805c19c0342e",
+      "frame_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R06\\frames.jpg",
+        "sha256": "bf2b20312de31e0b5807dcb9a902ebacdc296271f2d7e7630a71f8f169d79cd4"
+      },
+      "motion_sheet": {
+        "path": "C:\\footage-reels\\reports\\footage_intelligence\\benchmark\\R06\\motion.jpg",
+        "sha256": "3350452a0c30c3c8efb2bcdd74b17ba1849b2d8786a31f9b209fc9999d991c71",
+        "sampling": "3 bursts x 6 ordered frames; not full video playback"
+      },
+      "actual_inspection": "Codex vision inspection of full/crop frame sheet and all 3x6 ordered motion samples; no full video playback",
+      "statistics": {
+        "luminance": 0.028,
+        "temperature": -0.0113,
+        "clipped_white_fraction": 0.0,
+        "lyric_region_contrast": 0.1043,
+        "lyric_edge_density": 0.0602,
+        "sampled_motion_difference": 0.0109
+      }
+    }
+  ],
+  "rubric": {
+    "authenticity": "30-35: coherent real objects, natural light, ordinary environmental context in all samples; 20-29: weaker evidence. Suspected synthesis always rejects regardless of points.",
+    "reference_similarity": "21-25: grounded intimate perspective, restrained scene and natural imperfections, as in the supplied neighbourhood/vehicle reference. Subject or colour matching alone earns no similarity points.",
+    "emotional_relevance": "12-15: supports this shot's lyric context and story intent without literal illustration; unrelated beautiful footage scores low.",
+    "composition": "12-15: reviewed crop preserves subjects and provides usable space in the planned lyric region across all samples. Check foreground lights and signs, not just a mid-frame thumbnail.",
+    "framing_motion": "8-10: native 1080p or better vertical crop, clear environmental detail, calm continuous sampled movement; no distracting shake, artificial zoom or time compression."
+  },
+  "threshold": 80,
+  "production_resolution_rule": "Native 9:16 crop >=1080 wide; benchmark-only 720p is not source footage.",
+  "source_disqualifiers": [
+    "Creator handle/embedded lyrics on the reference",
+    "720p compression"
+  ],
+  "validation_results": [
+    {
+      "candidate_id": "pexels:6316944",
+      "status": "eligible_for_selection",
+      "score": 91,
+      "reasons": [
+        "visually_reviewed_above_threshold"
+      ]
+    },
+    {
+      "candidate_id": "pixabay:157352",
+      "status": "rejected",
+      "score": 20,
+      "reasons": [
+        "strict_visual_violation:suspected_synthetic_environment",
+        "strict_visual_violation:implausible_moon_scale_and_composition",
+        "strict_visual_violation:distracting_motion",
+        "authenticity_uncertain_or_rejected",
+        "visual_check_failed_or_missing:plausible_objects_scale",
+        "visual_check_failed_or_missing:no_synthetic_signs",
+        "visual_check_failed_or_missing:gentle_motion",
+        "visual_check_failed_or_missing:lyric_space_usable"
+      ]
+    },
+    {
+      "candidate_id": "pixabay:209264",
+      "status": "rejected",
+      "score": null,
+      "reasons": [
+        "prohibited_metadata:space_fantasy"
+      ]
+    },
+    {
+      "candidate_id": "pixabay:215086",
+      "status": "eligible_for_selection",
+      "score": 88,
+      "reasons": [
+        "visually_reviewed_above_threshold"
+      ]
+    },
+    {
+      "candidate_id": "pixabay:232408",
+      "status": "rejected",
+      "score": null,
+      "reasons": [
+        "prohibited_metadata:space_fantasy"
+      ]
+    }
+  ],
+  "limitations": [
+    "No provenance certification for reference or library clips",
+    "Sparse motion frames, not playback or full-interval visual scan",
+    "No automated AI vision service or paid API",
+    "No live provider/network/CDN or licence verification in this upgrade test"
+  ]
+}

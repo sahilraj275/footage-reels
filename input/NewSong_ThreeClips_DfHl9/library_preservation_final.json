@@ -1,0 +1,28 @@
+{
+  "old_catalog_paths_sizes_mtimes_md5_preserved": 260,
+  "catalog_entries": 263,
+  "selected_sources_md5_sha256_verified": [
+    {
+      "shot_id": "S01",
+      "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_b6f35692242c091f8276_b6f3569224.mp4",
+      "md5": "7a2595c8f532a327edcf41aafd34e35e",
+      "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+      "note": "Lower native resolution retained; approval applies to recorded user-waived shot only, not future universal eligibility."
+    },
+    {
+      "shot_id": "S02",
+      "library_path": "C:\\footage-reels\\library\\approved\\rooftops\\user_supplied_d288fc59ac35c2718199_d288fc59ac.mp4",
+      "md5": "432ca6247389d8be2ad614df6de4df81",
+      "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+      "note": "Lower native resolution retained; approval applies to recorded user-waived shot only, not future universal eligibility."
+    },
+    {
+      "shot_id": "S03",
+      "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_a4a42ae5e8d9dd7039d1_a4a42ae5e8.mp4",
+      "md5": "3420b59a1901a2bd7e348937cd6db747",
+      "sha256": "a4a42ae5e8d9dd7039d1ce96d4d2682c00206fedfc3f48ac795589a546831281",
+      "note": "Lower native resolution retained; approval applies to recorded user-waived shot only, not future universal eligibility."
+    }
+  ],
+  "delivery_files_verified": 5
+}

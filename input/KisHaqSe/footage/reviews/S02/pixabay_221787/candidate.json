@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:221787",
+  "source_id": "pixabay:221787",
+  "provider": "pixabay",
+  "footage_id": "221787",
+  "title": "Pixabay video 221787",
+  "description": "As the red sunset sets, the wind blows and the willow tree branches sway gently.",
+  "tags": "willow tree, sunset, wind, sky, shaking, park, evening, tree branches, leaves, afternoon",
+  "preview_url": "https://cdn.pixabay.com/video/2024/07/18/221787_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2024/07/18/221787_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-221787/",
+  "duration": 11.733333,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "santorihan",
+  "creator": {
+    "name": "santorihan",
+    "id": 36048513
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_221787.mp4",
+  "md5": "f2249e18c0bc9dcc9f120eb8a6fa8293",
+  "sha256": "3d5ce40a75020dc2f18c7b4e91c484c920664ec3d53290bd9a7736029c45af78"
+}

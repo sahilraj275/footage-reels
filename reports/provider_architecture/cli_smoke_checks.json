@@ -1,0 +1,31 @@
+[
+  {
+    "name": "init",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "passed": true,
+    "output": "Initialized. Inspect the library reports and fill actual gap audits under C:\\Users\\shahi\\AppData\\Local\\Temp\\provider_cli_smoke_3awwxxs5\\input\\Demo\\footage\\library_audits"
+  },
+  {
+    "name": "resume_blocks_unreviewed_library",
+    "exit_code": 2,
+    "expected_exit": 2,
+    "passed": true,
+    "output": "Shots 0/6 approved (0.0%). Pixabay 0, Coverr 0, manual 0, library 0.\nRejected candidates 0; missing 0; awaiting visual review 0.\nLibrary review required: C:\\Users\\shahi\\AppData\\Local\\Temp\\provider_cli_smoke_3awwxxs5\\input\\Demo\\footage\\library_audits\nRender: BLOCKED_MISSING_APPROVALS"
+  },
+  {
+    "name": "status_after_restart",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "passed": true,
+    "output": "R01 PENDING\nR02 PENDING\nR03 PENDING\nR04 PENDING\nR05 PENDING\nR06 PENDING\nRender: BLOCKED_MISSING_APPROVALS"
+  },
+  {
+    "name": "existing_plan_unchanged",
+    "passed": true
+  },
+  {
+    "name": "persistent_state_and_manual_manifest",
+    "passed": true
+  }
+]

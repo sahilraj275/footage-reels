@@ -1,0 +1,2793 @@
+{
+  "schema_version": 1,
+  "project": "NewSong_Everyday_DfTX4",
+  "plan_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\shot_plan.json",
+  "plan_fingerprint": "34671da08a079a04614ffca54f3324d672fa9add227f059a75d20f21ed3eb5eb",
+  "provider_order": [
+    "pixabay",
+    "coverr"
+  ],
+  "configuration_snapshot_id": "e9b251c6ca0fd2f4687844869bb60b2ce2b6a1125aae925d4159a69bac68a431",
+  "configuration_version": "2026-12-08.4",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "shots": {
+    "S01": {
+      "status": "APPROVED",
+      "provider_index": 2,
+      "attempts": {
+        "pixabay": [],
+        "coverr": []
+      },
+      "candidates": {
+        "manual:9fb4782fee7362f16d29085c5e5beda6": {
+          "candidate": {
+            "candidate_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+            "source_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+            "provider": "manual",
+            "footage_id": "9fb4782fee7362f16d29085c5e5beda6",
+            "title": "Indian train ride alongside green fields",
+            "description": "Indian train ride alongside green fields",
+            "tags": "",
+            "preview_url": "",
+            "download_url": "",
+            "source_url": "https://www.pexels.com/video/railway-vibes-28212369/",
+            "duration": 19.135783,
+            "width": 1080,
+            "height": 1920,
+            "orientation": "vertical",
+            "author": "",
+            "creator": {
+              "name": ""
+            },
+            "licence": "Pexels License",
+            "license_info": {
+              "name": "Pexels License",
+              "url": "https://www.pexels.com/license/"
+            },
+            "attribution_requirements": {
+              "text": "Creator information supplied in sources.csv",
+              "creator": ""
+            },
+            "visual_verification_status": "verified",
+            "quality_score": 93,
+            "acceptance_reason": [
+              "visually_reviewed_above_threshold"
+            ],
+            "rejection_reason": null,
+            "ai_flag": null,
+            "watermarked": null,
+            "prior_reels": [],
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_01.mp4",
+            "md5": "9fb4782fee7362f16d29085c5e5beda6",
+            "sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+            "source_provider": "pexels",
+            "provenance_complete": true,
+            "codec": "h264",
+            "stream_index": 0
+          },
+          "search_provider": "manual",
+          "status": "APPROVED",
+          "source_options": {
+            "in_point": 0.15,
+            "speed": 1.0,
+            "crop": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "evidence_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\evidence.json",
+          "review_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\review.json",
+          "evaluation": {
+            "candidate_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+            "source_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+            "shot_id": "S01",
+            "shot_fingerprint": "8763f7e97875674edea78e1fc75391bd8424f2174d0ebebca3e15f8ea416ab56",
+            "candidate": {
+              "candidate_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+              "source_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+              "provider": "manual",
+              "footage_id": "9fb4782fee7362f16d29085c5e5beda6",
+              "title": "Indian train ride alongside green fields",
+              "description": "Indian train ride alongside green fields",
+              "tags": "",
+              "preview_url": "",
+              "download_url": "",
+              "source_url": "https://www.pexels.com/video/railway-vibes-28212369/",
+              "duration": 19.135783,
+              "width": 1080,
+              "height": 1920,
+              "orientation": "vertical",
+              "author": "",
+              "creator": {
+                "name": ""
+              },
+              "licence": "Pexels License",
+              "license_info": {
+                "name": "Pexels License",
+                "url": "https://www.pexels.com/license/"
+              },
+              "attribution_requirements": {
+                "text": "Creator information supplied in sources.csv",
+                "creator": ""
+              },
+              "visual_verification_status": "verified",
+              "quality_score": 93,
+              "acceptance_reason": [
+                "visually_reviewed_above_threshold"
+              ],
+              "rejection_reason": null,
+              "ai_flag": null,
+              "watermarked": null,
+              "prior_reels": [],
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_01.mp4",
+              "md5": "9fb4782fee7362f16d29085c5e5beda6",
+              "sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+              "source_provider": "pexels",
+              "provenance_complete": true,
+              "codec": "h264",
+              "stream_index": 0
+            },
+            "metadata": {
+              "status": "eligible_unverified",
+              "reasons": [],
+              "warnings": [
+                "authenticity_unknown; visual_review_required"
+              ],
+              "crop_width": 1080.0,
+              "query_matches": [
+                "fields",
+                "indian",
+                "train"
+              ],
+              "personal_context": [
+                "train"
+              ],
+              "retrieval_priority": 15.0,
+              "visual_score": null
+            },
+            "score": 93,
+            "status": "eligible_for_selection",
+            "reasons": [
+              "visually_reviewed_above_threshold"
+            ],
+            "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+            "threshold": 80,
+            "evidence": {
+              "schema_version": 1,
+              "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_01.mp4",
+              "clip_sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+              "shot_id": "S01",
+              "shot_fingerprint": "8763f7e97875674edea78e1fc75391bd8424f2174d0ebebca3e15f8ea416ab56",
+              "source_info": {
+                "width": 1080,
+                "height": 1920,
+                "duration": 19.135783,
+                "codec": "h264",
+                "stream_index": 0
+              },
+              "in_point": 0.15,
+              "speed": 1.0,
+              "crop": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "required_duration": 5.92,
+              "native_crop_width": 1080.0,
+              "frames": [
+                {
+                  "id": "00_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\00_context.jpg",
+                  "sha256": "b2f79b1e303877682d8b56de4f1cfeb3979a902c3d182f6217be018e571b8e3b",
+                  "time": 0.19
+                },
+                {
+                  "id": "00_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\00_crop.jpg",
+                  "sha256": "b2f79b1e303877682d8b56de4f1cfeb3979a902c3d182f6217be018e571b8e3b",
+                  "time": 0.19
+                },
+                {
+                  "id": "01_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\01_context.jpg",
+                  "sha256": "8189959eab4942e31d0eaf4a447e902b1b4ca36a5b1934b0c0261890b78071ec",
+                  "time": 1.6475
+                },
+                {
+                  "id": "01_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\01_crop.jpg",
+                  "sha256": "8189959eab4942e31d0eaf4a447e902b1b4ca36a5b1934b0c0261890b78071ec",
+                  "time": 1.6475
+                },
+                {
+                  "id": "02_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\02_context.jpg",
+                  "sha256": "78e420000c075470af870949f25aaaa212f0021579ac0086c4121f76a972f935",
+                  "time": 3.105
+                },
+                {
+                  "id": "02_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\02_crop.jpg",
+                  "sha256": "78e420000c075470af870949f25aaaa212f0021579ac0086c4121f76a972f935",
+                  "time": 3.105
+                },
+                {
+                  "id": "03_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\03_context.jpg",
+                  "sha256": "82f93f37097478cc19855a1c467454c641acd9abc32ee90f51678a8c73e6d37a",
+                  "time": 4.5625
+                },
+                {
+                  "id": "03_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\03_crop.jpg",
+                  "sha256": "82f93f37097478cc19855a1c467454c641acd9abc32ee90f51678a8c73e6d37a",
+                  "time": 4.5625
+                },
+                {
+                  "id": "04_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\04_context.jpg",
+                  "sha256": "bb36f3db5eb713a2f8aa502ef0ae87bcc8994c0b6922178cfaa01a501d85afce",
+                  "time": 6.02
+                },
+                {
+                  "id": "04_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\04_crop.jpg",
+                  "sha256": "bb36f3db5eb713a2f8aa502ef0ae87bcc8994c0b6922178cfaa01a501d85afce",
+                  "time": 6.02
+                }
+              ],
+              "motion_sheet": {
+                "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\motion.jpg",
+                "sha256": "b78efa0fd5db73616c0b83b7a13d8e3a19af625b684ffb34ef3cb2a3a659c3f9",
+                "sampling": "3 bursts x 6 ordered frames; not full video playback"
+              },
+              "frame_sheet": {
+                "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\frames.jpg",
+                "sha256": "a30f04f14453aef183da423d2c4fa734675404c1a94d625a7720d4e18f7f6755"
+              },
+              "statistics": {
+                "luminance": 0.4957,
+                "temperature": 0.0216,
+                "clipped_white_fraction": 0.0,
+                "lyric_region_contrast": 0.1271,
+                "lyric_edge_density": 0.321,
+                "sampled_motion_difference": 0.0752
+              },
+              "warnings": [
+                "Busy proposed lyric region; inspect readability"
+              ],
+              "status": "unverified",
+              "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+              "evidence_id": "c03602ca583f543c20415766ece772b387174bbd5154ec828b31eaabf9b1c525"
+            },
+            "review": {
+              "evidence_id": "c03602ca583f543c20415766ece772b387174bbd5154ec828b31eaabf9b1c525",
+              "clip_sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+              "shot_fingerprint": "8763f7e97875674edea78e1fc75391bd8424f2174d0ebebca3e15f8ea416ab56",
+              "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+              "method": "vision_agent_frames",
+              "inspected_frames": [
+                "00_context",
+                "00_crop",
+                "01_context",
+                "01_crop",
+                "02_context",
+                "02_crop",
+                "03_context",
+                "03_crop",
+                "04_context",
+                "04_crop"
+              ],
+              "motion_inspected": true,
+              "confidence": "medium",
+              "authenticity": "real_world",
+              "violations": [],
+              "checks": {
+                "natural_lighting": true,
+                "plausible_objects_scale": true,
+                "no_synthetic_signs": true,
+                "no_space_fantasy": true,
+                "no_drone_timelapse": true,
+                "no_polished_commercial_look": true,
+                "no_embedded_text_logos": true,
+                "gentle_motion": true,
+                "scene_emotion_relevant": true,
+                "crop_preserves_subject": true,
+                "lyric_space_usable": true
+              },
+              "scores": {
+                "authenticity": 33,
+                "reference_similarity": 23,
+                "emotional_relevance": 14,
+                "composition": 14,
+                "framing_motion": 9
+              },
+              "observations": {
+                "authenticity": "Natural clouds, rails, train edge, bushes and poles retain coherent perspective while the train moves forward.",
+                "reference_similarity": "The coach edge and ground-level travel are an ordinary passenger view.",
+                "emotional_relevance": "A familiar journey opens memories, fitting Yaadon ke taare.",
+                "composition": "Red Roman is readable over green fields; white Urdu crosses through its centre. Native portrait retains train and landscape.",
+                "framing_motion": "Continuous real passenger travel across the five pairs and eighteen motion samples. Foreground moves quickly from real travel, framing remains steady; no artificial shake or time compression."
+              },
+              "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+            },
+            "scores": {
+              "authenticity": 33,
+              "reference_similarity": 23,
+              "emotional_relevance": 14,
+              "composition": 14,
+              "framing_motion": 9
+            }
+          },
+          "reasons": [
+            "visually_reviewed_above_threshold"
+          ]
+        }
+      },
+      "selected": {
+        "candidate_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+        "source_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+        "shot_id": "S01",
+        "shot_fingerprint": "8763f7e97875674edea78e1fc75391bd8424f2174d0ebebca3e15f8ea416ab56",
+        "candidate": {
+          "candidate_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+          "source_id": "manual:9fb4782fee7362f16d29085c5e5beda6",
+          "provider": "manual",
+          "footage_id": "9fb4782fee7362f16d29085c5e5beda6",
+          "title": "Indian train ride alongside green fields",
+          "description": "Indian train ride alongside green fields",
+          "tags": "",
+          "preview_url": "",
+          "download_url": "",
+          "source_url": "https://www.pexels.com/video/railway-vibes-28212369/",
+          "duration": 19.135783,
+          "width": 1080,
+          "height": 1920,
+          "orientation": "vertical",
+          "author": "",
+          "creator": {
+            "name": ""
+          },
+          "licence": "Pexels License",
+          "license_info": {
+            "name": "Pexels License",
+            "url": "https://www.pexels.com/license/"
+          },
+          "attribution_requirements": {
+            "text": "Creator information supplied in sources.csv",
+            "creator": ""
+          },
+          "visual_verification_status": "verified",
+          "quality_score": 93,
+          "acceptance_reason": [
+            "visually_reviewed_above_threshold"
+          ],
+          "rejection_reason": null,
+          "ai_flag": null,
+          "watermarked": null,
+          "prior_reels": [],
+          "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_01.mp4",
+          "md5": "9fb4782fee7362f16d29085c5e5beda6",
+          "sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+          "source_provider": "pexels",
+          "provenance_complete": true,
+          "codec": "h264",
+          "stream_index": 0
+        },
+        "metadata": {
+          "status": "eligible_unverified",
+          "reasons": [],
+          "warnings": [
+            "authenticity_unknown; visual_review_required"
+          ],
+          "crop_width": 1080.0,
+          "query_matches": [
+            "fields",
+            "indian",
+            "train"
+          ],
+          "personal_context": [
+            "train"
+          ],
+          "retrieval_priority": 15.0,
+          "visual_score": null
+        },
+        "score": 93,
+        "status": "eligible_for_selection",
+        "reasons": [
+          "visually_reviewed_above_threshold"
+        ],
+        "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+        "threshold": 80,
+        "evidence": {
+          "schema_version": 1,
+          "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_01.mp4",
+          "clip_sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+          "shot_id": "S01",
+          "shot_fingerprint": "8763f7e97875674edea78e1fc75391bd8424f2174d0ebebca3e15f8ea416ab56",
+          "source_info": {
+            "width": 1080,
+            "height": 1920,
+            "duration": 19.135783,
+            "codec": "h264",
+            "stream_index": 0
+          },
+          "in_point": 0.15,
+          "speed": 1.0,
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "required_duration": 5.92,
+          "native_crop_width": 1080.0,
+          "frames": [
+            {
+              "id": "00_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\00_context.jpg",
+              "sha256": "b2f79b1e303877682d8b56de4f1cfeb3979a902c3d182f6217be018e571b8e3b",
+              "time": 0.19
+            },
+            {
+              "id": "00_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\00_crop.jpg",
+              "sha256": "b2f79b1e303877682d8b56de4f1cfeb3979a902c3d182f6217be018e571b8e3b",
+              "time": 0.19
+            },
+            {
+              "id": "01_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\01_context.jpg",
+              "sha256": "8189959eab4942e31d0eaf4a447e902b1b4ca36a5b1934b0c0261890b78071ec",
+              "time": 1.6475
+            },
+            {
+              "id": "01_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\01_crop.jpg",
+              "sha256": "8189959eab4942e31d0eaf4a447e902b1b4ca36a5b1934b0c0261890b78071ec",
+              "time": 1.6475
+            },
+            {
+              "id": "02_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\02_context.jpg",
+              "sha256": "78e420000c075470af870949f25aaaa212f0021579ac0086c4121f76a972f935",
+              "time": 3.105
+            },
+            {
+              "id": "02_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\02_crop.jpg",
+              "sha256": "78e420000c075470af870949f25aaaa212f0021579ac0086c4121f76a972f935",
+              "time": 3.105
+            },
+            {
+              "id": "03_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\03_context.jpg",
+              "sha256": "82f93f37097478cc19855a1c467454c641acd9abc32ee90f51678a8c73e6d37a",
+              "time": 4.5625
+            },
+            {
+              "id": "03_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\03_crop.jpg",
+              "sha256": "82f93f37097478cc19855a1c467454c641acd9abc32ee90f51678a8c73e6d37a",
+              "time": 4.5625
+            },
+            {
+              "id": "04_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\04_context.jpg",
+              "sha256": "bb36f3db5eb713a2f8aa502ef0ae87bcc8994c0b6922178cfaa01a501d85afce",
+              "time": 6.02
+            },
+            {
+              "id": "04_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\04_crop.jpg",
+              "sha256": "bb36f3db5eb713a2f8aa502ef0ae87bcc8994c0b6922178cfaa01a501d85afce",
+              "time": 6.02
+            }
+          ],
+          "motion_sheet": {
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\motion.jpg",
+            "sha256": "b78efa0fd5db73616c0b83b7a13d8e3a19af625b684ffb34ef3cb2a3a659c3f9",
+            "sampling": "3 bursts x 6 ordered frames; not full video playback"
+          },
+          "frame_sheet": {
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S01\\manual_9fb4782fee7362f16d29085c5e5beda6\\frames.jpg",
+            "sha256": "a30f04f14453aef183da423d2c4fa734675404c1a94d625a7720d4e18f7f6755"
+          },
+          "statistics": {
+            "luminance": 0.4957,
+            "temperature": 0.0216,
+            "clipped_white_fraction": 0.0,
+            "lyric_region_contrast": 0.1271,
+            "lyric_edge_density": 0.321,
+            "sampled_motion_difference": 0.0752
+          },
+          "warnings": [
+            "Busy proposed lyric region; inspect readability"
+          ],
+          "status": "unverified",
+          "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+          "evidence_id": "c03602ca583f543c20415766ece772b387174bbd5154ec828b31eaabf9b1c525"
+        },
+        "review": {
+          "evidence_id": "c03602ca583f543c20415766ece772b387174bbd5154ec828b31eaabf9b1c525",
+          "clip_sha256": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+          "shot_fingerprint": "8763f7e97875674edea78e1fc75391bd8424f2174d0ebebca3e15f8ea416ab56",
+          "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+          "method": "vision_agent_frames",
+          "inspected_frames": [
+            "00_context",
+            "00_crop",
+            "01_context",
+            "01_crop",
+            "02_context",
+            "02_crop",
+            "03_context",
+            "03_crop",
+            "04_context",
+            "04_crop"
+          ],
+          "motion_inspected": true,
+          "confidence": "medium",
+          "authenticity": "real_world",
+          "violations": [],
+          "checks": {
+            "natural_lighting": true,
+            "plausible_objects_scale": true,
+            "no_synthetic_signs": true,
+            "no_space_fantasy": true,
+            "no_drone_timelapse": true,
+            "no_polished_commercial_look": true,
+            "no_embedded_text_logos": true,
+            "gentle_motion": true,
+            "scene_emotion_relevant": true,
+            "crop_preserves_subject": true,
+            "lyric_space_usable": true
+          },
+          "scores": {
+            "authenticity": 33,
+            "reference_similarity": 23,
+            "emotional_relevance": 14,
+            "composition": 14,
+            "framing_motion": 9
+          },
+          "observations": {
+            "authenticity": "Natural clouds, rails, train edge, bushes and poles retain coherent perspective while the train moves forward.",
+            "reference_similarity": "The coach edge and ground-level travel are an ordinary passenger view.",
+            "emotional_relevance": "A familiar journey opens memories, fitting Yaadon ke taare.",
+            "composition": "Red Roman is readable over green fields; white Urdu crosses through its centre. Native portrait retains train and landscape.",
+            "framing_motion": "Continuous real passenger travel across the five pairs and eighteen motion samples. Foreground moves quickly from real travel, framing remains steady; no artificial shake or time compression."
+          },
+          "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+        },
+        "scores": {
+          "authenticity": 33,
+          "reference_similarity": 23,
+          "emotional_relevance": 14,
+          "composition": 14,
+          "framing_motion": 9
+        }
+      },
+      "library_audit_verified": "f90f3d5233793430b26a342b7085417b1affd40522299ab592b70c335182c4a8",
+      "manual_selection_reason": "User downloaded the exact website-shortlisted four sources after saved library/provider searches; existing provider-search audits retained. Do not reselect.",
+      "approved_library_checked": true
+    },
+    "S02": {
+      "status": "APPROVED",
+      "provider_index": 2,
+      "attempts": {
+        "pixabay": [],
+        "coverr": []
+      },
+      "candidates": {
+        "manual:328e2cfa65c8117971dce1a67970be25": {
+          "candidate": {
+            "candidate_id": "manual:328e2cfa65c8117971dce1a67970be25",
+            "source_id": "manual:328e2cfa65c8117971dce1a67970be25",
+            "provider": "manual",
+            "footage_id": "328e2cfa65c8117971dce1a67970be25",
+            "title": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+            "description": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+            "tags": "",
+            "preview_url": "",
+            "download_url": "",
+            "source_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+            "duration": 13.416667,
+            "width": 1080,
+            "height": 1920,
+            "orientation": "vertical",
+            "author": "Arto Suraj",
+            "creator": {
+              "name": "Arto Suraj"
+            },
+            "licence": "Pexels License",
+            "license_info": {
+              "name": "Pexels License",
+              "url": "https://www.pexels.com/license/"
+            },
+            "attribution_requirements": {
+              "text": "Creator information supplied in sources.csv",
+              "creator": "Arto Suraj"
+            },
+            "visual_verification_status": "verified",
+            "quality_score": 93,
+            "acceptance_reason": [
+              "visually_reviewed_above_threshold"
+            ],
+            "rejection_reason": null,
+            "ai_flag": null,
+            "watermarked": null,
+            "prior_reels": [],
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_02.mp4",
+            "md5": "328e2cfa65c8117971dce1a67970be25",
+            "sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+            "source_provider": "pexels",
+            "provenance_complete": true,
+            "codec": "h264",
+            "stream_index": 0
+          },
+          "search_provider": "manual",
+          "status": "APPROVED",
+          "source_options": {
+            "in_point": 0.15,
+            "speed": 1.0,
+            "crop": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "evidence_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\evidence.json",
+          "review_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\review.json",
+          "evaluation": {
+            "candidate_id": "manual:328e2cfa65c8117971dce1a67970be25",
+            "source_id": "manual:328e2cfa65c8117971dce1a67970be25",
+            "shot_id": "S02",
+            "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+            "candidate": {
+              "candidate_id": "manual:328e2cfa65c8117971dce1a67970be25",
+              "source_id": "manual:328e2cfa65c8117971dce1a67970be25",
+              "provider": "manual",
+              "footage_id": "328e2cfa65c8117971dce1a67970be25",
+              "title": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+              "description": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+              "tags": "",
+              "preview_url": "",
+              "download_url": "",
+              "source_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+              "duration": 13.416667,
+              "width": 1080,
+              "height": 1920,
+              "orientation": "vertical",
+              "author": "Arto Suraj",
+              "creator": {
+                "name": "Arto Suraj"
+              },
+              "licence": "Pexels License",
+              "license_info": {
+                "name": "Pexels License",
+                "url": "https://www.pexels.com/license/"
+              },
+              "attribution_requirements": {
+                "text": "Creator information supplied in sources.csv",
+                "creator": "Arto Suraj"
+              },
+              "visual_verification_status": "verified",
+              "quality_score": 93,
+              "acceptance_reason": [
+                "visually_reviewed_above_threshold"
+              ],
+              "rejection_reason": null,
+              "ai_flag": null,
+              "watermarked": null,
+              "prior_reels": [],
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_02.mp4",
+              "md5": "328e2cfa65c8117971dce1a67970be25",
+              "sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+              "source_provider": "pexels",
+              "provenance_complete": true,
+              "codec": "h264",
+              "stream_index": 0
+            },
+            "metadata": {
+              "status": "eligible_unverified",
+              "reasons": [],
+              "warnings": [
+                "authenticity_unknown; visual_review_required"
+              ],
+              "crop_width": 1080.0,
+              "query_matches": [
+                "birds",
+                "boats",
+                "ganges",
+                "varanasi"
+              ],
+              "personal_context": [],
+              "retrieval_priority": 17.0,
+              "visual_score": null
+            },
+            "score": 93,
+            "status": "eligible_for_selection",
+            "reasons": [
+              "visually_reviewed_above_threshold"
+            ],
+            "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+            "threshold": 80,
+            "evidence": {
+              "schema_version": 1,
+              "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_02.mp4",
+              "clip_sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+              "shot_id": "S02",
+              "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+              "source_info": {
+                "width": 1080,
+                "height": 1920,
+                "duration": 13.416667,
+                "codec": "h264",
+                "stream_index": 0
+              },
+              "in_point": 0.15,
+              "speed": 1.0,
+              "crop": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "required_duration": 5.36,
+              "native_crop_width": 1080.0,
+              "frames": [
+                {
+                  "id": "00_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\00_context.jpg",
+                  "sha256": "97397d3c5f0e2f673841d037426cb184ac4043e3406f0a8a81b8698a61ced068",
+                  "time": 0.19
+                },
+                {
+                  "id": "00_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\00_crop.jpg",
+                  "sha256": "97397d3c5f0e2f673841d037426cb184ac4043e3406f0a8a81b8698a61ced068",
+                  "time": 0.19
+                },
+                {
+                  "id": "01_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\01_context.jpg",
+                  "sha256": "f1fa597e1cd955b3881f3b558a0367152bad20923299a85dd342f47f3ba29275",
+                  "time": 1.5075
+                },
+                {
+                  "id": "01_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\01_crop.jpg",
+                  "sha256": "f1fa597e1cd955b3881f3b558a0367152bad20923299a85dd342f47f3ba29275",
+                  "time": 1.5075
+                },
+                {
+                  "id": "02_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\02_context.jpg",
+                  "sha256": "2b0c0c2c8791709983cdfbcaccc30817328f14be06ad2771a0611ad5e95c361e",
+                  "time": 2.825
+                },
+                {
+                  "id": "02_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\02_crop.jpg",
+                  "sha256": "2b0c0c2c8791709983cdfbcaccc30817328f14be06ad2771a0611ad5e95c361e",
+                  "time": 2.825
+                },
+                {
+                  "id": "03_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\03_context.jpg",
+                  "sha256": "c4981d344ae30f08ccb888ecaf2df906a3a5aa1e4d9c5e0b0b432010b405981f",
+                  "time": 4.1425
+                },
+                {
+                  "id": "03_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\03_crop.jpg",
+                  "sha256": "c4981d344ae30f08ccb888ecaf2df906a3a5aa1e4d9c5e0b0b432010b405981f",
+                  "time": 4.1425
+                },
+                {
+                  "id": "04_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\04_context.jpg",
+                  "sha256": "16a0f47986e921283d75b66f74c3f8197cf42c728cfa3a0f295ea720b9c0263e",
+                  "time": 5.46
+                },
+                {
+                  "id": "04_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\04_crop.jpg",
+                  "sha256": "16a0f47986e921283d75b66f74c3f8197cf42c728cfa3a0f295ea720b9c0263e",
+                  "time": 5.46
+                }
+              ],
+              "motion_sheet": {
+                "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\motion.jpg",
+                "sha256": "800735ba8c3dce8d08c9c8b139b2a2d0ee44ad345212ff6959f7c63b419a2b06",
+                "sampling": "3 bursts x 6 ordered frames; not full video playback"
+              },
+              "frame_sheet": {
+                "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\frames.jpg",
+                "sha256": "c381817079589f437e789fa6bc654866bf6b13b7f45abaccc601f3c97a9c7c21"
+              },
+              "statistics": {
+                "luminance": 0.5646,
+                "temperature": -0.0462,
+                "clipped_white_fraction": 0.0,
+                "lyric_region_contrast": 0.1028,
+                "lyric_edge_density": 0.0607,
+                "sampled_motion_difference": 0.0153
+              },
+              "warnings": [],
+              "status": "unverified",
+              "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+              "evidence_id": "bff3c1eff27b916a68f46d8891f2606fa99e8c93e65f4847a587593feacf4eb5"
+            },
+            "review": {
+              "evidence_id": "bff3c1eff27b916a68f46d8891f2606fa99e8c93e65f4847a587593feacf4eb5",
+              "clip_sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+              "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+              "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+              "method": "vision_agent_frames",
+              "inspected_frames": [
+                "00_context",
+                "00_crop",
+                "01_context",
+                "01_crop",
+                "02_context",
+                "02_crop",
+                "03_context",
+                "03_crop",
+                "04_context",
+                "04_crop"
+              ],
+              "motion_inspected": true,
+              "confidence": "medium",
+              "authenticity": "real_world",
+              "violations": [],
+              "checks": {
+                "natural_lighting": true,
+                "plausible_objects_scale": true,
+                "no_synthetic_signs": true,
+                "no_space_fantasy": true,
+                "no_drone_timelapse": true,
+                "no_polished_commercial_look": true,
+                "no_embedded_text_logos": true,
+                "gentle_motion": true,
+                "scene_emotion_relevant": true,
+                "crop_preserves_subject": true,
+                "lyric_space_usable": true
+              },
+              "scores": {
+                "authenticity": 33,
+                "reference_similarity": 23,
+                "emotional_relevance": 14,
+                "composition": 14,
+                "framing_motion": 9
+              },
+              "observations": {
+                "authenticity": "Painted boats, ropes, river ripples and changing bird wing positions remain physically coherent.",
+                "reference_similarity": "An ordinary observer at Varanasi river edge, with boat foreground and open sky.",
+                "emotional_relevance": "Soft river light and passing birds keep the tender longing of Mere hain jo woh.",
+                "composition": "Phone preview initially put white Urdu on pale sky; final text moved down over water for improved readability, red Roman retained. Boats remain visible below.",
+                "framing_motion": "Eighteen ordered samples show birds entering/leaving and fluttering naturally with restrained water movement. No time-lapse/aerial view."
+              },
+              "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+            },
+            "scores": {
+              "authenticity": 33,
+              "reference_similarity": 23,
+              "emotional_relevance": 14,
+              "composition": 14,
+              "framing_motion": 9
+            }
+          },
+          "reasons": [
+            "visually_reviewed_above_threshold"
+          ]
+        }
+      },
+      "selected": {
+        "candidate_id": "manual:328e2cfa65c8117971dce1a67970be25",
+        "source_id": "manual:328e2cfa65c8117971dce1a67970be25",
+        "shot_id": "S02",
+        "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+        "candidate": {
+          "candidate_id": "manual:328e2cfa65c8117971dce1a67970be25",
+          "source_id": "manual:328e2cfa65c8117971dce1a67970be25",
+          "provider": "manual",
+          "footage_id": "328e2cfa65c8117971dce1a67970be25",
+          "title": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+          "description": "Painted wooden boats on the Ganges at Varanasi, pastel sky and birds",
+          "tags": "",
+          "preview_url": "",
+          "download_url": "",
+          "source_url": "https://www.pexels.com/video/serene-ganges-riverboats-at-varanasi-sunset-37298724/",
+          "duration": 13.416667,
+          "width": 1080,
+          "height": 1920,
+          "orientation": "vertical",
+          "author": "Arto Suraj",
+          "creator": {
+            "name": "Arto Suraj"
+          },
+          "licence": "Pexels License",
+          "license_info": {
+            "name": "Pexels License",
+            "url": "https://www.pexels.com/license/"
+          },
+          "attribution_requirements": {
+            "text": "Creator information supplied in sources.csv",
+            "creator": "Arto Suraj"
+          },
+          "visual_verification_status": "verified",
+          "quality_score": 93,
+          "acceptance_reason": [
+            "visually_reviewed_above_threshold"
+          ],
+          "rejection_reason": null,
+          "ai_flag": null,
+          "watermarked": null,
+          "prior_reels": [],
+          "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_02.mp4",
+          "md5": "328e2cfa65c8117971dce1a67970be25",
+          "sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+          "source_provider": "pexels",
+          "provenance_complete": true,
+          "codec": "h264",
+          "stream_index": 0
+        },
+        "metadata": {
+          "status": "eligible_unverified",
+          "reasons": [],
+          "warnings": [
+            "authenticity_unknown; visual_review_required"
+          ],
+          "crop_width": 1080.0,
+          "query_matches": [
+            "birds",
+            "boats",
+            "ganges",
+            "varanasi"
+          ],
+          "personal_context": [],
+          "retrieval_priority": 17.0,
+          "visual_score": null
+        },
+        "score": 93,
+        "status": "eligible_for_selection",
+        "reasons": [
+          "visually_reviewed_above_threshold"
+        ],
+        "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+        "threshold": 80,
+        "evidence": {
+          "schema_version": 1,
+          "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_02.mp4",
+          "clip_sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+          "shot_id": "S02",
+          "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+          "source_info": {
+            "width": 1080,
+            "height": 1920,
+            "duration": 13.416667,
+            "codec": "h264",
+            "stream_index": 0
+          },
+          "in_point": 0.15,
+          "speed": 1.0,
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "required_duration": 5.36,
+          "native_crop_width": 1080.0,
+          "frames": [
+            {
+              "id": "00_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\00_context.jpg",
+              "sha256": "97397d3c5f0e2f673841d037426cb184ac4043e3406f0a8a81b8698a61ced068",
+              "time": 0.19
+            },
+            {
+              "id": "00_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\00_crop.jpg",
+              "sha256": "97397d3c5f0e2f673841d037426cb184ac4043e3406f0a8a81b8698a61ced068",
+              "time": 0.19
+            },
+            {
+              "id": "01_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\01_context.jpg",
+              "sha256": "f1fa597e1cd955b3881f3b558a0367152bad20923299a85dd342f47f3ba29275",
+              "time": 1.5075
+            },
+            {
+              "id": "01_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\01_crop.jpg",
+              "sha256": "f1fa597e1cd955b3881f3b558a0367152bad20923299a85dd342f47f3ba29275",
+              "time": 1.5075
+            },
+            {
+              "id": "02_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\02_context.jpg",
+              "sha256": "2b0c0c2c8791709983cdfbcaccc30817328f14be06ad2771a0611ad5e95c361e",
+              "time": 2.825
+            },
+            {
+              "id": "02_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\02_crop.jpg",
+              "sha256": "2b0c0c2c8791709983cdfbcaccc30817328f14be06ad2771a0611ad5e95c361e",
+              "time": 2.825
+            },
+            {
+              "id": "03_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\03_context.jpg",
+              "sha256": "c4981d344ae30f08ccb888ecaf2df906a3a5aa1e4d9c5e0b0b432010b405981f",
+              "time": 4.1425
+            },
+            {
+              "id": "03_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\03_crop.jpg",
+              "sha256": "c4981d344ae30f08ccb888ecaf2df906a3a5aa1e4d9c5e0b0b432010b405981f",
+              "time": 4.1425
+            },
+            {
+              "id": "04_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\04_context.jpg",
+              "sha256": "16a0f47986e921283d75b66f74c3f8197cf42c728cfa3a0f295ea720b9c0263e",
+              "time": 5.46
+            },
+            {
+              "id": "04_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\04_crop.jpg",
+              "sha256": "16a0f47986e921283d75b66f74c3f8197cf42c728cfa3a0f295ea720b9c0263e",
+              "time": 5.46
+            }
+          ],
+          "motion_sheet": {
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\motion.jpg",
+            "sha256": "800735ba8c3dce8d08c9c8b139b2a2d0ee44ad345212ff6959f7c63b419a2b06",
+            "sampling": "3 bursts x 6 ordered frames; not full video playback"
+          },
+          "frame_sheet": {
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S02\\manual_328e2cfa65c8117971dce1a67970be25\\frames.jpg",
+            "sha256": "c381817079589f437e789fa6bc654866bf6b13b7f45abaccc601f3c97a9c7c21"
+          },
+          "statistics": {
+            "luminance": 0.5646,
+            "temperature": -0.0462,
+            "clipped_white_fraction": 0.0,
+            "lyric_region_contrast": 0.1028,
+            "lyric_edge_density": 0.0607,
+            "sampled_motion_difference": 0.0153
+          },
+          "warnings": [],
+          "status": "unverified",
+          "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+          "evidence_id": "bff3c1eff27b916a68f46d8891f2606fa99e8c93e65f4847a587593feacf4eb5"
+        },
+        "review": {
+          "evidence_id": "bff3c1eff27b916a68f46d8891f2606fa99e8c93e65f4847a587593feacf4eb5",
+          "clip_sha256": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+          "shot_fingerprint": "cd23d6dfe91bf212fc216d10265cca143c3b7b1c98d4244559cc33bb74450a0e",
+          "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+          "method": "vision_agent_frames",
+          "inspected_frames": [
+            "00_context",
+            "00_crop",
+            "01_context",
+            "01_crop",
+            "02_context",
+            "02_crop",
+            "03_context",
+            "03_crop",
+            "04_context",
+            "04_crop"
+          ],
+          "motion_inspected": true,
+          "confidence": "medium",
+          "authenticity": "real_world",
+          "violations": [],
+          "checks": {
+            "natural_lighting": true,
+            "plausible_objects_scale": true,
+            "no_synthetic_signs": true,
+            "no_space_fantasy": true,
+            "no_drone_timelapse": true,
+            "no_polished_commercial_look": true,
+            "no_embedded_text_logos": true,
+            "gentle_motion": true,
+            "scene_emotion_relevant": true,
+            "crop_preserves_subject": true,
+            "lyric_space_usable": true
+          },
+          "scores": {
+            "authenticity": 33,
+            "reference_similarity": 23,
+            "emotional_relevance": 14,
+            "composition": 14,
+            "framing_motion": 9
+          },
+          "observations": {
+            "authenticity": "Painted boats, ropes, river ripples and changing bird wing positions remain physically coherent.",
+            "reference_similarity": "An ordinary observer at Varanasi river edge, with boat foreground and open sky.",
+            "emotional_relevance": "Soft river light and passing birds keep the tender longing of Mere hain jo woh.",
+            "composition": "Phone preview initially put white Urdu on pale sky; final text moved down over water for improved readability, red Roman retained. Boats remain visible below.",
+            "framing_motion": "Eighteen ordered samples show birds entering/leaving and fluttering naturally with restrained water movement. No time-lapse/aerial view."
+          },
+          "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+        },
+        "scores": {
+          "authenticity": 33,
+          "reference_similarity": 23,
+          "emotional_relevance": 14,
+          "composition": 14,
+          "framing_motion": 9
+        }
+      },
+      "library_audit_verified": "6544cba3b3aaa33312f515c5860b7c13ee61bbcc58f45d2e18f1ba23b02bf64e",
+      "manual_selection_reason": "User downloaded the exact website-shortlisted four sources after saved library/provider searches; existing provider-search audits retained. Do not reselect.",
+      "approved_library_checked": true
+    },
+    "S03": {
+      "status": "APPROVED",
+      "provider_index": 2,
+      "attempts": {
+        "pixabay": [],
+        "coverr": []
+      },
+      "candidates": {
+        "manual:01c7b933c4ab567dae4a73abd875a1c2": {
+          "candidate": {
+            "candidate_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+            "source_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+            "provider": "manual",
+            "footage_id": "01c7b933c4ab567dae4a73abd875a1c2",
+            "title": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+            "description": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+            "tags": "",
+            "preview_url": "",
+            "download_url": "",
+            "source_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+            "duration": 19.633333,
+            "width": 1080,
+            "height": 1920,
+            "orientation": "vertical",
+            "author": "Surya Selvi",
+            "creator": {
+              "name": "Surya Selvi"
+            },
+            "licence": "Pexels License",
+            "license_info": {
+              "name": "Pexels License",
+              "url": "https://www.pexels.com/license/"
+            },
+            "attribution_requirements": {
+              "text": "Creator information supplied in sources.csv",
+              "creator": "Surya Selvi"
+            },
+            "visual_verification_status": "verified",
+            "quality_score": 93,
+            "acceptance_reason": [
+              "visually_reviewed_above_threshold"
+            ],
+            "rejection_reason": null,
+            "ai_flag": null,
+            "watermarked": null,
+            "prior_reels": [],
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_03.mp4",
+            "md5": "01c7b933c4ab567dae4a73abd875a1c2",
+            "sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+            "source_provider": "pexels",
+            "provenance_complete": true,
+            "codec": "h264",
+            "stream_index": 0
+          },
+          "search_provider": "manual",
+          "status": "APPROVED",
+          "source_options": {
+            "in_point": 0.15,
+            "speed": 1.0,
+            "crop": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "evidence_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\evidence.json",
+          "review_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\review.json",
+          "evaluation": {
+            "candidate_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+            "source_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+            "shot_id": "S03",
+            "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+            "candidate": {
+              "candidate_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+              "source_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+              "provider": "manual",
+              "footage_id": "01c7b933c4ab567dae4a73abd875a1c2",
+              "title": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+              "description": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+              "tags": "",
+              "preview_url": "",
+              "download_url": "",
+              "source_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+              "duration": 19.633333,
+              "width": 1080,
+              "height": 1920,
+              "orientation": "vertical",
+              "author": "Surya Selvi",
+              "creator": {
+                "name": "Surya Selvi"
+              },
+              "licence": "Pexels License",
+              "license_info": {
+                "name": "Pexels License",
+                "url": "https://www.pexels.com/license/"
+              },
+              "attribution_requirements": {
+                "text": "Creator information supplied in sources.csv",
+                "creator": "Surya Selvi"
+              },
+              "visual_verification_status": "verified",
+              "quality_score": 93,
+              "acceptance_reason": [
+                "visually_reviewed_above_threshold"
+              ],
+              "rejection_reason": null,
+              "ai_flag": null,
+              "watermarked": null,
+              "prior_reels": [],
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_03.mp4",
+              "md5": "01c7b933c4ab567dae4a73abd875a1c2",
+              "sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+              "source_provider": "pexels",
+              "provenance_complete": true,
+              "codec": "h264",
+              "stream_index": 0
+            },
+            "metadata": {
+              "status": "eligible_unverified",
+              "reasons": [],
+              "warnings": [
+                "authenticity_unknown; visual_review_required"
+              ],
+              "crop_width": 1080.0,
+              "query_matches": [
+                "cafe",
+                "mumbai",
+                "rain"
+              ],
+              "personal_context": [
+                "table"
+              ],
+              "retrieval_priority": 15.0,
+              "visual_score": null
+            },
+            "score": 93,
+            "status": "eligible_for_selection",
+            "reasons": [
+              "visually_reviewed_above_threshold"
+            ],
+            "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+            "threshold": 80,
+            "evidence": {
+              "schema_version": 1,
+              "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_03.mp4",
+              "clip_sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+              "shot_id": "S03",
+              "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+              "source_info": {
+                "width": 1080,
+                "height": 1920,
+                "duration": 19.633333,
+                "codec": "h264",
+                "stream_index": 0
+              },
+              "in_point": 0.15,
+              "speed": 1.0,
+              "crop": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "required_duration": 6.2,
+              "native_crop_width": 1080.0,
+              "frames": [
+                {
+                  "id": "00_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\00_context.jpg",
+                  "sha256": "2035d4546e505d72f5976298ca03de3c7ba2ed4e0a0e28c3176b2a4f72725410",
+                  "time": 0.19
+                },
+                {
+                  "id": "00_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\00_crop.jpg",
+                  "sha256": "2035d4546e505d72f5976298ca03de3c7ba2ed4e0a0e28c3176b2a4f72725410",
+                  "time": 0.19
+                },
+                {
+                  "id": "01_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\01_context.jpg",
+                  "sha256": "f4b9799a54ca20b58a319e2259e32406c8fae226a15f5e81a79bc55f8a8ea33a",
+                  "time": 1.7175
+                },
+                {
+                  "id": "01_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\01_crop.jpg",
+                  "sha256": "f4b9799a54ca20b58a319e2259e32406c8fae226a15f5e81a79bc55f8a8ea33a",
+                  "time": 1.7175
+                },
+                {
+                  "id": "02_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\02_context.jpg",
+                  "sha256": "cc80a2978b5d21ec05217e1e56be2b7ae993e2d23d085b5c20a90d0de8bdb438",
+                  "time": 3.245
+                },
+                {
+                  "id": "02_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\02_crop.jpg",
+                  "sha256": "cc80a2978b5d21ec05217e1e56be2b7ae993e2d23d085b5c20a90d0de8bdb438",
+                  "time": 3.245
+                },
+                {
+                  "id": "03_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\03_context.jpg",
+                  "sha256": "fc5cb7e379ca198f6df505db016d360ba1e496037d7f57238427ba0f6643a72a",
+                  "time": 4.7725
+                },
+                {
+                  "id": "03_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\03_crop.jpg",
+                  "sha256": "fc5cb7e379ca198f6df505db016d360ba1e496037d7f57238427ba0f6643a72a",
+                  "time": 4.7725
+                },
+                {
+                  "id": "04_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\04_context.jpg",
+                  "sha256": "d8c44a09adb7c16f2f05901708d97e70b5b3e1bbe8ea743db265c2d2e9d9e411",
+                  "time": 6.3
+                },
+                {
+                  "id": "04_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\04_crop.jpg",
+                  "sha256": "d8c44a09adb7c16f2f05901708d97e70b5b3e1bbe8ea743db265c2d2e9d9e411",
+                  "time": 6.3
+                }
+              ],
+              "motion_sheet": {
+                "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\motion.jpg",
+                "sha256": "ec1584c0ed4e3306f7e7fef45d9ec13197139e30df94cdf0d5f018449b6e4bf9",
+                "sampling": "3 bursts x 6 ordered frames; not full video playback"
+              },
+              "frame_sheet": {
+                "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\frames.jpg",
+                "sha256": "980d6acba38d2dde6a6ca7d0c2464ad7391aaf714919cb3eb2c85be3116466fd"
+              },
+              "statistics": {
+                "luminance": 0.1715,
+                "temperature": 0.0598,
+                "clipped_white_fraction": 0.0,
+                "lyric_region_contrast": 0.1173,
+                "lyric_edge_density": 0.1944,
+                "sampled_motion_difference": 0.0047
+              },
+              "warnings": [
+                "Busy proposed lyric region; inspect readability"
+              ],
+              "status": "unverified",
+              "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+              "evidence_id": "4d11db3af1ae45a60a77e8791c94aff8472debca45ab5c6d29f593db4b2d6fde"
+            },
+            "review": {
+              "evidence_id": "4d11db3af1ae45a60a77e8791c94aff8472debca45ab5c6d29f593db4b2d6fde",
+              "clip_sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+              "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+              "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+              "method": "vision_agent_frames",
+              "inspected_frames": [
+                "00_context",
+                "00_crop",
+                "01_context",
+                "01_crop",
+                "02_context",
+                "02_crop",
+                "03_context",
+                "03_crop",
+                "04_context",
+                "04_crop"
+              ],
+              "motion_inspected": true,
+              "confidence": "medium",
+              "authenticity": "real_world",
+              "violations": [],
+              "checks": {
+                "natural_lighting": true,
+                "plausible_objects_scale": true,
+                "no_synthetic_signs": true,
+                "no_space_fantasy": true,
+                "no_drone_timelapse": true,
+                "no_polished_commercial_look": true,
+                "no_embedded_text_logos": true,
+                "gentle_motion": true,
+                "scene_emotion_relevant": true,
+                "crop_preserves_subject": true,
+                "lyric_space_usable": true
+              },
+              "scores": {
+                "authenticity": 33,
+                "reference_similarity": 23,
+                "emotional_relevance": 14,
+                "composition": 14,
+                "framing_motion": 9
+              },
+              "observations": {
+                "authenticity": "Crockery, window grid, wet street and scooter remain solid while real umbrellas/pedestrians pass.",
+                "reference_similarity": "Casual seated table viewpoint inside an ordinary cafe, with weather/street context.",
+                "emotional_relevance": "Rain seen from indoors evokes opening old memories during Beete dinon.",
+                "composition": "Fine white Urdu/red Roman over darker window scene; no source crop, no band. Real-world storefront writing is part of the filmed street, not an embedded caption or watermark.",
+                "framing_motion": "Five full/crop pairs and eighteen motion samples: small real people/umbrella changes outside; mostly steady framing. No camera-shake simulation."
+              },
+              "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+            },
+            "scores": {
+              "authenticity": 33,
+              "reference_similarity": 23,
+              "emotional_relevance": 14,
+              "composition": 14,
+              "framing_motion": 9
+            }
+          },
+          "reasons": [
+            "visually_reviewed_above_threshold"
+          ]
+        }
+      },
+      "selected": {
+        "candidate_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+        "source_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+        "shot_id": "S03",
+        "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+        "candidate": {
+          "candidate_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+          "source_id": "manual:01c7b933c4ab567dae4a73abd875a1c2",
+          "provider": "manual",
+          "footage_id": "01c7b933c4ab567dae4a73abd875a1c2",
+          "title": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+          "description": "Rain outside a Mumbai cafe, viewed from an ordinary table inside",
+          "tags": "",
+          "preview_url": "",
+          "download_url": "",
+          "source_url": "https://www.pexels.com/video/cozy-cafe-window-view-with-rain-in-mumbai-33741230/",
+          "duration": 19.633333,
+          "width": 1080,
+          "height": 1920,
+          "orientation": "vertical",
+          "author": "Surya Selvi",
+          "creator": {
+            "name": "Surya Selvi"
+          },
+          "licence": "Pexels License",
+          "license_info": {
+            "name": "Pexels License",
+            "url": "https://www.pexels.com/license/"
+          },
+          "attribution_requirements": {
+            "text": "Creator information supplied in sources.csv",
+            "creator": "Surya Selvi"
+          },
+          "visual_verification_status": "verified",
+          "quality_score": 93,
+          "acceptance_reason": [
+            "visually_reviewed_above_threshold"
+          ],
+          "rejection_reason": null,
+          "ai_flag": null,
+          "watermarked": null,
+          "prior_reels": [],
+          "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_03.mp4",
+          "md5": "01c7b933c4ab567dae4a73abd875a1c2",
+          "sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+          "source_provider": "pexels",
+          "provenance_complete": true,
+          "codec": "h264",
+          "stream_index": 0
+        },
+        "metadata": {
+          "status": "eligible_unverified",
+          "reasons": [],
+          "warnings": [
+            "authenticity_unknown; visual_review_required"
+          ],
+          "crop_width": 1080.0,
+          "query_matches": [
+            "cafe",
+            "mumbai",
+            "rain"
+          ],
+          "personal_context": [
+            "table"
+          ],
+          "retrieval_priority": 15.0,
+          "visual_score": null
+        },
+        "score": 93,
+        "status": "eligible_for_selection",
+        "reasons": [
+          "visually_reviewed_above_threshold"
+        ],
+        "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+        "threshold": 80,
+        "evidence": {
+          "schema_version": 1,
+          "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_03.mp4",
+          "clip_sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+          "shot_id": "S03",
+          "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+          "source_info": {
+            "width": 1080,
+            "height": 1920,
+            "duration": 19.633333,
+            "codec": "h264",
+            "stream_index": 0
+          },
+          "in_point": 0.15,
+          "speed": 1.0,
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "required_duration": 6.2,
+          "native_crop_width": 1080.0,
+          "frames": [
+            {
+              "id": "00_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\00_context.jpg",
+              "sha256": "2035d4546e505d72f5976298ca03de3c7ba2ed4e0a0e28c3176b2a4f72725410",
+              "time": 0.19
+            },
+            {
+              "id": "00_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\00_crop.jpg",
+              "sha256": "2035d4546e505d72f5976298ca03de3c7ba2ed4e0a0e28c3176b2a4f72725410",
+              "time": 0.19
+            },
+            {
+              "id": "01_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\01_context.jpg",
+              "sha256": "f4b9799a54ca20b58a319e2259e32406c8fae226a15f5e81a79bc55f8a8ea33a",
+              "time": 1.7175
+            },
+            {
+              "id": "01_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\01_crop.jpg",
+              "sha256": "f4b9799a54ca20b58a319e2259e32406c8fae226a15f5e81a79bc55f8a8ea33a",
+              "time": 1.7175
+            },
+            {
+              "id": "02_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\02_context.jpg",
+              "sha256": "cc80a2978b5d21ec05217e1e56be2b7ae993e2d23d085b5c20a90d0de8bdb438",
+              "time": 3.245
+            },
+            {
+              "id": "02_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\02_crop.jpg",
+              "sha256": "cc80a2978b5d21ec05217e1e56be2b7ae993e2d23d085b5c20a90d0de8bdb438",
+              "time": 3.245
+            },
+            {
+              "id": "03_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\03_context.jpg",
+              "sha256": "fc5cb7e379ca198f6df505db016d360ba1e496037d7f57238427ba0f6643a72a",
+              "time": 4.7725
+            },
+            {
+              "id": "03_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\03_crop.jpg",
+              "sha256": "fc5cb7e379ca198f6df505db016d360ba1e496037d7f57238427ba0f6643a72a",
+              "time": 4.7725
+            },
+            {
+              "id": "04_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\04_context.jpg",
+              "sha256": "d8c44a09adb7c16f2f05901708d97e70b5b3e1bbe8ea743db265c2d2e9d9e411",
+              "time": 6.3
+            },
+            {
+              "id": "04_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\04_crop.jpg",
+              "sha256": "d8c44a09adb7c16f2f05901708d97e70b5b3e1bbe8ea743db265c2d2e9d9e411",
+              "time": 6.3
+            }
+          ],
+          "motion_sheet": {
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\motion.jpg",
+            "sha256": "ec1584c0ed4e3306f7e7fef45d9ec13197139e30df94cdf0d5f018449b6e4bf9",
+            "sampling": "3 bursts x 6 ordered frames; not full video playback"
+          },
+          "frame_sheet": {
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S03\\manual_01c7b933c4ab567dae4a73abd875a1c2\\frames.jpg",
+            "sha256": "980d6acba38d2dde6a6ca7d0c2464ad7391aaf714919cb3eb2c85be3116466fd"
+          },
+          "statistics": {
+            "luminance": 0.1715,
+            "temperature": 0.0598,
+            "clipped_white_fraction": 0.0,
+            "lyric_region_contrast": 0.1173,
+            "lyric_edge_density": 0.1944,
+            "sampled_motion_difference": 0.0047
+          },
+          "warnings": [
+            "Busy proposed lyric region; inspect readability"
+          ],
+          "status": "unverified",
+          "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+          "evidence_id": "4d11db3af1ae45a60a77e8791c94aff8472debca45ab5c6d29f593db4b2d6fde"
+        },
+        "review": {
+          "evidence_id": "4d11db3af1ae45a60a77e8791c94aff8472debca45ab5c6d29f593db4b2d6fde",
+          "clip_sha256": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+          "shot_fingerprint": "a0c4a30510648a472142a564c769b113d51b2a638088ea9639279fa12f15b5e6",
+          "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+          "method": "vision_agent_frames",
+          "inspected_frames": [
+            "00_context",
+            "00_crop",
+            "01_context",
+            "01_crop",
+            "02_context",
+            "02_crop",
+            "03_context",
+            "03_crop",
+            "04_context",
+            "04_crop"
+          ],
+          "motion_inspected": true,
+          "confidence": "medium",
+          "authenticity": "real_world",
+          "violations": [],
+          "checks": {
+            "natural_lighting": true,
+            "plausible_objects_scale": true,
+            "no_synthetic_signs": true,
+            "no_space_fantasy": true,
+            "no_drone_timelapse": true,
+            "no_polished_commercial_look": true,
+            "no_embedded_text_logos": true,
+            "gentle_motion": true,
+            "scene_emotion_relevant": true,
+            "crop_preserves_subject": true,
+            "lyric_space_usable": true
+          },
+          "scores": {
+            "authenticity": 33,
+            "reference_similarity": 23,
+            "emotional_relevance": 14,
+            "composition": 14,
+            "framing_motion": 9
+          },
+          "observations": {
+            "authenticity": "Crockery, window grid, wet street and scooter remain solid while real umbrellas/pedestrians pass.",
+            "reference_similarity": "Casual seated table viewpoint inside an ordinary cafe, with weather/street context.",
+            "emotional_relevance": "Rain seen from indoors evokes opening old memories during Beete dinon.",
+            "composition": "Fine white Urdu/red Roman over darker window scene; no source crop, no band. Real-world storefront writing is part of the filmed street, not an embedded caption or watermark.",
+            "framing_motion": "Five full/crop pairs and eighteen motion samples: small real people/umbrella changes outside; mostly steady framing. No camera-shake simulation."
+          },
+          "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+        },
+        "scores": {
+          "authenticity": 33,
+          "reference_similarity": 23,
+          "emotional_relevance": 14,
+          "composition": 14,
+          "framing_motion": 9
+        }
+      },
+      "library_audit_verified": "96cc457de955a96852da7b3f2dbe69c9f5b402ec3b9fa9d3f6ac10b1ec945bbb",
+      "manual_selection_reason": "User downloaded the exact website-shortlisted four sources after saved library/provider searches; existing provider-search audits retained. Do not reselect.",
+      "approved_library_checked": true
+    },
+    "S04": {
+      "status": "APPROVED",
+      "provider_index": 2,
+      "attempts": {
+        "pixabay": [],
+        "coverr": []
+      },
+      "candidates": {
+        "manual:6f82a8ca4f91929e41364616530ac0ab": {
+          "candidate": {
+            "candidate_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+            "source_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+            "provider": "manual",
+            "footage_id": "6f82a8ca4f91929e41364616530ac0ab",
+            "title": "Chai being poured at an Indian street stall",
+            "description": "Chai being poured at an Indian street stall",
+            "tags": "",
+            "preview_url": "",
+            "download_url": "",
+            "source_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/",
+            "duration": 21.6,
+            "width": 1080,
+            "height": 1920,
+            "orientation": "vertical",
+            "author": "",
+            "creator": {
+              "name": ""
+            },
+            "licence": "Pexels License",
+            "license_info": {
+              "name": "Pexels License",
+              "url": "https://www.pexels.com/license/"
+            },
+            "attribution_requirements": {
+              "text": "Creator information supplied in sources.csv",
+              "creator": ""
+            },
+            "visual_verification_status": "verified",
+            "quality_score": 93,
+            "acceptance_reason": [
+              "visually_reviewed_above_threshold"
+            ],
+            "rejection_reason": null,
+            "ai_flag": null,
+            "watermarked": null,
+            "prior_reels": [],
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_04.mp4",
+            "md5": "6f82a8ca4f91929e41364616530ac0ab",
+            "sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+            "source_provider": "pexels",
+            "provenance_complete": true,
+            "codec": "h264",
+            "stream_index": 0
+          },
+          "search_provider": "manual",
+          "status": "APPROVED",
+          "source_options": {
+            "in_point": 0.15,
+            "speed": 1.0,
+            "crop": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "evidence_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\evidence.json",
+          "review_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\review.json",
+          "evaluation": {
+            "candidate_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+            "source_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+            "shot_id": "S04",
+            "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+            "candidate": {
+              "candidate_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+              "source_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+              "provider": "manual",
+              "footage_id": "6f82a8ca4f91929e41364616530ac0ab",
+              "title": "Chai being poured at an Indian street stall",
+              "description": "Chai being poured at an Indian street stall",
+              "tags": "",
+              "preview_url": "",
+              "download_url": "",
+              "source_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/",
+              "duration": 21.6,
+              "width": 1080,
+              "height": 1920,
+              "orientation": "vertical",
+              "author": "",
+              "creator": {
+                "name": ""
+              },
+              "licence": "Pexels License",
+              "license_info": {
+                "name": "Pexels License",
+                "url": "https://www.pexels.com/license/"
+              },
+              "attribution_requirements": {
+                "text": "Creator information supplied in sources.csv",
+                "creator": ""
+              },
+              "visual_verification_status": "verified",
+              "quality_score": 93,
+              "acceptance_reason": [
+                "visually_reviewed_above_threshold"
+              ],
+              "rejection_reason": null,
+              "ai_flag": null,
+              "watermarked": null,
+              "prior_reels": [],
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_04.mp4",
+              "md5": "6f82a8ca4f91929e41364616530ac0ab",
+              "sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+              "source_provider": "pexels",
+              "provenance_complete": true,
+              "codec": "h264",
+              "stream_index": 0
+            },
+            "metadata": {
+              "status": "eligible_unverified",
+              "reasons": [],
+              "warnings": [
+                "authenticity_unknown; visual_review_required"
+              ],
+              "crop_width": 1080.0,
+              "query_matches": [
+                "chai",
+                "indian",
+                "stall",
+                "street"
+              ],
+              "personal_context": [
+                "street"
+              ],
+              "retrieval_priority": 19.0,
+              "visual_score": null
+            },
+            "score": 93,
+            "status": "eligible_for_selection",
+            "reasons": [
+              "visually_reviewed_above_threshold"
+            ],
+            "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+            "threshold": 80,
+            "evidence": {
+              "schema_version": 1,
+              "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_04.mp4",
+              "clip_sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+              "shot_id": "S04",
+              "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+              "source_info": {
+                "width": 1080,
+                "height": 1920,
+                "duration": 21.6,
+                "codec": "h264",
+                "stream_index": 0
+              },
+              "in_point": 0.15,
+              "speed": 1.0,
+              "crop": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "required_duration": 5.671701,
+              "native_crop_width": 1080.0,
+              "frames": [
+                {
+                  "id": "00_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\00_context.jpg",
+                  "sha256": "d0267b0de84ef1687835c883787a209f25f23c667144a960d51fe2a1e212520e",
+                  "time": 0.19
+                },
+                {
+                  "id": "00_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\00_crop.jpg",
+                  "sha256": "d0267b0de84ef1687835c883787a209f25f23c667144a960d51fe2a1e212520e",
+                  "time": 0.19
+                },
+                {
+                  "id": "01_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\01_context.jpg",
+                  "sha256": "0d8eb67c95a32de76a5119b3f087506c53433c319a724b49a3d02fdaea78a1fc",
+                  "time": 1.585425
+                },
+                {
+                  "id": "01_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\01_crop.jpg",
+                  "sha256": "0d8eb67c95a32de76a5119b3f087506c53433c319a724b49a3d02fdaea78a1fc",
+                  "time": 1.585425
+                },
+                {
+                  "id": "02_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\02_context.jpg",
+                  "sha256": "6842f29dccb0dc20654c587b1a28e3d29d36be6f2832bf956194e3d0c1ca2692",
+                  "time": 2.98085
+                },
+                {
+                  "id": "02_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\02_crop.jpg",
+                  "sha256": "6842f29dccb0dc20654c587b1a28e3d29d36be6f2832bf956194e3d0c1ca2692",
+                  "time": 2.98085
+                },
+                {
+                  "id": "03_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\03_context.jpg",
+                  "sha256": "725c99c65c6f72b2244fa63913ed137f79e6690a4b2154ee20a86ccff092be6e",
+                  "time": 4.376276
+                },
+                {
+                  "id": "03_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\03_crop.jpg",
+                  "sha256": "725c99c65c6f72b2244fa63913ed137f79e6690a4b2154ee20a86ccff092be6e",
+                  "time": 4.376276
+                },
+                {
+                  "id": "04_context",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\04_context.jpg",
+                  "sha256": "6bd898ee59f74b2aa8fd665806552ab5321aa5a5b3aabb41bc5296294fb2d8e8",
+                  "time": 5.771701
+                },
+                {
+                  "id": "04_crop",
+                  "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\04_crop.jpg",
+                  "sha256": "6bd898ee59f74b2aa8fd665806552ab5321aa5a5b3aabb41bc5296294fb2d8e8",
+                  "time": 5.771701
+                }
+              ],
+              "motion_sheet": {
+                "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\motion.jpg",
+                "sha256": "b1797881eb7410bb157376a61c08646920126c5c01fc991032c4a2b1b2462a31",
+                "sampling": "3 bursts x 6 ordered frames; not full video playback"
+              },
+              "frame_sheet": {
+                "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\frames.jpg",
+                "sha256": "732b1988779d235189657db15eb2835feabbd4b56b8791135443eebfb59b1304"
+              },
+              "statistics": {
+                "luminance": 0.1652,
+                "temperature": 0.1128,
+                "clipped_white_fraction": 0.0038,
+                "lyric_region_contrast": 0.0958,
+                "lyric_edge_density": 0.064,
+                "sampled_motion_difference": 0.0653
+              },
+              "warnings": [],
+              "status": "unverified",
+              "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+              "evidence_id": "adfcb0c74db953442d412eeb65bb5c61026576677c4f4ca00cc9fb2efcfa4729"
+            },
+            "review": {
+              "evidence_id": "adfcb0c74db953442d412eeb65bb5c61026576677c4f4ca00cc9fb2efcfa4729",
+              "clip_sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+              "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+              "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+              "method": "vision_agent_frames",
+              "inspected_frames": [
+                "00_context",
+                "00_crop",
+                "01_context",
+                "01_crop",
+                "02_context",
+                "02_crop",
+                "03_context",
+                "03_crop",
+                "04_context",
+                "04_crop"
+              ],
+              "motion_inspected": true,
+              "confidence": "medium",
+              "authenticity": "real_world",
+              "violations": [],
+              "checks": {
+                "natural_lighting": true,
+                "plausible_objects_scale": true,
+                "no_synthetic_signs": true,
+                "no_space_fantasy": true,
+                "no_drone_timelapse": true,
+                "no_polished_commercial_look": true,
+                "no_embedded_text_logos": true,
+                "gentle_motion": true,
+                "scene_emotion_relevant": true,
+                "crop_preserves_subject": true,
+                "lyric_space_usable": true
+              },
+              "scores": {
+                "authenticity": 33,
+                "reference_similarity": 23,
+                "emotional_relevance": 14,
+                "composition": 14,
+                "framing_motion": 9
+              },
+              "observations": {
+                "authenticity": "Hands lift and squeeze a cloth tea filter over a metal pot; tea stream and steam behave naturally.",
+                "reference_similarity": "Available-light chai stall with working counter and ordinary patrons.",
+                "emotional_relevance": "Warm chai preparation closes the sequence with a familiar remembered moment.",
+                "composition": "Red Roman and white Urdu remain separated from watermark at1470. Text crosses central action but leaves pot, pouring stream and hand gestures visible above/below.",
+                "framing_motion": "Continuous coherent lifting, pouring and squeezing in native100fps file played at its actual timebase, speed1. No invented slow-motion or acceleration."
+              },
+              "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+            },
+            "scores": {
+              "authenticity": 33,
+              "reference_similarity": 23,
+              "emotional_relevance": 14,
+              "composition": 14,
+              "framing_motion": 9
+            }
+          },
+          "reasons": [
+            "visually_reviewed_above_threshold"
+          ]
+        }
+      },
+      "selected": {
+        "candidate_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+        "source_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+        "shot_id": "S04",
+        "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+        "candidate": {
+          "candidate_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+          "source_id": "manual:6f82a8ca4f91929e41364616530ac0ab",
+          "provider": "manual",
+          "footage_id": "6f82a8ca4f91929e41364616530ac0ab",
+          "title": "Chai being poured at an Indian street stall",
+          "description": "Chai being poured at an Indian street stall",
+          "tags": "",
+          "preview_url": "",
+          "download_url": "",
+          "source_url": "https://www.pexels.com/video/traditional-street-tea-preparation-in-india-40764758/",
+          "duration": 21.6,
+          "width": 1080,
+          "height": 1920,
+          "orientation": "vertical",
+          "author": "",
+          "creator": {
+            "name": ""
+          },
+          "licence": "Pexels License",
+          "license_info": {
+            "name": "Pexels License",
+            "url": "https://www.pexels.com/license/"
+          },
+          "attribution_requirements": {
+            "text": "Creator information supplied in sources.csv",
+            "creator": ""
+          },
+          "visual_verification_status": "verified",
+          "quality_score": 93,
+          "acceptance_reason": [
+            "visually_reviewed_above_threshold"
+          ],
+          "rejection_reason": null,
+          "ai_flag": null,
+          "watermarked": null,
+          "prior_reels": [],
+          "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_04.mp4",
+          "md5": "6f82a8ca4f91929e41364616530ac0ab",
+          "sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+          "source_provider": "pexels",
+          "provenance_complete": true,
+          "codec": "h264",
+          "stream_index": 0
+        },
+        "metadata": {
+          "status": "eligible_unverified",
+          "reasons": [],
+          "warnings": [
+            "authenticity_unknown; visual_review_required"
+          ],
+          "crop_width": 1080.0,
+          "query_matches": [
+            "chai",
+            "indian",
+            "stall",
+            "street"
+          ],
+          "personal_context": [
+            "street"
+          ],
+          "retrieval_priority": 19.0,
+          "visual_score": null
+        },
+        "score": 93,
+        "status": "eligible_for_selection",
+        "reasons": [
+          "visually_reviewed_above_threshold"
+        ],
+        "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+        "threshold": 80,
+        "evidence": {
+          "schema_version": 1,
+          "clip_path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\manual\\shot_04.mp4",
+          "clip_sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+          "shot_id": "S04",
+          "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+          "source_info": {
+            "width": 1080,
+            "height": 1920,
+            "duration": 21.6,
+            "codec": "h264",
+            "stream_index": 0
+          },
+          "in_point": 0.15,
+          "speed": 1.0,
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "required_duration": 5.671701,
+          "native_crop_width": 1080.0,
+          "frames": [
+            {
+              "id": "00_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\00_context.jpg",
+              "sha256": "d0267b0de84ef1687835c883787a209f25f23c667144a960d51fe2a1e212520e",
+              "time": 0.19
+            },
+            {
+              "id": "00_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\00_crop.jpg",
+              "sha256": "d0267b0de84ef1687835c883787a209f25f23c667144a960d51fe2a1e212520e",
+              "time": 0.19
+            },
+            {
+              "id": "01_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\01_context.jpg",
+              "sha256": "0d8eb67c95a32de76a5119b3f087506c53433c319a724b49a3d02fdaea78a1fc",
+              "time": 1.585425
+            },
+            {
+              "id": "01_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\01_crop.jpg",
+              "sha256": "0d8eb67c95a32de76a5119b3f087506c53433c319a724b49a3d02fdaea78a1fc",
+              "time": 1.585425
+            },
+            {
+              "id": "02_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\02_context.jpg",
+              "sha256": "6842f29dccb0dc20654c587b1a28e3d29d36be6f2832bf956194e3d0c1ca2692",
+              "time": 2.98085
+            },
+            {
+              "id": "02_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\02_crop.jpg",
+              "sha256": "6842f29dccb0dc20654c587b1a28e3d29d36be6f2832bf956194e3d0c1ca2692",
+              "time": 2.98085
+            },
+            {
+              "id": "03_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\03_context.jpg",
+              "sha256": "725c99c65c6f72b2244fa63913ed137f79e6690a4b2154ee20a86ccff092be6e",
+              "time": 4.376276
+            },
+            {
+              "id": "03_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\03_crop.jpg",
+              "sha256": "725c99c65c6f72b2244fa63913ed137f79e6690a4b2154ee20a86ccff092be6e",
+              "time": 4.376276
+            },
+            {
+              "id": "04_context",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\04_context.jpg",
+              "sha256": "6bd898ee59f74b2aa8fd665806552ab5321aa5a5b3aabb41bc5296294fb2d8e8",
+              "time": 5.771701
+            },
+            {
+              "id": "04_crop",
+              "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\04_crop.jpg",
+              "sha256": "6bd898ee59f74b2aa8fd665806552ab5321aa5a5b3aabb41bc5296294fb2d8e8",
+              "time": 5.771701
+            }
+          ],
+          "motion_sheet": {
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\motion.jpg",
+            "sha256": "b1797881eb7410bb157376a61c08646920126c5c01fc991032c4a2b1b2462a31",
+            "sampling": "3 bursts x 6 ordered frames; not full video playback"
+          },
+          "frame_sheet": {
+            "path": "C:\\footage-reels\\input\\NewSong_Everyday_DfTX4\\footage\\reviews\\S04\\manual_6f82a8ca4f91929e41364616530ac0ab\\frames.jpg",
+            "sha256": "732b1988779d235189657db15eb2835feabbd4b56b8791135443eebfb59b1304"
+          },
+          "statistics": {
+            "luminance": 0.1652,
+            "temperature": 0.1128,
+            "clipped_white_fraction": 0.0038,
+            "lyric_region_contrast": 0.0958,
+            "lyric_edge_density": 0.064,
+            "sampled_motion_difference": 0.0653
+          },
+          "warnings": [],
+          "status": "unverified",
+          "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+          "evidence_id": "adfcb0c74db953442d412eeb65bb5c61026576677c4f4ca00cc9fb2efcfa4729"
+        },
+        "review": {
+          "evidence_id": "adfcb0c74db953442d412eeb65bb5c61026576677c4f4ca00cc9fb2efcfa4729",
+          "clip_sha256": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f",
+          "shot_fingerprint": "f0b3e95d63a70099ddca4e47b49dfbff7c5b4eb100b74a1cfb5426b402cdb141",
+          "reviewer": "Codex actual five source/crop pairs, eighteen ordered motion samples and composed phone-size lyric stills",
+          "method": "vision_agent_frames",
+          "inspected_frames": [
+            "00_context",
+            "00_crop",
+            "01_context",
+            "01_crop",
+            "02_context",
+            "02_crop",
+            "03_context",
+            "03_crop",
+            "04_context",
+            "04_crop"
+          ],
+          "motion_inspected": true,
+          "confidence": "medium",
+          "authenticity": "real_world",
+          "violations": [],
+          "checks": {
+            "natural_lighting": true,
+            "plausible_objects_scale": true,
+            "no_synthetic_signs": true,
+            "no_space_fantasy": true,
+            "no_drone_timelapse": true,
+            "no_polished_commercial_look": true,
+            "no_embedded_text_logos": true,
+            "gentle_motion": true,
+            "scene_emotion_relevant": true,
+            "crop_preserves_subject": true,
+            "lyric_space_usable": true
+          },
+          "scores": {
+            "authenticity": 33,
+            "reference_similarity": 23,
+            "emotional_relevance": 14,
+            "composition": 14,
+            "framing_motion": 9
+          },
+          "observations": {
+            "authenticity": "Hands lift and squeeze a cloth tea filter over a metal pot; tea stream and steam behave naturally.",
+            "reference_similarity": "Available-light chai stall with working counter and ordinary patrons.",
+            "emotional_relevance": "Warm chai preparation closes the sequence with a familiar remembered moment.",
+            "composition": "Red Roman and white Urdu remain separated from watermark at1470. Text crosses central action but leaves pot, pouring stream and hand gestures visible above/below.",
+            "framing_motion": "Continuous coherent lifting, pouring and squeezing in native100fps file played at its actual timebase, speed1. No invented slow-motion or acceleration."
+          },
+          "notes": "Actual sampled source evidence and phone previews inspected. Natural scene signage is not an added caption/logo. No recording-device claim or exhaustive authenticity certification. Full audio unchanged; user authorized native portrait choices and local red typography override."
+        },
+        "scores": {
+          "authenticity": 33,
+          "reference_similarity": 23,
+          "emotional_relevance": 14,
+          "composition": 14,
+          "framing_motion": 9
+        }
+      },
+      "library_audit_verified": "31dfa9b14de05391c2980846956cba7e7bc24f5d36238168174b3a36f39199fa",
+      "manual_selection_reason": "User downloaded the exact website-shortlisted four sources after saved library/provider searches; existing provider-search audits retained. Do not reselect.",
+      "approved_library_checked": true
+    }
+  },
+  "source_mix": {
+    "version": 1,
+    "max_library_shots": 3,
+    "library_shot_ids": [],
+    "initial_library": {
+      "source_id": [
+        "manual:00b3d08f7a24f36ed21b2badfba3e4bd",
+        "manual:225b48a6606b01ebf30575bb983ddc1b",
+        "manual:2e6058d40379eef6af5ea4d3725c112d",
+        "manual:526b3e16537cd25bbd4d9ed65616d783",
+        "manual:5c3f78c356b5c06dfea7b7cb301f5f20",
+        "manual:6efd4be93280a2c1f0beb383ec129674",
+        "manual:8697b87284790788e36c9a1a2424723d",
+        "manual:9e70358702605cfc6bac316c922222e5",
+        "manual:ba1ee9bfe8bdf66fc88254f8c11d47bb",
+        "manual:c0c1df1a62db64269b6222772e9d2190",
+        "manual:c8e9411c0b528a82313b74da1f47d48c",
+        "manual:e0d0572f5b644281dffa35f82a2934aa",
+        "md5:43e1204b523e5615ec345ddd8b87999d",
+        "pexels:10531277",
+        "pexels:11964603",
+        "pexels:13378736",
+        "pexels:14218010",
+        "pexels:14436328",
+        "pexels:14590791",
+        "pexels:14713587",
+        "pexels:14744463",
+        "pexels:15023424",
+        "pexels:15232112",
+        "pexels:16068362",
+        "pexels:16516145",
+        "pexels:16594582",
+        "pexels:16716509",
+        "pexels:16854451",
+        "pexels:17286211",
+        "pexels:17888695",
+        "pexels:18014589",
+        "pexels:19072635",
+        "pexels:19193293",
+        "pexels:19765526",
+        "pexels:34568268",
+        "pexels:34748154",
+        "pexels:35625491",
+        "pexels:36354856",
+        "pexels:36688669",
+        "pexels:36744509",
+        "pexels:37410234",
+        "pexels:40715869",
+        "pexels:40818060",
+        "pexels:5765474",
+        "pexels:6316944",
+        "pexels:6353206",
+        "pexels:8035714",
+        "pexels:8195635",
+        "pexels:8195684",
+        "pexels:9354232",
+        "pixabay:107242",
+        "pixabay:110087",
+        "pixabay:110092",
+        "pixabay:111280",
+        "pixabay:111412",
+        "pixabay:112369",
+        "pixabay:11490",
+        "pixabay:115930",
+        "pixabay:119963",
+        "pixabay:119964",
+        "pixabay:120944",
+        "pixabay:122354",
+        "pixabay:126924",
+        "pixabay:128321",
+        "pixabay:131330",
+        "pixabay:131446",
+        "pixabay:132058",
+        "pixabay:134053",
+        "pixabay:134054",
+        "pixabay:134055",
+        "pixabay:134098",
+        "pixabay:134383",
+        "pixabay:135658",
+        "pixabay:137617",
+        "pixabay:137702",
+        "pixabay:140111",
+        "pixabay:143404",
+        "pixabay:143565",
+        "pixabay:14385",
+        "pixabay:144597",
+        "pixabay:14955",
+        "pixabay:149927",
+        "pixabay:153559",
+        "pixabay:153976",
+        "pixabay:154401",
+        "pixabay:156279",
+        "pixabay:157352",
+        "pixabay:158349",
+        "pixabay:159306",
+        "pixabay:161425",
+        "pixabay:16224",
+        "pixabay:163869",
+        "pixabay:164339",
+        "pixabay:167009",
+        "pixabay:168313",
+        "pixabay:169826",
+        "pixabay:17054",
+        "pixabay:172759",
+        "pixabay:175213",
+        "pixabay:176303",
+        "pixabay:177254",
+        "pixabay:179544",
+        "pixabay:18230",
+        "pixabay:182475",
+        "pixabay:184734",
+        "pixabay:188017",
+        "pixabay:188929",
+        "pixabay:189189",
+        "pixabay:189290",
+        "pixabay:189819",
+        "pixabay:190482",
+        "pixabay:190805",
+        "pixabay:192011",
+        "pixabay:19627",
+        "pixabay:197828",
+        "pixabay:200025",
+        "pixabay:202877",
+        "pixabay:204006",
+        "pixabay:204326",
+        "pixabay:205561",
+        "pixabay:205681",
+        "pixabay:209264",
+        "pixabay:21116",
+        "pixabay:21118",
+        "pixabay:21175",
+        "pixabay:212404",
+        "pixabay:212726",
+        "pixabay:213050",
+        "pixabay:215086",
+        "pixabay:215142",
+        "pixabay:215481",
+        "pixabay:216134",
+        "pixabay:216199",
+        "pixabay:216997",
+        "pixabay:217605",
+        "pixabay:217710",
+        "pixabay:217947",
+        "pixabay:218016",
+        "pixabay:220283",
+        "pixabay:220753",
+        "pixabay:221787",
+        "pixabay:222630",
+        "pixabay:223352",
+        "pixabay:223459",
+        "pixabay:223552",
+        "pixabay:223714",
+        "pixabay:22544",
+        "pixabay:225775",
+        "pixabay:22609",
+        "pixabay:227185",
+        "pixabay:227567",
+        "pixabay:227600",
+        "pixabay:227907",
+        "pixabay:228130",
+        "pixabay:228447",
+        "pixabay:232408",
+        "pixabay:232937",
+        "pixabay:233390",
+        "pixabay:233397",
+        "pixabay:233983",
+        "pixabay:235737",
+        "pixabay:239052",
+        "pixabay:24603",
+        "pixabay:250395",
+        "pixabay:254617",
+        "pixabay:254636",
+        "pixabay:257593",
+        "pixabay:260677",
+        "pixabay:263333",
+        "pixabay:26369",
+        "pixabay:264197",
+        "pixabay:264963",
+        "pixabay:275107",
+        "pixabay:276042",
+        "pixabay:280390",
+        "pixabay:281045",
+        "pixabay:282995",
+        "pixabay:283431",
+        "pixabay:284566",
+        "pixabay:284568",
+        "pixabay:28860",
+        "pixabay:28975",
+        "pixabay:293448",
+        "pixabay:296294",
+        "pixabay:305322",
+        "pixabay:308073",
+        "pixabay:309761",
+        "pixabay:309847",
+        "pixabay:317868",
+        "pixabay:325502",
+        "pixabay:326739",
+        "pixabay:329014",
+        "pixabay:336253",
+        "pixabay:338627",
+        "pixabay:34091",
+        "pixabay:343095",
+        "pixabay:34573",
+        "pixabay:345986",
+        "pixabay:348116",
+        "pixabay:348656",
+        "pixabay:35417",
+        "pixabay:355467",
+        "pixabay:359535",
+        "pixabay:361058",
+        "pixabay:364783",
+        "pixabay:367164",
+        "pixabay:367601",
+        "pixabay:370552",
+        "pixabay:371211",
+        "pixabay:375838",
+        "pixabay:37697",
+        "pixabay:38221",
+        "pixabay:387361",
+        "pixabay:388479",
+        "pixabay:390565",
+        "pixabay:43612",
+        "pixabay:43874",
+        "pixabay:43875",
+        "pixabay:44637",
+        "pixabay:45287",
+        "pixabay:45551",
+        "pixabay:47139",
+        "pixabay:47159",
+        "pixabay:51749",
+        "pixabay:51766",
+        "pixabay:53347",
+        "pixabay:56076",
+        "pixabay:57326",
+        "pixabay:57993",
+        "pixabay:59291",
+        "pixabay:63970",
+        "pixabay:64930",
+        "pixabay:66822",
+        "pixabay:68367",
+        "pixabay:71122",
+        "pixabay:73847",
+        "pixabay:80724",
+        "pixabay:846",
+        "pixabay:84910",
+        "pixabay:85791",
+        "pixabay:86625",
+        "pixabay:86746",
+        "pixabay:87252",
+        "pixabay:94680",
+        "pixabay:94978"
+      ],
+      "md5": [
+        "00b3d08f7a24f36ed21b2badfba3e4bd",
+        "01ceb7818657a2ad92360d04586c3dde",
+        "030a49643c1cb6e6b61fd76419b2a211",
+        "036585c6217dc53bbccea499cfad983e",
+        "04d20e1605194e3a8004bfc609a79bee",
+        "04d2b63ca0056d2c871dc665358b01f3",
+        "05cf04e3b0c5396fac11eb6be4343e2e",
+        "07eda72dddc88b47b22e517b43a54595",
+        "0a53291e22b4e194d2f6a892425bd3be",
+        "0acb8af865dffaa82e2db71c2283d304",
+        "0b94996c421c0dfe1e57f69a8dd72490",
+        "0bdb66602d815308ff19d25ac93c00e4",
+        "0c38d4191404d7b46c964219c21e8b81",
+        "0cf33e6c714074507f2f43f014406b99",
+        "0d2b254563553b379eee5cba381eeff0",
+        "0f0bd70972a6e2cb327f7ed3e21228c9",
+        "0fd2a8674a0d2903175dc9ad9e7903a0",
+        "106a2bbdb1fb4a35c8f6f89ea203f4ca",
+        "10b45097f84e7e11e1716fa237675d3b",
+        "1106d084f973ff7724f5df883f641e32",
+        "1167adf1bc4efb652be80df2212b4c04",
+        "1168a8984a3ce8609a239fa5e3252ee9",
+        "12b0c60b22f0835946b49eb372fb92e6",
+        "1309b07469d583c925d4b247790f41d2",
+        "135d0ad50551f85e6a70af5461776ade",
+        "1394879f371b638cbe3dc2e4b681f08d",
+        "14724a94f632f84fd87f9b6463707684",
+        "14c428f7e6c751ad8db2c131dfd4de74",
+        "152d060e09e2af4725eeae226bdd811e",
+        "16ade26414d8169095267b2a8e6689e7",
+        "16dcea4cd114c77b8cb77d24065fac3c",
+        "16e7e3bfddde7eaaa42f26f1a004a78d",
+        "176987742dd204db7561ea2645d29147",
+        "1955bd49159dbece966cb24e675713f4",
+        "1a688cf4174153422476300d01544be2",
+        "1c1df4877d21ddd50e35a3de54926199",
+        "1ece75f0919b8e33ddca0e8ebc9139da",
+        "20a9fe0f40d0be887a29342d23bb2a46",
+        "225b48a6606b01ebf30575bb983ddc1b",
+        "2398f0d7c131b7d528e33562c0cdc2a3",
+        "2606e4525f90bce4c9ccbcec536b0c75",
+        "26b2852d04f56f1e7bcc96bfa973a508",
+        "26e9c2666968f7254c1c88c4efbb565d",
+        "27b8bff208d03e895bb1f7ad5bbc66ef",
+        "27f014ff1318d295aeb0ba0cba3edf77",
+        "2815116257c3d841386fd3b6652e7bf8",
+        "28e02d360890d22f90bfff772bcd69de",
+        "2b069a109c68bb12aa4a61358fd55078",
+        "2e6058d40379eef6af5ea4d3725c112d",
+        "2f5c5095c84780a8c851234da1e9f1df",
+        "305f39940fc96da8034dc844d983a95d",
+        "30d5b73fb884668c2235b317c55564ed",
+        "319c07699e673953753d67f45095699a",
+        "32967beb5d1d2480a837d370cc08264d",
+        "33be024b439e86781646ada6a29c0204",
+        "33ed8a9c246ee725319b82e10fa38505",
+        "354e418d85992a965f6ed718b6432135",
+        "367c1e132844a98f2894a9315548abd1",
+        "3757f7b34dd89c9c4b8335de0035c05b",
+        "37cba2e1961a965f1ecfc5d67b341d40",
+        "3844c710d9d73d2e123843e00363d33c",
+        "388d2d9abc8194d78e768a207d163d73",
+        "3952131a5316c1322857be5d04f7e112",
+        "397d1942832b90d239b369fdeb135f10",
+        "39813a3a99049a5ae2dbce7b2d2b2cf6",
+        "3a3cbee28a4c5a4f2238c8c60875c3cc",
+        "3ad694e53c1c14cbba5e80dc65cb5e19",
+        "3bb5e74326ef794022f59cf83db0db86",
+        "3cb47d8899f43c86bdeb21e47382fa0d",
+        "3cf4e6d29a9fe3652c586f740a951fc6",
+        "3ffae9ec3061e08a1da01f2dbb738bb3",
+        "437f1883ddc84433201802a8c4c29e03",
+        "43c3c401b58dc0c56c0ec8db267c6c8c",
+        "43e1204b523e5615ec345ddd8b87999d",
+        "45cac18a72b86becfc023f5cb6e1319c",
+        "4746bbbddb7551e34d7aee1d288d8ff9",
+        "47f8c00d523200c350c6fe2b9782443c",
+        "48ccbdbf80d9a48c65d0dcafc2033a5e",
+        "49cd3a03d1b7dd3f4336b075e68d014e",
+        "4a5eebf5a0757ac596e6bc0fecc3acbd",
+        "4a8c3ecec027b1ff8ad7a77a44004ab8",
+        "4c653acade0f43f991d1fd3ff5a83285",
+        "4d5fc7d7855c15f3a1b13ad5ce1be145",
+        "4f2a1d4c1a7127f9a326be4ea58d72bb",
+        "5120452b592adc32378db9b53f221630",
+        "51f47501e5f99c0eccc4b4330e53cdab",
+        "526b3e16537cd25bbd4d9ed65616d783",
+        "531ba42bd5b27500c24713583eb8010a",
+        "54569ed2f9940f402edf0393906e4591",
+        "5507515a400c6fb4cb1ac4fdbb2f2fdf",
+        "5588c2fd8240bf85d2daa9e9492793d0",
+        "57ded516762e578ccf0400fe65be4ecf",
+        "5954cf8e063ea949e068e38a8466a488",
+        "5aaf98c831dc87f69394ea175bfa4a0a",
+        "5ae1743b05f77c153b8d5d5402932f5c",
+        "5ae88e6a70084378087bc9ae42cbd665",
+        "5b950a41fe04e8dc4a9d891ccce3d31f",
+        "5c399119d15cf770df340b358eeb6572",
+        "5c3f78c356b5c06dfea7b7cb301f5f20",
+        "5e2abb692f36ed91327272fa32f743ab",
+        "600fe6f322ded8d3cb3f3195053f5365",
+        "603efaf4e4b3ae185c360f88b6f10586",
+        "62aa088829a19e72aa648d554d3c7ea2",
+        "632af89ec85c72ea7da36296707c6bda",
+        "67fb4b42894ab2fa54d04b6726df39dc",
+        "69bf504cc2ce2a560ce475b6d50a8fab",
+        "6a66e55122ea42e5c6705b00516c1839",
+        "6b234932e94bf093cc37f9df80b2c2a4",
+        "6b6826232f69858ec6ade9161d1af992",
+        "6c2d29b68e53ab238d750b335494ef83",
+        "6cb53101c8aca8484d61bd50e7587c94",
+        "6cfaf77a232e940b76fc9c36891fa2f5",
+        "6deb091f6f31df9581b757464bbfc75d",
+        "6efd4be93280a2c1f0beb383ec129674",
+        "701756b2eb68561a2cfebb9523f10aa4",
+        "709f89af9f3efe8249bb0816ce2fac0e",
+        "73abd93692b07e2fe6fb3bc2456736b9",
+        "76f125465912c05949b50630fc719e4b",
+        "7738631def1e14659995509f4b5b7e00",
+        "797f66aefa0945f0f46d4a9297051a31",
+        "79df6bdef500d05c3b5cdd8ffe22044f",
+        "7a8d8ef3951a5a7a59528a542a99ca36",
+        "7b9e8069d3d0f23979ccafba4ecf822b",
+        "7f611d0de992131d8b2b02e35141419a",
+        "80b9de04c6ade5b6d0512013502040ba",
+        "839722af155aa572db183c2dcfefb292",
+        "85abbb2b990d29b8e5abefa6d012fd70",
+        "867cce792044e15e0b0ea04c20e01020",
+        "8697b87284790788e36c9a1a2424723d",
+        "875ca7bc07c41087906a4671f091f939",
+        "8822014b419ef57aabe6d04bb6e62971",
+        "89f1ad913733558b4c5e8f962503855e",
+        "8d833eb4d4c46218fdaee4f6dd484ea5",
+        "8f592890370216fc933e94c1b8bab072",
+        "901b7d4529bc06355e010bd3c3c6ac4b",
+        "92b8834947de72c29a12a67c504742e8",
+        "942b0b69b1b83751fb89953f2d195805",
+        "9690d6448507cb21bf3010abcca4b272",
+        "96e1deabd095beabffe2f34911d6bf5b",
+        "97d01d687fb3908f41257ec0ecbee6fd",
+        "97ecea694c076d0dd140caf36bf3371c",
+        "9a1918cbcd9195e2f48fbad2d142fae7",
+        "9c51512d28c1a921a95ada11b92be606",
+        "9cb49f9f87bb057e2af95c77d39b72e3",
+        "9e70358702605cfc6bac316c922222e5",
+        "a17d7e138a911627f2468c549cce7268",
+        "a2cd1f911b2fdbcd0e4706f8d248e15c",
+        "a36ffb0a09a09585b9df9b99030bbfbc",
+        "a4f9dc97912fdb681ce9b92bdf9688fb",
+        "a7c6ad039848f7f444a28ffd31527da6",
+        "a8375e234843a6f1e30a0c76793f3442",
+        "a91db7bf8c10e31bdaaabf18f3815837",
+        "ab6b5f1011ca68bb5f0c753c533a7dad",
+        "ab86082b880e8ae5df57ae1e1a83e6c7",
+        "ab91da0308680a09282a2f35824596d6",
+        "ac65fee37fb608fc77e2a07e4b020138",
+        "add4f28776c0aefcdf4539b9d70c3f88",
+        "aefa095cd28f2029d703b89c03bf47fd",
+        "b01308f169426676ceed38f9131eda30",
+        "b0e7f175d6ece8fa3db0e46c8f761cf6",
+        "b1dc72c3ab3bb224bb8012316cc2654a",
+        "b2c6b50b2d0323c84c4a29fbf3da03c6",
+        "b33cd42c0815f819ee5f6c27d35e70c1",
+        "b3a854b2a4fe6b89b459442eb27b0ce4",
+        "b5c1e622540b41bdfb832471bd072867",
+        "b7c43de07f6ab46beb9ecaf30445ab16",
+        "b9dcf80da82cf7c362c0e37decf486b5",
+        "ba1ee9bfe8bdf66fc88254f8c11d47bb",
+        "bb0d1957cb4d0df0e3e9e63ff22994d8",
+        "bb86d6ebbea3819e8047375101a6a933",
+        "bb97fe18a6460420849e61c226f1cf89",
+        "bf04b6ed01d70d31c8d27dd8b9ebb7f2",
+        "c036e035e32d68e1418393ea454bb482",
+        "c0c1df1a62db64269b6222772e9d2190",
+        "c0fc1ae0ab9328d486f11e67a92cba76",
+        "c23af410c87268fc57548c7f09e25f98",
+        "c2789c9cf265bfe9f6ea3ce3aef18466",
+        "c3486e79039ae0b07b199f4b4d1c5ba4",
+        "c3c80de5fae8d53776ee4438d78fa5cd",
+        "c5ddfc8d329b194c76b7c9790a2bda16",
+        "c65da8bab126e2ee5c6540c80ae8db1a",
+        "c671fd276ca9804eb1f66b6b67bd62cc",
+        "c683050d26acc0204e27609a66308c43",
+        "c7cb4969b2638acab3f264e93356841c",
+        "c8e9411c0b528a82313b74da1f47d48c",
+        "c9917ac19865f17cdb6f4b659e87cb9e",
+        "caa16992708e5a6b0a90089729bb1ac7",
+        "cb8496adf1402e8cb77d841836f236c7",
+        "ce49090b68af96ae5a493224f5125952",
+        "cfe713fe0c0e2963806f929019dba6e8",
+        "d0c6160dc1a415f990cbe10fdcfd9519",
+        "d17a25c9f1e03ce2e4c167ab87e38ec1",
+        "d1fd3a90eb24b823d74c24649c6bc90d",
+        "d790a8b44de45276b2e63d778e4d4e55",
+        "d967ac0834f127cee1bec47160b71aaf",
+        "da07b3f21140f5e7061650b11a17e729",
+        "de6a200ec24af23ca31f46f89c2c3046",
+        "df7c36649c0fa642fb75fb195f18eda4",
+        "df95f1516da40efc03b9aa8e9b18d348",
+        "e01bf6a3ee222007c5249d1f092590cb",
+        "e071f4ce8ddb3cd951e505c3bc720bc6",
+        "e0c10139a2d64fbd5b713502a261c379",
+        "e0d0572f5b644281dffa35f82a2934aa",
+        "e4847c4a62a3d3487590192e7e73df90",
+        "e501256c672dd0620f7989cc570d383e",
+        "e6b00dde27edb4b7d9989177e80df043",
+        "e74a1b2e338b3b8675623b4455fbc471",
+        "e7868d6c532550a6d666bd4ef8712f13",
+        "e93dbee250e8f729661338b753ca18d7",
+        "eaf996cbcba6bd87c9e2e01a7d6acc88",
+        "eba0542c27e7319d9629e7a3bc5fd6e9",
+        "ebb0f76754eb436183d892d35581bcea",
+        "ecbaa47f3999f8997e9dc42ac6b090c2",
+        "ed42ebf862a02a834cf29a1d5cc68806",
+        "ed84a7885badb0d80b5ef984610d69dd",
+        "eeacc0bcbecb78cf0da6dbb73eca70d1",
+        "ef053c81dfccfa3ba567faea464bc9fc",
+        "f119dbb4b586e6ab0d6836c5c7852aa7",
+        "f1fa4c48af5fd302bb89b9bdef776436",
+        "f2249e18c0bc9dcc9f120eb8a6fa8293",
+        "f2aa2805c321f7bef06596c109f4e63f",
+        "f39c14dac092e238610d3d48d2dca3cb",
+        "f574d1a96672960cd9a4959344dd1df9",
+        "f5dd5a69d41bdf2f3a80734173b9ff7b",
+        "f702f311dc3f7b010957e498225628a8",
+        "f84df280c57e1812d8b39b53b6ba14fc",
+        "f97417a1822371c974b386a139fb34c9",
+        "f9a1971792d35c67ed4c5bb7e72bb697",
+        "f9cd1f3b70aabebe6c4e1cdeb3874a00",
+        "faa1fe36a2734e4d5719dfbf403c45ea",
+        "fac3c0b2e297ed4eeef7da2cc7dc1964",
+        "fb70176fb67625a071d852fa23792e7b",
+        "ff75ddabff4320e6ca313ad07ae7aa38"
+      ],
+      "sha256": [
+        "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac",
+        "17583287e950fe41e92c20273b685084c43270820465a0ac7731ee8e22af4b22",
+        "225e37fc303e7d3d4886758f365b4b32de1e16e79beed8b84a806d8b3ac138b5",
+        "3ad5535315d48dd6e08e124f3c531099da26ff5838dec8c6f00a69fc8ff8308b",
+        "3b455cf6572a41faab34856c0b57c5a7647a8f77f1d785574641df87d63d4dec",
+        "3d5ce40a75020dc2f18c7b4e91c484c920664ec3d53290bd9a7736029c45af78",
+        "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c",
+        "4d21ec3c187b18f2f0e6aff6a027b247d0de0424fdd041e4d9ccf50eb01a728a",
+        "5064673d97631ec067cefe4a09f2dde0c29dc8ddbe6a7e867efa7202bda7ee8d",
+        "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+        "5ca2e128a9cd165c878882a3269c4691bce9a0ad893e9c67d906c94d84f62594",
+        "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+        "65411244680d1bf65c598a8c06fad47b87094d5e13599f48886b81d217961886",
+        "66d08d9417ed3b0e2fc5a98b38526f94488ea41a926c2b4ad06dbd667c534f5f",
+        "690f4c5bba261e65b7893cc677c1127b2713a9f9c31c6741fe7436844f2a8c45",
+        "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+        "7c16668fe3de2cb58b0eb79f672985e06c6008e0c580be54c30c7a449ac417f1",
+        "7d23ee20765a043de30c9e72c48a8221ca76f7a7071fa3f383f32b8f8c87cecb",
+        "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+        "b26ee85d9567b6b2fb4b789cd151a7364a926d895971249c529f13ab41561d92",
+        "b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934",
+        "b70e45525fe9996b66ef3ca9efd16ce92fb440b3420f2d5ec28aa65f0bc96c4f",
+        "b7f1c7795ee9f46ccd57e051d39390fbbf4e6440a6534399b83d23865b33a54d",
+        "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4",
+        "c101aa89282ca1a6c6aac744841813ad2707e49ac9d6394b14ee3d81f229984a",
+        "c223f01aa0c136a4aa1bddfa86792179f49913bffd2b0279b9d4a883089afb11",
+        "c26ba9593a217968dccaeba97055a2dda8bca73359d095bdba7c0420974a51da",
+        "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+        "e66f74e8ecd0ab35d732f365a711d0c9fc3eb71cab9c455d37003a3afef5e35b",
+        "e96cd2d0d8a01f74a8588f257cacdd9dd87eb0189ecfe90639e1f9c980a2aca7",
+        "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b",
+        "f5216d0e429cabaeee9ace6807f7e15276528538f53a618b8ec42b9cac1e817d",
+        "f5302429efeb8ae34597770f377915f88af611799ae1f6a043f42ca816d4dfc7",
+        "f6d58051d6914404a6e60b44bfa8d30b57d2c9aec27fac9317fb07d240d81968",
+        "fbdb1283e356d568bfb19895304fea2e6fa6ab2923dab806cb6e132fa5ef4379"
+      ]
+    },
+    "inventory_fingerprint": "94a05507073448502fcf641c816d50056432bb3f3a8afd3dee6103cb6f17e99a"
+  },
+  "render": {
+    "status": "RUNNING",
+    "render_inputs_id": "20e7e31283107922484a9d489148036d19497b4041cd3b9c11406ba22d3eb88e",
+    "selection_id": "f1744ad87a48f715b6f587706f58e7976024e99c442bfaa46290f5ab5f16ae6f",
+    "output": "C:\\footage-reels\\output\\NewSong_Everyday_DfTX4\\NewSong_Everyday_DfTX4_render.mp4",
+    "pid": 22120
+  }
+}

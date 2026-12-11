@@ -1,0 +1,88 @@
+FOOTAGE REELS #5 - Tere Badle Main Ro Leta (working reel title)
+RENDERED + QA PASSED - 2026-12-06. User approved all six Pixabay candidates and requested the final video.
+Final: output/TereBadleMainRoLeta/TereBadleMainRoLeta_render.mp4
+Actual approved sequence: roof rain -> hands in rain -> rainy window -> hanging lamp -> wet lane -> rain puddle.
+Final timings, source approval and QA are in render_notes.json. The original story pitch below is retained as planning history.
+Source: what-a-beautiful-song-it-is-nnsome-songs-dont-ju-DgYxnRVy45c.mp3 (Downloads)
+Duration: 41.170385 s (ffprobe); 1236 frames = ceil(T x 30), 1080x1920, 30 fps.
+Audio: full source from start to end, untouched, no trim / fade.
+
+STORY: "You stay in the warm light; I'll carry the rain."
+A person watches a monsoon night from home, reaches into the rain, and wishes the other person happiness even if it means taking their hurt. Rain carries the sadness; small, lived-in warm lights carry the love. Begin at NIGHT with visible moving rain.
+
+LYRIC TABLE - PROVISIONAL ASR TIMES, NOT FINAL CUTS
+Time         Sung line                              Meaning                            Shot
+00.00-06.60  khushi se apni aankhon ko               willingly, my own eyes...         Rain seen from a sheltered doorway / small balcony at night, warm street lamp beyond; enough dark empty wall or sky for text.
+06.60-12.20  main ashkon mein bhigo leta             I would soak them in tears        A hand reaching out of a home window / balcony to catch rain, with real street or trees visible beyond.
+12.20-24.20  tere badle main ro leta [held/repeated]  I would cry in your place         Rain streaming down a side window with distant night lights beyond. Hold one calm shot through the long sung phrase and any repeated ro leta; confirm the repeat in onset QA.
+24.20-30.40  mere badle tu hans leti                 You could smile in my place       Warm bulbs gently moving over an ordinary home terrace / garden, looking up; a small pocket of warmth.
+30.40-36.50  mujhe ae kaash tera dard                 If only your pain...              An empty chair on a covered balcony at night, rain just beyond its edge; everyday home, no staged portrait.
+36.50-41.17  saara mil gaya hota                     ...could all have come to me       Amber light reflected in a puddle on a quiet lane, reflection breaking under the rain; warm colour links back to shot 1.
+
+All times above follow the downloaded recording's order. Do not reorder it to match the original release.
+After the pitch: refine boundaries against actual sung rises (Whisper can be 0.3 s early).
+
+TEXT / LOOK
+- First half: Bebas Neue grey word + its overlapping Urdu Nastaliq word, grouped in the empty area of each shot: KHUSHI / AANKHON, ASHKON / BHIGO, TERE / BADLE / RO / LETA.
+- Second half, starting with MERE BADLE (~24.2 s): fixed small Urdu phrase, changing large grey word underneath on each onset. Urdu runs through the word's middle and is drawn last.
+- Frame 0: readable complete opening line, not just KHUSHI; compact Urdu line alongside the first word pair. All text starts around 40 percent opacity and pops to its set opacity.
+- moody_cinema across all clips: restrained amber light, teal shadows, matte blacks, bloom and grain. Preserve readable text and detail in rain.
+- No artificial dark band. Put words in the darkest empty area. Night footage, calm real movement; no blown light sources or readable signs.
+- Last ~0.36 s: current text gives way to frame 0's words. Audio stays untouched.
+- Grade contact sheet, layout stills and clip approvals happen before the full render.
+
+URDU DRAFT - normalized from the user's audio, not a final timed text layout
+خوشی سے اپنی آنکھوں کو
+میں اشکوں میں بھگو لیتا
+تیرے بدلے میں رو لیتا
+میرے بدلے تو ہنس لیتی
+مجھے اے کاش تیرا درد
+سارا مل گیا ہوتا
+
+TRANSCRIPTION NOTES / WORDS TO VERIFY BEFORE TEXT LOCK
+- Both Hindi and Urdu passes hear "ashkon MEIN" at ~8.4-9.4 s; the published original lyric uses "ashkon SE". The pitch follows the downloaded recording provisionally; confirm this short word before final text.
+- Both passes insert a low-confidence "ye" after "mere" (~25.3 s; probability ~0.62-0.68). It may be an elongated sung syllable. Keep it flagged; do not turn it into a definite extra on-screen word without checking.
+- Hindi splits a possible repeated "ro leta" at ~21.4 s; Urdu treats the whole 12.2-23.7 s as one phrase. A single shot covers both alternatives.
+- Correct obvious ASR spellings: ashkon = اشکوں (tears), not عشقوں; mil gaya = مل گیا, not مر گیا. Raw passes retained in whisper.json/.
+
+LIBRARY CHECK - catalog.csv + relevant theme sheets + 3-frame checks
+- 190 clips catalogued. Checked home_window, moon_stars, lamps_lights, night_road_city and rain_water sheets.
+- Possible reuse for shot 4: library/lamps_lights/lamps_lights_bulbs_pexels16516145.mp4 (1080x1920, 21.7 s).
+  Source: https://www.pexels.com/video/16516145/ ; Pexels License; user download. Previously in AashiqDil #7, not the immediately preceding reel. Crop away any background lettering; grade and user pick approval still required.
+- Reject rain_water_raindrops-glass-night_pixabay16224.mp4 for this use: bright signs / white blocks in the checked crop, and a city-centre look. A new quieter residential window shot is needed.
+- Reject rain_water_rain-puddle_pixabay86746.mp4 for this night story: grey daylight pavement, not an amber night reflection.
+- Do not use night_road_city_india-street-night_pixabay94978.mp4 as an Indian lane: its source tags say Venice / Italy despite its misleading search-derived name.
+- Last reel's rain-lamp, curtain, room-lamp, moon-tree, train-window, car-rain and windshield picks are not proposed again here.
+- User requested Pixabay search after the pitch. Eight originals are now in clips/; six proposed matches are shown in pixabay_candidates.jpg. Slots 2, 4 and 5 are alternatives, not exact matches. See pixabay_review.txt and pixabay_selection.json. The Pexels list is a fallback for any exact shots still wanted.
+- No clips copied into picks/ yet. library_review.jpg is an INTERNAL suitability check, not the approved-picks sheet.
+
+SEARCH - everyday phrases, only for the missing shots
+1 "rain balcony night" / "rain outside window night"
+2 "hand catching rain" / "hand rain window"
+3 "rain window night street" / "rain window city lights"
+5 "empty chair balcony rain" / "balcony rain night"
+6 "puddle night rain" / "street light rain reflection"
+Optional new 4: "balcony string lights" / "terrace lights night"
+Pixabay search completed on user request. See pixabay_review.txt for results; pexels_list.txt is now a fallback.
+
+SONG IDENTIFICATION / SEARCH SPELLINGS
+Lyrics match the relevant section of "Mujhe Teri Mohabbat Ka" (original song). This identifies the composition, not the singer or mix in this downloaded recording.
+Lyric comparison: https://lyricsmint.com/lata-mangeshkar/mujhe-teri-mohabbat-ka
+Original title listing: https://r.saregama.com/resources/pdf/carvaan/Saregama_Carvaan_Gold_Songlist_1.0.pdf (entry: Mujhe Teri Mohabbat Ka, Aap Aye Bahar Ayee).
+Autocomplete seeds added as TereBadleMainRoLeta to engine/seo_suggest.py; results in reports/seo/suggest_2026-12-05.json. Search suggestions are spellings, not view-count or demand estimates.
+
+CREDITS / OPEN
+Downloaded recording's singer and version: unknown, ask before adding credits.
+Caption and posting page: not supplied, do not invent.
+Watermark: none for now under the standing project instruction.
+Footage credits: all eight downloaded Pixabay originals recorded in credits.json; proposed six-shot sources also in pixabay_review.txt. Final clip choices are pending user review.
+No reference reel used: the other recent Downloads reel is 20.85 s and opens on KIS / TARHA, a different lyric. Its cuts and shots do not govern this song.
+
+NEXT STAGE
+Review pixabay_candidates.jpg and its labelled alternatives. After user clip approval, finalize picks and in-points, refine onsets and show layout stills before rendering. Keep Pexels as a fallback only if the user wants an exact missing shot.
+
+FINAL RENDER - 2026-12-06
+1236 frames, 1080x1920, 30 fps, moody_cinema. Audio source and rendered audio both decode to 41.170375 s; zero timing shift; correlation 0.999987; gain -0.004 dB. No trim / fade or level adjustment.
+Encoded hook passed: brightness 44, contrast 46, colourfulness 37; first-second motion 5.2 percent. All five cuts and the returning opening text at the loop were inspected.
+Uncertain mein/se preposition is omitted from the word-pair text. The low-confidence extra ye after mere is not printed. No singer credits or watermark added.
+Delivered on 2026-12-06 at the user request "sync to the drive": TereBadle_RainAndWarmth_UPLOAD.mp4 + two covers to Desktop Footage Reels and H:/My Drive/Footage Reels/TereBadle_RainAndWarmth. All three copies SHA256-verified; upload audio packets are identical to the checked master. Eight sources added to the library (198 clips total); all 190 previous library files preserved. Cleanup has not been requested.

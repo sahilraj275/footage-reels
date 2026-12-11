@@ -1,0 +1,112 @@
+{
+  "title": "Jab Chali Sard Hawa",
+  "duration": 26.495374,
+  "previous_reel": "MohabbatKiRaahon",
+  "analysis": {
+    "meaning": "Cold wind recalls the beloved; regret deepens through the final couplet.",
+    "lyrical_context": "Offline Hindi/Urdu ASR cross-checked against Josh Malihabadi verse. Recording version unverified.",
+    "emotional_progression": "Remembrance, held grief, heartbreak, lingering regret.",
+    "musical_intensity": "Slow sustained ghazal phrasing with space between lines.",
+    "nostalgia": "An ordinary night and remembered dusk on water.",
+    "romantic_melancholic_atmosphere": "Quiet tender longing and regret.",
+    "story": "A familiar night revives a memory that lingers on water."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 9.0,
+      "lyrics": "Jab chali sard hawa, main ne tujhe yaad kiya",
+      "emotional_intent": "Quiet remembrance and regret",
+      "scene": "Quiet night street with soft lamplight",
+      "lighting": "Natural dusk or practical night lighting",
+      "palette": "Natural muted warm and cool evening tones",
+      "perspective": "Ordinary person at street or water edge",
+      "movement": "Restrained genuine camera and environmental movement",
+      "lyric_region": [
+        0.12,
+        0.36,
+        0.88,
+        0.6
+      ],
+      "search_queries": [
+        "quiet night street with soft lamplight",
+        "india evening street water",
+        "india night light trees"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S02",
+      "start": 9.0,
+      "end": 14.62,
+      "lyrics": "Iska rona nahin",
+      "emotional_intent": "Quiet remembrance and regret",
+      "scene": "Nighttime rain on bustling city streets",
+      "lighting": "Natural dusk or practical night lighting",
+      "palette": "Natural muted warm and cool evening tones",
+      "perspective": "Ordinary person at street or water edge",
+      "movement": "Restrained genuine camera and environmental movement",
+      "lyric_region": [
+        0.12,
+        0.36,
+        0.88,
+        0.6
+      ],
+      "search_queries": [
+        "nighttime rain on bustling city streets",
+        "india evening street water",
+        "india night light trees"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S03",
+      "start": 14.62,
+      "end": 19.02,
+      "lyrics": "Kyun tumne kiya dil barbaad",
+      "emotional_intent": "Quiet remembrance and regret",
+      "scene": "Sunset over Dal Lake in Kashmir",
+      "lighting": "Natural dusk or practical night lighting",
+      "palette": "Natural muted warm and cool evening tones",
+      "perspective": "Ordinary person at street or water edge",
+      "movement": "Restrained genuine camera and environmental movement",
+      "lyric_region": [
+        0.12,
+        0.36,
+        0.88,
+        0.6
+      ],
+      "search_queries": [
+        "sunset over dal lake in kashmir",
+        "india evening street water",
+        "india night light trees"
+      ],
+      "source_preference": "online"
+    },
+    {
+      "id": "S04",
+      "start": 19.02,
+      "end": 26.495374,
+      "lyrics": "Iska gham hai ki bahut der mein barbaad kiya",
+      "emotional_intent": "Quiet remembrance and regret",
+      "scene": "Boat on the Ganges at Varanasi",
+      "lighting": "Natural dusk or practical night lighting",
+      "palette": "Natural muted warm and cool evening tones",
+      "perspective": "Ordinary person at street or water edge",
+      "movement": "Restrained genuine camera and environmental movement",
+      "lyric_region": [
+        0.12,
+        0.36,
+        0.88,
+        0.6
+      ],
+      "search_queries": [
+        "boat on the ganges at varanasi",
+        "india evening street water",
+        "india night light trees"
+      ],
+      "source_preference": "online"
+    }
+  ]
+}

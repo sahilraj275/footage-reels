@@ -1,0 +1,16 @@
+{
+  "authorization": "User downloaded all four selected portrait shots and requested final video with attached red Roman/white Urdu reference.",
+  "files": {
+    "song.mp3": "77f43054542718d86f56c3603ad5c3b79b3fbe01396b8870e5844a6bccaba4e4",
+    "lyrics_layout.json": "18b0dd253e02382021255dda8669f67bae563bab0e2d7a09cbfd33da23d5d841",
+    "verified_lyrics.txt": "3afee53d68bf9c13bf419fb75418db1224d146d7bb495cccec012010d87d92e3",
+    "shot_plan.json": "e6895e0cad85468dbedc8389eb713ab2d51ac3eb5c6b50cdea75809696514e23",
+    "typography_override.json": "c82a4302056c0a3251b94e2531296c46b9ab1d4b0052d1353f054f8efc791fa9",
+    "picks/01_train.mp4": "5de059ae1513824cdf3420d26adfaab758de2fb6629701239233de9a81304c00",
+    "picks/02_boats.mp4": "212b7fceb29d5aed01f23f093d798579f4aefd2d0f9e1e8d18c4f3f3884a1aae",
+    "picks/03_cafe.mp4": "cd1ae77845b42c3dcd103134f4252e5c5873b4db8153ee5bf1fc53a05ab99ff5",
+    "picks/04_chai.mp4": "9b412a36bebc5350a986bcfc93ab74352573b588cb89b4e7aee48bfe875ba03f"
+  },
+  "typography": "Red Roman override local to this reel; shared defaults unchanged",
+  "visual_qa": "Required before render"
+}

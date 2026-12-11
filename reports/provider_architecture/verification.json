@@ -1,0 +1,58 @@
+{
+  "tests_exit": 0,
+  "syntax_exit": 0,
+  "cli_smoke_checks": true,
+  "protected_engine_files": 27,
+  "changed_protected_engine_files": [],
+  "related_library_updater_extended": true,
+  "visual_profile_rules_weights_thresholds_unchanged": true,
+  "old_source_order": [
+    "library",
+    "pixabay",
+    "manual_pexels"
+  ],
+  "new_source_order": [
+    "library",
+    "pixabay",
+    "coverr",
+    "manual_pexels"
+  ],
+  "library_files_before": 200,
+  "library_files_after": 200,
+  "library_paths_sizes_mtimes_unchanged": true,
+  "instructions_identical": true,
+  "instructions_without_bom": true,
+  "modified_existing_files": [
+    ".gitignore",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "engine/FOOTAGE_INTELLIGENCE.md",
+    "engine/build_library.py",
+    "engine/footage/metadata.py",
+    "engine/footage/profiles/REAL_WORLD_CINEMATIC.json",
+    "engine/footage/sourcing.py",
+    "engine/footage_fetch.py"
+  ],
+  "added_files": [
+    "engine/FOOTAGE_PROVIDERS.md",
+    "engine/footage/approved_library.py",
+    "engine/footage/assets/coverr-logo-white.svg",
+    "engine/footage/locking.py",
+    "engine/footage/manual_reports.py",
+    "engine/footage/provider_settings.json",
+    "engine/footage/providers/__init__.py",
+    "engine/footage/providers/base.py",
+    "engine/footage/providers/coverr.py",
+    "engine/footage/providers/manual.py",
+    "engine/footage/providers/media.py",
+    "engine/footage/providers/pixabay.py",
+    "engine/footage/providers/transport.py",
+    "engine/footage/render_handoff.py",
+    "engine/footage/workflow.py",
+    "engine/tests/test_provider_workflow.py"
+  ],
+  "live_api_checks": "Pixabay search; Coverr portrait empty search, broad search and video detail: four API requests total. Repeated checks reused cache.",
+  "media_probe": "Two 1024-byte ranged MP4 GET probes; no full production clip downloaded. Official Coverr logo downloaded for report attribution.",
+  "no_production_render_or_delivery": true,
+  "passed": true
+}

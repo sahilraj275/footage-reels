@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "authorization": "make the final video",
+  "scope": "Existing selected three native-portrait sources and full supplied audio. Final technical/visual review required; no delivery/sync/cleanup requested.",
+  "files": {
+    "song.mp3": "b57750324647fd1e14ea577070f013b2f7e406a474bcda3f5f13fc6c0abe84e7",
+    "lyrics_layout.json": "f05b8d93a65f347055fb7366f2711c53c8e68cb85b5f50c356705ab10f6e4f8e",
+    "verified_lyrics.txt": "50ffb7872380958a65d6c5deba1d95de788eab183ed89b3aa8233a32f0b19856",
+    "shot_plan.json": "c6bd64fbd545b443ea0844f858482110a98cd6fad7765528cc7cb8f732112748",
+    "picks/01_sunset.mp4": "48d028c131362ca7282665175d1e3fe23f8dc786caac60eb391d136110bc4a4c",
+    "picks/02_footprints.mp4": "5744f127a7aa93f15a5f77e9da1b0964c571f02a10670afd12a756cb8711a2ae",
+    "picks/03_surf.mp4": "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac"
+  }
+}

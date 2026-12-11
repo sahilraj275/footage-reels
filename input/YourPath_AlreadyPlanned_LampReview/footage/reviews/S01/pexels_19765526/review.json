@@ -1,0 +1,51 @@
+{
+  "evidence_id": "fe2801f3225554b582daccbc37a575aadbee04bf92f449b5090b0d62d73e8242",
+  "clip_sha256": "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+  "shot_fingerprint": "4a04115022402fff03a388418467998a1df675450c16efd341a4f2c8da76d949",
+  "reviewer": "Codex actual source/crop/motion and composed phone-frame review",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Coherent real vintage lamp and branches, physically plausible moths in five source/crop pairs and18 temporal tiles; no synthesis signs or embedded marks observed.",
+    "reference_similarity": "Human upward night view and warm practical light resemble the accepted intimate filmed-lamp reference principle.",
+    "emotional_relevance": "Warm steady light against quiet night provides a reassuring scene for the supplied quote.",
+    "composition": "Lamp in lower-right leaves dark sky for full text. Font review v2 at390x693 has readable open Segoe Print letters, clear of the bright lamp.",
+    "framing_motion": "Stable slight natural framing drift and moth flight. Approved video0.85speed covers full audio without looping."
+  },
+  "notes": "New production evidence frame/motion sheets byte-identical to the previously actually inspected review-only evidence. User approved shot then revised font; final request make the final video and sync to the drive. Lamp luminous interior is a small plausible practical light; retain approved image exposure."
+}

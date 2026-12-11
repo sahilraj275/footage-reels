@@ -1,0 +1,6 @@
+NewSong_PhoneUnique_DgacO_render
+  frame0: brightness 110, contrast 56, colourfulness 32
+  motion: first 1 s 10.1%  |  first 3 s 8.3%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  numbers OK
+  sheet: C:\footage-reels\output\NewSong_PhoneUnique_DgacO\qa_master\NewSong_PhoneUnique_DgacO_render_hook.jpg

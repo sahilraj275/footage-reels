@@ -1,0 +1,243 @@
+# Persistent footage providers and manual fallback
+
+This extends `REAL_WORLD_CINEMATIC`. Its weights, acceptance threshold, rejection
+rules and evidence requirements are unchanged. The order is the existing library
+first, then **Pixabay API → Coverr API → manual Pexels**, for each missing shot.
+No Pexels API, scraper, external AI service or new dependency is used.
+
+## Start and resume
+
+Use the existing validated plan; do not regenerate lyrics or timings on resume:
+
+```powershell
+python engine/footage_fetch.py init Song --plan input/Song/shot_plan.json
+python engine/footage_fetch.py resume Song
+python engine/footage_fetch.py status Song
+```
+
+`init` writes library scouts and blank gap audits in `input/Song/footage/`. Actually
+inspect the relevant library sheets and promising clip intervals, then fill each
+`library_audits/<shot-id>.json` using the same audit fields described in
+`FOOTAGE_INTELLIGENCE.md`. Never manufacture an inspection record. `run` and `resume`
+are equivalent and advance only unfinished work. Missing library audits block that
+shot's online search and are explicitly reported.
+
+To reuse a library clip:
+
+```powershell
+python engine/footage_fetch.py use-library Song --shot S01 --library-id pixabay:263333 --in-point 2.0
+```
+
+New approved-library clips are also considered before online providers. A prior
+score is historical: a new shot still requires fresh review of its interval, crop,
+meaning and lyric space. The previous-reel exclusion remains. Publication counts
+reduce retrieval priority for frequently used footage; an intentional repeat must
+still pass the sequence review.
+
+## What the user does for a missing shot
+
+Open `input/Song/footage/reports/missing_footage.html`. This is one consolidated
+report, with actual missing shot numbers, lyrics, exact timeline/duration, scene,
+lighting, palette, perspective, motion, resolution requirements, three optimized
+queries, clickable Pexels **search** links, filenames and provider failure reasons.
+It never invents individual Pexels video URLs.
+
+1. Find and download suitable real footage using those links.
+2. Put it in `input/Song/footage/manual/` as the requested `shot_04.mp4`, etc.
+3. Paste its actual Pexels video page URL into the corresponding row of `sources.csv`.
+   Creator is optional if unknown; no name is invented. The other columns are filled.
+4. Tell the agent the clips are ready, or run `resume Song`.
+
+No API registration, technical metadata entry or query rewriting is required of the
+user. Source URLs must be real `https://www.pexels.com/video/.../` links supplied by
+the user. The manifest is local input, not something the software fetches or scrapes.
+
+Manual files are detected by the expected shot filename, hashed, probed using the
+first video stream, checked for duration/native crop resolution, and put through
+the same visual evidence and scoring gates as API footage. A video named 1080p can
+still fail actual probing. Unsuitable manual files remain rejected and appear in
+the report with the reason; replace them and resume. Successful shots stay intact.
+
+## Visual review remains mandatory
+
+Each shortlisted candidate gets `footage/reviews/<shot-id>/<candidate-id>/` containing
+`candidate.json`, `evidence.json`, `frames.jpg`, `motion.jpg` and a review template.
+Actually inspect the five context/crop samples, ordered motion bursts and full
+interval if uncertainty remains. Fill **review.json**, not the template, only after
+inspection. See `FOOTAGE_INTELLIGENCE.md` for fields and the 35/25/15/15/10 rubric.
+
+```powershell
+python engine/footage_fetch.py inspect Song --shot S01 --candidate-id coverr:EXISTING_ID --in-point 2.0
+python engine/footage_fetch.py resume Song
+```
+
+`inspect` can change the intended source in-point, speed or normalized crop. Changed
+evidence invalidates the old review. Before approving or preserving an approved
+shot, the runner reads current review/evidence files and validates their hashes;
+changing or revoking a review cannot leave a stale cached approval active.
+
+A verified candidate scoring at least 80 and passing every hard gate can fulfill a
+shot. The best reviewed candidate in the current pool wins. API ordering, likes,
+metadata-only scores and a non-AI flag cannot approve content. If reviews are still
+missing/uncertain, the shot is `AWAITING_VISUAL_VERIFICATION`; it is not silently
+declared a provider failure. After rejected candidates and the bounded query budget
+are exhausted, the runner advances to the next provider automatically. Technical
+provider errors are logged separately from successful empty/unsuitable searches.
+
+## Layout and state
+
+```text
+input/Song/shot_plan.json              existing immutable plan
+input/Song/footage/
+  progress.json                       atomic per-shot state, selections and attempts
+  pixabay/                            unverified API downloads
+  coverr/                             unverified API downloads
+  manual/shot_04.mp4                   user downloads, exact expected names
+  manual/sources.csv                  supplied original URLs and creator names
+  library_reports/, library_audits/    actual library-first review records
+  reviews/<shot>/<candidate>/          evidence, review and decision
+  sequence_review.json                actual whole-sequence editorial review
+  render.json                         pinned existing renderer/audio/shot contract
+  reports/                            consolidated HTML/TXT/JSON, decisions and render log
+library/approved/
+  <category>/*.mp4                     preserved approved media
+  index.json                          provenance, licence, mood, scores and usage
+.cache/footage/providers.sqlite3       shared private API cache, quota/cooldown ledger
+```
+
+Existing `library/catalog.csv`, theme sheets and original video paths stay intact.
+The approved index augments catalog scouting. Its categories cover moon/sky, sunset,
+rain/windows, drives, streets, roofs, travel, warm lights, nature and everyday moments.
+It records original provider/ID/URL, creator data that is available, licence and
+attribution, duration/orientation, mood/tags, historical verification/score, approvals
+and published uses. Manual approvals get independent copies, so replacing a manual
+file cannot mutate preserved library footage. Other immutable downloads can use
+verified hard links. There is no deletion or cleanup step.
+
+Approving a source is not publishing it. After an actual delivery/publication:
+
+```powershell
+python engine/footage_fetch.py record-use Song --publication-id YOUR_ACTUAL_POST_OR_DELIVERY_ID
+```
+
+This records only the project's currently selected hashes. The existing post-delivery
+library updater now also scans footage/pixabay, footage/coverr and footage/manual,
+including rejected/candidate downloads that must be preserved. It associates new
+provider metadata by MD5 and retains Coverr IDs; original catalog paths and videos
+stay safe. This additional approved index is never removed by it.
+
+Persistent statuses are `PENDING`, `SEARCHING_PIXABAY`, `SEARCHING_COVERR`,
+`AWAITING_VISUAL_VERIFICATION`, `APPROVED`, `MISSING_FOOTAGE`,
+`MANUAL_FOOTAGE_RECEIVED`, and `REJECTED`. Each external operation saves progress
+before/after it. OS locks are released on process exit, so stale lock files do not
+block restart. Cached API results survive restarts; successful shots, searches and
+downloads are reused. The CLI shows counts by provider, rejected/missing/reviewing
+shots and completion percentage. JSON and HTML carry the persistent details.
+
+## API settings and security
+
+`engine/footage/provider_settings.json` controls query attempts (default 3/provider),
+results (30), shortlisted downloads (2/search), request/download timeouts, bounded
+retries/backoff, download size and shared quotas. Keys come from process environment
+first; existing project-local `.env` remains supported without printing/exporting it:
+
+- `PIXABAY_KEY` (existing), or `PIXABAY_API_KEY`.
+- `COVERR_API_KEY`.
+
+No key values belong in CLI arguments, progress, reports, logs or commits. SQLite
+cache and project progress containing signed media URLs are git-ignored. Public
+decisions redact credentials and signed URL query fields. Keep both agents on this
+adapter to share local request accounting; the provider's server limits also apply
+to other clients that do not use this ledger.
+
+Pixabay uses film-only search and 24-hour response caching. Its documented limit is
+100 requests/60 seconds and its rate headers are honored. Requests are constrained
+to real planned shots rather than bulk library harvesting.
+[Pixabay API docs](https://pixabay.com/api/docs/)
+
+Coverr uses `x-api-key`, explicit free/non-AI filters and portrait preference before
+allowing landscape results. It uses the returned preview/download URLs without
+rewriting them, refreshes expired media URLs, and downloads via `mp4_download`, which
+records the download without an extra stats call. URL caches expire before UTC
+midnight; local quota defaults to the user's 50 requests/hour. API provenance and
+licence fields are retained. The review report includes the official clickable
+Coverr logo; it does not add branding to video frames.
+[Coverr video docs](https://api.coverr.co/docs/videos),
+[authentication](https://api.coverr.co/docs/auth/),
+[attribution](https://api.coverr.co/docs/),
+[quota](https://api.coverr.co/docs/start/)
+
+Only free filmed library content is eligible. Premium/watermarked and AI media are
+rejected, including flags discovered when URLs are refreshed. The current licence
+permits incorporation of stock into projects and prohibits standalone raw-file
+redistribution/bulk downloading. The local library is private working storage.
+[Coverr licence](https://coverr.co/license)
+
+Identical concurrent queries use a shared per-query OS lock and recheck the cache,
+so two agents do not spend duplicate API requests. A busy query leaves the shot
+searching for the next resume rather than treating it as a quality failure.
+
+HTTP 429 sets a shared cooldown using Retry-After/rate-reset data; it does not cause
+a long sleep or rapid retries. Authentication/access failures immediately permit
+fallback. Transient API network/5xx failures get limited retries. Download failures
+are recorded as technical failures; incomplete `.part` files are never approved.
+Actual media probing is mandatory even if provider metadata overstates resolution.
+
+## Automatic existing-renderer handoff
+
+When the song's existing renderer is ready, bind it without editing/importing it:
+
+```powershell
+python engine/footage_fetch.py bind-renderer Song --renderer engine/render_song.py
+```
+
+Binding reads static `P` and six-field `SHOTS` from Python's AST, verifies the song
+and unchanged shot timeline, and pins renderer/audio/plan hashes. Binding before
+retrieval lets evidence use the renderer's actual crop, speed and in-points. A later
+binding that changes reviewed framing requires fresh evidence and review.
+
+Every shot must be `APPROVED`. Then the actual full-sequence editorial review in
+`sequence_review.json` must pass the existing consistency gate. The report generates
+its template at `footage/reports/sequence.json`; fill it only after actual comparison.
+This user's provider-upgrade request authorizes automatic rendering once those gates
+pass. No additional permission prompt is introduced.
+
+On resume, the handoff rechecks current evidence, renderer/audio hashes, static shot
+contract and reviewed intervals/crops, stages only approved bytes, checks for other
+heavy renders, and launches the existing renderer in the background. Changed draft
+picks are backed up with hash verification before atomic replacement; hard-linked
+library originals are never modified. Existing outputs are preserved with a new
+selection-specific output filename when needed. A selection is launched once;
+restart detects the running process and does not start another copy.
+
+Renderer, fonts, sync, animation, transitions, audio, grading and encoding arguments
+are unchanged. `--out` only sets the project master path. No automatic publish,
+delivery or cleanup occurs. Finished renders are `FINISHED_QA_REQUIRED`: perform
+the existing encoded-frame/audio/hook/loop checks and show the master as before.
+An incomplete preview is not generated automatically.
+
+Failed renders are preserved; fix the reported cause, then use `retry-render Song`.
+Dynamic SHOTS/custom crop implementations need an explicit renderer adapter rather
+than guessing or rewriting working code. A project with no existing renderer stops
+at `AWAITING_EXISTING_RENDERER_CONFIGURATION`; it cannot invent typography or lyrics.
+
+## Tests and limits
+
+```powershell
+python -m unittest discover -s engine/tests -v
+python -m compileall -q engine/footage engine/footage_fetch.py
+```
+
+Tests cover both automated providers, no-results vs technical failures, manual report
+links, supplied-file probing and rejection, partial success preservation, restarts,
+revoked reviews, cached searches, shared quotas, reuse without re-download, and
+render-start/idempotency gates. Vision records in tests are explicitly fixtures,
+not claimed real footage evaluations. A real dual-stream MP4 validates first-stream
+probing. Live metadata and small ranged media probes are documented separately in
+`reports/provider_architecture/`.
+
+The code cannot certify real-world provenance or perform model vision without an
+actual human/available vision-agent review. Sparse frames may miss brief defects.
+Creator names can be absent from API metadata; known IDs are retained and missing
+names stay unknown. Licence conditions should be rechecked when sourcing/publishing.
+All existing quality gates apply to manually downloaded clips as well.

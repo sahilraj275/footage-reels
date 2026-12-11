@@ -1,0 +1,58 @@
+{
+  "video": "C:\\footage-reels\\output\\NewSong_Relaxed_Dgt5o\\typography_red_small_urdu_final\\KyaYehMumkinHai_RedSmallUrdu_UPLOAD.mp4",
+  "sha256": "0f4acea95c4a22e95cba2319a1a3eae09efaa4ad831cc3a115477ec70efc1dae",
+  "bytes": 34726759,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "no_black_cut_or_loop_samples": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 1423358,
+    "output_samples_48k": 1423358,
+    "delay_samples": 0,
+    "correlation": 0.999970792563116,
+    "gain_db": -0.004655764850699692
+  },
+  "frame_count": 890,
+  "first_frame_mean_rgb_difference": 1.9960336291152263,
+  "ending_background_mean_rgb_difference": 4.694570546737213,
+  "loop_note": "Intentional sea-to-passenger-sunset hard cut; opening words return during final.20s, full source audio uninterrupted.",
+  "hook_exit_code": 0,
+  "hook_output": "KyaYehMumkinHai_RedSmallUrdu_UPLOAD\n  frame0: brightness 80, contrast 57, colourfulness 51\n  motion: first 1 s 5.3%  |  first 3 s 6.7%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\NewSong_Relaxed_Dgt5o\\typography_red_small_urdu_final\\qa_upload\\KyaYehMumkinHai_RedSmallUrdu_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_review": {
+    "reviewer": "Codex actual encoded evidence inspection2026-12-10",
+    "evidence": [
+      "encoded_phone_sheet_1.jpg",
+      "encoded_phone_sheet_2.jpg",
+      "encoded_phone_sheet_3.jpg",
+      "encoded_phone_sheet_4.jpg",
+      "encoded_phone_sheet_5.jpg",
+      "encoded_motion_sheet.jpg",
+      "KyaYehMumkinHai_RedSmallUrdu_UPLOAD_hook.jpg"
+    ],
+    "observations": [
+      "Original red Roman RGB180/8/8 retained;64px fine white Urdu remains legible in all inspected phone samples, including long phrases.",
+      "Urdu joins/dots survive upload encoding; no visibly broken glyphs in sampled frames. Text retains approved sizes,positions,pop timing and loop return.",
+      "All cuts and ending samples are clean, without sampled black frames; fixed watermark present.",
+      "Existing rail/birds/shore/sea movement and warm grade remain consistent. Sun/reflections stay outside lyric bands.",
+      "Final29.633s sample returns the small fine opening Urdu phrase above sea, and opening rail phrase is readable at frame0."
+    ],
+    "limits": "Actual25encoded phone frames,24ordered motion samples and hook sheet inspected; no continuous-playback or audience-retention guarantee."
+  },
+  "covers_visual_review": "PASSED actual2covers in covers_review.jpg inspected"
+}

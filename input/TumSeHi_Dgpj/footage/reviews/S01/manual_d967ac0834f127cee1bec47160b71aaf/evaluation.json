@@ -1,0 +1,242 @@
+{
+  "candidate_id": "manual:d967ac0834f127cee1bec47160b71aaf",
+  "source_id": "manual:d967ac0834f127cee1bec47160b71aaf",
+  "shot_id": "S01",
+  "shot_fingerprint": "84f5c334e5645f07fb4268118761f37811c6d9215075dac3e2026cdcd0bb8832",
+  "candidate": {
+    "candidate_id": "manual:d967ac0834f127cee1bec47160b71aaf",
+    "source_id": "manual:d967ac0834f127cee1bec47160b71aaf",
+    "provider": "manual",
+    "footage_id": "d967ac0834f127cee1bec47160b71aaf",
+    "title": "Bustling Night Street in Urban India",
+    "description": "Bustling Night Street in Urban India",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/bustling-night-street-in-urban-india-34759747/",
+    "duration": 11.233333,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "Raaj Ugar",
+    "creator": {
+      "name": "Raaj Ugar"
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": "Raaj Ugar"
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [
+      "AashiqDil",
+      "TuBhiTadpe"
+    ],
+    "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_01.mp4",
+    "md5": "d967ac0834f127cee1bec47160b71aaf",
+    "sha256": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "india",
+      "night",
+      "street"
+    ],
+    "personal_context": [
+      "street"
+    ],
+    "retrieval_priority": 15.0,
+    "visual_score": null
+  },
+  "score": 94,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\manual\\shot_01.mp4",
+    "clip_sha256": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+    "shot_id": "S01",
+    "shot_fingerprint": "84f5c334e5645f07fb4268118761f37811c6d9215075dac3e2026cdcd0bb8832",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 11.233333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 3.92,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\00_context.jpg",
+        "sha256": "c7c18d06a4bbd1c6f10924bcf9e686e84d9f32f9878059a1a4430e793c90e912",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\00_crop.jpg",
+        "sha256": "c7c18d06a4bbd1c6f10924bcf9e686e84d9f32f9878059a1a4430e793c90e912",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\01_context.jpg",
+        "sha256": "9a29efc37798e5004e376901c2a3449d2e7ea74d44c4d0f07bf272e9f4a0cbc5",
+        "time": 1.1975
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\01_crop.jpg",
+        "sha256": "9a29efc37798e5004e376901c2a3449d2e7ea74d44c4d0f07bf272e9f4a0cbc5",
+        "time": 1.1975
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\02_context.jpg",
+        "sha256": "008ed5d56bc7c28be830bbe5f812d4b75b3423f5e17465f25a2e6e2e87fa7e21",
+        "time": 2.155
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\02_crop.jpg",
+        "sha256": "008ed5d56bc7c28be830bbe5f812d4b75b3423f5e17465f25a2e6e2e87fa7e21",
+        "time": 2.155
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\03_context.jpg",
+        "sha256": "1d27350025707ed2084e8fe867e8bbbbb8a40e1af346f45bbabeaef2b7e5bd3a",
+        "time": 3.1125
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\03_crop.jpg",
+        "sha256": "1d27350025707ed2084e8fe867e8bbbbb8a40e1af346f45bbabeaef2b7e5bd3a",
+        "time": 3.1125
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\04_context.jpg",
+        "sha256": "ebca0ad86677864024155fc2d52321c6b9c7d68a823c6149ad72238bed7ec276",
+        "time": 4.07
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\04_crop.jpg",
+        "sha256": "ebca0ad86677864024155fc2d52321c6b9c7d68a823c6149ad72238bed7ec276",
+        "time": 4.07
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\motion.jpg",
+      "sha256": "881cee2ede4568f3383132a9b8deb2b48e84c91eab4cebf0c795f077181fadc3",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\TumSeHi_Dgpj\\footage\\reviews\\S01\\manual_d967ac0834f127cee1bec47160b71aaf\\frames.jpg",
+      "sha256": "de1af7225da5c286972d61f4a2f0b6723e84e2a19fe2e9f5876371ec38d7a202"
+    },
+    "statistics": {
+      "luminance": 0.0469,
+      "temperature": 0.0323,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1139,
+      "lyric_edge_density": 0.1113,
+      "sampled_motion_difference": 0.0212
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "1a72d650ee9a8d4df68430e65431e6121ec1f698131bc365048507109e19deb8"
+  },
+  "review": {
+    "evidence_id": "1a72d650ee9a8d4df68430e65431e6121ec1f698131bc365048507109e19deb8",
+    "clip_sha256": "22c1e4aef8fee4ab641a2e980229fcc8548c368e33653e0c2ed329fd4a0dba5d",
+    "shot_fingerprint": "84f5c334e5645f07fb4268118761f37811c6d9215075dac3e2026cdcd0bb8832",
+    "reviewer": "Codex actual five context/crop pairs,18ordered motion samples and revised composed phone previews2026-12-09",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "high",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 24,
+      "emotional_relevance": 15,
+      "composition": 14,
+      "framing_motion": 9
+    },
+    "observations": {
+      "authenticity": "Autos, scooters, trees, road edges and headlights remain coherent through all five context/crop pairs and three ordered motion bursts. Practical street exposure and ordinary passenger viewpoint; no synthetic signs.",
+      "reference_similarity": "Intimate eye-level passenger movement on a tree-lined Indian street with imperfect night exposure and visible everyday traffic.",
+      "emotional_relevance": "Real city noise and movement under a dark canopy support Shor mein khamoshi and the inward quiet of remembering someone.",
+      "composition": "Dark canopy above vehicles retains the full opening Urdu line and large red words at.46/.485 in actual phone previews. Traffic stays below lettering; fixed watermark retained.",
+      "framing_motion": "Native1080x1920, source.2-4.12s at speed1. Coherent forward passenger movement and small real handheld changes; no fast pan, synthetic shake or time compression."
+    },
+    "notes": "Actual frame/motion-sheet inspection only; sparse-sample limitations retained. No provenance certification/full-playback claim. Final text positions checked in composed phone frames; initial plan statistics region is only a screening aid."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 24,
+    "emotional_relevance": 15,
+    "composition": 14,
+    "framing_motion": 9
+  }
+}

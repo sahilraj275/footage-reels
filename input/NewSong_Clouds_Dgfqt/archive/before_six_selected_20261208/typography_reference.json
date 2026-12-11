@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-08",
+  "authority": "User attached reference image in this conversation and explicit dark Roman/small thin Urdu request",
+  "reference_observed": "Large condensed Roman MUJHE behind a single small fine white Urdu phrase crossing its centre. Moon, silhouetted branches and wires form the screenshot background; screenshot used for typography only.",
+  "roman": {
+    "font_family": "Existing Bebas Neue",
+    "force": "dark",
+    "large": true,
+    "cap_height_target_px_1080": 230
+  },
+  "urdu": {
+    "scale": "Small and thin like supplied image; avoid previous oversized heavy Urdu words",
+    "font_size_target_px_1080": [
+      48,
+      60
+    ],
+    "weight_target": [
+      300,
+      400
+    ],
+    "color": "white",
+    "placement": "One fine phrase through Roman middle",
+    "exact_reference_font": "Unidentified; do not claim exact font match from screenshot alone"
+  },
+  "text_mode": "Reference-led small phrase over changing Roman throughout; supersedes large Urdu word-pair styling for this song",
+  "status": "USER_REQUEST_SAVED_RENDERED_TYPOGRAPHY_MATCH_PENDING",
+  "scope": "This new reel; no global configuration or protected renderer changed"
+}

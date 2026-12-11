@@ -1,0 +1,128 @@
+[
+  {
+    "shot_id": "S01",
+    "candidate_id": "coverr:09Y673QBFs",
+    "source_url": "https://coverr.co/videos/man-putting-on-a-shirt-while-walking-in-the-street-09y673qbfs",
+    "preview": "input\\KisHaqSe\\footage\\search_previews\\S01\\coverr_09Y673QBFs_preview.mp4",
+    "images": [
+      "input\\KisHaqSe\\footage\\search_previews\\S01\\coverr_09Y673QBFs_sample0.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S01\\coverr_09Y673QBFs_sample1.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S01\\coverr_09Y673QBFs_sample2.jpg"
+    ],
+    "times": [
+      1.0,
+      3.0,
+      5.0
+    ],
+    "metadata_size": [
+      3840,
+      2160
+    ],
+    "status": "preview_candidate_not_full_resolution_approved"
+  },
+  {
+    "shot_id": "S01",
+    "candidate_id": "coverr:5GtFXWRpJu",
+    "source_url": "https://coverr.co/videos/asian-man-walking-on-a-quay-5gtfxwrpju",
+    "preview": "input\\KisHaqSe\\footage\\search_previews\\S01\\coverr_5GtFXWRpJu_preview.mp4",
+    "images": [
+      "input\\KisHaqSe\\footage\\search_previews\\S01\\coverr_5GtFXWRpJu_sample0.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S01\\coverr_5GtFXWRpJu_sample1.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S01\\coverr_5GtFXWRpJu_sample2.jpg"
+    ],
+    "times": [
+      1.0,
+      3.0,
+      5.0
+    ],
+    "metadata_size": [
+      3840,
+      2160
+    ],
+    "status": "preview_candidate_not_full_resolution_approved"
+  },
+  {
+    "shot_id": "S02",
+    "candidate_id": "pixabay:221787",
+    "source_url": "https://pixabay.com/videos/id-221787/",
+    "preview": "input\\KisHaqSe\\footage\\search_previews\\S02\\pixabay_221787_preview.mp4",
+    "images": [
+      "input\\KisHaqSe\\footage\\search_previews\\S02\\pixabay_221787_sample0.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S02\\pixabay_221787_sample1.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S02\\pixabay_221787_sample2.jpg"
+    ],
+    "times": [
+      1.0,
+      3.0,
+      5.0
+    ],
+    "metadata_size": [
+      3840,
+      2160
+    ],
+    "status": "preview_candidate_not_full_resolution_approved"
+  },
+  {
+    "shot_id": "S04",
+    "candidate_id": "pixabay:137702",
+    "source_url": "https://pixabay.com/videos/id-137702/",
+    "preview": "input\\KisHaqSe\\footage\\search_previews\\S04\\pixabay_137702_preview.mp4",
+    "images": [
+      "input\\KisHaqSe\\footage\\search_previews\\S04\\pixabay_137702_sample0.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S04\\pixabay_137702_sample1.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S04\\pixabay_137702_sample2.jpg"
+    ],
+    "times": [
+      1.0,
+      3.0,
+      5.0
+    ],
+    "metadata_size": [
+      3840,
+      2160
+    ],
+    "status": "preview_candidate_not_full_resolution_approved"
+  },
+  {
+    "shot_id": "S06",
+    "candidate_id": "pixabay:361058",
+    "source_url": "https://pixabay.com/videos/id-361058/",
+    "preview": "input\\KisHaqSe\\footage\\search_previews\\S06\\pixabay_361058_preview.mp4",
+    "images": [
+      "input\\KisHaqSe\\footage\\search_previews\\S06\\pixabay_361058_sample0.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S06\\pixabay_361058_sample1.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S06\\pixabay_361058_sample2.jpg"
+    ],
+    "times": [
+      1.0,
+      3.0,
+      5.0
+    ],
+    "metadata_size": [
+      3840,
+      2160
+    ],
+    "status": "preview_candidate_not_full_resolution_approved"
+  },
+  {
+    "shot_id": "S08",
+    "candidate_id": "pixabay:367601",
+    "source_url": "https://pixabay.com/videos/id-367601/",
+    "preview": "input\\KisHaqSe\\footage\\search_previews\\S08\\pixabay_367601_preview.mp4",
+    "images": [
+      "input\\KisHaqSe\\footage\\search_previews\\S08\\pixabay_367601_sample0.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S08\\pixabay_367601_sample1.jpg",
+      "input\\KisHaqSe\\footage\\search_previews\\S08\\pixabay_367601_sample2.jpg"
+    ],
+    "times": [
+      1.0,
+      3.0,
+      5.0
+    ],
+    "metadata_size": [
+      3840,
+      2160
+    ],
+    "status": "preview_candidate_not_full_resolution_approved"
+  }
+]

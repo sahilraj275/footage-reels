@@ -1,0 +1,51 @@
+{
+  "evidence_id": "eae9bb14ada0e92bbd55f9bb80de56dd1dfc2e472a110d46b50b08b7dac6f7cf",
+  "clip_sha256": "8b3fbfc8408d1809bbd3f864affe4c119c56ed7d0a5dd110ecfc37b7fe6ebb8a",
+  "shot_fingerprint": "1cd14ee9907a97b0b960729e3e8dd99dd9041cbd5443aed6758388451ca39f9a",
+  "reviewer": "Codex actual5context/crop pairs and18ordered motion samples per shot plus25composed phone stills2026-12-10",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 15,
+    "composition": 14,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Railing posts and wires move continuously in genuine passenger travel, while far horizon and sea remain coherent. Natural peach light and ordinary exposure. No synthesis or time compression observed in five pairs/eighteen burst frames.",
+    "reference_similarity": "Casual train-side railing grounds the sunset like the reference foreground railing; imperfect personal observer framing.",
+    "emotional_relevance": "Quiet travel across a warm horizon supports the invitation to come closer.",
+    "composition": "Upper-middle sky at.43/.455holds the opening Urdu and red words, above the railing and clear of the bright sunset band. Actual revised phone previews must be inspected before running this script.",
+    "framing_motion": "Native1080x1920 source.2-7.7s at speed1, real passenger parallax, no fake shake/time compression."
+  },
+  "notes": "Actual sampled evidence inspection, not a continuous-playback/device/provenance certification. Preserve sparse-sample limits; encoded visual and technical QA required."
+}

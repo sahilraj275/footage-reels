@@ -1,0 +1,27 @@
+{
+  "candidate_id": "pexels:10531277",
+  "source_id": "pexels:10531277",
+  "provider": "library",
+  "path": "C:\\footage-reels\\library\\home_window\\home_window_dark-curtain_pexels10531277.mp4",
+  "md5": "e4847c4a62a3d3487590192e7e73df90",
+  "width": 1080,
+  "height": 1920,
+  "duration": 10.301667,
+  "tags": "",
+  "description": "dark curtain",
+  "ai_flag": null,
+  "watermarked": null,
+  "source_url": "https://www.pexels.com/video/10531277/",
+  "author": "(user download)",
+  "licence": "Pexels License",
+  "prior_reels": [
+    "PhirSeJaaneWala"
+  ],
+  "catalog_status": "USED",
+  "legacy_search": "",
+  "source_provider": "library",
+  "sha256": "7d23ee20765a043de30c9e72c48a8221ca76f7a7071fa3f383f32b8f8c87cecb",
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null
+}

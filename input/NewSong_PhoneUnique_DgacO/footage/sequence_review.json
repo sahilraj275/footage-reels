@@ -1,0 +1,25 @@
+{
+  "sequence_id": "bff9e67768f82462f5c2b11c7dd2ce57fd7b1adadf7058aaf775b0c6800d7cde",
+  "reviewer": "Codex actual six sources/motion and21phone-still sequence with11revised placement samples",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Ordinary warm day: hand in light, paired pigeons, childhood swing, passenger ride, sunlit stairs, porch chime.",
+    "colour_temperature": "Same protected moody_cinema. Intentional natural warmth/green/daylight changes, inspected in composed phone previews.",
+    "emotional_progression": "Affection/expression/flight and breath/private hope/victory and defeat/every mood of devotion.",
+    "scene_connections": "Hard cuts4.60/7.02/11.94/16.80/19.28on sung phrase boundaries; full26.123855s audio.",
+    "quality": "Six native1080x1920downloaded sources, each visually reviewed and above80threshold. No hard-gate exceptions.",
+    "repetition": "Six fresh distinct sources; no immediately previous reel sources. User-requested unique direction, no rejected puddle.",
+    "lyric_framing": "Dark Roman RGB28/26/26and58px/400fine white Urdu with restrained shadow. Stair/bus/chime placement revised after actual preview; watermark fixed. No source crop or chronology change."
+  },
+  "warning_resolutions": {
+    "temperature_jump:S03->S04": "Actual neighbouring phone previews checked. Natural source light/colour differences suit one ordinary-day montage under same house grade. Source intervals are distinct and unlooped."
+  }
+}

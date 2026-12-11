@@ -1,0 +1,36 @@
+{
+  "video": "C:\\footage-reels\\output\\KisHaqSe\\KisHaqSe_render.mp4",
+  "frames": 1472,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "video_decode": "passed",
+  "audio": {
+    "source_seconds": 49.0651875,
+    "rendered_seconds": 49.0651875,
+    "delay_seconds": 0.0,
+    "correlation": 0.9999054710698576,
+    "gain_db": -0.008866165750826901,
+    "first_half_second_gain_db": -0.0029734325212057767,
+    "last_half_second_gain_db": -0.0021950463037525166
+  },
+  "hook_exit_code": 0,
+  "cut_and_loop_sheets": [
+    "C:\\footage-reels\\output\\KisHaqSe\\qa\\cuts_loop_1.jpg",
+    "C:\\footage-reels\\output\\KisHaqSe\\qa\\cuts_loop_2.jpg",
+    "C:\\footage-reels\\output\\KisHaqSe\\qa\\cuts_loop_3.jpg"
+  ],
+  "visual_review": "PASSED - actual encoded 21 cut-adjacent frames, three loop frames and seven hook samples inspected by OpenAI Codex; prior corrected 25-still phone-size review also passed.",
+  "master_sha256": "98eb435b0494ae103a0cbc1efa54bd8de45f82daa5a059a30dc4236e72bb6aac",
+  "status": "PASSED",
+  "reviewer": "OpenAI Codex",
+  "checks": {
+    "all_cuts": true,
+    "no_missing_or_corrupt_frames": true,
+    "opening_full_urdu_readable": true,
+    "roman_and_shaped_urdu_readable": true,
+    "fixed_watermark": true,
+    "wafa_pickup_preserved": true,
+    "loop_opening_words_return": true,
+    "source_mix_3_library_5_fresh": true
+  }
+}

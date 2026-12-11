@@ -1,0 +1,18 @@
+[
+  {
+    "before": "reports\\footage_intelligence\\originals\\AGENTS.md",
+    "after": "reports\\footage_intelligence\\originals\\AGENTS.historical-instructions.txt"
+  },
+  {
+    "before": "reports\\footage_intelligence\\originals\\CLAUDE.md",
+    "after": "reports\\footage_intelligence\\originals\\CLAUDE.historical-instructions.txt"
+  },
+  {
+    "before": "reports\\provider_architecture\\originals\\AGENTS.md",
+    "after": "reports\\provider_architecture\\originals\\AGENTS.historical-instructions.txt"
+  },
+  {
+    "before": "reports\\provider_architecture\\originals\\CLAUDE.md",
+    "after": "reports\\provider_architecture\\originals\\CLAUDE.historical-instructions.txt"
+  }
+]

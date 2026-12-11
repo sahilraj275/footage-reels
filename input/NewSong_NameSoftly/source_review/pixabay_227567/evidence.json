@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_door-light_pixabay227567.mp4",
+  "clip_sha256": "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac",
+  "shot_id": "SOURCE_3",
+  "shot_fingerprint": "52b25a8ff0bb2b8475ec2de5e7b0e8bc3d8936f440d4bbdc1f4fef38d5ddf7fe",
+  "source_info": {
+    "width": 2160,
+    "height": 3840,
+    "duration": 18.733333,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.05,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 18.583333,
+  "native_crop_width": 2160.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\00_context.jpg",
+      "sha256": "7fc9fcd32abbaf4523c6cc025c1c652150ebe76a0266135c5f36f5168adc876a",
+      "time": 0.09
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\00_crop.jpg",
+      "sha256": "7fc9fcd32abbaf4523c6cc025c1c652150ebe76a0266135c5f36f5168adc876a",
+      "time": 0.09
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\01_context.jpg",
+      "sha256": "abd6dc9484caa68bbddf5e6881b1b6efad7fee7ded587b3973cf7a0e962e9768",
+      "time": 4.713333
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\01_crop.jpg",
+      "sha256": "abd6dc9484caa68bbddf5e6881b1b6efad7fee7ded587b3973cf7a0e962e9768",
+      "time": 4.713333
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\02_context.jpg",
+      "sha256": "9393e54ce63f1964e1ab6c36f13fcd827aa48d15efcfd795204415b13c719db2",
+      "time": 9.336666
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\02_crop.jpg",
+      "sha256": "9393e54ce63f1964e1ab6c36f13fcd827aa48d15efcfd795204415b13c719db2",
+      "time": 9.336666
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\03_context.jpg",
+      "sha256": "44d7aa6d55c0ad61495e7a212fb340935d74ace0bd9f91e69c1760dbf4a8709c",
+      "time": 13.96
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\03_crop.jpg",
+      "sha256": "44d7aa6d55c0ad61495e7a212fb340935d74ace0bd9f91e69c1760dbf4a8709c",
+      "time": 13.96
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\04_context.jpg",
+      "sha256": "3fbbbfd3301106ca85b62a63a45e1220ff545ea1828e2fa4d490562ea8a06de1",
+      "time": 18.583333
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\04_crop.jpg",
+      "sha256": "3fbbbfd3301106ca85b62a63a45e1220ff545ea1828e2fa4d490562ea8a06de1",
+      "time": 18.583333
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\motion.jpg",
+    "sha256": "a16205378110f99dd9019489a9059992c31b4a829d00ec7289f4cb77246b9a25",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\NewSong_NameSoftly\\source_review\\pixabay_227567\\frames.jpg",
+    "sha256": "408e79196af27aa4bf18a11085d1cc2ab55241265e95fafcecf07171fff20b0d"
+  },
+  "statistics": {
+    "luminance": 0.4058,
+    "temperature": 0.2027,
+    "clipped_white_fraction": 0.0003,
+    "lyric_region_contrast": 0.1765,
+    "lyric_edge_density": 0.3384,
+    "sampled_motion_difference": 0.1019
+  },
+  "warnings": [
+    "Busy proposed lyric region; inspect readability"
+  ],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "d32c103cc3e75b228bcc64c086afdd1a1a39dd2c8d0c0a7b510ed28b916e6e40"
+}

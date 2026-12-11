@@ -1,0 +1,60 @@
+{
+  "shot_id": "S06",
+  "shot_fingerprint": "0c438eb8dfee3fe90d34b8a5850d8ded03f72ce95bef2b45b3759fa949aafdf1",
+  "catalog_sha256": "b5660c859270ba706091ee6527b993f7b43b14458e77ae505a6bb35db2826869",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual eight library contact sheets plus twelve extracted unused stills",
+  "approved_index_fingerprint": "da90da351fb81f92859c58027dd8b391bfacc9e9cc5defabf38ff230d5844acd",
+  "inspected_sheets": [
+    "d9870d302611a6f14932c00cb00abda725a90ada532596e247ca651a9a94bd64",
+    "1e65fc50fb9eba8f3ed5823f0c6a9aea0c765330b91f9fb23d3ee230d5bff374",
+    "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05",
+    "da5d85d1a0f706174bca1ab5c628203099fb763f01e4def703cad24fa951591f",
+    "9e4385310d711dc7286d894e0c6d104d8f121cbd083371a8f821fddee53005ac"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\home_window.jpg",
+      "sha256": "d9870d302611a6f14932c00cb00abda725a90ada532596e247ca651a9a94bd64"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "1e65fc50fb9eba8f3ed5823f0c6a9aea0c765330b91f9fb23d3ee230d5bff374"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "da5d85d1a0f706174bca1ab5c628203099fb763f01e4def703cad24fa951591f"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\trees_nature.jpg",
+      "sha256": "9e4385310d711dc7286d894e0c6d104d8f121cbd083371a8f821fddee53005ac"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:131330": "Actual contact-sheet screening: Home curtain/pots, also separately extracted; repeats previous home-window family. Not selected; no full-interval approval claimed.",
+    "pixabay:227600": "Actual contact-sheet screening: Large moon over sea; polished detached scenery, not an everyday porch. Not selected; no full-interval approval claimed.",
+    "pixabay:122354": "Actual contact-sheet screening: Sheer curtain/window, also separately extracted; repeats curtain family. Not selected; no full-interval approval claimed.",
+    "pixabay:134383": "Actual contact-sheet screening: Close grass seedheads; no personal place/story context. Not selected; no full-interval approval claimed.",
+    "pixabay:217947": "Actual contact-sheet screening: Close grass blades; not a porch wind chime. Not selected; no full-interval approval claimed.",
+    "pixabay:317868": "Actual contact-sheet screening: Dramatic moon/cloud sea; authenticity unverified and postcard-like. Not selected; no full-interval approval claimed.",
+    "pixabay:134053": "Actual contact-sheet screening: Balcony rail in rain; repeats previous rain-view family. Not selected; no full-interval approval claimed.",
+    "pixabay:134055": "Actual contact-sheet screening: Grey distant rainy hills; broad mist scenery rather than ordinary porch object. Not selected; no full-interval approval claimed."
+  },
+  "required_candidate_ids": [
+    "pixabay:131330",
+    "pixabay:227600",
+    "pixabay:122354",
+    "pixabay:134383",
+    "pixabay:217947",
+    "pixabay:317868",
+    "pixabay:134053",
+    "pixabay:134055"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "Online slots deliberately require fresh footage under user request for unique everyday shots; user downloaded these six selections. Broad library themes exist but no substitute is forced. Actual sheet observations recorded; no library source selected.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

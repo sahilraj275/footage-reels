@@ -1,0 +1,27 @@
+{
+  "candidate_id": "pexels:19765526",
+  "source_id": "pexels:19765526",
+  "provider": "library",
+  "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_moth-lamp_pexels19765526.mp4",
+  "md5": "49cd3a03d1b7dd3f4336b075e68d014e",
+  "width": 1080,
+  "height": 1920,
+  "duration": 18.266667,
+  "tags": "",
+  "description": "moth lamp",
+  "ai_flag": null,
+  "watermarked": null,
+  "source_url": "https://www.pexels.com/video/19765526/",
+  "author": "(user download)",
+  "licence": "Pexels License",
+  "prior_reels": [
+    "AashiqDil"
+  ],
+  "catalog_status": "USED",
+  "legacy_search": "",
+  "source_provider": "library",
+  "sha256": "b02ed3b3a0058b1b250488a956943431ae2b7d50c9fc67b9ba41196661c1dba8",
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null
+}

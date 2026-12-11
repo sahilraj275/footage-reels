@@ -1,0 +1,111 @@
+{
+  "backup": "C:\\footage-reels\\output\\WatermarkOriginals\\20261206T102553Z",
+  "files": [
+    {
+      "reel": "TereLayiGulab_RosesToStars",
+      "file": "TereLayiGulab_RosesToStars_UPLOAD.mp4",
+      "sha256": "ec86205ff6ef062ca640beb714879be07507cd9bcdf433bab42bfd0ea55888da"
+    },
+    {
+      "reel": "TereLayiGulab_RosesToStars",
+      "file": "TereLayiGulab_cover1_rose_garden.jpg",
+      "sha256": "f4a09a48ecc81a19b289a974327cc8e3cfdb147bb013e30b09a3f7214076eb78"
+    },
+    {
+      "reel": "TereLayiGulab_RosesToStars",
+      "file": "TereLayiGulab_cover2_moon_cart.jpg",
+      "sha256": "3e2e023cbdbf2255d2907ad4a3318257cd69c3856ce2529c9b828a0c8ece18d6"
+    },
+    {
+      "reel": "IshqMohabbat_SunsetToNight",
+      "file": "IshqMohabbat_SunsetToNight_UPLOAD.mp4",
+      "sha256": "0f362e28b7bb2bcb7dd093fd36564fad90a24f2681d9957f573002cbd483d753"
+    },
+    {
+      "reel": "IshqMohabbat_SunsetToNight",
+      "file": "IshqMohabbat_cover1_sunset_sea.jpg",
+      "sha256": "bb14df43512a325bf70900b7dc2294e469dfcb633e7fd7648308e26eda942788"
+    },
+    {
+      "reel": "IshqMohabbat_SunsetToNight",
+      "file": "IshqMohabbat_cover2_moon_fence.jpg",
+      "sha256": "dfa650f23af004e80463f76b893820128532e7bf386939058f73b40ff6346ef0"
+    },
+    {
+      "reel": "PhirSe_RainToNight",
+      "file": "PhirSe_RainToNight_UPLOAD.mp4",
+      "sha256": "834d9c4f5d90df322e7d0256077f584b17bcb94755a8f08eeef84eeb37a895d8"
+    },
+    {
+      "reel": "PhirSe_RainToNight",
+      "file": "PhirSe_cover1_rain_lamp.jpg",
+      "sha256": "a805fb52303b80bfee68a54de06995b0464aef39dc3ef35a5ba0b6dcba4568b3"
+    },
+    {
+      "reel": "PhirSe_RainToNight",
+      "file": "PhirSe_cover2_dard_flowers.jpg",
+      "sha256": "28b57ab8fa3e6d4f3edddd09a7cab86a6e07944dfd5fa3fee1787eb647247127"
+    },
+    {
+      "reel": "TereBadle_RainAndWarmth",
+      "file": "TereBadle_RainAndWarmth_UPLOAD.mp4",
+      "sha256": "f3dda2a090add19dd5697bf7a509e8168c101033d54cf615db8ba567ca3c296b"
+    },
+    {
+      "reel": "TereBadle_RainAndWarmth",
+      "file": "TereBadle_cover1_khushi_rain.jpg",
+      "sha256": "026de275b99e344dcf42ad892c3f7298fd229a2525e7dc5dbd2e9a761ff85fc5"
+    },
+    {
+      "reel": "TereBadle_RainAndWarmth",
+      "file": "TereBadle_cover2_badle_lamp.jpg",
+      "sha256": "e846ea72d2b9688c3aaad40fc44437055b92233e5ea7873179f30b2544df3be5"
+    },
+    {
+      "reel": "AashiqDil_LookingUp",
+      "file": "AashiqDil_LookingUp_UPLOAD.mp4",
+      "sha256": "7396da0e9455c7dd25471b235e554878283c9fd80216044d2b504d289e294d63"
+    },
+    {
+      "reel": "AashiqDil_LookingUp",
+      "file": "AashiqDil_cover1_moon.jpg",
+      "sha256": "0842be27705df99ae238feb09e59848c5a46976f89d88deba467a8f245b6275d"
+    },
+    {
+      "reel": "AashiqDil_LookingUp",
+      "file": "AashiqDil_cover2_moth_lamp.jpg",
+      "sha256": "d92cdd9e9c218d83d91e8aa20103364059596fb0db3c23669a92d25760096401"
+    },
+    {
+      "reel": "WohBaharein_NightsWeShared",
+      "file": "WohBaharein_NightsWeShared_UPLOAD.mp4",
+      "sha256": "dec86d20a62dfff7a6582dc22f33df62b6265d1c119affe318c1116c802988fd"
+    },
+    {
+      "reel": "WohBaharein_NightsWeShared",
+      "file": "WohBaharein_cover1_lamplight.jpg",
+      "sha256": "1601f9f47a3851922c2aeb9555d8a7a9fc83cf9c55b8eae1d6115d1c2be4524c"
+    },
+    {
+      "reel": "WohBaharein_NightsWeShared",
+      "file": "WohBaharein_cover2_moon_raatein.jpg",
+      "sha256": "41009e0dca2c41c49313984ce14b05e001682e538bfd23d88079f7af271b7aef"
+    }
+  ],
+  "delivered_at_ist": "2026-12-06T16:00:11+05:30",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels",
+  "drive": "H:\\My Drive\\Footage Reels",
+  "sha256_verified": true,
+  "cloud_sync": {
+    "status": "Up to date",
+    "detail": "Synced less than a minute ago",
+    "observed_in": "Google Drive desktop app",
+    "successful_uploads_visible": true
+  },
+  "library": {
+    "existing_video_files_preserved": 200,
+    "video_files_after": 200,
+    "catalog_entries": 200,
+    "all_original_paths_and_bytes_preserved": true
+  }
+}

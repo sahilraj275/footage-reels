@@ -1,0 +1,246 @@
+{
+  "candidate_id": "manual:225b48a6606b01ebf30575bb983ddc1b",
+  "source_id": "manual:225b48a6606b01ebf30575bb983ddc1b",
+  "shot_id": "S01",
+  "shot_fingerprint": "ecac475b29a0c03b1d782922681efa9c98da9f0df0e23f9925c544115a9d388e",
+  "candidate": {
+    "candidate_id": "manual:225b48a6606b01ebf30575bb983ddc1b",
+    "source_id": "manual:225b48a6606b01ebf30575bb983ddc1b",
+    "provider": "manual",
+    "footage_id": "225b48a6606b01ebf30575bb983ddc1b",
+    "title": "Orange clouds and setting sun above ordinary rooftops",
+    "description": "Orange clouds and setting sun above ordinary rooftops",
+    "tags": "",
+    "preview_url": "",
+    "download_url": "",
+    "source_url": "https://www.pexels.com/video/stunning-urban-sunset-silhouette-video-36744509/",
+    "duration": 25.033333,
+    "width": 1080,
+    "height": 1920,
+    "orientation": "vertical",
+    "author": "",
+    "creator": {
+      "name": ""
+    },
+    "licence": "Pexels License",
+    "license_info": {
+      "name": "Pexels License",
+      "url": "https://www.pexels.com/license/"
+    },
+    "attribution_requirements": {
+      "text": "Creator information supplied in sources.csv",
+      "creator": ""
+    },
+    "visual_verification_status": "awaiting_review_for_current_shot",
+    "quality_score": null,
+    "acceptance_reason": null,
+    "rejection_reason": null,
+    "ai_flag": null,
+    "watermarked": null,
+    "prior_reels": [],
+    "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_01.mp4",
+    "md5": "225b48a6606b01ebf30575bb983ddc1b",
+    "sha256": "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+    "source_provider": "pexels",
+    "provenance_complete": true,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 1080.0,
+    "query_matches": [
+      "clouds",
+      "rooftops",
+      "sun"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 13.0,
+    "visual_score": null
+  },
+  "score": 92,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold",
+    "explicit_user_override_source_time_compression_S01_only"
+  ],
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\manual\\shot_01.mp4",
+    "clip_sha256": "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+    "shot_id": "S01",
+    "shot_fingerprint": "ecac475b29a0c03b1d782922681efa9c98da9f0df0e23f9925c544115a9d388e",
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 25.033333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.15,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 9.48,
+    "native_crop_width": 1080.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\00_context.jpg",
+        "sha256": "4082e2500b4c33f4ae5ece47f7d1fa629c1e99eb3ad36e48a77691ef18a293c2",
+        "time": 0.19
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\00_crop.jpg",
+        "sha256": "4082e2500b4c33f4ae5ece47f7d1fa629c1e99eb3ad36e48a77691ef18a293c2",
+        "time": 0.19
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\01_context.jpg",
+        "sha256": "5a1ff7be215cd32fcc76b26dd1ac00dae8d333b6c501c0456709016d7f207ff9",
+        "time": 2.5375
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\01_crop.jpg",
+        "sha256": "5a1ff7be215cd32fcc76b26dd1ac00dae8d333b6c501c0456709016d7f207ff9",
+        "time": 2.5375
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\02_context.jpg",
+        "sha256": "5c5abc137b3261048301571bfc4b9446d287cdf8ce39de9d0b0ac9f4808cb5c6",
+        "time": 4.885
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\02_crop.jpg",
+        "sha256": "5c5abc137b3261048301571bfc4b9446d287cdf8ce39de9d0b0ac9f4808cb5c6",
+        "time": 4.885
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\03_context.jpg",
+        "sha256": "03e7560ddc02b08b177d5393699faf3945ada47281119dbc8ad625b4f0ad8ade",
+        "time": 7.2325
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\03_crop.jpg",
+        "sha256": "03e7560ddc02b08b177d5393699faf3945ada47281119dbc8ad625b4f0ad8ade",
+        "time": 7.2325
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\04_context.jpg",
+        "sha256": "0dd78ebf50609f94a36276bb4304744717db512f223645a533ab91813a87305b",
+        "time": 9.58
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\04_crop.jpg",
+        "sha256": "0dd78ebf50609f94a36276bb4304744717db512f223645a533ab91813a87305b",
+        "time": 9.58
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\motion.jpg",
+      "sha256": "9147c3dd1c06b0cf7e95469b5387f5baf2aa377e9b64cc52de103e35143bd8ba",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\footage\\reviews\\S01\\manual_225b48a6606b01ebf30575bb983ddc1b\\frames.jpg",
+      "sha256": "38b7fbd69e476a4d7e8211890df9e44fb99ffbd74de1d906c4b48b0431dd255a"
+    },
+    "statistics": {
+      "luminance": 0.345,
+      "temperature": 0.3677,
+      "clipped_white_fraction": 0.0023,
+      "lyric_region_contrast": 0.0688,
+      "lyric_edge_density": 0.1275,
+      "sampled_motion_difference": 0.0106
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "ea8501787ff819b7933832b4ae59c59d3476f51788c1650246f81b095a796116"
+  },
+  "review": {
+    "evidence_id": "ea8501787ff819b7933832b4ae59c59d3476f51788c1650246f81b095a796116",
+    "clip_sha256": "e25322a086645a743b002913e33cc814f1df169a6c83daa36da0a906896ffa8d",
+    "shot_fingerprint": "ecac475b29a0c03b1d782922681efa9c98da9f0df0e23f9925c544115a9d388e",
+    "reviewer": "Codex actual5context/crop pairs+18ordered temporal frames per source and16final phone lyric stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [
+      "source_time_compression"
+    ],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": false,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 24,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "Real rooftops/aerials anchor the warm cloud sky; the sun and cloud shapes advance too fast for real-time, visibly time-compressed. This is explicitly user-approved in sunset_exception.json, not an unqualified natural-motion pass.",
+      "reference_similarity": "Personal neighbourhood roof/street/sky world, connected to supplied reference and explicit phone-feel feedback.",
+      "emotional_relevance": "Fits the current sung phrase and private memory/restlessness arc; source chosen by user, rainy window excluded.",
+      "composition": "Actual phone typography previews checked: full small Urdu sentence through dark Roman, readable sky area, fixed watermark reserved. Moon Roman is restrained charcoal grey rather than white.",
+      "framing_motion": "Actual1080x1920portrait bytes, speed1sourcein0.15, full required duration covered. Five context/crop pairs+18motion samples actually inspected."
+    },
+    "notes": "All six user-selected clips retained. S01time-compression is an explicitly approved single-source exception; other gates and scores unchanged. Typography58px/400with fractional stroke thinning; exact screenshot font unverified, appearance matched. Sparse samples cannot certify provenance or all brief defects."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\NewSong_Clouds_Dgfqt\\sunset_exception.json",
+    "sha256": "77d6dc340c519ca86548d3afd4c804d7a9049d1fe65e219ab04e76d72a4f1ddb",
+    "scope": "Only source_time_compression/no_drone_timelapse for exact S01bytes and frozen shot",
+    "user_answer": "Keep all six, including this sunset"
+  }
+}

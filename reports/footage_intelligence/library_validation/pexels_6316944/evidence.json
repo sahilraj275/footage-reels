@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\library\\moon_stars\\moon_stars_moon-tree_pexels6316944.mp4",
+  "clip_sha256": "f6d58051d6914404a6e60b44bfa8d30b57d2c9aec27fac9317fb07d240d81968",
+  "shot_id": "R01",
+  "shot_fingerprint": "5385112dcb15d7fa30cbe2f8c763dc12204c3b9788542264db399042a9626b0a",
+  "source_info": {
+    "width": 1080,
+    "height": 1920,
+    "duration": 7.28,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.3,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 3.5,
+  "native_crop_width": 1080.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\00_context.jpg",
+      "sha256": "af8d555e0533c66ac32a25d62f3f62bb7f8adaa43e5419ce93094887ee0ca4bf",
+      "time": 0.34
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\00_crop.jpg",
+      "sha256": "af8d555e0533c66ac32a25d62f3f62bb7f8adaa43e5419ce93094887ee0ca4bf",
+      "time": 0.34
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\01_context.jpg",
+      "sha256": "b91622e6df3b174bca1e1a495341bda518d424e8b46cdf6823bea11905adf592",
+      "time": 1.1925
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\01_crop.jpg",
+      "sha256": "b91622e6df3b174bca1e1a495341bda518d424e8b46cdf6823bea11905adf592",
+      "time": 1.1925
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\02_context.jpg",
+      "sha256": "4b258aa83c956179c84dbab69132f317940ce01046b3779c0a397e015a005423",
+      "time": 2.045
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\02_crop.jpg",
+      "sha256": "4b258aa83c956179c84dbab69132f317940ce01046b3779c0a397e015a005423",
+      "time": 2.045
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\03_context.jpg",
+      "sha256": "fe03ae47dfba691fff8396aa7d46c126189df6efb87c0ef6e649bd349d6a18da",
+      "time": 2.8975
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\03_crop.jpg",
+      "sha256": "fe03ae47dfba691fff8396aa7d46c126189df6efb87c0ef6e649bd349d6a18da",
+      "time": 2.8975
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\04_context.jpg",
+      "sha256": "6fcf95c26acb98627436ac366bb8c595ac07d2425a6a9a164024daa56c8823c0",
+      "time": 3.75
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\04_crop.jpg",
+      "sha256": "6fcf95c26acb98627436ac366bb8c595ac07d2425a6a9a164024daa56c8823c0",
+      "time": 3.75
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\motion.jpg",
+    "sha256": "3d2cc7e500714833868f2e32210eadfd692f3bbe2f52aafe36d5cf96922dba6f",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\reports\\footage_intelligence\\library_validation\\pexels_6316944\\frames.jpg",
+    "sha256": "0028faf26684ec6eeb74c009f803c73b065d82a7c01e8dece12931462343025c"
+  },
+  "statistics": {
+    "luminance": 0.1746,
+    "temperature": -0.0434,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.0233,
+    "lyric_edge_density": 0.0,
+    "sampled_motion_difference": 0.017
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "e2df1a2ba222f76e3fdbf88135a312653d48236312ee3c9fa1ff5683cda92b21"
+}

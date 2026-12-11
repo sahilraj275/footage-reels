@@ -1,0 +1,51 @@
+{
+  "evidence_id": "d3ae36df115267cbaf32bf0ece35262f1b10960b529d85e4b666ef35aeab9eb5",
+  "clip_sha256": "ef4567388d41c907251e6f49da128de763a0d7e41286bb62da052d90caf0e32b",
+  "shot_fingerprint": "df3e71055bdbd9ed3816458d4670a85ac7164d62e99162792707052b01239b04",
+  "reviewer": "Codex actual context/crop/ordered-motion review plus13 rendered phone-size lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Ground-level mountain/forest view; coherent real cloud drift and natural light, no detached airborne camera or synthesis signs in inspected context/crop/motion.",
+    "reference_similarity": "Natural human travel, light and setting; exact source from user-approved moving preview.",
+    "emotional_relevance": "Wide mountain/cloud/travel world supports warm devotion and explicit user feedback.",
+    "composition": "Broad cloud sky supports dark Roman/Urdu text; actual phone review moved Mohabbat left into clear sky.",
+    "framing_motion": "Full reviewed duration, native vertical crop, speed1; no added zoom/loop/artificial movers or close-ups."
+  },
+  "notes": "Final+sync authorized after four-source preview. Actually inspected five context/crop pairs and18 ordered temporal samples per source,13 lyric phone stills; corrected Mohabbat position rechecked. Full27.609932s source audio retained. No unverified Kashmir location claim."
+}

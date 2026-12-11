@@ -1,0 +1,46 @@
+{
+  "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\WohBaharein_NightsWeShared\\WohBaharein_NightsWeShared_UPLOAD.mp4",
+  "source": "C:\\footage-reels\\output\\WohBaharein\\WohBaharein_render.mp4",
+  "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\WohBaharein_NightsWeShared\\WohBaharein_NightsWeShared_UPLOAD.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 917,
+  "duration": 30.566667,
+  "audio_hash": "SHA256=ab9f371dd89458a538c29222dd01ed29eda6e8c9fc64580a30ac5671b5f18cf0",
+  "audio_unchanged": true,
+  "decode_passed": true,
+  "sha256": "dec86d20a62dfff7a6582dc22f33df62b6265d1c119affe318c1116c802988fd",
+  "source_sha256": "698dffcfd04dc6e03ef316555300c053fffcbaafa5b9e4a46b79fafc37f4a5a5",
+  "audio_source_sha256": "0f975ae60166dde5a61985b5c8526786e610db4e4ebf1aa57b34ea3692d82eb1",
+  "watermark": {
+    "text": "© @scenebysahil",
+    "opacity": 0.38,
+    "center": [
+      540,
+      1470
+    ],
+    "font": "segoeui.ttf",
+    "font_size": 32,
+    "color": [
+      248,
+      247,
+      243
+    ],
+    "shadow_opacity": 0.12,
+    "placement": [
+      [
+        0.0,
+        1470
+      ]
+    ]
+  },
+  "hook": "WohBaharein_NightsWeShared_UPLOAD\n  frame0: brightness 43, contrast 31, colourfulness 29\n  motion: first 1 s 3.2%  |  first 3 s 4.3%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\WohBaharein_NightsWeShared\\qa\\WohBaharein_NightsWeShared_UPLOAD_hook.jpg\n",
+  "inherited_hook_warnings": [],
+  "timing": {
+    "audio_start_time": 0.0,
+    "audio_duration": 30.535646,
+    "start_and_duration_unchanged": true,
+    "video_duration_unchanged": true
+  }
+}

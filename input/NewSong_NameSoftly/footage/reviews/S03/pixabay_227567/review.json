@@ -1,0 +1,51 @@
+{
+  "evidence_id": "cbc50077bf62fc8f8ade4392981f72c8193cb62809898c81885d0fd1434ef6ac",
+  "clip_sha256": "12819af8ea7e54e1549a2abd45d6ff6035a7e51ba7498f3efb30bcd8b0da52ac",
+  "shot_fingerprint": "7071320c7deca7a4b72a11a889f53fce78db724a3163c8f4012c7223d7c351fc",
+  "reviewer": "Codex actual final-interval context/crop/ordered-motion plus17 rendered phone lyric stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Plausible foam tongues advance then recede over granular wet sand; warm reflected sunlight moves with water. No disconnected texture, logo or synthetic effect in inspected samples.",
+    "reference_similarity": "Human low shore-level view with natural imperfections and restrained motion, same coast/evening world.",
+    "emotional_relevance": "Warm reflected light closes the returning refrain and connects to opening sunset.",
+    "composition": "Closing fixed Urdu phrase is over the darker wave band, above central gold sand. Actual12.1/12.9/14.6/15s phone stills inspected, including returning hook with dark shadow.",
+    "framing_motion": "Native2160x3840portrait, exact0.15-3.194717s source interval, speed1. Natural small surf; no artificial movers or source repetition."
+  },
+  "notes": "Actual five context/crop pairs and18 ordered temporal samples inspected across the exact final interval. Sparse sampling is not provenance certification or full playback. Three preselected sources preserved. User explicitly requested final video; full audio and established grade/type/watermark retained."
+}

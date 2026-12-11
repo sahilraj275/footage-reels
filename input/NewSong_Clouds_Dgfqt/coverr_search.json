@@ -1,0 +1,102 @@
+[
+  {
+    "query": "clouds sky",
+    "candidates": [
+      {
+        "candidate_id": "coverr:g9re0sRUYA",
+        "source_id": "coverr:g9re0sRUYA",
+        "provider": "coverr",
+        "footage_id": "g9re0sRUYA",
+        "title": "Vertical view of NYC",
+        "description": "Vertical shot of the sea in front of New York City's modern architecture, on a cloudy day. ",
+        "tags": "vertical, sky, clouds, building, water, nyc, manhattan, winter, modern, architecture, skyscrapers, glass, windows, cloudy weather, gloomy, postcard, urban, city, city life, usa, united states",
+        "preview_url": "https://cdn.coverr.co/videos/coverr-vertical-view-of-nyc-2699/360p.mp4",
+        "download_url": "https://cdn.coverr.co/videos/coverr-vertical-view-of-nyc-2699/1080p.mp4?download=true",
+        "source_url": "https://coverr.co/videos/vertical-view-of-nyc-g9re0sruya",
+        "duration": 11.053,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {},
+        "licence": "Coverr License",
+        "license_info": {
+          "name": "Coverr License",
+          "url": "https://coverr.co/license",
+          "free_stock_only": true,
+          "raw_redistribution": false
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "linked_logo": true,
+          "url": "https://coverr.co",
+          "logo": "https://storage.googleapis.com/coverr-public/logos/logo-white.svg",
+          "text": "Footage from Coverr"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": [],
+        "source_api_url": "https://api.coverr.co/videos/g9re0sRUYA",
+        "premium_flag": false,
+        "media_urls_expires_at": 1796774400.0,
+        "download_tracking": "mp4_download URL registers download; no extra stats ping required"
+      }
+    ]
+  },
+  {
+    "query": "mountain clouds",
+    "candidates": [
+      {
+        "candidate_id": "coverr:PiBfpdhVOX",
+        "source_id": "coverr:PiBfpdhVOX",
+        "provider": "coverr",
+        "footage_id": "PiBfpdhVOX",
+        "title": "Castle on the mountain",
+        "description": "Aerial, panning shot of a castle on a mountain in Mexico. ",
+        "tags": "vertical, castle, flag, nature, aerial, drone, hills, green screen, pink, mexico city, urban, tourist, people, walking, city view, vintage, architecture, beautiful, building, windows, cloudy weather, gloomy, background",
+        "preview_url": "https://cdn.coverr.co/videos/coverr-castle-on-the-mountain-238/360p.mp4",
+        "download_url": "https://cdn.coverr.co/videos/coverr-castle-on-the-mountain-238/1080p.mp4?download=true",
+        "source_url": "https://coverr.co/videos/castle-on-the-mountain-pibfpdhvox",
+        "duration": 10.52,
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "author": "",
+        "creator": {},
+        "licence": "Coverr License",
+        "license_info": {
+          "name": "Coverr License",
+          "url": "https://coverr.co/license",
+          "free_stock_only": true,
+          "raw_redistribution": false
+        },
+        "attribution_requirements": {
+          "required_on_results": true,
+          "linked_logo": true,
+          "url": "https://coverr.co",
+          "logo": "https://storage.googleapis.com/coverr-public/logos/logo-white.svg",
+          "text": "Footage from Coverr"
+        },
+        "visual_verification_status": "unverified",
+        "quality_score": null,
+        "acceptance_reason": null,
+        "rejection_reason": null,
+        "ai_flag": false,
+        "watermarked": null,
+        "prior_reels": [],
+        "source_api_url": "https://api.coverr.co/videos/PiBfpdhVOX",
+        "premium_flag": false,
+        "media_urls_expires_at": 1796774400.0,
+        "download_tracking": "mp4_download URL registers download; no extra stats ping required"
+      }
+    ]
+  },
+  {
+    "query": "lake reflection",
+    "candidates": []
+  }
+]

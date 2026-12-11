@@ -1,0 +1,57 @@
+{
+  "song_title": "Tera Mera Hai Pyar Amar",
+  "section": "Noor-e-Jahaan / Dono Jude Tujhse Piya verse",
+  "recording_version": "unverified",
+  "duration": 27.609932,
+  "transcriptions": [
+    "transcription/transcript_hi.json",
+    "transcription/transcript_ur.json"
+  ],
+  "approximate_roman_lines": [
+    {
+      "start": 0,
+      "end": 4.8,
+      "line": "Noor-e-jahaan aur noor-e-mohabbat",
+      "meaning": "The light of the world and of love."
+    },
+    {
+      "start": 4.8,
+      "end": 9.26,
+      "line": "Dono jude tujhse piya",
+      "meaning": "Both are connected to you."
+    },
+    {
+      "start": 9.26,
+      "end": 13.94,
+      "line": "Paagal ya jogi mujhko kaho tum",
+      "meaning": "Call me mad or a wanderer; love remains sincere."
+    },
+    {
+      "start": 13.94,
+      "end": 18.42,
+      "line": "Haan mera ishq sabse juda",
+      "meaning": "This love is unlike any other."
+    },
+    {
+      "start": 18.42,
+      "end": 22.84,
+      "line": "Teri hi khaatir loon sau janam main",
+      "meaning": "For you, I would return a hundred times."
+    },
+    {
+      "start": 22.84,
+      "end": 27.609932,
+      "line": "Chahe ho jo bhi... (closing phrase; final word to recheck)",
+      "meaning": "Steady devotion regardless of what comes."
+    }
+  ],
+  "uncertain": [
+    "closing word bala/bhala requires targeted review before rendering",
+    "held-note word onsets and cut positions require vocal-energy refinement"
+  ],
+  "source_links": [
+    "https://hum.tv/blog/the-symphony-of-love-strikes-a-chord-with-100-million-hearts/",
+    "https://themusicalsafari.com/tera-mera-hai-pyar-amar-lyrics/"
+  ],
+  "source_scope": "Primary HUM TV confirms song/original artist; lyric page cross-checks verse, not downloaded singer or mix."
+}

@@ -1,0 +1,41 @@
+{
+  "shot_id": "S03",
+  "shot_fingerprint": "7747072698ba4ad79717806b3572ac748476c765c558d2f5605809c370ef3d64",
+  "catalog_sha256": "8b98dfe5964e47a939e84675ec0e3c0222e85a241f787c5af1ecdbc4c4965572",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "",
+  "approved_index_fingerprint": "8f3335c78f3dbf11dcacd8e20dc1f1804baf3547d6a9478bf0b3cd98298a8e4f",
+  "inspected_sheets": [],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "bea75ad126d576c3033bb7e282fc329d3874c9e22a2376ca76f926ae1e671972"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\other.jpg",
+      "sha256": "b59d40e844d197328b11a7e186e10427eb70ac84c8be7a4f344cbfcbe53bc3e5"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "48b50faaef7218884ba479111172d4f204efb15d6369f8145c77dab865029e08"
+    }
+  ],
+  "candidates_reviewed": {},
+  "required_candidate_ids": [
+    "pixabay:317868",
+    "pixabay:212726",
+    "pixabay:338627",
+    "pexels:12518558",
+    "pixabay:154401",
+    "pixabay:220753",
+    "pixabay:390565",
+    "pexels:15277736"
+  ],
+  "library_sufficient": null,
+  "gap_reason": "",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

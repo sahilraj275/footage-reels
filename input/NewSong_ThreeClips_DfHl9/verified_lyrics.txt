@@ -1,0 +1,6 @@
+0.00 Mujhe dhoonde jab koi
+3.32 Teri aankhon mein milun
+6.42 Jo bhi saansein main bharun
+9.60 Unhein tere sang bharun
+
+Dual medium Hindi/Urdu transcripts agree except milun ASR error. Cross-check https://www.youtube.com/watch?v=3mq0xyQzxkI . Original song Dil Ibaadat; exact downloaded singer/mix unverified.

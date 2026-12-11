@@ -1,0 +1,281 @@
+{
+  "status": "delivered; Desktop and Drive SHA256 verified; Google Drive Up to date",
+  "reels": [
+    {
+      "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\IshqMohabbat_SunsetToNight\\IshqMohabbat_SunsetToNight_UPLOAD.mp4",
+      "source": "C:\\footage-reels\\output\\IshqMohabbat\\IshqMohabbat_render.mp4",
+      "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\IshqMohabbat_SunsetToNight\\IshqMohabbat_SunsetToNight_UPLOAD.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 623,
+      "duration": 20.766667,
+      "audio_hash": "SHA256=dbb7f8b11befcb5c0e00c38114d5f3181f756239b54ad25ccf36a0987f5abcc4",
+      "audio_unchanged": true,
+      "decode_passed": true,
+      "sha256": "0f362e28b7bb2bcb7dd093fd36564fad90a24f2681d9957f573002cbd483d753",
+      "source_sha256": "22797064091c8e6e785a8a9f30a8adf0cdc7fdda3997919dd511543ca5239bd0",
+      "audio_source_sha256": "44076a65f4f8629dbffa492e9f69dcb2663b901443f2db3619ece5f8596505ed",
+      "watermark": {
+        "text": "© @scenebysahil",
+        "opacity": 0.38,
+        "center": [
+          540,
+          1470
+        ],
+        "font": "segoeui.ttf",
+        "font_size": 32,
+        "color": [
+          248,
+          247,
+          243
+        ],
+        "shadow_opacity": 0.12,
+        "placement": [
+          [
+            0.0,
+            1470
+          ]
+        ]
+      },
+      "hook": "IshqMohabbat_SunsetToNight_UPLOAD\n  frame0: brightness 135, contrast 59, colourfulness 89\n  motion: first 1 s 9.2%  |  first 3 s 10.6%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\IshqMohabbat_SunsetToNight\\qa\\IshqMohabbat_SunsetToNight_UPLOAD_hook.jpg\n",
+      "timing": {
+        "audio_start_time": 0.0,
+        "audio_duration": 20.736833,
+        "start_and_duration_unchanged": true,
+        "video_duration_unchanged": true
+      }
+    },
+    {
+      "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\TereLayiGulab_RosesToStars\\TereLayiGulab_RosesToStars_UPLOAD.mp4",
+      "source": "C:\\footage-reels\\output\\TereLayiGulab\\TereLayiGulab_render.mp4",
+      "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TereLayiGulab_RosesToStars\\TereLayiGulab_RosesToStars_UPLOAD.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 1287,
+      "duration": 42.9,
+      "audio_hash": "SHA256=e6d5ab8bf42d6a0d68b21cc5f7e1692aa5f8c5298b6220ddb979a70ad47054b8",
+      "audio_unchanged": true,
+      "decode_passed": true,
+      "sha256": "ec86205ff6ef062ca640beb714879be07507cd9bcdf433bab42bfd0ea55888da",
+      "source_sha256": "40bbd71b41b22b22961d0f4d417d4ded8fe2bf4c71d76caf6769401d3160e787",
+      "audio_source_sha256": "afc9f2250b14ad11d607fc506a8d2a3eac749358bf39c638826cb87d685be1a0",
+      "watermark": {
+        "text": "© @scenebysahil",
+        "opacity": 0.38,
+        "center": [
+          540,
+          1470
+        ],
+        "font": "segoeui.ttf",
+        "font_size": 32,
+        "color": [
+          248,
+          247,
+          243
+        ],
+        "shadow_opacity": 0.12,
+        "placement": [
+          [
+            0.0,
+            1470
+          ]
+        ]
+      },
+      "hook": "TereLayiGulab_RosesToStars_UPLOAD\n  frame0: brightness 56, contrast 41, colourfulness 42\n  motion: first 1 s 13.1%  |  first 3 s 15.9%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\TereLayiGulab_RosesToStars\\qa\\TereLayiGulab_RosesToStars_UPLOAD_hook.jpg\n",
+      "timing": {
+        "audio_start_time": 0.0,
+        "audio_duration": 42.888667,
+        "start_and_duration_unchanged": true,
+        "video_duration_unchanged": true
+      }
+    },
+    {
+      "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\AashiqDil_LookingUp\\AashiqDil_LookingUp_UPLOAD.mp4",
+      "source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\AashiqDil_LookingUp\\AashiqDil_LookingUp_UPLOAD.mp4",
+      "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\AashiqDil_LookingUp\\AashiqDil_LookingUp_UPLOAD.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 730,
+      "duration": 24.333333,
+      "audio_hash": "SHA256=a94993c492c0a88af37ff30dd95c04357d3c4af7697b494d200984b2beacd741",
+      "audio_unchanged": true,
+      "decode_passed": true,
+      "sha256": "7396da0e9455c7dd25471b235e554878283c9fd80216044d2b504d289e294d63",
+      "source_sha256": "53f30844cbb5830ffaabc876b613435ef426293cb14cc00a9d2e04442535d67d",
+      "audio_source_sha256": "53f30844cbb5830ffaabc876b613435ef426293cb14cc00a9d2e04442535d67d",
+      "watermark": {
+        "text": "© @scenebysahil",
+        "opacity": 0.38,
+        "center": [
+          540,
+          1470
+        ],
+        "font": "segoeui.ttf",
+        "font_size": 32,
+        "color": [
+          248,
+          247,
+          243
+        ],
+        "shadow_opacity": 0.12,
+        "placement": [
+          [
+            0.0,
+            1470
+          ]
+        ]
+      },
+      "hook": "AashiqDil_LookingUp_UPLOAD\n  frame0: brightness 49, contrast 34, colourfulness 26\n  motion: first 1 s 3.9%  |  first 3 s 4.7%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\AashiqDil_LookingUp\\qa\\AashiqDil_LookingUp_UPLOAD_hook.jpg\n",
+      "timing": {
+        "audio_start_time": 0.0,
+        "audio_duration": 24.312708,
+        "start_and_duration_unchanged": true,
+        "video_duration_unchanged": true
+      }
+    },
+    {
+      "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\PhirSe_RainToNight\\PhirSe_RainToNight_UPLOAD.mp4",
+      "source": "C:\\footage-reels\\input\\WatermarkOriginals\\PhirSe_RainToNight_UPLOAD.mp4",
+      "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\PhirSe_RainToNight\\PhirSe_RainToNight_UPLOAD.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 1121,
+      "duration": 37.366667,
+      "audio_hash": "SHA256=352a9a2d7ce11fe81a205dea2b2b6827e2f025788245e8f76df24a28cec2e0df",
+      "audio_unchanged": true,
+      "decode_passed": true,
+      "sha256": "834d9c4f5d90df322e7d0256077f584b17bcb94755a8f08eeef84eeb37a895d8",
+      "source_sha256": "21eb6f056dfa5b8ced8fb3bf3cd44384d85bc0fc5ac6920d1daf209926dd69fd",
+      "audio_source_sha256": "21eb6f056dfa5b8ced8fb3bf3cd44384d85bc0fc5ac6920d1daf209926dd69fd",
+      "watermark": {
+        "text": "© @scenebysahil",
+        "opacity": 0.38,
+        "center": [
+          540,
+          1470
+        ],
+        "font": "segoeui.ttf",
+        "font_size": 32,
+        "color": [
+          248,
+          247,
+          243
+        ],
+        "shadow_opacity": 0.12,
+        "placement": [
+          [
+            0.0,
+            1470
+          ]
+        ]
+      },
+      "hook": "PhirSe_RainToNight_UPLOAD\n  frame0: brightness 40, contrast 32, colourfulness 21\n  motion: first 1 s 8.0%  |  first 3 s 7.3%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is dull (colourfulness 21 < 25)\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\PhirSe_RainToNight\\qa\\PhirSe_RainToNight_UPLOAD_hook.jpg\n",
+      "inherited_hook_warnings": [
+        "FAIL: frame 0 is dull (colourfulness 21 < 25)"
+      ],
+      "timing": {
+        "audio_start_time": 0.0,
+        "audio_duration": 37.362333,
+        "start_and_duration_unchanged": true,
+        "video_duration_unchanged": true
+      }
+    },
+    {
+      "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\TereBadle_RainAndWarmth\\TereBadle_RainAndWarmth_UPLOAD.mp4",
+      "source": "C:\\footage-reels\\output\\TereBadleMainRoLeta\\TereBadleMainRoLeta_render.mp4",
+      "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TereBadle_RainAndWarmth\\TereBadle_RainAndWarmth_UPLOAD.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 1236,
+      "duration": 41.2,
+      "audio_hash": "SHA256=56f4d8e807c7b1eef950ed08d23bcf8699f677f6f31c19c3a74cbc2c025a86a1",
+      "audio_unchanged": true,
+      "decode_passed": true,
+      "sha256": "f3dda2a090add19dd5697bf7a509e8168c101033d54cf615db8ba567ca3c296b",
+      "source_sha256": "1622a40e3711bbdaf0ef447fe6ec056623c1cde5d4edabb92181fc852d24aede",
+      "audio_source_sha256": "954cbe0f662209df2706cb47c54fa135843dca499792dff3c9acf6bd5fd125d7",
+      "watermark": {
+        "text": "© @scenebysahil",
+        "opacity": 0.38,
+        "center": [
+          540,
+          1470
+        ],
+        "font": "segoeui.ttf",
+        "font_size": 32,
+        "color": [
+          248,
+          247,
+          243
+        ],
+        "shadow_opacity": 0.12,
+        "placement": [
+          [
+            0.0,
+            1470
+          ]
+        ]
+      },
+      "hook": "TereBadle_RainAndWarmth_UPLOAD\n  frame0: brightness 44, contrast 46, colourfulness 37\n  motion: first 1 s 4.8%  |  first 3 s 5.4%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\TereBadle_RainAndWarmth\\qa\\TereBadle_RainAndWarmth_UPLOAD_hook.jpg\n",
+      "inherited_hook_warnings": [],
+      "timing": {
+        "audio_start_time": 0.0,
+        "audio_duration": 41.170385,
+        "start_and_duration_unchanged": true,
+        "video_duration_unchanged": true
+      }
+    },
+    {
+      "video": "C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\WohBaharein_NightsWeShared\\WohBaharein_NightsWeShared_UPLOAD.mp4",
+      "source": "C:\\footage-reels\\output\\WohBaharein\\WohBaharein_render.mp4",
+      "audio_source": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\WohBaharein_NightsWeShared\\WohBaharein_NightsWeShared_UPLOAD.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 917,
+      "duration": 30.566667,
+      "audio_hash": "SHA256=ab9f371dd89458a538c29222dd01ed29eda6e8c9fc64580a30ac5671b5f18cf0",
+      "audio_unchanged": true,
+      "decode_passed": true,
+      "sha256": "dec86d20a62dfff7a6582dc22f33df62b6265d1c119affe318c1116c802988fd",
+      "source_sha256": "698dffcfd04dc6e03ef316555300c053fffcbaafa5b9e4a46b79fafc37f4a5a5",
+      "audio_source_sha256": "0f975ae60166dde5a61985b5c8526786e610db4e4ebf1aa57b34ea3692d82eb1",
+      "watermark": {
+        "text": "© @scenebysahil",
+        "opacity": 0.38,
+        "center": [
+          540,
+          1470
+        ],
+        "font": "segoeui.ttf",
+        "font_size": 32,
+        "color": [
+          248,
+          247,
+          243
+        ],
+        "shadow_opacity": 0.12,
+        "placement": [
+          [
+            0.0,
+            1470
+          ]
+        ]
+      },
+      "hook": "WohBaharein_NightsWeShared_UPLOAD\n  frame0: brightness 43, contrast 31, colourfulness 29\n  motion: first 1 s 3.2%  |  first 3 s 4.3%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\Scenebysahil_ReferenceWatermark\\WohBaharein_NightsWeShared\\qa\\WohBaharein_NightsWeShared_UPLOAD_hook.jpg\n",
+      "inherited_hook_warnings": [],
+      "timing": {
+        "audio_start_time": 0.0,
+        "audio_duration": 30.535646,
+        "start_and_duration_unchanged": true,
+        "video_duration_unchanged": true
+      }
+    }
+  ],
+  "delivery_receipt": "delivery_manifest.json"
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-06",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\WohBaharein_NightsWeShared",
+  "drive": "H:\\My Drive\\Footage Reels\\WohBaharein_NightsWeShared",
+  "files": [
+    {
+      "file": "WohBaharein_cover1_lamplight.jpg",
+      "bytes": 246165,
+      "sha256": "3876afa19cbe4d39536d0642c7a9dabee3a483c9bb496c1f36efd92675a857a1"
+    },
+    {
+      "file": "WohBaharein_cover2_moon_raatein.jpg",
+      "bytes": 227159,
+      "sha256": "b6169246f04948b328b71fa5b6981b6aed19110c42755d9b07e9b07442ac979d"
+    },
+    {
+      "file": "WohBaharein_NightsWeShared_UPLOAD.mp4",
+      "bytes": 35369887,
+      "sha256": "0f975ae60166dde5a61985b5c8526786e610db4e4ebf1aa57b34ea3692d82eb1"
+    }
+  ],
+  "robocopy_exit_code": 1,
+  "audio": "AAC stream copied directly from the checked master",
+  "upload_qa": {
+    "frames": 917,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "video_decode": "passed",
+    "video_bitrate": "8993204",
+    "audio": "AAC packet stream SHA256 identical to checked master",
+    "audio_hash": "SHA256=ab9f371dd89458a538c29222dd01ed29eda6e8c9fc64580a30ac5671b5f18cf0",
+    "hook": "passed",
+    "covers": "two 1080x1920 JPEGs",
+    "drive_copy_sha256": "all three files match Desktop",
+    "visual_review": "passed: encoded hook and both covers reviewed at phone size; Urdu readable, subjects clear"
+  },
+  "library_update": {
+    "existing_clips_preserved": 198,
+    "catalog_before": 198,
+    "catalog_after": 200,
+    "new_clips": [
+      {
+        "file": "night_road_city/night_road_city_night-clouds_pixabay156279.mp4",
+        "source": "https://pixabay.com/videos/id-156279/",
+        "status": "USED"
+      },
+      {
+        "file": "night_road_city/night_road_city_night-clouds_pixabay225775.mp4",
+        "source": "https://pixabay.com/videos/id-225775/",
+        "status": "candidate"
+      }
+    ],
+    "all_six_uses_recorded": true,
+    "contact_sheets": "refresh complete"
+  }
+}

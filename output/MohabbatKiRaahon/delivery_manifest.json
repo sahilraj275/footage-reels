@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MohabbatKiRaahon_NightFlame",
+  "drive": "H:\\My Drive\\Footage Reels\\MohabbatKiRaahon_NightFlame",
+  "files": [
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 2032,
+      "sha256": "8a843bf851fa4f70949e3251ca4efa1539e16d13bad0aabce52640aa644387c6"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 2034,
+      "sha256": "a398402445414994ee76536fdf423ce264ecb20780def1d59d5c5d97043c5b9e"
+    },
+    {
+      "file": "MohabbatKiRaahon_cover1_diyas.jpg",
+      "bytes": 155755,
+      "sha256": "4895f9a145886b68a038a237f0313cc7be4beb291722f86a037958ecd03bfb56"
+    },
+    {
+      "file": "MohabbatKiRaahon_cover2_ganga_DILLAGI.jpg",
+      "bytes": 303109,
+      "sha256": "14fd44904a1f98344e86396e25613d70485899dfa76b4ea010e921e10d17f37b"
+    },
+    {
+      "file": "MohabbatKiRaahon_NightFlame_UPLOAD.mp4",
+      "bytes": 23948155,
+      "sha256": "97ce1b857308c029c70104b6e9f616e3657421f9f9456c386367a06d712664e0"
+    }
+  ],
+  "robocopy_exit_code": 1,
+  "audio": "AAC payload copied byte-for-byte from checked master",
+  "cloud_upload_confirmed": false,
+  "cloud_note": "SHA256-verified mounted Drive-folder copies; independent cloud upload completion not available from this check.",
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED"
+}

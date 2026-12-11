@@ -1,0 +1,41 @@
+{
+  "candidate_id": "pixabay:137702",
+  "source_id": "pixabay:137702",
+  "provider": "pixabay",
+  "footage_id": "137702",
+  "title": "Pixabay video 137702",
+  "description": "",
+  "tags": "autumn, fall, leaves, bench, park, forest, trees, grass, calm, walk, recreation, mist, fog",
+  "preview_url": "https://cdn.pixabay.com/video/2022/11/04/137702-767484619_tiny.mp4",
+  "download_url": "https://cdn.pixabay.com/video/2022/11/04/137702-767484619_large.mp4",
+  "source_url": "https://pixabay.com/videos/id-137702/",
+  "duration": 30.0,
+  "width": 3840,
+  "height": 2160,
+  "orientation": "horizontal",
+  "author": "ChristianBodhi",
+  "creator": {
+    "name": "ChristianBodhi",
+    "id": 9869182
+  },
+  "licence": "Pixabay Content License",
+  "license_info": {
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/"
+  },
+  "attribution_requirements": {
+    "required_on_results": true,
+    "text": "Footage from Pixabay",
+    "url": "https://pixabay.com"
+  },
+  "visual_verification_status": "awaiting_review_for_current_shot",
+  "quality_score": null,
+  "acceptance_reason": null,
+  "rejection_reason": null,
+  "ai_flag": false,
+  "watermarked": null,
+  "prior_reels": [],
+  "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_137702.mp4",
+  "md5": "37cba2e1961a965f1ecfc5d67b341d40",
+  "sha256": "f5302429efeb8ae34597770f377915f88af611799ae1f6a043f42ca816d4dfc7"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "source_in": 0.2,
+    "brightness": 23.82630174093364,
+    "contrast": 20.001465965378618,
+    "colourfulness": 35.9727580295768
+  },
+  {
+    "source_in": 1.4,
+    "brightness": 24.68845254388503,
+    "contrast": 21.185972980476862,
+    "colourfulness": 35.03238559061941
+  },
+  {
+    "source_in": 3.0,
+    "brightness": 22.884233586516203,
+    "contrast": 23.498027405719874,
+    "colourfulness": 36.97017145762618
+  },
+  {
+    "source_in": 5.0,
+    "brightness": 25.070559223090275,
+    "contrast": 26.063554326380274,
+    "colourfulness": 37.59647810365993
+  },
+  {
+    "source_in": 6.0,
+    "brightness": 26.93930137201003,
+    "contrast": 26.98591148273042,
+    "colourfulness": 37.302765632534864
+  },
+  {
+    "source_in": 6.8,
+    "brightness": 28.530128985821754,
+    "contrast": 26.59015029838264,
+    "colourfulness": 36.80496784386639
+  },
+  {
+    "source_in": 7.0,
+    "brightness": 29.1170910855517,
+    "contrast": 26.77888353234242,
+    "colourfulness": 36.7143290399624
+  },
+  {
+    "source_in": 7.2,
+    "brightness": 29.360544128568677,
+    "contrast": 27.21159123549857,
+    "colourfulness": 37.21710098759062
+  }
+]

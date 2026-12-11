@@ -1,0 +1,55 @@
+{
+  "shot_id": "S01",
+  "shot_fingerprint": "1db507981b490dd7929c208de03ebe5d2a846fcfa765fbf7fb1e27ed1da7f232",
+  "catalog_sha256": "b5660c859270ba706091ee6527b993f7b43b14458e77ae505a6bb35db2826869",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex actual eight library contact sheets plus twelve extracted unused stills",
+  "approved_index_fingerprint": "da90da351fb81f92859c58027dd8b391bfacc9e9cc5defabf38ff230d5844acd",
+  "inspected_sheets": [
+    "1e65fc50fb9eba8f3ed5823f0c6a9aea0c765330b91f9fb23d3ee230d5bff374",
+    "9b8d15273c8a4e02829aa883767250131277685e675eb9e318a15e2ff948e537",
+    "da5d85d1a0f706174bca1ab5c628203099fb763f01e4def703cad24fa951591f",
+    "86784c033e2d125ee543137a9abbfd49ab4c1df1f20f7319d82da4bb016b03ee"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\lamps_lights.jpg",
+      "sha256": "1e65fc50fb9eba8f3ed5823f0c6a9aea0c765330b91f9fb23d3ee230d5bff374"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "9b8d15273c8a4e02829aa883767250131277685e675eb9e318a15e2ff948e537"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "da5d85d1a0f706174bca1ab5c628203099fb763f01e4def703cad24fa951591f"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\sunset_sun.jpg",
+      "sha256": "86784c033e2d125ee543137a9abbfd49ab4c1df1f20f7319d82da4bb016b03ee"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:51766": "Actual library contact-sheet screening: Pale near-blank wall on lamp sheet; no visible personal hand gesture. Not the selected scene. Not selected; no new full-interval approval claimed.",
+    "pixabay:134098": "Actual library contact-sheet screening: Close orange leaves on rain sheet; does not replace the specific selected everyday shot. Not selected; no new full-interval approval claimed.",
+    "pixabay:309847": "Actual library contact-sheet screening: Upward leafy tree trunk/crown on lamp sheet; generic foliage rather than chosen everyday event. Not selected; no new full-interval approval claimed.",
+    "pixabay:345986": "Actual library contact-sheet screening: Downward dirt/leaf path on road sheet and previously extracted unused source still; not the selected sunlit hand scene. Not selected; no new full-interval approval claimed.",
+    "pixabay:190482": "Actual library contact-sheet screening: Elevated night traffic view on road sheet; broad night traffic mood conflicts with this warm personal afternoon. Not selected; no new full-interval approval claimed.",
+    "pixabay:227907": "Actual library contact-sheet screening: Sun behind leafy tree, already marked used on sunset sheet. Repeats sunset family; preserve selected fresh source. Not selected; no new full-interval approval claimed.",
+    "pixabay:254636": "Actual library contact-sheet screening: Red sunset silhouette on sunset sheet; repeats recent sky montage rather than this new direction. Not selected; no new full-interval approval claimed.",
+    "pixabay:64930": "Actual library contact-sheet screening: Close silhouetted leaves/bird on sunset sheet; no personal hand or paired ground birds. Not selected; no new full-interval approval claimed."
+  },
+  "required_candidate_ids": [
+    "pixabay:51766",
+    "pixabay:134098",
+    "pixabay:309847",
+    "pixabay:345986",
+    "pixabay:190482",
+    "pixabay:227907",
+    "pixabay:254636",
+    "pixabay:64930"
+  ],
+  "library_sufficient": true,
+  "gap_reason": "Online slots deliberately require fresh footage under user request for unique everyday shots; user downloaded these six selections. Broad library themes exist but no substitute is forced. Actual sheet observations recorded; no library source selected.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

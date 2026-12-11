@@ -1,0 +1,322 @@
+{
+  "project": "KisHaqSe",
+  "stage": "SHOT_CANDIDATE_REVIEW_PENDING",
+  "date_local": "2026-12-07",
+  "pitch": "A goodbye without bitterness",
+  "audio_duration": 49.06517,
+  "configuration_version": "2026-12-06.2",
+  "library_shots": 3,
+  "fresh_shots": 5,
+  "approval": "None of these candidate selections is finally approved. Full-interval/crop/motion review remains pending.",
+  "audio_notes": "Preserve all audio including the Wafa pickup around 47.99s. Line-four Us/Use wording is unconfirmed.",
+  "shots": [
+    {
+      "shot": "S01",
+      "start": 0.0,
+      "end": 5.92,
+      "duration": 5.92,
+      "lyrics": "Tumhein rokun to kis haq se",
+      "title": "POV night walk",
+      "allocation": "Fresh",
+      "source_id": "pixabay:367601",
+      "source_url": "https://pixabay.com/videos/id-367601/",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_367601.mp4",
+      "native": {
+        "width": 3840,
+        "height": 2160,
+        "duration": 22.42,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "proposed_source_in": 1.0,
+      "proposed_source_out": 6.92,
+      "proposed_speed": 1.0,
+      "proposed_crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "native_vertical_crop_width": 1215.0,
+      "status": "CANDIDATE_USER_REVIEW_PENDING",
+      "visual_score": null,
+      "notes": "POV walk replaces the departing person; ordinary lamps, benches and hedges.",
+      "preview_sample_times": [
+        3.96
+      ],
+      "poster_context": "C:\\footage-reels\\input\\KisHaqSe\\pitch_review\\S01_source_3.96s.jpg",
+      "source_sha256": "3b455cf6572a41faab34856c0b57c5a7647a8f77f1d785574641df87d63d4dec",
+      "triage_observation": "Actual sampled frame: empty pedestrian path between hedges, ordinary lamps receding into dark sky. POV movement rather than a departing actor."
+    },
+    {
+      "shot": "S02",
+      "start": 5.92,
+      "end": 12.34,
+      "duration": 6.42,
+      "lyrics": "Mujhe chhodo to narmi se",
+      "title": "Willow branches at dusk",
+      "allocation": "Fresh",
+      "source_id": "pixabay:221787",
+      "source_url": "https://pixabay.com/videos/id-221787/",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_221787.mp4",
+      "native": {
+        "width": 3840,
+        "height": 2160,
+        "duration": 11.733333,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "proposed_source_in": 1.0,
+      "proposed_source_out": 7.42,
+      "proposed_speed": 1.0,
+      "proposed_crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "native_vertical_crop_width": 1215.0,
+      "status": "CANDIDATE_USER_REVIEW_PENDING",
+      "visual_score": null,
+      "notes": "Actual branches against dusk sky; no window or balcony is shown.",
+      "preview_sample_times": [
+        4.21
+      ],
+      "poster_context": "C:\\footage-reels\\input\\KisHaqSe\\pitch_review\\S02_source_4.21s.jpg",
+      "source_sha256": "3d5ce40a75020dc2f18c7b4e91c484c920664ec3d53290bd9a7736029c45af78",
+      "triage_observation": "Actual sampled frames: hanging willow branches silhouetted against natural dusk sky; no window or balcony."
+    },
+    {
+      "shot": "S03",
+      "start": 12.34,
+      "end": 18.6,
+      "duration": 6.26,
+      "lyrics": "Jo rishta reh nahi sakta",
+      "title": "Dried flowers by window",
+      "allocation": "Library",
+      "source_id": "pexels:9354232",
+      "source_url": "https://www.pexels.com/video/9354232/",
+      "path": "C:\\footage-reels\\library\\flowers\\flowers_dried-flowers-window_pexels9354232.mp4",
+      "native": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 13.213806,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "proposed_source_in": 1.0,
+      "proposed_source_out": 7.26,
+      "proposed_speed": 1.0,
+      "proposed_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "native_vertical_crop_width": 1080.0,
+      "status": "CANDIDATE_USER_REVIEW_PENDING",
+      "visual_score": null,
+      "notes": "Quiet domestic detail and the relationship left behind.",
+      "preview_sample_times": [
+        4.13
+      ],
+      "poster_context": "C:\\footage-reels\\input\\KisHaqSe\\pitch_review\\S03_source_4.13s.jpg",
+      "source_sha256": "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+      "triage_observation": "Actual sampled frames: dried flowers/vase inside a dark domestic window, wet grey outdoor view. Low light needs full-interval review."
+    },
+    {
+      "shot": "S04",
+      "start": 18.6,
+      "end": 23.87,
+      "duration": 5.27,
+      "lyrics": "Use nafrat na banne do",
+      "title": "Empty bench in autumn fog",
+      "allocation": "Fresh",
+      "source_id": "pixabay:137702",
+      "source_url": "https://pixabay.com/videos/id-137702/",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_137702.mp4",
+      "native": {
+        "width": 3840,
+        "height": 2160,
+        "duration": 30.0,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "proposed_source_in": 1.0,
+      "proposed_source_out": 6.27,
+      "proposed_speed": 1.0,
+      "proposed_crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "native_vertical_crop_width": 1215.0,
+      "status": "CANDIDATE_USER_REVIEW_PENDING",
+      "visual_score": null,
+      "notes": "DAYLIGHT ALTERNATIVE: foggy bench and table, rather than a lamp-lit night bench.",
+      "preview_sample_times": [
+        3.635
+      ],
+      "poster_context": "C:\\footage-reels\\input\\KisHaqSe\\pitch_review\\S04_source_3.63s.jpg",
+      "source_sha256": "f5302429efeb8ae34597770f377915f88af611799ae1f6a043f42ca816d4dfc7",
+      "triage_observation": "Actual sampled frames: empty wooden bench/table, fallen orange leaves and trees in foggy DAYLIGHT. Proposed explicit alternative, not night."
+    },
+    {
+      "shot": "S05",
+      "start": 23.87,
+      "end": 29.87,
+      "duration": 6.0,
+      "lyrics": "Adhoora sa safar apna",
+      "title": "Train-window journey",
+      "allocation": "Library",
+      "source_id": "pixabay:169826",
+      "source_url": "https://pixabay.com/videos/id-169826/",
+      "path": "C:\\footage-reels\\library\\night_road_city\\night_road_city_train-window_pixabay169826.mp4",
+      "native": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 14.433333,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "proposed_source_in": 2.0,
+      "proposed_source_out": 8.0,
+      "proposed_speed": 1.0,
+      "proposed_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "native_vertical_crop_width": 1080.0,
+      "status": "CANDIDATE_USER_REVIEW_PENDING",
+      "visual_score": null,
+      "notes": "Window bars, wet tracks and station lights at dusk.",
+      "preview_sample_times": [
+        5.0
+      ],
+      "poster_context": "C:\\footage-reels\\input\\KisHaqSe\\pitch_review\\S05_source_5.00s.jpg",
+      "source_sha256": "c101aa89282ca1a6c6aac744841813ad2707e49ac9d6394b14ee3d81f229984a",
+      "triage_observation": "Actual sampled frames: passenger-window bars frame wet railway tracks and dusk station view."
+    },
+    {
+      "shot": "S06",
+      "start": 29.87,
+      "end": 35.87,
+      "duration": 6.0,
+      "lyrics": "Magar kitna suhana tha",
+      "title": "Sun through branches",
+      "allocation": "Fresh",
+      "source_id": "pixabay:361058",
+      "source_url": "https://pixabay.com/videos/id-361058/",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_361058.mp4",
+      "native": {
+        "width": 3840,
+        "height": 2160,
+        "duration": 14.1,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "proposed_source_in": 1.0,
+      "proposed_source_out": 7.0,
+      "proposed_speed": 1.0,
+      "proposed_crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "native_vertical_crop_width": 1215.0,
+      "status": "CANDIDATE_USER_REVIEW_PENDING",
+      "visual_score": null,
+      "notes": "Warm memory beat; final motion and highlight checks remain pending.",
+      "preview_sample_times": [
+        4.0
+      ],
+      "poster_context": "C:\\footage-reels\\input\\KisHaqSe\\pitch_review\\S06_source_4.00s.jpg",
+      "source_sha256": "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4",
+      "triage_observation": "Actual sampled frames: warm sun between fine branches and leaves. Highlight expansion and motion/time-lapse criteria remain unverified until full review."
+    },
+    {
+      "shot": "S07",
+      "start": 35.87,
+      "end": 42.45,
+      "duration": 6.58,
+      "lyrics": "Tere sang jo bhi guzra",
+      "title": "Warm courtyard bulbs",
+      "allocation": "Library",
+      "source_id": "pexels:16516145",
+      "source_url": "https://www.pexels.com/video/16516145/",
+      "path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_bulbs_pexels16516145.mp4",
+      "native": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 21.7,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "proposed_source_in": 1.0,
+      "proposed_source_out": 7.58,
+      "proposed_speed": 1.0,
+      "proposed_crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "native_vertical_crop_width": 1080.0,
+      "status": "CANDIDATE_USER_REVIEW_PENDING",
+      "visual_score": null,
+      "notes": "Third fitting library shot after fresh bulb searches returned unrelated scenes. Visible blue accent light is present among the warm bulbs.",
+      "preview_sample_times": [
+        4.29,
+        1.0,
+        7.0
+      ],
+      "poster_context": "C:\\footage-reels\\input\\KisHaqSe\\pitch_review\\S07_source_4.29s.jpg",
+      "source_sha256": "5ca2e128a9cd165c878882a3269c4691bce9a0ad893e9c67d906c94d84f62594",
+      "triage_observation": "Actual samples at 1.0, 4.29 and 7.0 seconds: hanging bulbs, plants and discs; warm bulbs plus a conspicuous blue accent lamp. Not purely warm lighting."
+    },
+    {
+      "shot": "S08",
+      "start": 42.45,
+      "end": 49.06517,
+      "duration": 6.61517,
+      "lyrics": "Wahi mera zamana tha",
+      "title": "Snowy night street",
+      "allocation": "Fresh",
+      "source_id": "pixabay:63970",
+      "source_url": "https://pixabay.com/videos/id-63970/",
+      "path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_63970.mp4",
+      "native": {
+        "width": 3840,
+        "height": 2160,
+        "duration": 31.113333,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "proposed_source_in": 1.0,
+      "proposed_source_out": 7.61517,
+      "proposed_speed": 1.0,
+      "proposed_crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "native_vertical_crop_width": 1215.0,
+      "status": "CANDIDATE_USER_REVIEW_PENDING",
+      "visual_score": null,
+      "notes": "Quiet snow and light-wrapped trees close the memory; check this seasonal setting.",
+      "preview_sample_times": [
+        4.308,
+        1.0,
+        7.0
+      ],
+      "poster_context": "C:\\footage-reels\\input\\KisHaqSe\\pitch_review\\S08_source_4.31s.jpg",
+      "source_sha256": "b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934",
+      "triage_observation": "Actual samples at 1.0, 4.31 and 7.0 seconds: falling snow, lamp-lit pedestrian street and light-wrapped trees. Bright shop displays at right in full context; proposed centre portrait crop largely excludes them. Full motion/crop review remains pending."
+    }
+  ]
+}

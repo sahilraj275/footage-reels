@@ -1,0 +1,323 @@
+{
+  "schema_version": 2,
+  "title": "Kis Haq Se - A Gentle Goodbye",
+  "audio_sha256": "7b6a6df11708609eb35ad4d1c6e7ed630b0c18316e9349868ae96ba8a3727b29",
+  "duration": 49.06517,
+  "frames": 1472,
+  "story": "A goodbye without bitterness",
+  "selection_status": "All eight APPROVED; actual sequence, phone still and encoded master QA PASSED",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "start": 0.0,
+      "end": 5.92,
+      "lyrics": "Tumhein rokun to kis haq se",
+      "shot": "POV night walk",
+      "path": "input\\KisHaqSe\\picks\\1_tumhein_night_path.mp4",
+      "source_path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_367601.mp4",
+      "source_id": "pixabay:367601",
+      "source_url": "https://pixabay.com/videos/id-367601/",
+      "author": "Cviri",
+      "licence": "Pixabay Content License",
+      "sha256": "3b455cf6572a41faab34856c0b57c5a7647a8f77f1d785574641df87d63d4dec",
+      "in_point": 1.0,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "gamma": 0.68,
+      "saturation": 1.8,
+      "score": 91,
+      "scores": {
+        "authenticity": 33,
+        "reference_similarity": 23,
+        "emotional_relevance": 14,
+        "composition": 12,
+        "framing_motion": 9
+      },
+      "evidence_id": "ac11f1312502fb48fc32696019c6d58526e9b867e54a4700dec95669e1e6544c",
+      "search_queries": [
+        "walking street",
+        "walking away",
+        "night walking"
+      ],
+      "retrieved_from": "fresh_pixabay"
+    },
+    {
+      "shot_id": "S02",
+      "start": 5.92,
+      "end": 12.34,
+      "lyrics": "Mujhe chhodo to narmi se",
+      "shot": "Willow branches at dusk",
+      "path": "input\\KisHaqSe\\picks\\2_narmi_willow_dusk.mp4",
+      "source_path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_221787.mp4",
+      "source_id": "pixabay:221787",
+      "source_url": "https://pixabay.com/videos/id-221787/",
+      "author": "santorihan",
+      "licence": "Pixabay Content License",
+      "sha256": "3d5ce40a75020dc2f18c7b4e91c484c920664ec3d53290bd9a7736029c45af78",
+      "in_point": 1.0,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "gamma": 1.0,
+      "saturation": 1.0,
+      "score": 87,
+      "scores": {
+        "authenticity": 33,
+        "reference_similarity": 21,
+        "emotional_relevance": 12,
+        "composition": 12,
+        "framing_motion": 9
+      },
+      "evidence_id": "51e80f27d9ffe95aaeae76382487826449fd87e4e8c0d29b555045f2cc610879",
+      "search_queries": [
+        "leaves wind",
+        "tree window",
+        "leaves evening"
+      ],
+      "retrieved_from": "fresh_pixabay"
+    },
+    {
+      "shot_id": "S03",
+      "start": 12.34,
+      "end": 18.6,
+      "lyrics": "Jo rishta reh nahi sakta",
+      "shot": "Dried flowers by window",
+      "path": "input\\KisHaqSe\\picks\\3_rishta_dried_flowers_window.mp4",
+      "source_path": "C:\\footage-reels\\library\\flowers\\flowers_dried-flowers-window_pexels9354232.mp4",
+      "source_id": "pexels:9354232",
+      "source_url": "https://www.pexels.com/video/9354232/",
+      "author": "(user download)",
+      "licence": "Pexels License",
+      "sha256": "5e927971b2c15fb9c1090c2ecc7262d4f876b9cdc2b238bcab3d14f31ea186a9",
+      "in_point": 1.0,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "gamma": 0.9,
+      "saturation": 1.0,
+      "score": 93,
+      "scores": {
+        "authenticity": 34,
+        "reference_similarity": 24,
+        "emotional_relevance": 14,
+        "composition": 12,
+        "framing_motion": 9
+      },
+      "evidence_id": "a4d14c7ba997e7cc56f7b85634c8ccb6305c40cbc0fc138c43e2db9ebf2ad8e3",
+      "search_queries": [
+        "flowers window evening",
+        "dried flowers windowsill",
+        "flowers table window"
+      ],
+      "retrieved_from": "existing_library"
+    },
+    {
+      "shot_id": "S04",
+      "start": 18.6,
+      "end": 23.87,
+      "lyrics": "Use nafrat na banne do",
+      "shot": "Empty bench in autumn fog",
+      "path": "input\\KisHaqSe\\picks\\4_nafrat_foggy_park_bench.mp4",
+      "source_path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_137702.mp4",
+      "source_id": "pixabay:137702",
+      "source_url": "https://pixabay.com/videos/id-137702/",
+      "author": "ChristianBodhi",
+      "licence": "Pixabay Content License",
+      "sha256": "f5302429efeb8ae34597770f377915f88af611799ae1f6a043f42ca816d4dfc7",
+      "in_point": 1.0,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "gamma": 1.1,
+      "saturation": 1.0,
+      "score": 88,
+      "scores": {
+        "authenticity": 33,
+        "reference_similarity": 22,
+        "emotional_relevance": 13,
+        "composition": 12,
+        "framing_motion": 8
+      },
+      "evidence_id": "b890d449849f4b0beee194179d9caa49ef22e2fca90811ba293ab07af333df0a",
+      "search_queries": [
+        "bench night",
+        "park bench",
+        "bench evening"
+      ],
+      "retrieved_from": "fresh_pixabay"
+    },
+    {
+      "shot_id": "S05",
+      "start": 23.87,
+      "end": 29.87,
+      "lyrics": "Adhoora sa safar apna",
+      "shot": "Train-window journey",
+      "path": "input\\KisHaqSe\\picks\\5_safar_train_window.mp4",
+      "source_path": "C:\\footage-reels\\library\\night_road_city\\night_road_city_train-window_pixabay169826.mp4",
+      "source_id": "pixabay:169826",
+      "source_url": "https://pixabay.com/videos/id-169826/",
+      "author": "u_1n0fyfzdff",
+      "licence": "Pixabay Content License",
+      "sha256": "c101aa89282ca1a6c6aac744841813ad2707e49ac9d6394b14ee3d81f229984a",
+      "in_point": 2.0,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "gamma": 1.15,
+      "saturation": 1.0,
+      "score": 94,
+      "scores": {
+        "authenticity": 34,
+        "reference_similarity": 24,
+        "emotional_relevance": 15,
+        "composition": 12,
+        "framing_motion": 9
+      },
+      "evidence_id": "cf62f641e8b7939af476476f52084f65c5ba50928097b8e656f2d5560f35731c",
+      "search_queries": [
+        "train window dusk",
+        "railway window evening",
+        "train journey window"
+      ],
+      "retrieved_from": "existing_library"
+    },
+    {
+      "shot_id": "S06",
+      "start": 29.87,
+      "end": 35.87,
+      "lyrics": "Magar kitna suhana tha",
+      "shot": "Sun through branches",
+      "path": "input\\KisHaqSe\\picks\\6_suhana_sunset_branches.mp4",
+      "source_path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_361058.mp4",
+      "source_id": "pixabay:361058",
+      "source_url": "https://pixabay.com/videos/id-361058/",
+      "author": "BlenderTimer",
+      "licence": "Pixabay Content License",
+      "sha256": "befd65c644aeca8afa579af6f521eef74a5d45f2e447a914c0aad6975afba4a4",
+      "in_point": 1.0,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "gamma": 1.05,
+      "saturation": 1.0,
+      "score": 89,
+      "scores": {
+        "authenticity": 33,
+        "reference_similarity": 22,
+        "emotional_relevance": 14,
+        "composition": 12,
+        "framing_motion": 8
+      },
+      "evidence_id": "49915b63dfb8f4607999126c4225ba929629a86196d9bc302a59f403bb959891",
+      "search_queries": [
+        "sunset trees",
+        "sunset branches",
+        "sunset leaves"
+      ],
+      "retrieved_from": "fresh_pixabay"
+    },
+    {
+      "shot_id": "S07",
+      "start": 35.87,
+      "end": 42.45,
+      "lyrics": "Tere sang jo bhi guzra",
+      "shot": "Warm courtyard bulbs",
+      "path": "input\\KisHaqSe\\picks\\7_tere_courtyard_bulbs.mp4",
+      "source_path": "C:\\footage-reels\\library\\lamps_lights\\lamps_lights_bulbs_pexels16516145.mp4",
+      "source_id": "pexels:16516145",
+      "source_url": "https://www.pexels.com/video/16516145/",
+      "author": "(user download)",
+      "licence": "Pexels License",
+      "sha256": "5ca2e128a9cd165c878882a3269c4691bce9a0ad893e9c67d906c94d84f62594",
+      "in_point": 1.0,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "gamma": 0.92,
+      "saturation": 1.0,
+      "score": 92,
+      "scores": {
+        "authenticity": 34,
+        "reference_similarity": 23,
+        "emotional_relevance": 14,
+        "composition": 12,
+        "framing_motion": 9
+      },
+      "evidence_id": "69fdcfc2a971c34cbf6ba5dc49a05b851504f11cfec536ddc55454822b59e41f",
+      "search_queries": [
+        "hanging bulbs",
+        "string lights",
+        "porch lights"
+      ],
+      "retrieved_from": "existing_library"
+    },
+    {
+      "shot_id": "S08",
+      "start": 42.45,
+      "end": 49.06517,
+      "lyrics": "Wahi mera zamana tha",
+      "shot": "Snowy night street",
+      "path": "input\\KisHaqSe\\picks\\8_zamana_snowy_night_street.mp4",
+      "source_path": "C:\\footage-reels\\input\\KisHaqSe\\footage\\pixabay\\pixabay_63970.mp4",
+      "source_id": "pixabay:63970",
+      "source_url": "https://pixabay.com/videos/id-63970/",
+      "author": "Matthias_Groeneveld",
+      "licence": "Pixabay Content License",
+      "sha256": "b4f0f664e5062a279869cef59dda84b7d7644fde979c7a6f9e0dfd53adcbf934",
+      "in_point": 1.0,
+      "speed": 1.0,
+      "crop": [
+        0.341796875,
+        0.0,
+        0.658203125,
+        1.0
+      ],
+      "gamma": 0.95,
+      "saturation": 1.25,
+      "score": 91,
+      "scores": {
+        "authenticity": 33,
+        "reference_similarity": 23,
+        "emotional_relevance": 14,
+        "composition": 12,
+        "framing_motion": 9
+      },
+      "evidence_id": "8e750be933a4e863fd57d1f7b78459a74371002c5fd036c4c94709d98b17c281",
+      "search_queries": [
+        "street night",
+        "empty alley",
+        "lane night"
+      ],
+      "retrieved_from": "fresh_pixabay"
+    }
+  ]
+}

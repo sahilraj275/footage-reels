@@ -1,0 +1,51 @@
+{
+  "evidence_id": "d388e2b97850c98d1c78ababd5818cd613a9f328c9755e9fa78585d2971c1612",
+  "clip_sha256": "6cfc05bdffd79936f7c458010bd1e5e61c02e981fc019e28cec9a314b57310b0",
+  "shot_fingerprint": "fa861859b07ed9dd58e8d5085caa6feba888b66e5a41b5262754b9605c506c03",
+  "reviewer": "OpenAI Codex visual review, 2026-12-06",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "high",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 22,
+    "emotional_relevance": 15,
+    "composition": 13,
+    "framing_motion": 9
+  },
+  "observations": {
+    "authenticity": "Five full views show wet glass, irregular drop trails and consistent defocused real lights; refraction follows the changing drops without implausible objects.",
+    "reference_similarity": "A quiet inside-looking-out view with ordinary rain and imperfect focus has the intimate, grounded restraint of the shared reference.",
+    "emotional_relevance": "Drops resting and slipping on glass support the plea to stay and establish the home-window story immediately.",
+    "composition": "The upper dark glass preserves broad space for large words; distant lights sit below the main lyric area. No readable text, watermark or large clipped areas in context or crop.",
+    "framing_motion": "Native 4K landscape gives a 1215-pixel-wide central vertical crop. Three ordered bursts show drops naturally joining and running, with a steady camera."
+  },
+  "notes": "Actually inspected frames.jpg (all five context and crop columns) and motion.jpg (all three ordered bursts). Sparse samples are not full playback or proof of provenance."
+}

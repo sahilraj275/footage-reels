@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-08",
+  "title": "Tera Mera Rishta Purana - Personal Phone View Shortlist",
+  "duration": 37.780272,
+  "previous_reel": "NewSong_NameSoftly",
+  "analysis": {
+    "meaning": "Unexpected memory of a loved one brings longing, restlessness and a wish to be freed from the self.",
+    "story": "Heavy clouds open into solitary dusk, restless water and a final open horizon.",
+    "recording_artist_version": "Unverified; filename Hanan is not recording verification",
+    "lyric_method": "Prompt-free faster-whisper medium Hindi+Urdu, cross-check Tera Mera Rishta lyrics; final sung cut energy/onset refinement pending."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 4.94,
+      "lyrics": "Hai kya tadap",
+      "scene": "Orange clouds and setting sun above ordinary rooftops",
+      "source_url": "https://www.pexels.com/video/stunning-urban-sunset-silhouette-video-36744509/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "phone_review/pexels_36744509.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED"
+    },
+    {
+      "id": "S02",
+      "start": 4.94,
+      "end": 9.32,
+      "lyrics": "Hai yeh kaisi saza",
+      "scene": "Looking up at grey clouds, wires and birds from a street",
+      "source_url": "https://www.pexels.com/video/dramatic-skyline-with-power-lines-and-birds-36688669/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "phone_review/pexels_36688669.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED"
+    },
+    {
+      "id": "S03",
+      "start": 9.32,
+      "end": 18.78,
+      "lyrics": "Tu kyun mujhe aaj yaad aa gaya",
+      "scene": "Pink cloud streaks above roof edges and TV aerials",
+      "source_url": "https://www.pexels.com/video/glowing-sky-6353206/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "phone_review/pexels_6353206.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED"
+    },
+    {
+      "id": "S04",
+      "start": 18.78,
+      "end": 23.44,
+      "lyrics": "Bechain din mere, bechain raat hai",
+      "scene": "Rain on a window with ordinary buildings outside",
+      "source_url": "https://www.pexels.com/video/15682199/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "phone_review/pexels_15682199.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED"
+    },
+    {
+      "id": "S05",
+      "start": 23.44,
+      "end": 28,
+      "lyrics": "Kya main karun, kuch bata",
+      "scene": "Small natural moon above leafy branches from ground level",
+      "source_url": "https://www.pexels.com/video/6316944/",
+      "width": 1080,
+      "height": 1920,
+      "orientation": "native9:16portrait",
+      "source_preference": "library",
+      "preview": "phone_review/library_6316944.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED"
+    },
+    {
+      "id": "S06",
+      "start": 28,
+      "end": 33.12,
+      "lyrics": "Hain mere paon hi khud meri bediyaan",
+      "scene": "A roadside lamp and perched bird against the dusk sky",
+      "source_url": "https://www.pexels.com/video/serene-sunset-with-streetlight-silhouette-40818060/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait",
+      "source_preference": "online",
+      "preview": "phone_review/pexels_40818060.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED"
+    },
+    {
+      "id": "S07",
+      "start": 33.12,
+      "end": 37.780272,
+      "lyrics": "Mujhse mujhe tu chhuda",
+      "scene": "Evening sky over neighbourhood palms, rooftops and wires",
+      "source_url": "https://pixabay.com/videos/id-371211/",
+      "width": 2160,
+      "height": 3840,
+      "orientation": "native9:16portrait",
+      "source_preference": "library",
+      "preview": "previews/371211.jpg",
+      "status": "WEBSITE_REVIEW_SHORTLIST_FULL_MOTION_UNVERIFIED"
+    }
+  ],
+  "source_mix": {
+    "library": 2,
+    "fresh": 5
+  },
+  "typography": "typography_reference.json",
+  "status": "FINAL_CREATED_LOCALLY_WITH_SIX_SELECTED_SOURCES",
+  "opening_hook": "S01provisional strongest actual still: orange structured clouds above ordinary rooftops, immediate colour/depth plus broad sky. Compare actual opening movement after download.",
+  "rejected": [
+    {
+      "id": "pexels:37337367",
+      "reason": "Actual source-page still is grey textured/fogged-looking surface; metadata fluffy cloud description did not establish desired sky."
+    },
+    {
+      "provider": "coverr",
+      "reason": "Portrait results NYC and castle did not fit the requested real clouds/solitude direction."
+    }
+  ],
+  "limitations": "Actual source-page/provider stills and2library frames inspected. Website dimensions checked; library files probed. No claim of real capture device, full interval motion acceptance, finished lyric layout or final video. All timing approximate; no audio change.",
+  "user_feedback": "the shots shoul be feel like a person have taken from phone",
+  "phone_footage_requirement": "Casual human phone viewpoint, ordinary neighbourhood context, natural exposure and slight hand-held drift; pretty clouds from street/roof/window/roadside. No postcard mountain/cliff/travel panoramas for this reel. Actual capture device is unverified; phone-like appearance is the criterion.",
+  "withdrawn_sources": [
+    "https://www.pexels.com/video/dramatic-clouds-over-scenic-mountain-landscape-40891258/",
+    "https://www.pexels.com/video/a-video-of-clouds-on-the-side-of-a-mountain-cliff-4434270/",
+    "https://pixabay.com/videos/id-210786/",
+    "https://pixabay.com/videos/id-175977/",
+    "https://www.pexels.com/video/reflective-water-with-moving-clouds-36413324/",
+    "https://pixabay.com/videos/id-367164/"
+  ],
+  "final": "C:\\footage-reels\\output\\NewSong_Clouds_Dgfqt\\TeraMeraRishta_PhoneViews_FINAL.mp4",
+  "final_source_manifest": "selected_sources.json",
+  "rejected_original_shot4": "User disliked rain window; omitted."
+}

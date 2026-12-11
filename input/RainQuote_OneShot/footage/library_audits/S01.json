@@ -1,0 +1,50 @@
+{
+  "shot_id": "S01",
+  "shot_fingerprint": "90dc74e706304a3a6eedb9887d83af3e1f5a2475e9425ea7d12f9c3a08b75e65",
+  "catalog_sha256": "fa77aec177211072b0cf93082cc6124acac225740dfcb2f844f7a2d2d59ad5a6",
+  "profile_fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6",
+  "reviewer": "Codex visual inspection of actual library sheets and prior source/crop stills",
+  "approved_index_fingerprint": "a98cc52b58458a0c4e9f4ea11eb1759705f03fe384de9fbbb56106e9e416d4c2",
+  "inspected_sheets": [
+    "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05",
+    "193808afe1d887982f8c37e5e53a37c5248ac47d8ea58c0abeb397309d07ac56",
+    "c8a9ac5fd833bf4d335549a1c1d085497981c02451453574a374f8419078f04f"
+  ],
+  "required_sheets": [
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\moon_stars.jpg",
+      "sha256": "c19885302813f1fa6efb28932323578b206ccfb12aafe69b8f91d660b3f3de05"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\night_road_city.jpg",
+      "sha256": "193808afe1d887982f8c37e5e53a37c5248ac47d8ea58c0abeb397309d07ac56"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\sheets\\rain_water.jpg",
+      "sha256": "c8a9ac5fd833bf4d335549a1c1d085497981c02451453574a374f8419078f04f"
+    }
+  ],
+  "candidates_reviewed": {
+    "pixabay:390565": "Sheet shows vehicle windshield and road/headlamp glare, not an outside look-up rain curtain.",
+    "pixabay:19627": "Sheet shows city buildings/road; no dominant heavy open-air rain field.",
+    "pixabay:325502": "Sheet shows snow-covered tree road, not the requested night rain.",
+    "pixabay:84910": "Sheet shows close water drops on glass, not rain falling outside.",
+    "pixabay:217605": "Sheet shows illuminated public building/reflection, weak matching empty night/rain composition.",
+    "pixabay:137617": "Sheet shows a clear stars/rooftop scene without rain.",
+    "pixabay:188929": "Full source and three crops inspected last turn; explicitly rejected by user as insufficiently heavy. Roof drips rather than visible open-air downpour.",
+    "pixabay:189189": "Sheet shows macro isolated raindrops on glass, not open-air rain."
+  },
+  "required_candidate_ids": [
+    "pixabay:390565",
+    "pixabay:19627",
+    "pixabay:325502",
+    "pixabay:84910",
+    "pixabay:217605",
+    "pixabay:137617",
+    "pixabay:188929",
+    "pixabay:189189"
+  ],
+  "library_sufficient": false,
+  "gap_reason": "User rejected188929 roof runoff and requires denser visible open-air falling rain, with dark quote space. Library alternatives do not meet this exact scene/duration.",
+  "note": "Inspect relevant sheets, then multiple frames/in-points of promising clips. Fill real observations; never auto-complete this audit."
+}

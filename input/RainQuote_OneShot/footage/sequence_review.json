@@ -1,0 +1,23 @@
+{
+  "sequence_id": "c0012ad1d0754879664d824892a4cb36981b68a2fbfe4cb451eb6638deec4b6a",
+  "reviewer": "Codex actual editorial review; user approved review02",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "One approved look-up outdoor rain shot holds the quiet letting-go atmosphere.",
+    "colour_temperature": "One source and unchanged approved moody_cinema grade; warm rain light with cool dark trees.",
+    "emotional_progression": "Entire user quote remains visible for the full recording, with natural rain gusts supplying movement.",
+    "scene_connections": "Single shot; no scene changes or montage. Natural rain returns by a clean loop cut with identical fixed text.",
+    "quality": "Actual five full/crop pairs and18 motion tiles reviewed at the exact interval. Native1080 crop. Approved source focus softening retained.",
+    "repetition": "One continuous source; no repeated internal segments or artificial rain loop. Not used in the previous KisHaqSe reel.",
+    "lyric_framing": "Approved English quote only, exact PNG placement and gold color; fixed existing watermark. No invented sung lyrics or singer credit."
+  },
+  "warning_resolutions": {}
+}

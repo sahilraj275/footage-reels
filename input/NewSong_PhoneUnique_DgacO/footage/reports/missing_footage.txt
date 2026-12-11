@@ -1,0 +1,4 @@
+Footage progress: 6/6 approved (100.0%)
+Place manual downloads in: C:\footage-reels\input\NewSong_PhoneUnique_DgacO\footage\manual
+Add each original Pexels video URL and optional creator name to sources.csv. Then run resume.
+Awaiting visual verification: none

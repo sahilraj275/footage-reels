@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "total_required_shots": 4,
+    "pixabay": 0,
+    "coverr": 0,
+    "manual": 4,
+    "library": 0,
+    "approved": 4,
+    "rejected_candidates": 0,
+    "missing_shots": 0,
+    "awaiting_visual_verification": 0,
+    "pending_library_reviews": 0,
+    "pending_provider_requests": 0,
+    "completion_percentage": 100.0
+  },
+  "missing": [],
+  "awaiting_visual_verification": [],
+  "library_review_required": [],
+  "render": {
+    "status": "FINISHED_QA_REQUIRED",
+    "render_inputs_id": "c037dce2dd06df84930c702a0d9688c854485e75c1149ae1e6074676b812c9f5",
+    "selection_id": "c95c4e223863fed9edd434711a1d1e6151d8d7ecb7e3178f1fe9acb1bee8b73b",
+    "output": "C:\\footage-reels\\output\\TumSeHi_Dgpj\\TumSeHi_Dgpj_UPLOAD.mp4",
+    "pid": 19904
+  }
+}

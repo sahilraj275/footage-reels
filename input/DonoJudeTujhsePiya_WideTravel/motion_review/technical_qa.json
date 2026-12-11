@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "540x960_review": true,
+    "30fps": true,
+    "360frames": true,
+    "12seconds": true,
+    "silent_source_review": true,
+    "full_decode": true
+  },
+  "status": "PASSED",
+  "actual_encoded_visual_review": "PASSED: actually inspected four390x693 encoded phone frames and24ordered temporal tiles spanning all four sources; actual camera/passenger/environment motion retained, coherent clouds/valley/boat/ridges, no black frames, labels clear. Silent direction review, not final lyric layout or provenance certification."
+}

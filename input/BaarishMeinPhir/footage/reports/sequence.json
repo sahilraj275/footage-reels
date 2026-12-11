@@ -1,0 +1,71 @@
+{
+  "sequence_id": "c842f4261e54c889131b717caa45d407901d8cf527c9811bc93b249f7eb5e6a5",
+  "status": "ready_for_user_clip_approval",
+  "errors": [],
+  "warnings": [
+    "repeated_clip_requires_story_reason:S07"
+  ],
+  "selected": [
+    {
+      "shot_id": "S01",
+      "candidate_id": "pixabay:263333",
+      "score": 92
+    },
+    {
+      "shot_id": "S02",
+      "candidate_id": "pixabay:134054",
+      "score": 94
+    },
+    {
+      "shot_id": "S03",
+      "candidate_id": "pexels:19193293",
+      "score": 90
+    },
+    {
+      "shot_id": "S04",
+      "candidate_id": "pixabay:215086",
+      "score": 91
+    },
+    {
+      "shot_id": "S05",
+      "candidate_id": "pixabay:190805",
+      "score": 87
+    },
+    {
+      "shot_id": "S06",
+      "candidate_id": "pexels:10531277",
+      "score": 85
+    },
+    {
+      "shot_id": "S07",
+      "candidate_id": "pixabay:263333",
+      "score": 92
+    }
+  ],
+  "editorial_review_template": {
+    "sequence_id": "c842f4261e54c889131b717caa45d407901d8cf527c9811bc93b249f7eb5e6a5",
+    "reviewer": "",
+    "checks": {
+      "atmosphere": null,
+      "colour_temperature": null,
+      "emotional_progression": null,
+      "scene_connections": null,
+      "quality": null,
+      "repetition": null,
+      "lyric_framing": null
+    },
+    "notes": {
+      "atmosphere": "",
+      "colour_temperature": "",
+      "emotional_progression": "",
+      "scene_connections": "",
+      "quality": "",
+      "repetition": "",
+      "lyric_framing": ""
+    },
+    "warning_resolutions": {
+      "repeated_clip_requires_story_reason:S07": ""
+    }
+  },
+  "note": "Selection report only. Does not modify picks, render, deliver, or imply user approval."
+}

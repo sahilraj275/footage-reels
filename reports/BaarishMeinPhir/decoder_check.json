@@ -1,0 +1,51 @@
+[
+  {
+    "shot": 1,
+    "in_point": 7.0,
+    "expected": 109,
+    "decoded": 109,
+    "passed": true
+  },
+  {
+    "shot": 2,
+    "in_point": 7.5,
+    "expected": 108,
+    "decoded": 108,
+    "passed": true
+  },
+  {
+    "shot": 3,
+    "in_point": 2.0,
+    "expected": 206,
+    "decoded": 206,
+    "passed": true
+  },
+  {
+    "shot": 4,
+    "in_point": 2.3,
+    "expected": 108,
+    "decoded": 108,
+    "passed": true
+  },
+  {
+    "shot": 5,
+    "in_point": 1.0,
+    "expected": 109,
+    "decoded": 109,
+    "passed": true
+  },
+  {
+    "shot": 6,
+    "in_point": 2.0,
+    "expected": 108,
+    "decoded": 108,
+    "passed": true
+  },
+  {
+    "shot": 7,
+    "in_point": 3.577029,
+    "expected": 103,
+    "decoded": 103,
+    "passed": true
+  }
+]

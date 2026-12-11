@@ -1,0 +1,714 @@
+{
+  "groups": [
+    {
+      "start": 0.0,
+      "end": 2.94,
+      "elements": [
+        {
+          "kind": "urp",
+          "text": "تمہیں روکوں تو کس حق سے",
+          "cx": 0.5,
+          "cy": 0.075,
+          "size": 78,
+          "on": 0.0,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "TUMHEIN",
+          "cx": 0.57,
+          "cy": 0.25,
+          "size": 250,
+          "on": 0.0,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "تمہیں",
+          "cx": 0.34,
+          "cy": 0.305,
+          "size": 145,
+          "on": 0.0,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "ROKUN",
+          "cx": 0.4,
+          "cy": 0.42000000000000004,
+          "size": 260,
+          "on": 1.08,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "روکوں",
+          "cx": 0.63,
+          "cy": 0.475,
+          "size": 150,
+          "on": 1.08,
+          "end": null
+        }
+      ]
+    },
+    {
+      "start": 2.94,
+      "end": 4.12,
+      "elements": [
+        {
+          "kind": "urp",
+          "text": "تمہیں روکوں تو کس حق سے",
+          "cx": 0.5,
+          "cy": 0.075,
+          "size": 78,
+          "on": 0.0,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "TO",
+          "cx": 0.57,
+          "cy": 0.25,
+          "size": 250,
+          "on": 2.94,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "تو",
+          "cx": 0.34,
+          "cy": 0.305,
+          "size": 145,
+          "on": 2.94,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "KIS",
+          "cx": 0.4,
+          "cy": 0.42000000000000004,
+          "size": 260,
+          "on": 3.4,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "کس",
+          "cx": 0.63,
+          "cy": 0.475,
+          "size": 150,
+          "on": 3.4,
+          "end": null
+        }
+      ]
+    },
+    {
+      "start": 4.12,
+      "end": 5.92,
+      "elements": [
+        {
+          "kind": "urp",
+          "text": "تمہیں روکوں تو کس حق سے",
+          "cx": 0.5,
+          "cy": 0.075,
+          "size": 78,
+          "on": 0.0,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "HAQ",
+          "cx": 0.57,
+          "cy": 0.25,
+          "size": 250,
+          "on": 4.12,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "حق",
+          "cx": 0.34,
+          "cy": 0.305,
+          "size": 145,
+          "on": 4.12,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "SE",
+          "cx": 0.4,
+          "cy": 0.42000000000000004,
+          "size": 260,
+          "on": 4.8,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "سے",
+          "cx": 0.63,
+          "cy": 0.475,
+          "size": 150,
+          "on": 4.8,
+          "end": null
+        }
+      ]
+    },
+    {
+      "start": 5.92,
+      "end": 9.12,
+      "elements": [
+        {
+          "kind": "en",
+          "text": "MUJHE",
+          "cx": 0.57,
+          "cy": 0.46,
+          "size": 250,
+          "on": 5.92,
+          "end": null,
+          "force": "dark"
+        },
+        {
+          "kind": "ur",
+          "text": "مجھے",
+          "cx": 0.34,
+          "cy": 0.515,
+          "size": 145,
+          "on": 5.92,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "CHHODO",
+          "cx": 0.4,
+          "cy": 0.63,
+          "size": 260,
+          "on": 7.3,
+          "end": null,
+          "force": "dark"
+        },
+        {
+          "kind": "ur",
+          "text": "چھوڑو",
+          "cx": 0.63,
+          "cy": 0.685,
+          "size": 150,
+          "on": 7.3,
+          "end": null
+        }
+      ]
+    },
+    {
+      "start": 9.12,
+      "end": 12.34,
+      "elements": [
+        {
+          "kind": "en",
+          "text": "TO",
+          "cx": 0.57,
+          "cy": 0.46,
+          "size": 250,
+          "on": 9.12,
+          "end": null,
+          "force": "dark"
+        },
+        {
+          "kind": "ur",
+          "text": "تو",
+          "cx": 0.34,
+          "cy": 0.515,
+          "size": 145,
+          "on": 9.12,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "NARMI",
+          "cx": 0.4,
+          "cy": 0.63,
+          "size": 260,
+          "on": 9.34,
+          "end": 10.88,
+          "force": "dark"
+        },
+        {
+          "kind": "ur",
+          "text": "نرمی",
+          "cx": 0.63,
+          "cy": 0.685,
+          "size": 150,
+          "on": 9.34,
+          "end": 10.88
+        },
+        {
+          "kind": "en",
+          "text": "SE",
+          "cx": 0.4,
+          "cy": 0.63,
+          "size": 260,
+          "on": 10.88,
+          "end": null,
+          "force": "dark"
+        },
+        {
+          "kind": "ur",
+          "text": "سے",
+          "cx": 0.63,
+          "cy": 0.685,
+          "size": 150,
+          "on": 10.88,
+          "end": null
+        }
+      ]
+    },
+    {
+      "start": 12.34,
+      "end": 13.92,
+      "elements": [
+        {
+          "kind": "en",
+          "text": "JO",
+          "cx": 0.57,
+          "cy": 0.18,
+          "size": 250,
+          "on": 12.34,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "جو",
+          "cx": 0.34,
+          "cy": 0.235,
+          "size": 145,
+          "on": 12.34,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "RISHTA",
+          "cx": 0.4,
+          "cy": 0.35,
+          "size": 260,
+          "on": 12.64,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "رشتہ",
+          "cx": 0.63,
+          "cy": 0.405,
+          "size": 150,
+          "on": 12.64,
+          "end": null
+        }
+      ]
+    },
+    {
+      "start": 13.92,
+      "end": 16.0,
+      "elements": [
+        {
+          "kind": "en",
+          "text": "REH",
+          "cx": 0.57,
+          "cy": 0.18,
+          "size": 250,
+          "on": 13.92,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "رہ",
+          "cx": 0.34,
+          "cy": 0.235,
+          "size": 145,
+          "on": 13.92,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "NAHIN",
+          "cx": 0.4,
+          "cy": 0.35,
+          "size": 260,
+          "on": 15.26,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "نہیں",
+          "cx": 0.63,
+          "cy": 0.405,
+          "size": 150,
+          "on": 15.26,
+          "end": null
+        }
+      ]
+    },
+    {
+      "start": 16.0,
+      "end": 19.12,
+      "elements": [
+        {
+          "kind": "en",
+          "text": "SAKTA",
+          "cx": 0.57,
+          "cy": 0.18,
+          "size": 250,
+          "on": 16.0,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "سکتا",
+          "cx": 0.34,
+          "cy": 0.235,
+          "size": 145,
+          "on": 16.0,
+          "end": null
+        }
+      ]
+    },
+    {
+      "start": 19.12,
+      "end": 21.26,
+      "elements": [
+        {
+          "kind": "en",
+          "text": "NAFRAT",
+          "cx": 0.57,
+          "cy": 0.16,
+          "size": 250,
+          "on": 19.12,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "نفرت",
+          "cx": 0.34,
+          "cy": 0.215,
+          "size": 145,
+          "on": 19.12,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "NA",
+          "cx": 0.4,
+          "cy": 0.33,
+          "size": 260,
+          "on": 20.6,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "نہ",
+          "cx": 0.63,
+          "cy": 0.385,
+          "size": 150,
+          "on": 20.6,
+          "end": null
+        }
+      ]
+    },
+    {
+      "start": 21.26,
+      "end": 23.87,
+      "elements": [
+        {
+          "kind": "en",
+          "text": "BANNE",
+          "cx": 0.57,
+          "cy": 0.16,
+          "size": 250,
+          "on": 21.26,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "بننے",
+          "cx": 0.34,
+          "cy": 0.215,
+          "size": 145,
+          "on": 21.26,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "DO",
+          "cx": 0.4,
+          "cy": 0.33,
+          "size": 260,
+          "on": 22.8,
+          "end": null
+        },
+        {
+          "kind": "ur",
+          "text": "دو",
+          "cx": 0.63,
+          "cy": 0.385,
+          "size": 150,
+          "on": 22.8,
+          "end": null
+        }
+      ]
+    },
+    {
+      "start": 23.87,
+      "end": 29.87,
+      "elements": [
+        {
+          "kind": "urp",
+          "text": "ادھورا سا سفر اپنا",
+          "cx": 0.5,
+          "cy": 0.59,
+          "size": 82,
+          "on": 23.87,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "ADHOORA",
+          "cx": 0.48,
+          "cy": 0.615,
+          "size": 250,
+          "on": 23.87,
+          "end": 25.87,
+          "force": null
+        },
+        {
+          "kind": "en",
+          "text": "SA",
+          "cx": 0.53,
+          "cy": 0.615,
+          "size": 250,
+          "on": 25.87,
+          "end": 27.06,
+          "force": null
+        },
+        {
+          "kind": "en",
+          "text": "SAFAR",
+          "cx": 0.49,
+          "cy": 0.615,
+          "size": 250,
+          "on": 27.06,
+          "end": 28.26,
+          "force": null
+        },
+        {
+          "kind": "en",
+          "text": "APNA",
+          "cx": 0.52,
+          "cy": 0.615,
+          "size": 250,
+          "on": 28.26,
+          "end": null,
+          "force": null
+        }
+      ]
+    },
+    {
+      "start": 29.87,
+      "end": 35.87,
+      "elements": [
+        {
+          "kind": "urp",
+          "text": "مگر کتنا سہانا تھا",
+          "cx": 0.5,
+          "cy": 0.19,
+          "size": 82,
+          "on": 29.87,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "MAGAR",
+          "cx": 0.48,
+          "cy": 0.215,
+          "size": 250,
+          "on": 29.87,
+          "end": 31.25,
+          "force": "light"
+        },
+        {
+          "kind": "en",
+          "text": "KITNA",
+          "cx": 0.53,
+          "cy": 0.215,
+          "size": 250,
+          "on": 31.25,
+          "end": 32.92,
+          "force": "light"
+        },
+        {
+          "kind": "en",
+          "text": "SUHANA",
+          "cx": 0.49,
+          "cy": 0.215,
+          "size": 250,
+          "on": 32.92,
+          "end": 34.86,
+          "force": "light"
+        },
+        {
+          "kind": "en",
+          "text": "THA",
+          "cx": 0.52,
+          "cy": 0.215,
+          "size": 250,
+          "on": 34.86,
+          "end": null,
+          "force": "light"
+        }
+      ]
+    },
+    {
+      "start": 35.87,
+      "end": 42.45,
+      "elements": [
+        {
+          "kind": "urp",
+          "text": "تیرے سنگ جو بھی گزرا",
+          "cx": 0.5,
+          "cy": 0.2,
+          "size": 82,
+          "on": 35.87,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "TERE",
+          "cx": 0.48,
+          "cy": 0.225,
+          "size": 250,
+          "on": 35.87,
+          "end": 37.25,
+          "force": null
+        },
+        {
+          "kind": "en",
+          "text": "SANG",
+          "cx": 0.53,
+          "cy": 0.225,
+          "size": 250,
+          "on": 37.25,
+          "end": 37.85,
+          "force": null
+        },
+        {
+          "kind": "en",
+          "text": "JO",
+          "cx": 0.49,
+          "cy": 0.225,
+          "size": 250,
+          "on": 37.85,
+          "end": 38.96,
+          "force": null
+        },
+        {
+          "kind": "en",
+          "text": "BHI",
+          "cx": 0.52,
+          "cy": 0.225,
+          "size": 250,
+          "on": 38.96,
+          "end": 40.09,
+          "force": null
+        },
+        {
+          "kind": "en",
+          "text": "GUZRA",
+          "cx": 0.48,
+          "cy": 0.225,
+          "size": 250,
+          "on": 40.09,
+          "end": null,
+          "force": null
+        }
+      ]
+    },
+    {
+      "start": 42.45,
+      "end": 47.99,
+      "elements": [
+        {
+          "kind": "urp",
+          "text": "وہی میرا زمانہ تھا",
+          "cx": 0.5,
+          "cy": 0.24,
+          "size": 82,
+          "on": 42.45,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "WAHI",
+          "cx": 0.48,
+          "cy": 0.265,
+          "size": 250,
+          "on": 42.45,
+          "end": 43.42,
+          "force": null
+        },
+        {
+          "kind": "en",
+          "text": "MERA",
+          "cx": 0.53,
+          "cy": 0.265,
+          "size": 250,
+          "on": 43.42,
+          "end": 45.0,
+          "force": null
+        },
+        {
+          "kind": "en",
+          "text": "ZAMANA",
+          "cx": 0.49,
+          "cy": 0.265,
+          "size": 250,
+          "on": 45.0,
+          "end": 46.85,
+          "force": null
+        },
+        {
+          "kind": "en",
+          "text": "THA",
+          "cx": 0.52,
+          "cy": 0.265,
+          "size": 250,
+          "on": 46.85,
+          "end": null,
+          "force": null
+        }
+      ]
+    },
+    {
+      "start": 47.99,
+      "end": null,
+      "elements": [
+        {
+          "kind": "urp",
+          "text": "وفا",
+          "cx": 0.5,
+          "cy": 0.24,
+          "size": 82,
+          "on": 47.99,
+          "end": null
+        },
+        {
+          "kind": "en",
+          "text": "WAFA",
+          "cx": 0.5,
+          "cy": 0.265,
+          "size": 250,
+          "on": 47.99,
+          "end": null,
+          "force": null
+        }
+      ]
+    }
+  ],
+  "onset_source": "Saved dual ASR plus existing vocal-band onset refinements",
+  "uncertain_word_omitted": "Line-four Us/Use",
+  "full_audio": true
+}

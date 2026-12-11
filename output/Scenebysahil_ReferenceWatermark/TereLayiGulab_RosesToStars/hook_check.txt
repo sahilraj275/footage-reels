@@ -1,0 +1,6 @@
+TereLayiGulab_RosesToStars_UPLOAD
+  frame0: brightness 56, contrast 41, colourfulness 42
+  motion: first 1 s 13.1%  |  first 3 s 15.9%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  numbers OK
+  sheet: C:\footage-reels\output\Scenebysahil_ReferenceWatermark\TereLayiGulab_RosesToStars\qa\TereLayiGulab_RosesToStars_UPLOAD_hook.jpg

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Tera Mera Hai Pyar Amar - Wide Travel Final",
+  "duration": 27.609932,
+  "analysis": {
+    "meaning": "The light of the world and of love are tied to the beloved; the singer expresses distinctive enduring devotion.",
+    "lyrical_context": "New downloaded recording, dual hi/ur medium ASR completed. Roman text cross-checked against published song lyrics. Recording singer/version not independently matched; final closing word bala/bhala and held-note onsets need recheck before production text.",
+    "emotional_progression": "Warm recognition, connectedness, wandering, quiet certainty, enduring care, a peaceful close.",
+    "musical_intensity": "Sung phrases and held notes detected by dual ASR; cut boundaries are approximate segment onsets, not a completed vocal-energy/beat alignment or independent listening verdict. Avoid rushed micro-cuts.",
+    "nostalgia": "Ordinary ground-level travel memories from a Kashmir-like mountain trip.",
+    "romantic_melancholic_atmosphere": "Tender warm devotion inferred from verified lyrical meaning; not a breakup or grief story.",
+    "story": "A human traveller looks across open skies, green mountains and lake valleys; love feels as wide as the landscape."
+  },
+  "previous_reel": "YourPath_AlreadyPlanned_LampReview",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 4.85,
+      "lyrics": "Noor-e-jahaan aur noor-e-mohabbat",
+      "emotional_intent": "The light of the world and of love.",
+      "scene": "Wide green mountain valley with low clouds, viewed from a roadside or meadow; horizon low and sky open.",
+      "lighting": "Soft natural overcast or afternoon light.",
+      "palette": "Rich muted green slopes and pale blue-grey cloud sky.",
+      "perspective": "Ground-level stationary human travel viewpoint; no drone.",
+      "movement": "Real clouds and subtle hand-held breathing, no timelapse.",
+      "lyric_region": [
+        0.12,
+        0.12,
+        0.88,
+        0.48
+      ],
+      "search_queries": [
+        "kashmir mountains valley",
+        "green mountains clouds",
+        "mountain valley landscape"
+      ],
+      "source_preference": "online",
+      "source_status": "Exact source approved in motion direction preview followed by explicit final+sync request. Full-length interval and lyric overlays require technical/visual review.",
+      "required_duration": 4.85,
+      "fingerprint": "df3e71055bdbd9ed3816458d4670a85ac7164d62e99162792707052b01239b04"
+    },
+    {
+      "id": "S02",
+      "start": 4.85,
+      "end": 9.4,
+      "lyrics": "Dono jude tujhse piya",
+      "emotional_intent": "Both are connected to you.",
+      "scene": "Actual cable-car passenger view across a green mountain valley; identifiable cables and tower establish human travel viewpoint.",
+      "lighting": "Natural diffuse daylight.",
+      "palette": "Soft green grass and cool grey-blue distant hills.",
+      "perspective": "Real passenger viewpoint, not drone.",
+      "movement": "Natural slow cable-car travel; no artificial camera motion.",
+      "lyric_region": [
+        0.12,
+        0.12,
+        0.88,
+        0.48
+      ],
+      "search_queries": [
+        "green meadow mountains",
+        "hiking green valley",
+        "mountain meadow landscape"
+      ],
+      "source_preference": "online",
+      "source_status": "Exact source approved in motion direction preview followed by explicit final+sync request. Full-length interval and lyric overlays require technical/visual review.",
+      "required_duration": 4.55,
+      "fingerprint": "4e09c64abebb03c8fa5b2737179b172e65aed9c20b86c3213626c5fef05ae72c"
+    },
+    {
+      "id": "S03",
+      "start": 9.4,
+      "end": 18.58,
+      "lyrics": "Paagal ya jogi mujhko kaho tum / Haan mera ishq sabse juda",
+      "emotional_intent": "Call me mad or a wanderer; love remains sincere.",
+      "scene": "Wide forward view from a passenger boat between distant lakeside houses and mountains; real boatman/traveller in environment, open sky for text.",
+      "lighting": "Cloudy soft daylight.",
+      "palette": "Muted green-blue water and cream distant houses.",
+      "perspective": "Real seated passenger viewpoint; no aerial or staged commercial pose.",
+      "movement": "Smooth natural passenger-boat movement.",
+      "lyric_region": [
+        0.12,
+        0.12,
+        0.88,
+        0.48
+      ],
+      "search_queries": [
+        "boat lake houses mountains",
+        "kashmir lake boat",
+        "srinagar boat lake"
+      ],
+      "source_preference": "library",
+      "source_status": "Exact source approved in motion direction preview followed by explicit final+sync request. Full-length interval and lyric overlays require technical/visual review.",
+      "required_duration": 9.18,
+      "fingerprint": "64977f51072cba6f66d7b4e47628fe95a45bec3ad3cdfffb8ceb1ef48ef0d897"
+    },
+    {
+      "id": "S04",
+      "start": 18.58,
+      "end": 27.609932,
+      "lyrics": "Teri hi khaatir loon sau janam main / Chahe ho jo bhi bhala",
+      "emotional_intent": "Steady devotion regardless of what comes.",
+      "scene": "Wide layered mountain ridges and distant low cloud or haze, viewed naturally from a lookout, no close-up foreground.",
+      "lighting": "Quiet late-afternoon natural light.",
+      "palette": "Muted green/blue-grey layers and soft pale sky.",
+      "perspective": "Ground-level wide outlook; no aerial.",
+      "movement": "Real-time subtle cloud movement or stable natural view.",
+      "lyric_region": [
+        0.12,
+        0.12,
+        0.88,
+        0.48
+      ],
+      "search_queries": [
+        "mountain layers clouds",
+        "mountain valley haze",
+        "mountains landscape sunset"
+      ],
+      "source_preference": "library",
+      "source_status": "Exact source approved in motion direction preview followed by explicit final+sync request. Full-length interval and lyric overlays require technical/visual review.",
+      "required_duration": 9.029932,
+      "fingerprint": "07811fac36af3afa3dc445655ee2da7e1941f7aea974e933f9d614ef9f4c777a"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}
