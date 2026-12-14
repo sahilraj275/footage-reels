@@ -10,15 +10,27 @@ AI-generated backgrounds, font H or teal masters belong here unless explicitly r
 
 ## Default trigger and workflow for new Footage Reels
 
-When the user says “make a reel on this” or requests a new footage reel in equivalent words, run this workflow automatically in C:/footage-reels. It applies in fresh chats and with any existing main renderer. Read docs/SIGNATURE_INTRO.md. Do not require opening Studio. Follow explicit overrides, including a chosen hook, showing the five options first, a different template or no intro. Leave completed reels intact unless asked to change them.
+When the user says “make a reel on this” or requests a new footage reel in equivalent words, automatically prepare the combined review in C:/footage-reels, then stop for the user’s approval before rendering the reel. It applies in fresh chats and with any existing main renderer. Read docs/SIGNATURE_INTRO.md. Do not require opening Studio. Follow explicit overrides, including a chosen hook, a different template or no intro. A creative preference alone does not approve the final render. Leave completed reels intact unless asked to change them.
 
 1. **Understand the recording.** Listen to the actual selected interval. Check the sung lyrics, poetry or shayari against the recording and saved transcript. Identify the speaker's emotion, the relatable situation and the visual story. Use the supplied media as source material. If the recording or passage is genuinely missing, ask for it.
 2. **Write five fresh hooks.** Review library/hook_history with python engine/render_intro.py --history. Use your own language reasoning without external AI APIs. Write five distinct, natural Roman Hindi or Urdu hooks of 4–9 words each. Use a familiar everyday detail, an emotional question, a relatable statement, an unspoken feeling, a confession, a realization or occasional POV. Let the opening set up a thought the main passage answers. Avoid direct lyric repetition, generic lines, forced slang, excessive poetry and reused ideas. Never draw from a fixed bank or example jobs.
-3. **Score and select.** Use the rubric below. Choose the highest-scoring eligible hook automatically unless the user chooses one. End with exactly one emotionally appropriate emoji and highlight exactly one meaningful word using the existing yellow script. Check readability at the preset size. Rephrase an overlong candidate. Save the source, selected passage, meaning, stable reel_id, five candidates, scores and accents with the job. Tell the user the chosen hook and briefly explain its connection to the content.
+3. **Score and recommend.** Use the rubric below. Recommend the highest-scoring eligible hook unless the user chooses one. A recommendation is provisional until the user approves the combined preview. End with exactly one emotionally appropriate emoji and highlight exactly one meaningful word using the existing yellow script. Check readability at the preset size. Rephrase an overlong candidate. Save the source, selected passage, meaning, stable reel_id, five candidates, scores and accents with the job. Tell the user the chosen hook and briefly explain its connection to the content.
 4. **Preserve Intezaar.** Use the protected preset unchanged. Only the hook wording, highlighted word and final emoji vary. Keep its saved audio and effects, black background, white serif and yellow handwritten typography, font sizes, centred placement, original reveal timing, light leaks and film burns. The final burn starts at frame 101 (3.367 s). The title holds through frame 116. Never generate a replacement design or new intro music by default.
-5. **Edit the main reel.** Follow the existing footage selection, source, approval and resume rules below. Prefer natural phone-style footage that fits the emotion, with the strongest suitable shot first. Match cuts to musical beats and phrases, apply the established cinematic grade, and sync readable lyrics to the actual recording. Keep main footage and lyric timing relative to the main song.
-6. **Combine once.** Use engine/render_intro.py with a signature job, or use main_reel to prepend the signature to an existing house renderer's completed edit. Avoid a second intro on resume. The intro alone occupies the first 117 frames at 30 fps. Its audio ends and the independent main recording begins at exactly 3.900 s (sample 187200 at 48 kHz). No stretch, gap or overlap by default.
-7. **Verify and deliver.** Review the title, emoji, highlight, film burn, cut, first footage frame, lyric timing, overall visuals and audio independence. Use engine/verify_intro.py for clips jobs or engine/verify_signature.py for attached edits. Retain the renderer's successful hook history and receipt. Follow the project QA and delivery rules below for the combined 1080 × 1920, 30 fps upload, covers and captions. Distinguish Drive-folder verification from confirmed cloud upload.
+5. **Prepare the combined review.** Follow the mandatory approval procedure below. Only the preview assets may be generated before user approval.
+6. **After approval, edit the main reel.** Follow the existing footage selection, source, approval and resume rules below. Prefer natural phone-style footage that fits the emotion, with the strongest suitable shot first. Match cuts to musical beats and phrases, apply the established cinematic grade, and sync readable lyrics to the actual recording. Keep main footage and lyric timing relative to the main song.
+7. **Combine once.** Use engine/render_intro.py with a signature job, or use main_reel to prepend the signature to an existing house renderer's completed edit. Avoid a second intro on resume. The intro alone occupies the first 117 frames at 30 fps. Its audio ends and the independent main recording begins at exactly 3.900 s (sample 187200 at 48 kHz). No stretch, gap or overlap by default.
+8. **Verify and deliver.** Review the title, emoji, highlight, film burn, cut, first footage frame, lyric timing, overall visuals and audio independence. Use engine/verify_intro.py for clips jobs or engine/verify_signature.py for attached edits. Retain the renderer's successful hook history and receipt. Follow the project QA and delivery rules below for the combined 1080 × 1920, 30 fps upload, covers and captions. Distinguish Drive-folder verification from confirmed cloud upload.
+
+### Mandatory combined preview and user approval
+
+For every new reel, both Codex and Claude Code must present the following together in **one chat response** before starting any full render, including a main-only intermediate, background render or queued final build. Show the actual media inline or link directly to the local previews. The user does not need to open Studio.
+
+- **Five hooks.** Number all five fresh options, show their scores out of 100 and clearly mark the recommended hook. Briefly explain why it fits the selected passage. Show the user’s own choice if supplied.
+- **Playable intro preview.** Generate the actual 3.900-second Intezaar preview with the proposed wording, yellow word, single final emoji, original audio, animations and burn. Use the --hook-preview command in docs/SIGNATURE_INTRO.md. A description, still or stock preset preview cannot substitute for this clip. If the user explicitly changes or disables the intro, show the chosen alternative or mark the intro omitted.
+- **Four or five selected Pinterest shots.** Inspect actual footage from library/pinterest and recent reel usage. Select 4–5 distinct, emotionally relevant shots that support readable lyrics, with the strongest first. Show numbered thumbnails and playable previews of the selected intervals in order. Include each shot’s ID, native dimensions, orientation, proposed trim, reel timing and corresponding lyric or caption. A numbered contact sheet and linked preview montage are acceptable. If too few suitable shots exist, explain the shortfall and ask how to proceed. Do not silently substitute other sources.
+- **Approval request.** Ask the user to approve the hook, intro and ordered shots together or name changes by number. Stop and wait. Only explicit approval of this complete version permits full rendering. Silence, a request to make a reel, approval of one item, technical checks or previous reel approvals do not count.
+
+Save the review version, hook choices, preview paths, song interval, shot IDs, trims, order, lyric mapping and pending status in the reel project. On changes, retain unaffected work, refresh affected previews, show the complete updated set together and wait again. Record explicit approval against that version before rendering. On resume, reuse a recorded approval only for the identical reviewed version. Keep all source, quality and delivery checks.
 
 ### Hook scoring criteria
 
@@ -121,17 +133,17 @@ reference before planning/evaluating footage. A reference is not production sour
   `footage/progress.json`, `footage/configuration/manifest.json`, reviews and render
   binding if present. `python engine/footage_fetch.py status <Song>` shows saved status.
 - For a new validated plan use `python engine/footage_fetch.py init <Song> --plan input/<Song>/shot_plan.json`, then `resume <Song>`.
-- For new reels, inspect the library first and reuse only 2-3 shots when they fit;
-  source the remaining shots fresh through Pixabay -> Coverr -> manual Pexels.
-  The source-mix limit in config/PROJECT.json is enforced by saved shot allocation
-  and the project-start library inventory. Never exceed the configured reuse limit
-  or force unsuitable reused clips. Existing approved projects retain
-  their saved selections. The old positional-query fetch recipes are retired.
+- The requested 4–5 Pinterest shots take precedence over the generic 2–3 library
+  shot limit for this workflow. Record the user-directed source mix in the new
+  reel’s local policy and source_mix_override.json using the documented project
+  snapshot procedure in docs/FOOTAGE_WORKFLOW.md. Keep shared settings, validation,
+  provenance and existing approved projects intact. For other workflows retain the
+  usual source mix and provider order. Never force unsuitable footage.
 - Never fabricate visual inspection, reviewer observations, source URLs, singer/version,
   captions or publishing details. Unavailable/uncertain visual review remains unverified.
-- The latest approved workflow authorizes automatic background rendering after every
-  shot is APPROVED and the actual sequence review passes. Missing footage never renders
-  as a final video. An incomplete preview requires an explicit request.
+- Only after the user approves the combined preview and all shot and sequence
+  checks pass may background rendering begin. Technical APPROVED status alone
+  never authorizes a full render. Missing footage blocks the final build.
 - Delivery after a new final build is authorized by the standing automatic Drive rule above. Ask before cleanup. Never
   delete library footage or unrelated Downloads. Preserve source candidates until the
   library updater has archived them (MD5-check each Downloads clip is in library/ first: build_library.py skips
