@@ -51,3 +51,12 @@ output/**/_text*/
 input/**/_text*/
 reports/provider_architecture/originals/
 reports/git_whitespace_check.txt
+
+# Local Studio imports, hook choices, render receipts and delivery records
+/library/hook_history/
+/reports/signature_*/
+/reports/intro_studio_*/
+/.intro-archive/
+/templates/*
+!/templates/intezaar/
+*.render.json

@@ -1,0 +1,21 @@
+{
+  "template": "intezaar",
+  "intro": {},
+  "clips": [
+    {"file": "library/pinterest/clips/birds_over_gold_clouds_and_a_hillside_516a31a633.mp4", "in": 2.8},
+    {"file": "library/pinterest/clips/birds_and_palms_in_an_overcast_sky_d8607f032f.mp4", "in": 0.2}
+  ],
+  "song": "input/NewGhazal_DgxdL/song.mp3",
+  "song_in": 0,
+  "duration": 8,
+  "beats": [3.0],
+  "grade": "moody_cinema",
+  "audio": {"song_gain": 0.85, "crossfade": 0, "end_fade": 0.35},
+  "style": {"font": "C:/Windows/Fonts/BASKVILL.TTF", "size": 49, "color": "#fffaf2", "x": 0.48, "y": 0.473},
+  "lyrics": [
+    {"text": "Jab chali sard", "on": [0,0.38,1.36], "end": 3},
+    {"text": "hawa", "on": [2.04], "end": 3, "x": 0.62, "y": 0.5, "color": "#ffdf16"},
+    {"text": "Maine tujhe", "on": [3,3.7], "end": 7.9},
+    {"text": "yaad kiya", "on": [4.3,4.98], "end": 7.9, "x": 0.62, "y": 0.5, "color": "#ffdf16"}
+  ]
+}

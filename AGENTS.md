@@ -8,6 +8,32 @@ This is C:/footage-reels, separate from C:/music and its illustrated alfaaz reel
 Keep assets, notes and deliveries apart. No teal/wine branding, illustrated couple,
 AI-generated backgrounds, font H or teal masters belong here unless explicitly requested.
 
+## Default trigger and workflow for new Footage Reels
+
+When the user says “make a reel on this” or requests a new footage reel in equivalent words, run this workflow automatically in C:/footage-reels. It applies in fresh chats and with any existing main renderer. Read docs/SIGNATURE_INTRO.md. Do not require opening Studio. Follow explicit overrides, including a chosen hook, showing the five options first, a different template or no intro. Leave completed reels intact unless asked to change them.
+
+1. **Understand the recording.** Listen to the actual selected interval. Check the sung lyrics, poetry or shayari against the recording and saved transcript. Identify the speaker's emotion, the relatable situation and the visual story. Use the supplied media as source material. If the recording or passage is genuinely missing, ask for it.
+2. **Write five fresh hooks.** Review library/hook_history with python engine/render_intro.py --history. Use your own language reasoning without external AI APIs. Write five distinct, natural Roman Hindi or Urdu hooks of 4–9 words each. Use a familiar everyday detail, an emotional question, a relatable statement, an unspoken feeling, a confession, a realization or occasional POV. Let the opening set up a thought the main passage answers. Avoid direct lyric repetition, generic lines, forced slang, excessive poetry and reused ideas. Never draw from a fixed bank or example jobs.
+3. **Score and select.** Use the rubric below. Choose the highest-scoring eligible hook automatically unless the user chooses one. End with exactly one emotionally appropriate emoji and highlight exactly one meaningful word using the existing yellow script. Check readability at the preset size. Rephrase an overlong candidate. Save the source, selected passage, meaning, stable reel_id, five candidates, scores and accents with the job. Tell the user the chosen hook and briefly explain its connection to the content.
+4. **Preserve Intezaar.** Use the protected preset unchanged. Only the hook wording, highlighted word and final emoji vary. Keep its saved audio and effects, black background, white serif and yellow handwritten typography, font sizes, centred placement, original reveal timing, light leaks and film burns. The final burn starts at frame 101 (3.367 s). The title holds through frame 116. Never generate a replacement design or new intro music by default.
+5. **Edit the main reel.** Follow the existing footage selection, source, approval and resume rules below. Prefer natural phone-style footage that fits the emotion, with the strongest suitable shot first. Match cuts to musical beats and phrases, apply the established cinematic grade, and sync readable lyrics to the actual recording. Keep main footage and lyric timing relative to the main song.
+6. **Combine once.** Use engine/render_intro.py with a signature job, or use main_reel to prepend the signature to an existing house renderer's completed edit. Avoid a second intro on resume. The intro alone occupies the first 117 frames at 30 fps. Its audio ends and the independent main recording begins at exactly 3.900 s (sample 187200 at 48 kHz). No stretch, gap or overlap by default.
+7. **Verify and deliver.** Review the title, emoji, highlight, film burn, cut, first footage frame, lyric timing, overall visuals and audio independence. Use engine/verify_intro.py for clips jobs or engine/verify_signature.py for attached edits. Retain the renderer's successful hook history and receipt. Follow the project QA and delivery rules below for the combined 1080 × 1920, 30 fps upload, covers and captions. Distinguish Drive-folder verification from confirmed cloud upload.
+
+### Hook scoring criteria
+
+Award points directly up to each maximum. Sum the five components once for the candidate's numeric score out of 100. Record the component scores in each new candidate's breakdown object and the sum in score. These are editorial judgments, not measured retention statistics.
+
+| Criterion | Weight | What earns full credit |
+|---|---:|---|
+| Connection with the actual lyrics | 35% | The precise meaning of this passage makes the hook pay off. |
+| Emotional relatability | 25% | A viewer can recognize a specific feeling or experience of their own. |
+| Curiosity and viewer retention potential | 20% | The opening gives a genuine reason to stay for the next line. |
+| Natural conversational language | 10% | The line sounds like something a person would actually say. |
+| Brevity and readability | 10% | The line is easy to read at the fixed font size and timing. |
+
+Exclude repeats and near-duplicates, copied lyrics and hooks that fail the layout check. Replace weak or ineligible options with fresh ones. Break ties by stronger lyric connection, then relatability. Preserve the user's manual choice. This rubric applies only to hook writing. Existing footage scores and approval thresholds remain unchanged.
+
 ## Agent operating rules
 
 0. **Background work (user,2026-12-07):** keep the laptop usable. Use background

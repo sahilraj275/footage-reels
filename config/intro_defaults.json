@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "template": "intezaar",
+  "history": "library/hook_history",
+  "emoji_font": "C:/Windows/Fonts/seguiemj.ttf",
+  "candidates": 5,
+  "accent_slot": 1,
+  "hook_points": {
+    "lyrics": 35,
+    "relatability": 25,
+    "curiosity": 20,
+    "language": 10,
+    "readability": 10
+  }
+}

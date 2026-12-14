@@ -8,6 +8,16 @@ Read [AGENTS.md](AGENTS.md) before working on the project. The current handoff i
 [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md), and completed work
 is recorded in [docs/PROJECT_HISTORY.md](docs/PROJECT_HISTORY.md).
 
+## Signature reels with Codex and Claude Code
+
+Start a chat in this repository and say “make a reel on this” with a recording. Both assistants use [the shared workflow and scoring rubric](AGENTS.md) through the project instructions. [CLAUDE.md](CLAUDE.md) imports those instructions. See [the signature workflow](docs/SIGNATURE_INTRO.md) and [Studio guide](docs/INTRO_STUDIO.md).
+
+For chats started outside this checkout, add the following scoped instruction to your own Codex or Claude Code user instructions, adjusting the path to your local checkout.
+
+> For new footage reel requests, including “make a reel on this”, use C:/footage-reels unless I specify another project. Read C:/footage-reels/AGENTS.md first. Follow its complete workflow and weighted rubric automatically, including five contextual hooks and the Intezaar signature. Respect explicit overrides. Do not require opening Studio.
+
+The [Intezaar preview](templates/intezaar/preview.mp4), filtered audio and visual assets are included. Supply your own main media. Personal history, reel exports and other imported templates remain local. Studio uses the existing Windows Python and FFmpeg setup with Tk, Pillow, NumPy, OpenCV, SciPy, the local Windows fonts and headless Edge for colour emoji. Local lyric alignment also needs cached faster-whisper weights.
+
 ## Project documentation
 
 - [Visual identity and source review](docs/VISUAL_STYLE.md)
