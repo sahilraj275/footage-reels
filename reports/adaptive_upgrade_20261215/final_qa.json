@@ -1,0 +1,178 @@
+[
+  {
+    "id": "MuhZubani_Da5z8",
+    "name": "MuhZubani_MohabbatKyaHai",
+    "new": {
+      "w": 1080,
+      "h": 1920,
+      "fps": "30/1",
+      "frames": 742,
+      "vdur": 24.733333,
+      "adur": 24.733333,
+      "ar": "48000",
+      "kbps": 9313
+    },
+    "old_frames": 742,
+    "old_adur": 24.730667,
+    "same_length": true,
+    "main_psnr_avg": "44.563507",
+    "main_psnr_min": "42.387828",
+    "reveal": 92,
+    "seconds": 3.067,
+    "hook": "Kabhi pyaar jataya kyun nahi? 💔"
+  },
+  {
+    "id": "TujheSochen_DgIvB",
+    "name": "TujheSochen_SleeplessNights",
+    "new": {
+      "w": 1080,
+      "h": 1920,
+      "fps": "30/1",
+      "frames": 627,
+      "vdur": 20.9,
+      "adur": 20.9,
+      "ar": "48000",
+      "kbps": 9409
+    },
+    "old_frames": 627,
+    "old_adur": 20.876146,
+    "same_length": true,
+    "main_psnr_avg": "44.787557",
+    "main_psnr_min": "42.838357",
+    "reveal": 92,
+    "seconds": 3.067,
+    "hook": "Raat bhar neend kyun nahi aati? 🥺"
+  },
+  {
+    "id": "MainUskoAansuon_DaWta0",
+    "name": "MainUskoAansuon_RainMemories",
+    "new": {
+      "w": 1080,
+      "h": 1920,
+      "fps": "30/1",
+      "frames": 338,
+      "vdur": 11.266667,
+      "adur": 11.266667,
+      "ar": "48000",
+      "kbps": 9245
+    },
+    "old_frames": 338,
+    "old_adur": 11.263104,
+    "same_length": true,
+    "main_psnr_avg": "43.123182",
+    "main_psnr_min": "41.165656",
+    "reveal": 84,
+    "seconds": 2.8,
+    "hook": "Uspe kabhi likhte kyun nahi? 🥀"
+  },
+  {
+    "id": "KitniAjeeb_DaKy0",
+    "name": "KitniAjeebHai_DifferentHearts",
+    "new": {
+      "w": 1080,
+      "h": 1920,
+      "fps": "30/1",
+      "frames": 588,
+      "vdur": 19.6,
+      "adur": 19.6,
+      "ar": "48000",
+      "kbps": 9391
+    },
+    "old_frames": 588,
+    "old_adur": 19.575833,
+    "same_length": true,
+    "main_psnr_avg": "44.982786",
+    "main_psnr_min": "43.211300",
+    "reveal": 86,
+    "seconds": 2.867,
+    "hook": "Log tumhe kya samajhte hain? 🤍"
+  },
+  {
+    "id": "JoNaseeb_DfsPC",
+    "name": "JoNaseeb_ChangedFate",
+    "new": {
+      "w": 1080,
+      "h": 1920,
+      "fps": "30/1",
+      "frames": 603,
+      "vdur": 20.1,
+      "adur": 20.1,
+      "ar": "48000",
+      "kbps": 9290
+    },
+    "old_frames": 603,
+    "old_adur": 20.086667,
+    "same_length": true,
+    "main_psnr_avg": "44.973123",
+    "main_psnr_min": "43.908656",
+    "reveal": 84,
+    "seconds": 2.8,
+    "hook": "Tum pehle jaise kyun nahi rahe? 🥀"
+  },
+  {
+    "id": "NaKhudSamajh_Da18X",
+    "name": "NaKhudSamajhSake_Unsaid",
+    "new": {
+      "w": 1080,
+      "h": 1920,
+      "fps": "30/1",
+      "frames": 485,
+      "vdur": 16.166667,
+      "adur": 16.166667,
+      "ar": "48000",
+      "kbps": 9352
+    },
+    "old_frames": 485,
+    "old_adur": 16.139292,
+    "same_length": true,
+    "main_psnr_avg": "45.060791",
+    "main_psnr_min": "43.583516",
+    "reveal": 102,
+    "seconds": 3.4,
+    "hook": "Usse kabhi bataya kyun nahi? 🥀"
+  },
+  {
+    "id": "QuietFeelings_Demqr",
+    "name": "SunaHai_RomanticNights",
+    "new": {
+      "w": 1080,
+      "h": 1920,
+      "fps": "30/1",
+      "frames": 458,
+      "vdur": 15.266667,
+      "adur": 15.266667,
+      "ar": "48000",
+      "kbps": 9359
+    },
+    "old_frames": 458,
+    "old_adur": 15.256917,
+    "same_length": true,
+    "main_psnr_avg": "45.070861",
+    "main_psnr_min": "43.112204",
+    "reveal": 88,
+    "seconds": 2.933,
+    "hook": "Achanak uske shehar kyun ja rahe ho? 🌸"
+  },
+  {
+    "id": "PinterestFour_DgAwVy",
+    "name": "YaadeinPagal_LonelyNights",
+    "new": {
+      "w": 1080,
+      "h": 1920,
+      "fps": "30/1",
+      "frames": 557,
+      "vdur": 18.566667,
+      "adur": 18.566667,
+      "ar": "48000",
+      "kbps": 9297
+    },
+    "old_frames": 557,
+    "old_adur": 18.554167,
+    "same_length": true,
+    "main_psnr_avg": "44.786991",
+    "main_psnr_min": "43.656736",
+    "reveal": 79,
+    "seconds": 2.633,
+    "hook": "Aajkal khoye khoye kyun rehte ho? 🌙"
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/QuietFeelings_Demqr/QuietFeelings_Demqr_UPLOAD.mp4",
+  "review_hd": true,
+  "signature": {
+    "reel_id": "QuietFeelings_Demqr",
+    "source": "input/QuietFeelings_Demqr/verified_lyrics.txt",
+    "passage": "Suna hai log use aankh bhar ke dekhte hain / So us ke shehar mein kuch din thehar ke dekhte hain",
+    "reply": "Suna hai log use aankh bhar ke dekhte hain / So us ke shehar mein kuch din thehar ke dekhte hain",
+    "meaning": "A friend asks about the sudden trip. The singer has only heard about her, and that is reason enough to stay in her city a while.",
+    "candidates": [
+      {
+        "style": "conversation",
+        "text": "Achanak uske shehar kyun ja rahe ho? 🌸",
+        "accent": "shehar",
+        "score": 96,
+        "breakdown": {
+          "lyrics": 35,
+          "relatability": 23,
+          "curiosity": 19,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Sirf sun kar kisi pe dil aaya hai? 🌸",
+        "accent": "sun",
+        "score": 91,
+        "breakdown": {
+          "lyrics": 31,
+          "relatability": 23,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Maine use dekha nahi, bas suna hai. 🤍",
+        "accent": "dekha",
+        "score": 90,
+        "breakdown": {
+          "lyrics": 32,
+          "relatability": 22,
+          "curiosity": 17,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "lyric_reply",
+        "text": "Log uski itni baatein kyun karte hain? 🙂",
+        "accent": "baatein",
+        "score": 89,
+        "breakdown": {
+          "lyrics": 32,
+          "relatability": 21,
+          "curiosity": 17,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Uske liye jiski tareef sab karte hain. 🌸",
+        "accent": "tareef",
+        "score": 83,
+        "breakdown": {
+          "lyrics": 29,
+          "relatability": 22,
+          "curiosity": 14,
+          "language": 9,
+          "readability": 9
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "review": "adaptive_v1",
+    "drive_folder": "SunaHai_RomanticNights",
+    "status": "delivered_2026-12-16"
+  }
+}

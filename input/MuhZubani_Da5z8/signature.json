@@ -1,0 +1,84 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/MuhZubani_Da5z8/MuhZubani_Da5z8_UPLOAD.mp4",
+  "review_hd": true,
+  "signature": {
+    "reel_id": "MuhZubani_Da5z8",
+    "source": "input/MuhZubani_Da5z8/verified_lyrics.txt",
+    "passage": "Muh zabani na jatata ke mohabbat kya hai / Main tujhe kar ke dikhata ke mohabbat kya hai",
+    "reply": "Muh zabani na jatata ke mohabbat kya hai / Main tujhe kar ke dikhata ke mohabbat kya hai",
+    "meaning": "The beloved asks why love was never put into words. The singer answers that he would not say it, he would show it.",
+    "candidates": [
+      {
+        "style": "conversation",
+        "text": "Kabhi pyaar jataya kyun nahi? 💔",
+        "accent": "jataya",
+        "score": 96,
+        "breakdown": {
+          "lyrics": 35,
+          "relatability": 23,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "lyric_reply",
+        "text": "Pyaar sirf kehne se hota hai kya? 🤍",
+        "accent": "kehne",
+        "score": 91,
+        "breakdown": {
+          "lyrics": 32,
+          "relatability": 22,
+          "curiosity": 17,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Main kehta kam hoon, karta zyada. 🤍",
+        "accent": "karta",
+        "score": 87,
+        "breakdown": {
+          "lyrics": 30,
+          "relatability": 22,
+          "curiosity": 15,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Uske liye, jo bas dikhata hai. 🤍",
+        "accent": "dikhata",
+        "score": 83,
+        "breakdown": {
+          "lyrics": 30,
+          "relatability": 21,
+          "curiosity": 13,
+          "language": 9,
+          "readability": 10
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Kisne tumhe bina kahe chaha hai? 🥺",
+        "accent": "chaha",
+        "score": 83,
+        "breakdown": {
+          "lyrics": 27,
+          "relatability": 22,
+          "curiosity": 15,
+          "language": 9,
+          "readability": 10
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "review": "adaptive_v1",
+    "drive_folder": "MuhZubani_MohabbatKyaHai",
+    "status": "delivered_2026-12-16"
+  }
+}

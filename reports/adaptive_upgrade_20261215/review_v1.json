@@ -1,0 +1,341 @@
+{
+  "review": "adaptive_v1",
+  "created": "2026-12-15",
+  "status": "delivered",
+  "note": "#6 MulaqaatHoNaHo_NightMemories included provisionally: user table omitted row 6; confirm.",
+  "approval": {
+    "date": "2026-12-15",
+    "user_text": "all are good replace with the original in the drive  leave only one mulaqat ho na ho",
+    "interpretation": "Approve review v1 recommended hooks and automatic reveals for eight reels; Mulaqaat (MulaqaatHoNaHo_DfMNd) excluded and left unchanged on Drive.",
+    "approved": [
+      "JoNaseeb_DfsPC",
+      "KitniAjeeb_DaKy0",
+      "MainUskoAansuon_DaWta0",
+      "MuhZubani_Da5z8",
+      "NaKhudSamajh_Da18X",
+      "PinterestFour_DgAwVy",
+      "QuietFeelings_Demqr",
+      "TujheSochen_DgIvB"
+    ],
+    "excluded": [
+      "MulaqaatHoNaHo_DfMNd"
+    ]
+  },
+  "reels": [
+    {
+      "reel_id": "JoNaseeb_DfsPC",
+      "drive_folder": "JoNaseeb_ChangedFate",
+      "job": "input\\JoNaseeb_DfsPC\\signature.json",
+      "main_reel": "output\\JoNaseeb_DfsPC\\JoNaseeb_DfsPC_UPLOAD.mp4",
+      "main_reel_sha256": "cf7c294eb23584a49be5782e465614ef29bc2ca22601646e0541c70140da4d99",
+      "previous_hook": "Ab shaam ko kis se baat karun? 🥀",
+      "recommended": {
+        "text": "Tum pehle jaise kyun nahi rahe? 🥀",
+        "accent": "pehle",
+        "emoji": "🥀",
+        "reel_id": "JoNaseeb_DfsPC",
+        "meaning": "A friend notices the change. The singer explains that since those evenings together ended, even his habits changed.",
+        "manual": false
+      },
+      "reveal": {
+        "reason": "beat",
+        "nominal_frame": 85,
+        "frame": 84
+      },
+      "intro_seconds": 2.8,
+      "preview": "output\\JoNaseeb_DfsPC\\adaptive_review_v1\\JoNaseeb_DfsPC_transition_v1.mp4",
+      "preview_frames_sheet": "output\\JoNaseeb_DfsPC\\adaptive_review_v1\\JoNaseeb_DfsPC_transition_v1_frames.jpg",
+      "audio_check": "zero lag, correlation >=0.9999 opening and main",
+      "transition_inspection": "pass",
+      "status": "delivered",
+      "final": "output/JoNaseeb_DfsPC/adaptive_v1/JoNaseeb_ChangedFate_UPLOAD.mp4",
+      "backup_previous_drive": "output/JoNaseeb_DfsPC/adaptive_v1/previous_drive/JoNaseeb_ChangedFate_UPLOAD_classic390.mp4",
+      "drive_sync": {
+        "cloud_metadata_md5_match": true,
+        "cloud_id_present": true,
+        "entries": 1,
+        "bytes": 23341499,
+        "md5": "f806d49339e864a514bead9ca60fa677"
+      }
+    },
+    {
+      "reel_id": "KitniAjeeb_DaKy0",
+      "drive_folder": "KitniAjeebHai_DifferentHearts",
+      "job": "input\\KitniAjeeb_DaKy0\\signature.json",
+      "main_reel": "output\\KitniAjeeb_DaKy0\\KitniAjeeb_DaKy0_UPLOAD.mp4",
+      "main_reel_sha256": "9ed6c475072cbbf93b09d392ca8908452dc0c18bf4b1702e45db6ad44b9afe41",
+      "previous_hook": "Mera bhi koi intezaar karta hai? 🥹",
+      "recommended": {
+        "text": "Log tumhe kya samajhte hain? 🤍",
+        "accent": "samajhte",
+        "emoji": "🤍",
+        "reel_id": "KitniAjeeb_DaKy0",
+        "meaning": "An everyday question about what people think of you. The song answers with both extremes, and the reveal lands on the kinder half.",
+        "manual": false
+      },
+      "reveal": {
+        "reason": "shot",
+        "nominal_frame": 85,
+        "frame": 86
+      },
+      "intro_seconds": 2.867,
+      "preview": "output\\KitniAjeeb_DaKy0\\adaptive_review_v1\\KitniAjeeb_DaKy0_transition_v1.mp4",
+      "preview_frames_sheet": "output\\KitniAjeeb_DaKy0\\adaptive_review_v1\\KitniAjeeb_DaKy0_transition_v1_frames.jpg",
+      "audio_check": "zero lag, correlation >=0.9999 opening and main",
+      "transition_inspection": "pass",
+      "status": "delivered",
+      "final": "output/KitniAjeeb_DaKy0/adaptive_v1/KitniAjeebHai_DifferentHearts_UPLOAD.mp4",
+      "backup_previous_drive": "output/KitniAjeeb_DaKy0/adaptive_v1/previous_drive/KitniAjeebHai_DifferentHearts_UPLOAD_classic390.mp4",
+      "drive_sync": {
+        "cloud_metadata_md5_match": true,
+        "cloud_id_present": true,
+        "entries": 1,
+        "bytes": 23008498,
+        "md5": "897cc29f937d1900775c4eaf61cb2aab"
+      }
+    },
+    {
+      "reel_id": "MainUskoAansuon_DaWta0",
+      "drive_folder": "MainUskoAansuon_RainMemories",
+      "job": "input\\MainUskoAansuon_DaWta0\\signature.json",
+      "main_reel": "output\\MainUskoAansuon_DaWta0\\MainUskoAansuon_DaWta0_UPLOAD.mp4",
+      "main_reel_sha256": "073a93e4dfd2db7eb4ee8a18af519725d78f084193f62576d233dcb56733bf25",
+      "previous_hook": "Diary mein bhi naam nahi likha. 🥀",
+      "recommended": {
+        "text": "Uspe kabhi likhte kyun nahi? 🥀",
+        "accent": "likhte",
+        "emoji": "🥀",
+        "reel_id": "MainUskoAansuon_DaWta0",
+        "meaning": "Someone asks why the poet never writes about her. He does, in tears, so no one after him can read it.",
+        "manual": false
+      },
+      "reveal": {
+        "reason": "beat",
+        "nominal_frame": 85,
+        "frame": 84
+      },
+      "intro_seconds": 2.8,
+      "preview": "output\\MainUskoAansuon_DaWta0\\adaptive_review_v1\\MainUskoAansuon_DaWta0_transition_v1.mp4",
+      "preview_frames_sheet": "output\\MainUskoAansuon_DaWta0\\adaptive_review_v1\\MainUskoAansuon_DaWta0_transition_v1_frames.jpg",
+      "audio_check": "zero lag, correlation >=0.9999 opening and main",
+      "transition_inspection": "pass",
+      "status": "delivered",
+      "final": "output/MainUskoAansuon_DaWta0/adaptive_v1/MainUskoAansuon_RainMemories_UPLOAD.mp4",
+      "backup_previous_drive": "output/MainUskoAansuon_DaWta0/adaptive_v1/previous_drive/MainUskoAansuon_RainMemories_UPLOAD_classic390.mp4",
+      "drive_sync": {
+        "cloud_metadata_md5_match": true,
+        "cloud_id_present": true,
+        "entries": 1,
+        "bytes": 13020461,
+        "md5": "9e1176ebbbbc6c6f6774012c1783edb6"
+      }
+    },
+    {
+      "reel_id": "MuhZubani_Da5z8",
+      "drive_folder": "MuhZubani_MohabbatKyaHai",
+      "job": "input\\MuhZubani_Da5z8\\signature.json",
+      "main_reel": "output\\MuhZubani_Da5z8\\MuhZubani_Da5z8_UPLOAD.mp4",
+      "main_reel_sha256": "4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733",
+      "previous_hook": "Uski jagah main hota toh? 💔",
+      "recommended": {
+        "text": "Kabhi pyaar jataya kyun nahi? 💔",
+        "accent": "jataya",
+        "emoji": "💔",
+        "reel_id": "MuhZubani_Da5z8",
+        "meaning": "The beloved asks why love was never put into words. The singer answers that he would not say it, he would show it.",
+        "manual": false
+      },
+      "reveal": {
+        "reason": "beat",
+        "nominal_frame": 85,
+        "frame": 92
+      },
+      "intro_seconds": 3.067,
+      "preview": "output\\MuhZubani_Da5z8\\adaptive_review_v1\\MuhZubani_Da5z8_transition_v1.mp4",
+      "preview_frames_sheet": "output\\MuhZubani_Da5z8\\adaptive_review_v1\\MuhZubani_Da5z8_transition_v1_frames.jpg",
+      "audio_check": "zero lag, correlation >=0.9999 opening and main",
+      "transition_inspection": "pass",
+      "status": "delivered",
+      "final": "output/MuhZubani_Da5z8/adaptive_v1/MuhZubani_MohabbatKyaHai_UPLOAD.mp4",
+      "backup_previous_drive": "output/MuhZubani_Da5z8/adaptive_v1/previous_drive/MuhZubani_MohabbatKyaHai_UPLOAD_classic390.mp4",
+      "drive_sync": {
+        "cloud_metadata_md5_match": true,
+        "cloud_id_present": true,
+        "entries": 1,
+        "bytes": 28791348,
+        "md5": "001dc40a1a8305ec0ae9aec7302f7a36"
+      }
+    },
+    {
+      "reel_id": "MulaqaatHoNaHo_DfMNd",
+      "drive_folder": "MulaqaatHoNaHo_NightMemories",
+      "job": "input\\MulaqaatHoNaHo_DfMNd\\signature.json",
+      "main_reel": "output\\MulaqaatHoNaHo_DfMNd\\MulaqaatHoNaHo_DfMNd_UPLOAD.mp4",
+      "main_reel_sha256": "00274a26476013487194efa0d96d625d13975be102c98446c73b4359c1a2b9fc",
+      "previous_hook": "Agar ye aakhri mulaqaat hui toh? 🥀",
+      "recommended": {
+        "text": "Jaane ki itni jaldi kyun hai? 🥺",
+        "accent": "jaldi",
+        "emoji": "🥺",
+        "reel_id": "MulaqaatHoNaHo_DfMNd",
+        "meaning": "Someone is in a hurry to leave. The singer asks them to stay, because this moment may never come again.",
+        "manual": false
+      },
+      "reveal": {
+        "reason": "beat",
+        "nominal_frame": 85,
+        "frame": 84
+      },
+      "intro_seconds": 2.8,
+      "preview": "output\\MulaqaatHoNaHo_DfMNd\\adaptive_review_v1\\MulaqaatHoNaHo_DfMNd_transition_v1.mp4",
+      "preview_frames_sheet": "output\\MulaqaatHoNaHo_DfMNd\\adaptive_review_v1\\MulaqaatHoNaHo_DfMNd_transition_v1_frames.jpg",
+      "audio_check": "zero lag, correlation >=0.9999 opening and main",
+      "transition_inspection": "pass",
+      "status": "excluded_by_user"
+    },
+    {
+      "reel_id": "NaKhudSamajh_Da18X",
+      "drive_folder": "NaKhudSamajhSake_Unsaid",
+      "job": "input\\NaKhudSamajh_Da18X\\signature.json",
+      "main_reel": "output\\NaKhudSamajh_Da18X\\NaKhudSamajh_Da18X_UPLOAD.mp4",
+      "main_reel_sha256": "e1b2bc676abd5dfd6804656332acb0bb62c7ca27ccf962e1082de4b591efcb01",
+      "previous_hook": "Kisi ne poochha, rishta kya tha? 🥀",
+      "recommended": {
+        "text": "Usse kabhi bataya kyun nahi? 🥀",
+        "accent": "bataya",
+        "emoji": "🥀",
+        "reel_id": "NaKhudSamajh_Da18X",
+        "meaning": "A friend asks why he never told her. The reveal lands exactly on the answer: could not tell, could not show.",
+        "manual": false
+      },
+      "reveal": {
+        "reason": "shot",
+        "nominal_frame": 85,
+        "frame": 102
+      },
+      "intro_seconds": 3.4,
+      "preview": "output\\NaKhudSamajh_Da18X\\adaptive_review_v1\\NaKhudSamajh_Da18X_transition_v1.mp4",
+      "preview_frames_sheet": "output\\NaKhudSamajh_Da18X\\adaptive_review_v1\\NaKhudSamajh_Da18X_transition_v1_frames.jpg",
+      "audio_check": "zero lag, correlation >=0.9999 opening and main",
+      "transition_inspection": "pass",
+      "status": "delivered",
+      "final": "output/NaKhudSamajh_Da18X/adaptive_v1/NaKhudSamajhSake_Unsaid_UPLOAD.mp4",
+      "backup_previous_drive": "output/NaKhudSamajh_Da18X/adaptive_v1/previous_drive/NaKhudSamajhSake_Unsaid_UPLOAD_classic390.mp4",
+      "drive_sync": {
+        "cloud_metadata_md5_match": true,
+        "cloud_id_present": true,
+        "entries": 1,
+        "bytes": 18897905,
+        "md5": "e6414d34bfb363f1f22d629f46a2e370"
+      }
+    },
+    {
+      "reel_id": "PinterestFour_DgAwVy",
+      "drive_folder": "YaadeinPagal_LonelyNights",
+      "job": "input\\PinterestFour_DgAwVy\\signature.json",
+      "main_reel": "output\\PinterestFour_DgAwVy\\PinterestFour_DgAwVy_UPLOAD.mp4",
+      "main_reel_sha256": "40223bc9260f328ff840f36cc6f71863b31beaede1895868df6cf3c02c108084",
+      "previous_hook": "Woh baatein tumhe bhi yaad hain? 💭",
+      "recommended": {
+        "text": "Aajkal khoye khoye kyun rehte ho? 🌙",
+        "accent": "khoye",
+        "emoji": "🌙",
+        "reel_id": "PinterestFour_DgAwVy",
+        "meaning": "Someone notices you seem lost lately. The first line explains it: memories drive you mad.",
+        "manual": false
+      },
+      "reveal": {
+        "reason": "beat",
+        "nominal_frame": 85,
+        "frame": 79
+      },
+      "intro_seconds": 2.633,
+      "preview": "output\\PinterestFour_DgAwVy\\adaptive_review_v1\\PinterestFour_DgAwVy_transition_v1.mp4",
+      "preview_frames_sheet": "output\\PinterestFour_DgAwVy\\adaptive_review_v1\\PinterestFour_DgAwVy_transition_v1_frames.jpg",
+      "audio_check": "zero lag, correlation >=0.9999 opening and main",
+      "transition_inspection": "pass",
+      "status": "delivered",
+      "final": "output/PinterestFour_DgAwVy/adaptive_v1/YaadeinPagal_LonelyNights_UPLOAD.mp4",
+      "backup_previous_drive": "output/PinterestFour_DgAwVy/adaptive_v1/previous_drive/YaadeinPagal_LonelyNights_UPLOAD_classic390.mp4",
+      "drive_sync": {
+        "cloud_metadata_md5_match": true,
+        "cloud_id_present": true,
+        "entries": 1,
+        "bytes": 21575973,
+        "md5": "0e397db6253c12428d577c468883c11b"
+      }
+    },
+    {
+      "reel_id": "QuietFeelings_Demqr",
+      "drive_folder": "SunaHai_RomanticNights",
+      "job": "input\\QuietFeelings_Demqr\\signature.json",
+      "main_reel": "output\\QuietFeelings_Demqr\\QuietFeelings_Demqr_UPLOAD.mp4",
+      "main_reel_sha256": "62a59c910f8e8d5ee584156854c7084a2056e5bc4f27b794567d91e54a6a20de",
+      "previous_hook": "Aakhir aisa kya hai usmein? 🤍",
+      "recommended": {
+        "text": "Achanak uske shehar kyun ja rahe ho? 🌸",
+        "accent": "shehar",
+        "emoji": "🌸",
+        "reel_id": "QuietFeelings_Demqr",
+        "meaning": "A friend asks about the sudden trip. The singer has only heard about her, and that is reason enough to stay in her city a while.",
+        "manual": false
+      },
+      "reveal": {
+        "reason": "beat",
+        "nominal_frame": 85,
+        "frame": 88
+      },
+      "intro_seconds": 2.933,
+      "preview": "output\\QuietFeelings_Demqr\\adaptive_review_v1\\QuietFeelings_Demqr_transition_v1.mp4",
+      "preview_frames_sheet": "output\\QuietFeelings_Demqr\\adaptive_review_v1\\QuietFeelings_Demqr_transition_v1_frames.jpg",
+      "audio_check": "zero lag, correlation >=0.9999 opening and main",
+      "transition_inspection": "pass",
+      "status": "delivered",
+      "final": "output/QuietFeelings_Demqr/adaptive_v1/SunaHai_RomanticNights_UPLOAD.mp4",
+      "backup_previous_drive": "output/QuietFeelings_Demqr/adaptive_v1/previous_drive/SunaHai_RomanticNights_UPLOAD_classic390.mp4",
+      "drive_sync": {
+        "cloud_metadata_md5_match": true,
+        "cloud_id_present": true,
+        "entries": 1,
+        "bytes": 17859594,
+        "md5": "1dc557e1ead2d5a217f5778070f1a573"
+      }
+    },
+    {
+      "reel_id": "TujheSochen_DgIvB",
+      "drive_folder": "TujheSochen_SleeplessNights",
+      "job": "input\\TujheSochen_DgIvB\\signature.json",
+      "main_reel": "output\\TujheSochen_DgIvB\\TujheSochen_DgIvB_UPLOAD.mp4",
+      "main_reel_sha256": "6d0592ef4f964db8edfd17cd79f307527f884bb877bb6907f91f94e88236f1ed",
+      "previous_hook": "Tum bhi ab tak jaag rahe ho? 🥺",
+      "recommended": {
+        "text": "Raat bhar neend kyun nahi aati? 🥺",
+        "accent": "neend",
+        "emoji": "🥺",
+        "reel_id": "TujheSochen_DgIvB",
+        "meaning": "A plain question about lost sleep is answered by the first line: once I think of you, where is sleep.",
+        "manual": false
+      },
+      "reveal": {
+        "reason": "beat",
+        "nominal_frame": 85,
+        "frame": 92
+      },
+      "intro_seconds": 3.067,
+      "preview": "output\\TujheSochen_DgIvB\\adaptive_review_v1\\TujheSochen_DgIvB_transition_v1.mp4",
+      "preview_frames_sheet": "output\\TujheSochen_DgIvB\\adaptive_review_v1\\TujheSochen_DgIvB_transition_v1_frames.jpg",
+      "audio_check": "zero lag, correlation >=0.9999 opening and main",
+      "transition_inspection": "pass",
+      "status": "delivered",
+      "final": "output/TujheSochen_DgIvB/adaptive_v1/TujheSochen_SleeplessNights_UPLOAD.mp4",
+      "backup_previous_drive": "output/TujheSochen_DgIvB/adaptive_v1/previous_drive/TujheSochen_SleeplessNights_UPLOAD_classic390.mp4",
+      "drive_sync": {
+        "cloud_metadata_md5_match": true,
+        "cloud_id_present": true,
+        "entries": 1,
+        "bytes": 24580100,
+        "md5": "abc8b7a4d23c9db1502606c66bd62d43"
+      }
+    }
+  ]
+}

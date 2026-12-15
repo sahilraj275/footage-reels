@@ -1,0 +1,84 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/TujheSochen_DgIvB/TujheSochen_DgIvB_UPLOAD.mp4",
+  "review_hd": true,
+  "signature": {
+    "reel_id": "TujheSochen_DgIvB",
+    "source": "input/TujheSochen_DgIvB/verified_lyrics.txt",
+    "passage": "Tujhe sochen toh phir sote kahan hain / Hum itne be-adab hote kahan hain",
+    "reply": "Tujhe sochen toh phir sote kahan hain",
+    "meaning": "A plain question about lost sleep is answered by the first line: once I think of you, where is sleep.",
+    "candidates": [
+      {
+        "style": "lyric_reply",
+        "text": "Raat bhar neend kyun nahi aati? 🥺",
+        "accent": "neend",
+        "score": 96,
+        "breakdown": {
+          "lyrics": 34,
+          "relatability": 24,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "conversation",
+        "text": "Usne poocha, aankhein laal kyun hain? 🥺",
+        "accent": "laal",
+        "score": 92,
+        "breakdown": {
+          "lyrics": 32,
+          "relatability": 22,
+          "curiosity": 19,
+          "language": 9,
+          "readability": 10
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Kal raat bhi tumhe sochte nikal gayi. 🌙",
+        "accent": "sochte",
+        "score": 85,
+        "breakdown": {
+          "lyrics": 29,
+          "relatability": 23,
+          "curiosity": 14,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Uske liye jiski yaad sone nahi deti. 🌙",
+        "accent": "yaad",
+        "score": 84,
+        "breakdown": {
+          "lyrics": 29,
+          "relatability": 23,
+          "curiosity": 14,
+          "language": 9,
+          "readability": 9
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Tumhari raatein kiske naam hain? 🌙",
+        "accent": "raatein",
+        "score": 85,
+        "breakdown": {
+          "lyrics": 27,
+          "relatability": 22,
+          "curiosity": 16,
+          "language": 10,
+          "readability": 10
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "review": "adaptive_v1",
+    "drive_folder": "TujheSochen_SleeplessNights",
+    "status": "delivered_2026-12-16"
+  }
+}

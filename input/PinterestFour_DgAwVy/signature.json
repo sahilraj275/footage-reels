@@ -1,0 +1,84 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/PinterestFour_DgAwVy/PinterestFour_DgAwVy_UPLOAD.mp4",
+  "review_hd": true,
+  "signature": {
+    "reel_id": "PinterestFour_DgAwVy",
+    "source": "input/PinterestFour_DgAwVy/verified_lyrics.txt",
+    "passage": "Yaadein pagal kar deti hain / Baatein pagal kar deti hain / Din to khair guzar jata hai / Raatein pagal kar deti hain",
+    "reply": "Yaadein pagal kar deti hain",
+    "meaning": "Someone notices you seem lost lately. The first line explains it: memories drive you mad.",
+    "candidates": [
+      {
+        "style": "conversation",
+        "text": "Aajkal khoye khoye kyun rehte ho? 🌙",
+        "accent": "khoye",
+        "score": 95,
+        "breakdown": {
+          "lyrics": 34,
+          "relatability": 23,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "conversation",
+        "text": "Usne poocha, ab kaise ho tum? 🙂",
+        "accent": "kaise",
+        "score": 91,
+        "breakdown": {
+          "lyrics": 32,
+          "relatability": 22,
+          "curiosity": 17,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "lyric_reply",
+        "text": "Din theek hai, raatein kaisi guzarti hain? 🌙",
+        "accent": "raatein",
+        "score": 90,
+        "breakdown": {
+          "lyrics": 31,
+          "relatability": 23,
+          "curiosity": 18,
+          "language": 9,
+          "readability": 9
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Raat ko kiski yaad sabse zyada aati hai? 🌙",
+        "accent": "yaad",
+        "score": 82,
+        "breakdown": {
+          "lyrics": 27,
+          "relatability": 23,
+          "curiosity": 15,
+          "language": 9,
+          "readability": 8
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Uske liye jiski baatein jagaati hain. 🌙",
+        "accent": "baatein",
+        "score": 81,
+        "breakdown": {
+          "lyrics": 28,
+          "relatability": 22,
+          "curiosity": 13,
+          "language": 9,
+          "readability": 9
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "review": "adaptive_v1",
+    "drive_folder": "YaadeinPagal_LonelyNights",
+    "status": "delivered_2026-12-16"
+  }
+}

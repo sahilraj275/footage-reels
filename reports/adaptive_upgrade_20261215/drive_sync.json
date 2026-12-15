@@ -1,0 +1,62 @@
+{
+  "checked": "2026-12-16T00:10:05",
+  "pending_operations": 0,
+  "files": {
+    "MuhZubani_MohabbatKyaHai": {
+      "cloud_metadata_md5_match": true,
+      "cloud_id_present": true,
+      "entries": 1,
+      "bytes": 28791348,
+      "md5": "001dc40a1a8305ec0ae9aec7302f7a36"
+    },
+    "TujheSochen_SleeplessNights": {
+      "cloud_metadata_md5_match": true,
+      "cloud_id_present": true,
+      "entries": 1,
+      "bytes": 24580100,
+      "md5": "abc8b7a4d23c9db1502606c66bd62d43"
+    },
+    "MainUskoAansuon_RainMemories": {
+      "cloud_metadata_md5_match": true,
+      "cloud_id_present": true,
+      "entries": 1,
+      "bytes": 13020461,
+      "md5": "9e1176ebbbbc6c6f6774012c1783edb6"
+    },
+    "KitniAjeebHai_DifferentHearts": {
+      "cloud_metadata_md5_match": true,
+      "cloud_id_present": true,
+      "entries": 1,
+      "bytes": 23008498,
+      "md5": "897cc29f937d1900775c4eaf61cb2aab"
+    },
+    "JoNaseeb_ChangedFate": {
+      "cloud_metadata_md5_match": true,
+      "cloud_id_present": true,
+      "entries": 1,
+      "bytes": 23341499,
+      "md5": "f806d49339e864a514bead9ca60fa677"
+    },
+    "NaKhudSamajhSake_Unsaid": {
+      "cloud_metadata_md5_match": true,
+      "cloud_id_present": true,
+      "entries": 1,
+      "bytes": 18897905,
+      "md5": "e6414d34bfb363f1f22d629f46a2e370"
+    },
+    "SunaHai_RomanticNights": {
+      "cloud_metadata_md5_match": true,
+      "cloud_id_present": true,
+      "entries": 1,
+      "bytes": 17859594,
+      "md5": "1dc557e1ead2d5a217f5778070f1a573"
+    },
+    "YaadeinPagal_LonelyNights": {
+      "cloud_metadata_md5_match": true,
+      "cloud_id_present": true,
+      "entries": 1,
+      "bytes": 21575973,
+      "md5": "0e397db6253c12428d577c468883c11b"
+    }
+  }
+}

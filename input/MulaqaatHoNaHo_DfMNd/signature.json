@@ -1,0 +1,84 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/MulaqaatHoNaHo_DfMNd/MulaqaatHoNaHo_DfMNd_UPLOAD.mp4",
+  "review_hd": true,
+  "signature": {
+    "reel_id": "MulaqaatHoNaHo_DfMNd",
+    "source": "input/MulaqaatHoNaHo_DfMNd/verified_lyrics.txt",
+    "passage": "Phir aapke naseeb mein yeh baat ho na ho / Shayad phir is janam mein mulaqaat ho na ho",
+    "reply": "Phir aapke naseeb mein yeh baat ho na ho",
+    "meaning": "Someone is in a hurry to leave. The singer asks them to stay, because this moment may never come again.",
+    "candidates": [
+      {
+        "style": "conversation",
+        "text": "Jaane ki itni jaldi kyun hai? 🥺",
+        "accent": "jaldi",
+        "score": 96,
+        "breakdown": {
+          "lyrics": 34,
+          "relatability": 23,
+          "curiosity": 19,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "conversation",
+        "text": "Usne kaha, kal milte hain na? 🥀",
+        "accent": "kal",
+        "score": 94,
+        "breakdown": {
+          "lyrics": 33,
+          "relatability": 23,
+          "curiosity": 19,
+          "language": 9,
+          "readability": 10
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Main har alvida se darta hoon. 🥀",
+        "accent": "alvida",
+        "score": 88,
+        "breakdown": {
+          "lyrics": 30,
+          "relatability": 23,
+          "curiosity": 15,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Kise aaj jee bhar ke dekhna hai? 🤍",
+        "accent": "dekhna",
+        "score": 83,
+        "breakdown": {
+          "lyrics": 28,
+          "relatability": 22,
+          "curiosity": 15,
+          "language": 9,
+          "readability": 9
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Jisse aaj mile ho, ye usko sunao. 🤍",
+        "accent": "sunao",
+        "score": 81,
+        "breakdown": {
+          "lyrics": 28,
+          "relatability": 21,
+          "curiosity": 14,
+          "language": 9,
+          "readability": 9
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "review": "adaptive_v1",
+    "drive_folder": "MulaqaatHoNaHo_NightMemories",
+    "status": "excluded_by_user_unchanged"
+  }
+}

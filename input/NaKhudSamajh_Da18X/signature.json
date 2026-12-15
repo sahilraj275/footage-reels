@@ -1,0 +1,84 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/NaKhudSamajh_Da18X/NaKhudSamajh_Da18X_UPLOAD.mp4",
+  "review_hd": true,
+  "signature": {
+    "reel_id": "NaKhudSamajh_Da18X",
+    "source": "input/NaKhudSamajh_Da18X/lyrics_layout.json",
+    "passage": "Na paa sake, na bhula sake, na bata sake, na jata sake. Tu kya hai mere liye, na khud samajh sake, na tujhe samjha sake.",
+    "reply": "Na bata sake, na jata sake",
+    "meaning": "A friend asks why he never told her. The reveal lands exactly on the answer: could not tell, could not show.",
+    "candidates": [
+      {
+        "style": "conversation",
+        "text": "Usse kabhi bataya kyun nahi? 🥀",
+        "accent": "bataya",
+        "score": 96,
+        "breakdown": {
+          "lyrics": 35,
+          "relatability": 23,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "lyric_reply",
+        "text": "Main tumhare liye kya hoon? 🥺",
+        "accent": "tumhare",
+        "score": 93,
+        "breakdown": {
+          "lyrics": 33,
+          "relatability": 23,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Aaj tak usse kuch keh nahi paaya. 🥀",
+        "accent": "keh",
+        "score": 88,
+        "breakdown": {
+          "lyrics": 31,
+          "relatability": 23,
+          "curiosity": 15,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Kabhi kisi se dil ki baat chhupayi hai? 🥺",
+        "accent": "chhupayi",
+        "score": 85,
+        "breakdown": {
+          "lyrics": 29,
+          "relatability": 23,
+          "curiosity": 15,
+          "language": 9,
+          "readability": 9
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Uske liye jo kabhi samajh nahi paaya. 🤍",
+        "accent": "samajh",
+        "score": 82,
+        "breakdown": {
+          "lyrics": 29,
+          "relatability": 22,
+          "curiosity": 13,
+          "language": 9,
+          "readability": 9
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "review": "adaptive_v1",
+    "drive_folder": "NaKhudSamajhSake_Unsaid",
+    "status": "delivered_2026-12-16"
+  }
+}

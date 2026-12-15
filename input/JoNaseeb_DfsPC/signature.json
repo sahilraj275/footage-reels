@@ -1,0 +1,84 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/JoNaseeb_DfsPC/JoNaseeb_DfsPC_UPLOAD.mp4",
+  "review_hd": true,
+  "signature": {
+    "reel_id": "JoNaseeb_DfsPC",
+    "source": "input/JoNaseeb_DfsPC/verified_lyrics.txt",
+    "passage": "Hui khatm jab se woh sohbaten, mere mashghale bhi badal gaye",
+    "reply": "Hui khatm jab se woh sohbaten, mere mashghale bhi badal gaye",
+    "meaning": "A friend notices the change. The singer explains that since those evenings together ended, even his habits changed.",
+    "candidates": [
+      {
+        "style": "conversation",
+        "text": "Tum pehle jaise kyun nahi rahe? 🥀",
+        "accent": "pehle",
+        "score": 96,
+        "breakdown": {
+          "lyrics": 34,
+          "relatability": 24,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "conversation",
+        "text": "Aajkal kahan rehte ho tum? 🍂",
+        "accent": "aajkal",
+        "score": 94,
+        "breakdown": {
+          "lyrics": 33,
+          "relatability": 23,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Uske jaane ke baad sab badal gaya. 🥀",
+        "accent": "jaane",
+        "score": 87,
+        "breakdown": {
+          "lyrics": 30,
+          "relatability": 23,
+          "curiosity": 14,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Kisi ke jaane se aadatein badli hain? 🥀",
+        "accent": "aadatein",
+        "score": 86,
+        "breakdown": {
+          "lyrics": 30,
+          "relatability": 23,
+          "curiosity": 15,
+          "language": 9,
+          "readability": 9
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Ye unke liye jinki duniya badal gayi. 🥀",
+        "accent": "duniya",
+        "score": 79,
+        "breakdown": {
+          "lyrics": 27,
+          "relatability": 21,
+          "curiosity": 13,
+          "language": 9,
+          "readability": 9
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "review": "adaptive_v1",
+    "drive_folder": "JoNaseeb_ChangedFate",
+    "status": "delivered_2026-12-16"
+  }
+}
