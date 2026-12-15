@@ -48,21 +48,29 @@ def mix(folder, template, job, intro_frames, main_frames, dest):
         fade(track,up)
         fade(track,down,True)
         return track
-    if split:
+    continuous=template.get('kind')=='song_first'
+    if continuous:
+        if cross or job.get('intro_audio') or si+so>len(out):
+            raise ValueError('Invalid song-first mix')
+        out[:]=bus(ROOT/job['song'],'song_gain',job.get('song_in',0),len(out),si,so,bool(job.get('main_reel')))
+    elif split:
         path=ROOT/job['intro_audio'] if job.get('intro_audio') else folder/cfg['file']
         out[:split]=bus(path,'intro_gain',cfg.get('intro_in',0),split,fi,fo,cfg.get('allow_padding',False))
-    if length:
+    if length and not continuous:
         out[split-cross:]+=bus(ROOT/job['song'],'song_gain',job.get('song_in',0),length+cross,si,so)
     peak=max(1,float(np.abs(out).max())/.97)
     # The signature's fixed intro gain must not depend on a loud replacement song.
     song_trim=1.
-    if template.get('selected_hook') and not cross and length:
+    if not continuous and template.get('selected_hook') and not cross and length:
         song_trim=max(1,float(np.abs(out[split:]).max())/.97)
         out[split:]/=song_trim
         peak=max(1,float(np.abs(out[:split]).max())/.97)
     with wave.open(str(dest),'wb') as wav:
         wav.setparams((2,2,RATE,len(out),'NONE',''))
         wav.writeframes(np.rint(out*(32767/peak)).astype('<i2').tobytes())
+    if continuous:
+        return dict(rate=RATE,intro_end=split,song_start=0,overlap_samples=0,master_gain=1/peak,
+                    song_trim=1,total_samples=len(out),fade_samples=[0,0,si,so],continuous_song=True)
     return dict(rate=RATE,intro_end=split,song_start=split-cross if length else None,
                 overlap_samples=cross,master_gain=1/peak,song_trim=1/song_trim,total_samples=len(out),
                 fade_samples=[fi if split else 0,fo if split else 0,si if length else 0,so if length else 0])

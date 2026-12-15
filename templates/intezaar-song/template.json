@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "id": "intezaar-song",
+  "name": "Intezaar / Main song",
+  "preview": "preview.mp4",
+  "duration": 2.8333333333333335,
+  "audio": {
+    "song_gain": 1,
+    "edge_fade": 0,
+    "crossfade": 0,
+    "song_fade_out": 0
+  },
+  "transition": {
+    "effect": "film",
+    "pattern": "burn{frame}.png",
+    "ranges": [
+      [
+        10,
+        12
+      ],
+      [
+        18,
+        29
+      ],
+      [
+        44,
+        45
+      ],
+      [
+        51,
+        55
+      ],
+      [
+        73,
+        79
+      ],
+      [
+        85,
+        87
+      ],
+      [
+        101,
+        110
+      ]
+    ]
+  },
+  "animation": {
+    "frames": 117,
+    "background": "#080808",
+    "x": 0.5,
+    "y": 0.5,
+    "gap": 9,
+    "max_width": 0.9
+  },
+  "words": [
+    {
+      "text": "Kis",
+      "mask": "word0.png",
+      "font": "C:/Windows/Fonts/BASKVILL.TTF",
+      "size": 60,
+      "color": "#ffffff",
+      "start": 2,
+      "fade": 4
+    },
+    {
+      "text": "Intezaar",
+      "mask": "word1.png",
+      "font": "C:/Windows/Fonts/BRUSHSCI.TTF",
+      "size": 72,
+      "color": "#ffdf10",
+      "start": 15,
+      "fade": 0
+    },
+    {
+      "text": "mai",
+      "mask": "word2.png",
+      "font": "C:/Windows/Fonts/BASKVILL.TTF",
+      "size": 60,
+      "color": "#ffffff",
+      "start": 14,
+      "fade": 4
+    },
+    {
+      "text": "hoo??",
+      "mask": "word3.png",
+      "font": "C:/Windows/Fonts/BASKVILL.TTF",
+      "size": 60,
+      "color": "#ffffff",
+      "start": 26,
+      "fade": 4
+    }
+  ],
+  "protected": true,
+  "kind": "song_first",
+  "adaptive_frames": [
+    72,
+    108
+  ],
+  "opening_min_frames": 24,
+  "opening_guard_frames": 12,
+  "visual_source": "intezaar",
+  "demo_hook": {
+    "text": "Kiski yaad aayi thi? 🍂",
+    "accent": "yaad"
+  },
+  "demo_song": "input/NewGhazal_DgxdL/song.mp3",
+  "hook_styles": [
+    "lyric_reply",
+    "conversation",
+    "dedication",
+    "audience",
+    "confession"
+  ]
+}

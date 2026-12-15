@@ -55,7 +55,7 @@ class Studio(Shelf):
         note(media,10,'For a signature hook, end the title with one emoji. Leave Yellow word blank for automatic emphasis.')
         self.duration=row(media,2,'Intro seconds','intro')
         row(media,3,'Intro audio override','intro_audio',('Browse',lambda:self.choose('intro_audio')))
-        note(media,4,'Blank audio uses the template soundtrack. Imported MP4 titles are part of the picture. Use Edit to adjust the saved cut.')
+        note(media,4,'Main song and 2.0 play the song under the hook. Leave intro audio blank and crossfade at zero. Use auto for timing by shot and song, or enter seconds to lock the reveal.')
         row(media,5,'Footage in order','clips',('Browse',lambda:self.choose('clips')))
         row(media,6,'Main duration (s)','duration')
         row(media,7,'Colour grade','grade',choices=['moody_cinema','film_warm','faded_dream','off'])
@@ -70,7 +70,7 @@ class Studio(Shelf):
         self.beat.bind('<<ComboboxSelected>>',lambda e:self.markers())
         row(audio,3,'Cut every N beats','step',('Apply grid',self.markers))
         row(audio,4,'Cut times (s)','beats')
-        note(audio,5,'Choose a beat in song time to override the start. Cut times are relative to song playback. Edit the comma-separated list to fine-tune.')
+        note(audio,5,'Choose a beat in song time for the footage reveal. With song-first presets, song start includes the lead-in. Lyrics and cuts start at the reveal.')
         row(audio,6,'Intro / song gain','gain')
         row(audio,7,'Intro fades in / out','intro_fades')
         row(audio,8,'Song fades in / out','song_fades')
@@ -93,8 +93,8 @@ class Studio(Shelf):
                          ('Quick preview',lambda:self.generate('draft')),('Export MP4',lambda:self.generate('full'))]:
             ttk.Button(bar,text=label,command=self.safe(fn),style='Go.TButton' if label=='Export MP4' else 'TButton').pack(side='left',padx=3)
         self.refresh()
-        demo=load(ROOT/'config/intro_sample.json')
-        demo['template']=signature.DEFAULT
+        demo=load(ROOT/'config/intro_sample_song.json')
+        demo['template']=signature.POLICY['new_reel_template']
         self.populate(demo)
 
     def safe(self,fn):
@@ -147,11 +147,11 @@ class Studio(Shelf):
         self.heading.configure(text=t.get('name','No intro'))
         self.title.configure(state='normal' if t.get('words') else 'disabled')
         self.duration.configure(state='normal' if n else 'disabled')
-        key=j.get('template',signature.DEFAULT) or 'none'
-        self.accent.configure(state='normal' if key==signature.DEFAULT else 'disabled')
+        key=signature.template_id(j) or 'none'
+        self.accent.configure(state='normal' if key==signature.DEFAULT or t.get('kind')=='song_first' else 'disabled')
         self.set_values(accent=t.get('selected_hook',{}).get('accent',''))
         self.set_values(id=key,text=' '.join(w['text'] for w in t.get('words',[])),
-            intro=round(n/30,6),intro_audio=j.get('intro_audio',''),cross=cfg.get('crossfade',0) if n else 0,
+            intro='auto' if t.get('adaptive_frames') and 'duration' not in j.get('intro',{}) else round(n/30,6),intro_audio=j.get('intro_audio',''),cross=cfg.get('crossfade',0) if n else 0,
             gain=f"{cfg.get('intro_gain',1)} / {cfg.get('song_gain',1)}",
             intro_fades=f"{cfg.get('intro_fade_in',edge)} / {cfg.get('intro_fade_out',edge)}",
             song_fades=f"{cfg.get('song_fade_in',edge)} / {cfg.get('song_fade_out',cfg.get('end_fade',.08))}")
@@ -197,6 +197,17 @@ class Studio(Shelf):
     def clock(self):
         v={k:a.get().strip() for k,a in self.vars.items()}
         cross=float(v['cross']) if v['id']!='none' else 0
+        if self.templates.get(v['id'],(None,{}))[1].get('kind')=='song_first':
+            lead=round((self.templates[v['id']][1]['duration'] if v['intro'].lower()=='auto' else float(v['intro']))*30)/30
+            cue=float(v['beat']) if v['beat'] else float(v['song_in'])+lead
+            if v['intro'].lower()=='auto' and v['beat']:
+                low,high=self.templates[v['id']][1]['adaptive_frames']
+                if low<=round((cue-float(v['song_in']))*30)<=high:
+                    # Imported captions and cut markers use the nominal timeline.
+                    cue=float(v['song_in'])+lead
+            if cue<lead:
+                raise ValueError('Choose a later beat or shorten the intro')
+            return v['song'],cue,float(v['duration'])
         start=float(v['beat'])-cross if v['beat'] else float(v['song_in'])
         if start<0:
             raise ValueError('Choose a beat after the crossfade length')
@@ -259,14 +270,19 @@ class Studio(Shelf):
         fi,fo=map(float,v['intro_fades'].split('/'))
         si,so=map(float,v['song_fades'].split('/'))
         size,x,y=map(float,v['size'].split('/'))
-        intro=j.get('intro',{})|dict(duration=float(v['intro']))
+        auto=v['intro'].lower()=='auto' and self.templates.get(v['id'],(None,{}))[1].get('adaptive_frames')
+        duration={} if auto else dict(duration=float(v['intro']))
+        intro=dict(j.get('intro',{}))
+        intro.pop('duration',None)
+        intro.update(duration)
         if v['text']:
             intro['text']=v['text']
-        if v['id']==signature.DEFAULT and v['accent']:
+        continuous=self.templates.get(v['id'],(None,{}))[1].get('kind')=='song_first'
+        if (v['id']==signature.DEFAULT or continuous) and v['accent']:
             intro['accent']=v['accent']
         else:
             intro.pop('accent',None)
-        if j.get('signature') and v['id']==signature.DEFAULT:
+        if j.get('signature') and (v['id']==signature.DEFAULT or continuous):
             original=configure(j)[1].get('selected_hook',{})
             if v['text']!=original.get('text') or v['accent']!=original.get('accent'):
                 j['signature']=dict(j['signature'],manual={'text':v['text'],'accent':v['accent']})
@@ -286,10 +302,12 @@ class Studio(Shelf):
             j['transition_beat']=float(v['beat'])
         else:
             j.pop('transition_beat',None)
-        if j.get('signature') and v['id']==signature.DEFAULT:
-            # The template owns every fixed setting on a conversational job.
-            j['intro']={}
-            j['audio']={k:val for k,val in j['audio'].items() if k in ('song_gain','song_fade_out')}
+        if j.get('signature') and (v['id']==signature.DEFAULT or continuous):
+            # Retain song controls on continuous recordings.
+            j['intro']=duration if continuous else {}
+            j['audio']={k:val for k,val in j['audio'].items() if k in ('song_gain','song_fade_out') or (continuous and k=='song_fade_in')}
+        if continuous and (v['intro_audio'] or float(v['cross'])):
+            raise ValueError('Clear intro audio and set crossfade to zero for song-first playback.')
         configure(j)
         list(visual.lyrics(j))
         return j
@@ -312,7 +330,9 @@ class Studio(Shelf):
         job.write_text(json.dumps(j,ensure_ascii=False,indent=2),encoding='utf8')
         def build():
             cmd=[sys.executable,'engine/render_intro.py',str(job),'--out',str(out)]
-            if mode!='full':
+            if mode=='hook-preview':
+                cmd.insert(2,'--hook-preview')
+            elif mode!='full':
                 cmd.append('--'+mode)
             with log.open('w') as stream:
                 result=subprocess.run(cmd,cwd=ROOT,stdout=stream,stderr=subprocess.STDOUT,creationflags=subprocess.CREATE_NO_WINDOW)

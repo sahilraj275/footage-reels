@@ -59,4 +59,7 @@ reports/git_whitespace_check.txt
 /.intro-archive/
 /templates/*
 !/templates/intezaar/
+!/templates/intezaar-v2/
+!/templates/intezaar-song/
+/reports/intezaar_v2/
 *.render.json

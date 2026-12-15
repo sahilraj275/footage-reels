@@ -64,6 +64,8 @@ class Shelf:
 
     def preview(self):
         key,t=self.active()
+        if t.get('kind')=='song_first':
+            return self.generate('hook-preview')
         os.startfile(self.templates[key][0]/t['preview'])
 
     def copy(self):
@@ -98,7 +100,7 @@ class Shelf:
         else:
             v={k:var.get() for k,var in self.vars.items()}
             if messagebox.askyesno('Update template','Save current title, length and optional intro audio to this copy?'):
-                self.task('Updating preview',lambda:catalog.edit(key,t['name'],float(v['intro']),v['intro_audio'],v['text']),
+                self.task('Updating preview',lambda:catalog.edit(key,t['name'],None if v['intro'].lower()=='auto' else float(v['intro']),v['intro_audio'],v['text']),
                           lambda _:self.reload(key))
 
     def reload(self,key):

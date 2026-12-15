@@ -16,7 +16,9 @@ For chats started outside this checkout, add the following scoped instruction to
 
 > For new footage reel requests, including “make a reel on this”, use C:/footage-reels unless I specify another project. Read C:/footage-reels/AGENTS.md first. Follow its complete workflow and weighted rubric automatically, including five contextual hooks and the Intezaar signature. Respect explicit overrides. Do not require opening Studio.
 
-The [Intezaar preview](templates/intezaar/preview.mp4), filtered audio and visual assets are included. Supply your own main media. Personal history, reel exports and other imported templates remain local. Studio uses the existing Windows Python and FFmpeg setup with Tk, Pillow, NumPy, OpenCV, SciPy, the local Windows fonts and headless Edge for colour emoji. Local lyric alignment also needs cached faster-whisper weights.
+New reels default to **Intezaar / Main song** (`intezaar-song`). The song starts on the first frame. The original title animation adapts to a clean shot boundary, lyric or beat near 2.83 seconds. Both assistants propose five original hooks inspired by conversational song replies, dedications and audience prompts, then wait for approval of the transition and shots together. The local song and footage for the Studio sample are placeholders. Select your own media before previewing on a fresh checkout.
+
+The [classic Intezaar preview](templates/intezaar/preview.mp4), filtered audio and visual assets are included. Supply your own main media. Personal history, reel exports and other imported templates remain local. Studio uses the existing Windows Python and FFmpeg setup with Tk, Pillow, NumPy, OpenCV, SciPy, the local Windows fonts and headless Edge for colour emoji. Local lyric alignment also needs cached faster-whisper weights.
 
 ## Project documentation
 

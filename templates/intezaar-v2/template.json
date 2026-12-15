@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "id": "intezaar-v2",
+  "name": "Intezaar 2.0 / Song first",
+  "preview": "preview.mp4",
+  "duration": 2.8,
+  "audio": {
+    "song_gain": 1,
+    "crossfade": 0,
+    "edge_fade": 0
+  },
+  "transition": {
+    "effect": "warm_leak",
+    "reveal_frames": 5
+  },
+  "animation": {
+    "frames": 84,
+    "background": "#080808",
+    "x": 0.5,
+    "y": 0.5,
+    "gap": 9,
+    "max_width": 0.9
+  },
+  "words": [
+    {
+      "text": "Kis",
+      "font": "C:/Windows/Fonts/BASKVILL.TTF",
+      "size": 60,
+      "color": "#ffffff",
+      "start": 3,
+      "fade": 4
+    },
+    {
+      "text": "Intezaar",
+      "font": "C:/Windows/Fonts/BRUSHSCI.TTF",
+      "size": 72,
+      "color": "#ffdf10",
+      "start": 5,
+      "fade": 4
+    },
+    {
+      "text": "mai",
+      "font": "C:/Windows/Fonts/BASKVILL.TTF",
+      "size": 60,
+      "color": "#ffffff",
+      "start": 7,
+      "fade": 4
+    },
+    {
+      "text": "hoo??",
+      "font": "C:/Windows/Fonts/BASKVILL.TTF",
+      "size": 60,
+      "color": "#ffffff",
+      "start": 9,
+      "fade": 4
+    }
+  ],
+  "protected": true,
+  "kind": "song_first",
+  "hook_styles": [
+    "lyric_reply",
+    "conversation",
+    "dedication",
+    "audience",
+    "confession"
+  ],
+  "demo_song": "input/NewGhazal_DgxdL/song.mp3",
+  "demo_hook": {
+    "text": "Kiski yaad aayi thi? 🍂",
+    "accent": "yaad"
+  }
+}

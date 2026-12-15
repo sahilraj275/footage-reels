@@ -80,6 +80,8 @@ def frames(job, size=(W,H)):
             vf=(f'fps={FPS},scale=trunc(iw*sar/2)*2:ih,setsar=1,'
                 f'scale={width}:{height}:force_original_aspect_ratio=decrease:flags=lanczos,'
                 f'pad={width}:{height}:(ow-iw)/2:(oh-ih)/2')
+        if clip.get('pad_start'):
+            vf+=f",tpad=start={int(clip['pad_start'])}:start_mode=clone"
         cmd = ['ffmpeg','-v','error','-threads','2','-filter_threads','1','-ss',str(start),
                '-i',str(ROOT/clip['file']),'-an','-vf',vf,'-frames:v',str(b-a),
                '-pix_fmt','rgb24','-f','rawvideo','-']
@@ -90,7 +92,7 @@ def frames(job, size=(W,H)):
                     if len(data)!=width*height*3:
                         raise ValueError(f"Clip too short at main frame {k}: {clip['file']}")
                     rgb = np.frombuffer(data,np.uint8).reshape(height,width,3)
-                    look = job.get('grade','moody_cinema')
+                    look = clip.get('grade',job.get('grade','moody_cinema'))
                     if look and width<W:
                         rgb=draft_grade(rgb,look)
                     elif look:

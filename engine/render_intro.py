@@ -6,7 +6,7 @@ import tempfile
 import os
 from pathlib import Path
 import cv2
-from intro import timing, signature
+from intro import timing, signature, song_first
 from intro import audio, footage, visual
 from intro.footage import ROOT, FPS, W, H
 
@@ -25,15 +25,22 @@ def library():
     return result
 
 def configure(job):
-    key=job.get('template',signature.DEFAULT)
+    key=signature.template_id(job)
     if not key or key=='none':
         return ROOT,dict(words=[],audio={},kind='none',duration=0),0
     folder,t = library()[key]
     override = job.get('intro',{})
-    if key==signature.DEFAULT:
+    continuous=t.get('kind')=='song_first'
+    if key==signature.DEFAULT or continuous:
+        if continuous and set(override)-{'text','accent','duration'}:
+            raise ValueError('Song-first supports hook, accent and lead-in duration')
         entry=signature.resolve(job,t)
+        if continuous and not entry:
+            if override.get('text'):
+                raise ValueError('End the hook with one emoji')
+            entry=signature.resolve(dict(job,intro=t['demo_hook']),t)
         if entry:
-            if job.get('signature') and (job.get('intro_audio') or any(k in override for k in ('duration','styles','audio','transition','animation'))):
+            if not continuous and job.get('signature') and (job.get('intro_audio') or any(k in override for k in ('duration','styles','audio','transition','animation'))):
                 raise ValueError('Signature jobs change only the hook. Use manual Studio mode for design edits.')
             t['words']=signature.words(t,entry['text'],entry['accent'])
             t['selected_hook']=entry
@@ -65,6 +72,8 @@ def configure(job):
             w.pop('mask',None)
         w.update(patch)
     n = round(override.get('duration',t['duration'])*FPS)
+    if continuous and n<30:
+        raise ValueError('Allow at least one second to read the hook')
     if n<1 or any(w['start']>=t['animation']['frames'] or w['fade']<0 for w in t['words']):
         raise ValueError('Invalid duration or word reveal timing')
     return folder,t,n
@@ -75,11 +84,20 @@ def compose(job,folder,t,n,delay,draft=False):
         clip={'file':str(folder/t['video']),'fit':'contain'}
         yield from footage.frames(dict(clips=[clip],duration=n/FPS,grade=None),size)
     elif n:
-        for rgb in visual.title(folder,t,n):
+        if t.get('visual_source'):
+            folder=LIBRARY/t['visual_source']
+        title=song_first.title if t['transition']['effect']=='warm_leak' else visual.title
+        for rgb in title(folder,t,n):
             yield cv2.resize(rgb,size,interpolation=cv2.INTER_AREA) if draft else rgb
     if 'clips' in job:
         lines = list(visual.lyrics(job))
-        for i,rgb in enumerate(footage.frames(job,size)):
+        frames=footage.frames(job,size)
+        if t.get('kind')=='song_first' and job.get('main_reel'):
+            from intro.opening import visible_frames
+            frames=visible_frames(frames,job)
+        for i,rgb in enumerate(frames):
+            if t.get('kind')=='song_first' and i<t['transition'].get('reveal_frames',0):
+                rgb=cv2.convertScaleAbs(rgb,alpha=(i+1)/t['transition']['reveal_frames'])
             if draft and lines:
                 rgb=cv2.resize(rgb,(W,H))
             if not rgb.flags.writeable:
@@ -93,10 +111,10 @@ def compose(job,folder,t,n,delay,draft=False):
                 watermark.apply(rgb,now)
             yield cv2.resize(rgb,size,interpolation=cv2.INTER_AREA) if draft and lines else rgb
 
-def encode(frames,dest,wav,tmp,preview):
+def encode(frames,dest,wav,tmp,preview,hd=False):
     for p in ([0] if preview else [1,2]):
         cmd = ['ffmpeg','-y','-v','error','-filter_threads','1','-f','rawvideo','-pix_fmt','rgb24',
-               '-s','360x640' if preview else f'{W}x{H}','-r',str(FPS),'-i','-','-i',str(wav),'-map','0:v',
+               '-s','360x640' if preview and not hd else f'{W}x{H}','-r',str(FPS),'-i','-','-i',str(wav),'-map','0:v',
                '-vf','scale='+'in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p',
                '-c:v','libx264','-threads:v','2','-preset','fast' if preview else 'slow','-tune','film',
                '-profile:v','high','-level','4.2','-color_range','tv','-colorspace','bt709',
@@ -127,13 +145,18 @@ def encode(frames,dest,wav,tmp,preview):
                 raise RuntimeError('FFmpeg encoding failed')
 
 def render(job,dest,preview=False,draft=False,transition=False):
-    job={'template':signature.DEFAULT}|job
+    job=dict(job,template=signature.template_id(job))
     folder,t,n = configure(job)
-    if t.get('selected_hook') and job.get('signature'):
+    continuous=t.get('kind')=='song_first'
+    if continuous:
+        from intro import reveal
+        job,n=reveal.resolve(job,t,n)
+        job=song_first.plan(job,t,n,preview,transition)
+    elif t.get('selected_hook') and job.get('signature'):
         for k,v in job.get('audio',{}).items():
             if k not in ('song_gain','song_fade_out','end_fade') and t['audio'].get(k)!=v:
                 raise ValueError('Signature intro audio and cut are fixed')
-    if job.get('main_reel') and not preview:
+    if not continuous and job.get('main_reel') and not preview:
         from intro.attach import attach
         dest=Path(dest).resolve()
         if dest.suffix.lower()!='.mp4' or dest.exists() or dest.with_suffix('.render.json').exists():
@@ -144,7 +167,7 @@ def render(job,dest,preview=False,draft=False,transition=False):
         return attach(job,dest,folder,t,n,compose,encode)
     if preview and not n:
         raise ValueError('Select a template to preview')
-    if not preview:
+    if not preview and not continuous:
         defaults={k:v for k,v in t.get('audio',{}).items() if k!='file'}
         job=timing.plan(dict(job,audio=defaults | job.get('audio',{})),n)
         if round(job['duration']*FPS)<1:
@@ -175,8 +198,13 @@ def render(job,dest,preview=False,draft=False,transition=False):
             job.pop('clips',None)
         info.update(intro_frames=n,main_frames=main,job=job,
                     cuts=[] if preview else [a+n for a,b,c in footage.schedule(job)])
-        info.update(selected_hook=t.get('selected_hook'),draft=draft,template_id=job.get('template'),song_at_picture_cut=job.get('song_in',0)+delay)
-        encode(compose(job,folder,t,n,delay,draft),tmp/'video.mp4',wav,tmp,draft)
+        if job.get('opening_fix',{}).get('method')=='source_preroll':
+            # The handle and original incoming shot form one continuous visual.
+            info['cuts'].remove(job['opening_fix']['cut'])
+        info.update(selected_hook=t.get('selected_hook'),draft=draft,template_id=job.get('template'),song_at_picture_cut=job.get('song_in',0)+(n/FPS if continuous else delay))
+        hd=bool(transition and continuous and job.get('review_hd'))
+        info['review_hd']=hd
+        encode(compose(job,folder,t,n,delay,draft and not hd),tmp/'video.mp4',wav,tmp,draft,hd)
         os.rename(tmp/'video.mp4',dest)
         dest.with_suffix('.render.json').write_text(json.dumps(info,indent=2,ensure_ascii=False),encoding='utf8')
     if not draft:

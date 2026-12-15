@@ -1,6 +1,37 @@
 # Intezaar signature workflow
 
-This is the default opening for new Footage Reels requested through Codex or Claude Code. It is integrated with the existing Studio renderer. No separate Studio session, external AI endpoint or new design is needed.
+## New reel default • original visuals with main song
+
+Set `"template": "intezaar-song"` for new jobs. Studio opens config/intro_sample_song.json. Keep **Intro seconds** on **auto** to let the cut follow the footage and song. Enter a numeric duration or set `intro.duration` in JSON to lock timing. Use explicit IDs to replay older settings. Untagged legacy hook shortlists and jobs requesting separate intro audio keep the original preset when no template is specified.
+
+### Hook and review
+
+Follow the reference-inspired hook section of AGENTS.md. Save `signature.reply` and five contextual candidates with text, accent, style, score and breakdown. Use a question the song answers when the lyric fits. Check both lines as a conversation and vary the approach across reels. Run `python engine/render_intro.py JOB.json --transition --out REVIEW.mp4`. Save the measured `job.reveal.frame` in the approval record and compare it with the final render receipt. Keep local songs, hook history and review exports out of Git.
+
+The planner uses 85 frames as a starting point and searches frames 72–108 at 30 fps. On an unsigned main_reel it checks the shot list or detects picture changes. It ranks suitable shot boundaries against lyric cues, detected beats and distance from the target. Without a suitable boundary it considers a phrase, beat or the original target. Short-remnant protection still runs afterward. The original title animation and film burns scale together. The song plays once without a splice.
+
+For clips, enter footage-relative timestamps using the nominal 85-frame reveal in auto mode. The renderer adjusts clip duration, later cut markers and timed lyrics to preserve their song positions. Leave enough source for a slightly earlier reveal. For an explicit beat inside the window, the renderer adjusts the reveal while keeping the selected song start. Outside the window, the traditional seek-to-beat behaviour applies. Review the actual cut in the transition preview and check job.reveal in the render receipt. If the automatic choice misses the musical phrase, choose the correct duration and recheck the transition before approval.
+
+### First shot after the title
+
+For new clip jobs set beat markers and timed text relative to the reveal. Choose a musical first cut at or after 0.8 seconds of visible footage. The planner moves a shorter opening to 24 frames if there is room and preserves later markers. If the source is too short or the next marker is too close, revise the trim or choose a later beat before presenting the review. The shortened shot should never be hidden under the title.
+
+On an existing main_reel the renderer checks for a cut less than 12 frames after the reveal. It uses the house shot manifest when available and checks for visual changes otherwise. For an early cut it prefers matching verified source footage from just before the incoming trim. Up to two unavailable frames can use a repeat of the first clean frame. Without a usable source the incoming frame fades in over the short interval. Check for early baked captions in that fallback and use a clean source when needed. Detection is heuristic for unindexed footage. Inspect the rendered transition and read job.opening_fix in the receipt. No recording offsets or later lyric timings are changed.
+
+The job keys opening_min_frames (new clips) and opening_guard_frames (existing edits and visual QA) override the respective preset values. Set the relevant value to zero only for a deliberate exception.
+
+## Intezaar 2.0 • song-first option
+
+Choose **Intezaar 2.0 / Song first** in Studio or set `"template": "intezaar-v2"`. The original `intezaar` remains available and is still the default for existing jobs. The 2.0 preset uses one continuous recording without an intro track or crossfade. Leave the intro audio blank and crossfade at zero. The library demo uses a local recording. Select your own song and replace the demo title for each job.
+
+* For clips, `song_in` is the first audible source second. The default intro runs for 2.8 s. Set `intro.duration` to the measured lead-in in seconds (minimum 1 s, rounded to 30 fps). An optional absolute `transition_beat` sets the picture cue and backs up the audio start by that duration. Select a later cue if there is insufficient lead-in. Main duration, lyric cues and cut times are relative to the footage reveal. Import subtitles after choosing that cue. Keep the song long enough for both sections.
+* For an existing unsigned house edit, set `main_reel` to the original MP4. The title covers its opening picture and captions until the reveal. The recording plays from zero. The next five frames fade in. The remaining timeline stays in place. This mode re-encodes picture and sound and does not extend the edit. Use classic Intezaar to prepend a separate intro and preserve every main frame.
+* Listen to the lead-in and answer. Save the sung answer as `signature.reply`. Write five candidates and add a `style` to each from `lyric_reply`, `conversation`, `dedication`, `audience`, or `confession`. Prefer an everyday question whose answer lands in the first revealed line. Use natural language over forced variety. Apply the existing rubric and history checks. Manual text and accent still take priority.
+* Run `python engine/render_intro.py JOB.json --transition --out REVIEW.mp4` to preview the title and up to six seconds of footage. Set `review_hd` to true for a 1080p transition preview. Use `--hook-preview JOB.json` for only the hook. Review output is never added to history. Verify with `python engine/verify_intro.py REVIEW.mp4`. Use the usual full render only after approval.
+
+## Original Intezaar
+
+This section describes the legacy separate-soundtrack option only. It is integrated with the existing Studio renderer. No separate Studio session, external AI endpoint or new design is needed.
 
 ## Creating a reel in conversation
 
@@ -13,7 +44,7 @@ This is the default opening for new Footage Reels requested through Codex or Cla
 
 ## Job formats
 
-For a normal job, leave template omitted to use config/intro_defaults.json. Add a signature object to the existing song, clips, duration and lyrics. The template is resolved before composition. Use a clean signature job without intro overrides, replacement opening audio or a crossfade. Main music gain and tail fade are independent. For existing completed edits or outputs from other house renderers, use main_reel in place of clips and song. Its embedded soundtrack is the main recording. This path accepts a 1080 × 1920 H.264 30 fps edit with aligned audio. It copies the main video, joins the intro and encodes the combined AAC. It preserves the full picture and pads the fractional final audio frame if necessary.
+For this separate-soundtrack workflow explicitly select intezaar. Add a signature object to the existing song, clips, duration and lyrics. The template is resolved before composition. Use a clean signature job without intro overrides, replacement opening audio or a crossfade. Main music gain and tail fade are independent. For existing completed edits or outputs from other house renderers, use main_reel in place of clips and song. Its embedded soundtrack is the main recording. This path accepts a 1080 × 1920 H.264 30 fps edit with aligned audio. It copies the main video, joins the intro and encodes the combined AAC. It preserves the full picture and pads the fractional final audio frame if necessary.
 
 See engine/tests/test_signature.py for a synthetic job structure. Local production shortlists and history stay outside Git. For each new reel, write new content in input/<reel>/signature.json. Save UTF-8 JSON. A signature block has the following fields.
 

@@ -19,6 +19,18 @@ GLYPH=BASE+r'\ufe0f?[\U0001F3FB-\U0001F3FF]?'
 EMOJI=re.compile(GLYPH+r'(?:\u200d'+GLYPH+r')*')
 STOP=set('ab bhi hai hain tha thi the ho toh to tum se us ko ke ka ki mein pe aur ek hi main aaj kya par tak nahi mujhe phir tu'.split())
 
+def template_id(job):
+    if 'template' in job:
+        return job['template']
+    # Keep pre-adaptive saved shortlists and standalone title-only calls replayable.
+    options=(job.get('signature') or {}).get('candidates',[])
+    if (job.get('intro_audio') or job.get('audio',{}).get('crossfade')
+            or (options and not any('style' in row for row in options))
+            or not (job.get('song') or job.get('main_reel'))):
+        return DEFAULT
+    return POLICY['new_reel_template']
+
+
 def normalize(text):
     text=unicodedata.normalize('NFKC',text).casefold()
     return ' '.join(re.findall('[a-z0-9]+',text))
@@ -61,7 +73,19 @@ def emoji_image(glyph,size):
     path=cache/(key+'.png')
     if not path.exists():
         with tempfile.TemporaryDirectory(dir=cache) as tmp:
-            image=render([dict(text=glyph,font=POLICY['emoji_font'],size=112,pad=0)],tmp)[0]
+            try:
+                image=render([dict(text=glyph,font=POLICY['emoji_font'],size=112,pad=0)],tmp)[0]
+            except (AssertionError, OSError):
+                # Local colour font fallback when Edge exits without writing the sprite.
+                from PIL import ImageDraw,ImageFont
+                if len(glyph.rstrip('\ufe0f')) != 1:
+                    raise
+                canvas=Image.new('RGBA',(320,320))
+                font=ImageFont.truetype(POLICY['emoji_font'],112)
+                ImageDraw.Draw(canvas).text((70,70),glyph,font=font,embedded_color=True)
+                if not canvas.getbbox():
+                    raise
+                image=canvas.crop(canvas.getbbox())
             if image.width>image.height*2:
                 raise ValueError('Choose an emoji supported by the installed font')
             saved=Path(tmp)/'glyph.png'
@@ -113,6 +137,13 @@ def resolve(job,template):
         options=block['candidates']
         if len(options)!=POLICY['candidates'] or not block.get('meaning') or not block.get('reel_id'):
             raise ValueError('Provide the reel ID, lyric meaning and five ranked candidates')
+        styles=template.get('hook_styles')
+        if styles and (not template.get('adaptive_frames') or any('style' in option for option in options)):
+            for option in options:
+                if option.get('style') not in styles:
+                    raise ValueError('Label each song-first hook with a supported style')
+                if option['style']=='lyric_reply' and not block.get('reply'):
+                    raise ValueError('Identify the answering lyric in signature.reply')
         viable=[]
         for i,entry in enumerate(options):
             tokens,_=split(entry['text'])
@@ -127,7 +158,8 @@ def resolve(job,template):
                 viable.append(entry)
         if not viable:
             raise ValueError('Write fresh, shorter hooks. None fit the original type size and history.')
-        selected=max(viable,key=lambda x:x['score'])
+        selected=max(viable,key=lambda x:(x['score'],x.get('breakdown',{}).get('lyrics',0),
+                                           x.get('breakdown',{}).get('relatability',0)))
     elif override.get('text') and (EMOJI.search(override['text']) or override.get('accent')):
         selected=dict(text=override['text'],accent=override.get('accent'))
         manual=selected

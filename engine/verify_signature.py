@@ -16,6 +16,11 @@ def verify(path):
     receipt=load(path.with_suffix('.render.json'))
     job=receipt['job']
     folder,t,n=configure(job)
+    if t.get('kind')=='song_first':
+        from verify_intro import verify as verify_mix
+        if receipt['selected_hook']!=t['selected_hook']:
+            raise ValueError('Hook mismatch')
+        return verify_mix(path) | dict(title=t['selected_hook']['text'],accent=t['selected_hook']['accent'])
     src=ROOT/job['main_reel']
     main=checksums(src)
     frames=checksums(path)

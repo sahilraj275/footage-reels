@@ -163,7 +163,13 @@ def edit(key,name,seconds=None,replacement=None,title=None):
             if title is not None:
                 changes['text']=title
             _,spec,n=configure({'template':key,'intro':changes})
-            cfg.update(words=spec['words'],duration=n/FPS)
+            if cfg.get('kind')=='song_first':
+                if replacement:
+                    raise ValueError('Choose a main song instead of an intro track.')
+                hook=spec['selected_hook']
+                cfg.update(demo_hook=dict(text=hook['text'],accent=hook['accent']),duration=n/FPS)
+            else:
+                cfg.update(words=spec['words'],duration=n/FPS)
             job={'template':key,'intro':changes}
             if replacement:
                 local='soundtrack'+Path(replacement).suffix.lower()

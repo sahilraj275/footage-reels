@@ -1,6 +1,6 @@
 # Intro Studio 2
 
-New conversational reels use the existing Intezaar signature by default. See [Signature workflow](SIGNATURE_INTRO.md) for automatic hook selection, history and manual overrides.
+New projects open with **Intezaar / Main song**. Choose your recording and clips, set your hook and keep **Intro seconds** on **auto**. Use **Transition** to check the opening and the first lyrics. Enter seconds to lock a particular duration. The separate-soundtrack original, warm 2.0 variant and no-intro mode remain selectable. See [Signature workflow](SIGNATURE_INTRO.md) for automatic hook selection, history and manual overrides.
 
 Run the supplied Open Intro Studio.cmd launcher, or use these commands in PowerShell.
 
