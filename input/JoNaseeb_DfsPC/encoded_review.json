@@ -1,0 +1,35 @@
+{
+  "status": "PASSED",
+  "reviewer": "Codex actual encoded vision inspection",
+  "date": "2026-12-13",
+  "video_sha256": "cf7c294eb23584a49be5782e465614ef29bc2ca22601646e0541c70140da4d99",
+  "encoded_phone_samples": 55,
+  "motion_samples": 18,
+  "opening_samples": 7,
+  "covers": 2,
+  "observations": [
+    "Actually inspected all55 encoded phone samples (including exactcut-adjacent frames, word states, originalrainflash and lastwordloop),18orderedmotion samples,7opening samples and2fullsizecovers.",
+    "Correctapproved3sourceorder/in0/1/0/speed1/cuts4.90/14.04 retained; genuineflickeringfire/rain/leafmotion matches nativeevidence. No unexpected blackcut or freeze in inspected samples.",
+    "OpeningHUI/caps and handwriting read over clear darkbands. Rain original blue lighting at reel7.15-8.47s remains visible with readabletext; no syntheticlighting or shake added.",
+    "Fixed@scenebysahil pagewatermark retained atprotectedlocation/opacity; its apparentcontrast varies over flames/leaves. No separateembedded sourcecreator mark observed in nativeaudits or fullsizeencodedframes/covers; no watermark/hook exception used.",
+    "ClosingBADAL/gaye phrase held through the audioending and openingHUI returns over the final.20s asestablished. All11 handwrittenwordmask/onset/passresetchecks passed; ASR-based wordtiming, no directlistening claim.",
+    "Both fullsize covers inspected (firefirstframe and closingpalms17.6s); they match the encodedvideo and approvednative720softness. Sourcecountry/creator/licence/recordingcredits unknown."
+  ],
+  "files": {
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_phone_sheet_1.jpg": "93f8bfabffd860919ecba7e46b832372f04d6a570ef8561bc7dcd86c5ebf8f5f",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_phone_sheet_10.jpg": "d7935129148b80e31cdd376daf24f99b8ebb2a69d3a689f5992c9529d553a4d4",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_phone_sheet_2.jpg": "8d9482b95b8341d7825e696aab3327fb3ea50446e35da2a63e689a4aff1003ec",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_phone_sheet_3.jpg": "0b80cdb9c7ed7c1e3289499ecd122c307386dd0a6b4f17fe7d92357312eec80c",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_phone_sheet_4.jpg": "2dd20276c090150afeaa53678b3de828476af1c867938f555c1694544acbd984",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_phone_sheet_5.jpg": "4b4f59df00ac42de88df919ded3521128f0b2c30416f925f843c937996a216c4",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_phone_sheet_6.jpg": "17de1f4101b456b14d0c3201d0b377b3a26c45ff857624bbacbd8b419cb75b3a",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_phone_sheet_7.jpg": "531470bc0df8af2949470b3f30e803692a0b2e65e93966262aa24ecea603f687",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_phone_sheet_8.jpg": "d613f4b7fa61bb76cb1f5d511adb698ab4182140f44a65054a18526a668111a8",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_phone_sheet_9.jpg": "1fe9056727f3607796add7612159ed585dacb1f8af0be6cc75ad6db10983afb6",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\encoded_motion_sheet.jpg": "a102cf8d108614069f9bd9e05abab9fc4b8dcf3b32a23da147ec3e52a33c57c8",
+    "output\\JoNaseeb_DfsPC\\qa_upload\\JoNaseeb_DfsPC_UPLOAD_hook.jpg": "17122a5b119d6a7bd0e46fb7eed0de299ed01ec9d67ccb1f7fc30e7a9fadd0a3",
+    "output\\JoNaseeb_DfsPC\\JoNaseeb_cover1_fire.jpg": "6d34679656126d8c7e77414efec361e9ef810cb3e7b561804525c772c785a3e3",
+    "output\\JoNaseeb_DfsPC\\JoNaseeb_cover2_nightsky.jpg": "e2d25380aea7be5cb8164ad7f1a67a53ba4ea8950f580fc44bd39c9f559137f9"
+  },
+  "limits": "Actual sampled encoded vision; no uninterrupted playback or direct audio-listening claim. Source country, creator, licence, poet and reciter remain unknown."
+}

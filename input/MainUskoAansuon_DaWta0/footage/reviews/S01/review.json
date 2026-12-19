@@ -1,0 +1,51 @@
+{
+  "evidence_id": "4ca80f193b145dae0c02fda464b77c4a261b271abe29da5cac9762cca6bafa44",
+  "clip_sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+  "shot_fingerprint": "2e6330e093f22b75229afc557ef12d8de00111d68157b12849c2c5846daf58d1",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion and revised19phone-still inspection",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Rain streaks change independently across threebursts; treebranch geometry/wires remain coherent and practicalwarm lamp peeks through moving leaves. Sparseframes do not establish provenance.",
+    "reference_similarity": "Ordinary upward street/balcony-feel view with wires, leaves and one practicalwarm light rather than polished tourism. Grounded personal framing matches benchmark mood.",
+    "emotional_relevance": "Rain and restrained night warmth fit the private tearful couplet, holding one quietview across the voice and tail.",
+    "composition": "Full9:16crop preserves tree/rightlamp and lowerwires. Revised lower-left textcluster stays over openblue sky, separated from lamp and fixedwatermark in inspectedphoneframes.",
+    "framing_motion": "Visible rain atframezero, gently moving leaves and slight coherent camera drift. Native720softness disclosed/approved for this exactsource,0.885speed fitted tofullaudio. No syntheticshake or timecompression."
+  },
+  "notes": "Current user make the final video follows exactsource/native720/10.01s/about89percent disclosure. Onecontinuousshot. No globalthreshold changes. Country/creator/pin/licence/device remainunknown. Allsource/context/motion and phone observations are sampledvision inspection, not uninterruptedplayback or directaudiolistening."
+}

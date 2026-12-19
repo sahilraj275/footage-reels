@@ -1,0 +1,12 @@
+{
+  "version": "1.0.1",
+  "snapshot_id": "d065ffef30786ced00abc75e940753021b9c90621e3541a3b6856227cdd510dd",
+  "files": {
+    "input\\WoBhiApne_Reference_20261212\\composition.json": "eca0922f8669de4f8dc20919acda6ec6bd8fbae5140e4eb3a213f1796d9186c7",
+    "input\\WoBhiApne_Reference_20261212\\layout_adapter.py": "4a721d03dc22ef7229d5f937093944fb6bc82c8b917412754f6f581fe3125e16",
+    "input\\WoBhiApne_Reference_20261212\\layout_authorization.json": "92f3fa2e091cfae9be4661507234111f36d7a53925b6125ad4dfdd0aa02f4b35",
+    "input\\WoBhiApne_Reference_20261212\\source_authorization.json": "6b1cba075f35197ddba810a1de7cf8a1ac6d63cfbda4f4ef60b9aae603d5ce65",
+    "engine\\render_wo_bhi_apne.py": "c6f86fa959f1899ef80a4b4963826587c36db608caa1409ee15fec83be174a6c",
+    "references\\qawwali_square_20261212\\reference.mp4": "1eccbe72b8cec7ede1b2f9ff024b38ce47e8518ce17bd2de852a8ff68beb075d"
+  }
+}

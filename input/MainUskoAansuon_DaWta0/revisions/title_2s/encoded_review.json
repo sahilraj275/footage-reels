@@ -1,0 +1,50 @@
+{
+  "video": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_2s\\MainUskoAansuon_DaWta0_TITLE_UPLOAD.mp4",
+  "sha256": "73cf764a90c4c2547c29d181ff8358d41879ff0bfd063b740d6ccba6ec7a7b9e",
+  "bytes": 13073361,
+  "checks": {
+    "dimensions": true,
+    "fps": true,
+    "frames": true,
+    "bt709": true,
+    "range": true,
+    "audio_codec": true,
+    "complete_decode": true,
+    "full_audio": true,
+    "zero_delay": true,
+    "audio_corr": true,
+    "previous_aac_payload_identical": true,
+    "title_visible_all_first60_frames": true,
+    "title_absent_all_remaining278_frames": true,
+    "unmodified_composition_within_encode_tolerance": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "manual_status": "PASSED",
+  "audio": {
+    "samples": 540629,
+    "delay": 0,
+    "correlation": 0.9998906773854153,
+    "aac_payload_sha256": "caa4a754902a47784eeaac0f4db7c4cf648f318418f2e7a5f5bf505b1eed0cdc",
+    "previous_aac_payload_sha256": "caa4a754902a47784eeaac0f4db7c4cf648f318418f2e7a5f5bf505b1eed0cdc"
+  },
+  "comparison": {
+    "title_delta_min_first60": 36.704402515723274,
+    "title_delta_max_after60": 1.421383647798742,
+    "outside_title_mae_max": 0.9107606065354016,
+    "tail_mae_max": 0.9117534722222222,
+    "note": "Encodedbase reused; ordinarysecond-generation encoding differences measured. No newgrade, crop, timing, source or lyric changes."
+  },
+  "hook_exit_code": 0,
+  "hook_output": "MainUskoAansuon_DaWta0_TITLE_UPLOAD\n  frame0: brightness 47, contrast 31, colourfulness 33\n  motion: first 1 s 11.5%  |  first 3 s 11.6%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_2s\\qa_upload\\MainUskoAansuon_DaWta0_TITLE_UPLOAD_hook.jpg\n",
+  "manual_review": {
+    "reviewer": "Codex actual17encodedphoneframes and2covers",
+    "observations": [
+      "Exactchosenheading readable over movingrain at0/.5/1/1.5/1.9667s; noheading at2.0/2.0333s.",
+      "Existingcaps/script/lyricpositions unchanged, includingfirsttwo seconds; rain/lamp/wires/watermark/loop retained.",
+      "Laterline andendingphoneframes visuallymatchv1; noscene/timingchanges.",
+      "Bothrevisedencodedcovers inspected; captionsunchanged."
+    ],
+    "limits": "Exportreencoding introduces smallordinarycodec differences; all338framescompared, maxunaffectedarea grayMAE.911/255. No repeatedgrade/grain."
+  }
+}

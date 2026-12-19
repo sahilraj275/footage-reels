@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0",
+  "authorization": "authorization.json",
+  "intro": {
+    "start": 0,
+    "end": 2,
+    "title": "One last thought before bed",
+    "black_card": true,
+    "font": "Times New Roman36",
+    "speaker": true,
+    "film_burn": [
+      0.32,
+      0.92
+    ],
+    "watermark": "Existingfixed"
+  },
+  "original_reel": {
+    "base": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\MainUskoAansuon_DaWta0_UPLOAD.mp4",
+    "sha256": "073a93e4dfd2db7eb4ee8a18af519725d78f084193f62576d233dcb56733bf25",
+    "start_in_output": 2,
+    "all338_frames": true,
+    "source_trim_grade_lyrics_push_loop_preserved": true
+  },
+  "audio": {
+    "original_full_samples": 540629,
+    "silence_prefix_samples": 96000,
+    "zero_delay_after_prefix": true
+  },
+  "export": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 398,
+    "two_pass": true,
+    "bitrate": "9M",
+    "sole_upload": true
+  }
+}

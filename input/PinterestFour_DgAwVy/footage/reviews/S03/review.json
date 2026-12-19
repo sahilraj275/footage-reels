@@ -1,0 +1,51 @@
+{
+  "evidence_id": "9a6077a4c5c6efc9d1b439d830b9c06434e25d9e8f5bd2986d8fbf6d35361c37",
+  "clip_sha256": "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+  "shot_fingerprint": "4afc0191b74ea8aaf240c7965b83be02a570f98f7420235037b4a8a08eb78332",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and29composedphoneframes including revisedfirelayout",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Plausiblecrescent, irregular cloud contours and everyday roof silhouettes remain coherent through fivecontextsamples and18motionframes.",
+    "reference_similarity": "Personal rooftop dusk framed by ordinarytrees/roofs; restrainednatural landscape rather than glossytravel.",
+    "emotional_relevance": "Brief fadingday transition matches the daypassing line.",
+    "composition": "Uppermiddlesky .37 providescleartext area away from lowamberhorizon and crescentupperleft. Fullportraitcrop retained.",
+    "framing_motion": "Subtlecoherent cloud/camera changes in2.9second approvedinterval; no acceleratedmovement observed. Native720 accepted exactsource."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

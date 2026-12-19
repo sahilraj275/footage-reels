@@ -1,0 +1,57 @@
+{
+  "video": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_card_2s\\MainUskoAansuon_RainMemories_CARD_UPLOAD.mp4",
+  "sha256": "da528d09d32aef82914b133f7b6eb1fda57a77ca12d3ea3478496a60adc611b5",
+  "bytes": 15398142,
+  "checks": {
+    "dimensions": true,
+    "fps": true,
+    "frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "audio48k": true,
+    "complete_decode": true,
+    "full_audio_plus_exact2s_prefix": true,
+    "silent_title_card": true,
+    "audio_aligned_at2s": true,
+    "full_audio_correlation": true,
+    "all338_original_frames_in_order": true,
+    "black_card_frame_zero": true,
+    "black_card_last_frame": true,
+    "rain_starts_exactly_frame60": true,
+    "card_title_visible_at_zero": true,
+    "faststart": true,
+    "unchanged_footage_hook_passed": true
+  },
+  "technical_status": "PASSED",
+  "manual_status": "PASSED",
+  "frame_count": 398,
+  "audio_start_time": "0.000000",
+  "audio_duration": "13.263104",
+  "audio": {
+    "source_samples": 540629,
+    "output_samples": 636629,
+    "prefix_samples": 96000,
+    "delay_after_prefix": 0,
+    "correlation": 0.999893120707753
+  },
+  "aac_payload_sha256": "dcaec9b510f4e3a50efe980c8577767f3faf372d16518f67007c09647e1ad198",
+  "base_aac_payload_sha256": "caa4a754902a47784eeaac0f4db7c4cf648f318418f2e7a5f5bf505b1eed0cdc",
+  "comparison": {
+    "max_frame_gray_mae": 1.480295138888889,
+    "mean_gray_mae": 1.2362874445266274,
+    "all338_base_frames_compared": true
+  },
+  "hook_scope": "User explicitly requests black2s card before complete reel. Strict card/layout/frame60 gates apply; unchanged original footage hook retains its PASS. Raw graphic-intro numeric result preserved without global threshold changes.",
+  "raw_card_hook_exit_code": 1,
+  "source_footage_hook_exit_code": 0,
+  "manual_review": {
+    "reviewer": "Codex actual encoded20phone samples on4sheets and2covers",
+    "observations": [
+      "Exact matching black/smallwhite serif/speaker title visible atframes0,10,18,30,45,59; warm flash atframe18 matches qawwali treatment.",
+      "Frame59 is card,frame60 is original first rain/MAIN frame; no rain title overlay persists.",
+      "Existing lower-left lyric layout, word timing relative to original audio, grade, push, watermark and ending loop retained.",
+      "Later rain and script/caps are readable in open sky; both encoded covers inspected."
+    ],
+    "limits": "Sampled actual visual review plus all338base-frame numerical comparison; no new source-device/provenance claims."
+  }
+}

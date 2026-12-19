@@ -1,0 +1,114 @@
+{
+  "status": "NINE_BYTE_UNIQUE_CANDIDATES_ARCHIVED_MD5_SHA256_VERIFIED",
+  "date": "2026-12-11",
+  "added": 9,
+  "collection_total": 35,
+  "main_catalog_total": 295,
+  "old_collection_entries_preserved": 26,
+  "old_main_catalog_rows_paths_sizes_mtimes_preserved": 286,
+  "approved_index_unchanged": true,
+  "production_approval_granted": false,
+  "original_downloads_retained": true,
+  "cleanup_performed": false,
+  "unrelated_downloads_untouched": true,
+  "visual_review": "27actual context samples inspected for descriptions only; production motion/authenticity not approved.",
+  "duplicate_note": "One likely alternate encoding of existing bonfire scene, clearly tagged/cautioned; exact decoded frame hashes differ. Ten exact prior archives skipped.",
+  "files": [
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\00d10a397907404fb90e6ba8796f27f0_720w.mp4",
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\bonfire_beside_a_lake_at_blue_hour_alternate_download_5881011835.mp4",
+      "sha256": "5881011835f42cf7c7c74ec4ba5fd03277b5042343292fd1e3ac9045fc75087d",
+      "md5": "82ac104b468c0480826a6060829b5709",
+      "title": "Lakeside bonfire - alternate download",
+      "native_size": "720x1280",
+      "duration": 15.015,
+      "review_status": "ARCHIVED_UNREVIEWED"
+    },
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\4fdbef686e036fadaa3afeb20d623bf2_720w.mp4",
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\white_birds_above_a_warmly_lit_balcony_at_night_c8cd97a8ee.mp4",
+      "sha256": "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7",
+      "md5": "fb5033ebc6a87e6e63c32cab5855e737",
+      "title": "Night birds above a warm-lit balcony",
+      "native_size": "720x1280",
+      "duration": 8.6,
+      "review_status": "ARCHIVED_UNREVIEWED"
+    },
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\66788fd067098e03ceafa0def62062c3.mp4",
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\rain_on_a_car_window_beside_roadside_trees_10e7c72f48.mp4",
+      "sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+      "md5": "1d10da686ff79469b0ce5fe694349e1b",
+      "title": "Rain on a car window by roadside trees",
+      "native_size": "720x1280",
+      "duration": 7.4,
+      "review_status": "ARCHIVED_UNREVIEWED"
+    },
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\69cda812c98af3b08d51c042582fdcfa_720w.mp4",
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\crescent_above_rooftop_wires_and_flowering_plants_66cee14200.mp4",
+      "sha256": "66cee142001baba3ab3ed1477f44d395f2a278a62cfe91b423fd1f4577aa632d",
+      "md5": "e83eb7af4a5412588717ddc6f7ef7b28",
+      "title": "Crescent over rooftop wires and plants",
+      "native_size": "720x1280",
+      "duration": 5.833008,
+      "review_status": "ARCHIVED_UNREVIEWED"
+    },
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\7e66441610843629645e002a2b6860c4.mp4",
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\crescent_and_hanging_branches_through_an_open_window_030c5c0c91.mp4",
+      "sha256": "030c5c0c91fb9bf7727833606ce82d445d4c1f4780e4e2ad14829e1b3db1849f",
+      "md5": "702f8fb8155400ebf7b2d4f420eb9d11",
+      "title": "Crescent through a window and branches",
+      "native_size": "720x1280",
+      "duration": 6.833333,
+      "review_status": "ARCHIVED_UNREVIEWED"
+    },
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\93cc2b0dafb3e65ce68323e26bcea7bd_720w.mp4",
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\warm_street_lamps_and_birds_under_a_blue_evening_sky_42623bf595.mp4",
+      "sha256": "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211",
+      "md5": "31337b1ed3587c3bdc0530fe6f194a2b",
+      "title": "Warm street lamps and evening birds",
+      "native_size": "720x1280",
+      "duration": 13.766667,
+      "review_status": "ARCHIVED_UNREVIEWED"
+    },
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\a33df81b78b5977b90ad4e2460029d7a_720w.mp4",
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\orange_moon_above_a_garden_wall_and_roses_99014f95c5.mp4",
+      "sha256": "99014f95c5e4058593dce9e3a20e912e2d96d45a6cabd5c6fba83594a2209af9",
+      "md5": "54f8667f7f04d4a246a0f859ccb44ece",
+      "title": "Orange moon above a garden wall",
+      "native_size": "720x1280",
+      "duration": 10.466667,
+      "review_status": "ARCHIVED_UNREVIEWED"
+    },
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\b54052c6e168337dd8f9afeb949fd011_720w.mp4",
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\passenger_view_of_a_lit_road_at_night_9de0098c7b.mp4",
+      "sha256": "9de0098c7b977e6a0cf449a09b81c3b2d45a34eec9fbb94cc9022961f5b2f62c",
+      "md5": "8e4cb2cbe5350e934d7b55bd15775484",
+      "title": "Passenger view of a lit night road",
+      "native_size": "720x1280",
+      "duration": 46.0,
+      "review_status": "ARCHIVED_UNREVIEWED"
+    },
+    {
+      "original": "C:\\Users\\shahi\\Downloads\\b7cbd0fd45f784417004536cc69bf393.mp4",
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\fireworks_bursting_against_a_dark_night_sky_221d595321.mp4",
+      "sha256": "221d5953211cadb6bdb07f0fa718a9da33d0136e6c1002a8261720ac88aa48dc",
+      "md5": "127fefe24f7a579c09c0cdcd65465c9d",
+      "title": "Fireworks against a dark night sky",
+      "native_size": "720x1280",
+      "duration": 21.066667,
+      "review_status": "ARCHIVED_UNREVIEWED"
+    }
+  ],
+  "discoverable_in_existing_library_search": true,
+  "contact_sheet_new_pages_inspected": [
+    "contact_sheet_03.jpg",
+    "contact_sheet_04.jpg"
+  ],
+  "project_validation": "PASSED zero errors"
+}

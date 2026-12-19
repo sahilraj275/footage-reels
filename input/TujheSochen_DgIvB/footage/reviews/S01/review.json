@@ -1,0 +1,51 @@
+{
+  "evidence_id": "276c23af5e395202857840ec76304809a0c94a70416bb507aed95ba26db444bf",
+  "clip_sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+  "shot_fingerprint": "87a1489b13657d8b863b9743b6d4848ee9990e53e31788c09b6ce17b1d967e37",
+  "reviewer": "Codex actual5context+5crop+18ordered-motion samples per shot and29composed-phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Fire shape and sparks change naturally while distant mountain/lake/empty-chair geometry stays coherent across5context and18motion samples.",
+    "reference_similarity": "Still human-height lakeshore framing, open cloud sky, gentle water ripples and a small practical fire; no gloss/drone/timelapse signs in inspected intervals.",
+    "emotional_relevance": "Warm fire beside cool water suits sleepless remembrance; the solitary empty chair supports absence without literal acting.",
+    "composition": "Actual revised first-shot phone samples show dark caps on lifted blue sky, white Allison context and a fixed unobstructed watermark. Fire/horizon remain separate from text.",
+    "framing_motion": "Three bursts show fluctuating flames/sparks and small lake ripples. Native720 softness preserved honestly; mild source enhancement and standard push only."
+  },
+  "notes": "Sparse actual-frame attestation, not continuous playback or provenance proof. Current user approved exact3PinterestV3 shots after native720 disclosure and requested enhancement/final. No new scene selection or frame fabrication. Pin/creator/country/licence/device unknown."
+}

@@ -1,0 +1,210 @@
+{
+  "template": "intezaar-song",
+  "song": "input/BhulaNaPaoge_20261212/song.m4a",
+  "song_in": 0,
+  "duration": 44.566667,
+  "clips": [
+    {
+      "file": "library/pinterest/clips/moonlit_clouds_above_red_flowering_vines_and_a_gate_ff943db4e9.mp4",
+      "in": 0.0
+    },
+    {
+      "file": "library/pinterest/clips/birds_around_a_bright_moon_beside_a_roof_1e3d71e454.mp4",
+      "in": 1.0
+    },
+    {
+      "file": "library/pinterest/clips/large_moon_beside_a_palm_at_dusk_999451b785.mp4",
+      "in": 1.0
+    },
+    {
+      "file": "library/pinterest/clips/crescent_moon_and_a_flying_silhouette_6266adaaa1.mp4",
+      "in": 0.6
+    },
+    {
+      "file": "library/pinterest/clips/sweeping_dusk_clouds_above_trees_and_wires_dabd135da4.mp4",
+      "in": 0.5
+    }
+  ],
+  "beats": [
+    6.266667,
+    14.366667,
+    21.216667,
+    29.566667
+  ],
+  "grade": "moody_cinema",
+  "audio": {
+    "song_gain": 1.0,
+    "crossfade": 0,
+    "end_fade": 0,
+    "song_fade_out": 0
+  },
+  "signature": {
+    "reel_id": "BhulaNaPaoge_20261212",
+    "source": "input/BhulaNaPaoge_20261212/verified_lyrics.txt",
+    "passage": "Woh bahaarein, woh chaandni raatein / Humne ki thi jo pyaar ki baatein / Un nazaaron ki yaad aayegi / Jab khayaalon mein mujhko laaoge / Tum mujhe yun bhula na paoge / Tum mujhe yun bhula na paoge",
+    "reply": "Woh bahaarein, woh chaandni raatein",
+    "meaning": "A lover lists the springs, moonlit nights and loving talks they shared, and tells the beloved those memories will make forgetting impossible. A question about the dearest memory is answered by the first sung line.",
+    "candidates": [
+      {
+        "style": "lyric_reply",
+        "text": "Uski sabse pyaari yaad kaunsi hai? 🌙",
+        "accent": "yaad",
+        "score": 94,
+        "breakdown": {
+          "lyrics": 34,
+          "relatability": 22,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "conversation",
+        "text": "Kya lagta hai, woh tumhe bhool jayenge? 🥀",
+        "accent": "bhool",
+        "score": 89,
+        "breakdown": {
+          "lyrics": 31,
+          "relatability": 22,
+          "curiosity": 18,
+          "language": 9,
+          "readability": 9
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Purani photos dekh ke kya yaad aaya? 🌙",
+        "accent": "photos",
+        "score": 87,
+        "breakdown": {
+          "lyrics": 30,
+          "relatability": 23,
+          "curiosity": 15,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Jitna bhulaya, utni yaad aaye tum. 🥀",
+        "accent": "bhulaya",
+        "score": 86,
+        "breakdown": {
+          "lyrics": 29,
+          "relatability": 24,
+          "curiosity": 14,
+          "language": 9,
+          "readability": 10
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Unke liye jo kehte the, bhool jayenge. 🙂",
+        "accent": "bhool",
+        "score": 81,
+        "breakdown": {
+          "lyrics": 28,
+          "relatability": 21,
+          "curiosity": 14,
+          "language": 9,
+          "readability": 9
+        }
+      }
+    ]
+  },
+  "review": {
+    "version": "v1",
+    "status": "APPROVED",
+    "approved": "2026-12-16",
+    "user_text": "approved, build the final reel and sync it",
+    "scope": "hook #1, intro reveal frame 79, five ordered shots/trims, 720->1080 upscale, final build and Drive sync"
+  },
+  "intro": {
+    "duration": 2.633333
+  },
+  "watermark": true,
+  "style": {
+    "font": "C:/Windows/Fonts/BASKVILL.TTF",
+    "size": 49,
+    "color": "#fffaf2",
+    "x": 0.5,
+    "y": 0.473
+  },
+  "lyrics": [
+    {
+      "text": "Woh bahaarein, woh chaandni raatein",
+      "on": [
+        0,
+        0,
+        1.106667,
+        1.406667,
+        3.846667
+      ],
+      "end": 6.216667
+    },
+    {
+      "text": "Humne ki thi jo pyaar ki baatein",
+      "on": [
+        6.416667,
+        7.186667,
+        7.666667,
+        8.966667,
+        9.616667,
+        10.666667,
+        11.916667
+      ],
+      "end": 14.316667
+    },
+    {
+      "text": "Un nazaaron ki yaad aayegi",
+      "on": [
+        14.466667,
+        14.986667,
+        17.176667,
+        17.446667,
+        18.296667
+      ],
+      "end": 21.166667
+    },
+    {
+      "text": "Jab khayaalon mein mujhko laaoge",
+      "on": [
+        21.366667,
+        22.266667,
+        24.726667,
+        25.006667,
+        25.666667
+      ],
+      "end": 29.516667
+    },
+    {
+      "text": "Tum mujhe yun bhula na paoge",
+      "on": [
+        29.666667,
+        30.026667,
+        31.316667,
+        32.406667,
+        33.286667,
+        33.666667
+      ],
+      "end": 37.316667
+    },
+    {
+      "text": "Tum mujhe yun bhula na paoge",
+      "on": [
+        37.466667,
+        37.786667,
+        39.086667,
+        40.146667,
+        41.166667,
+        41.526667
+      ],
+      "end": 44.516667
+    }
+  ],
+  "export": {
+    "type": "UPLOAD direct two-pass x264 9Mbps 1080x1920 30fps",
+    "reveal_locked_frame": 79,
+    "reason": "identical to approved v1 measured reveal"
+  }
+}

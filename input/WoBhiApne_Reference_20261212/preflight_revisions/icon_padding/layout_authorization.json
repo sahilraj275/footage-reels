@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "approved": true,
+  "user_answer": "it is good and make the final video and sync to the drive",
+  "composition_sha256": "eca0922f8669de4f8dc20919acda6ec6bd8fbae5140e4eb3a213f1796d9186c7",
+  "reference_sha256": "1eccbe72b8cec7ede1b2f9ff024b38ce47e8518ce17bd2de852a8ff68beb075d",
+  "renderer_sha256": "c607153c90eb33883d97cf2f1ee89781fae234717dbd9bde6e96c330c222e611",
+  "scope": "This2shot square-panel/serif/emoji/film-burn/title-card reference edit only. Title visibleframezero. Standardwholeframe hook report retained; deliberateblackintro assessed by strict reference-layout/titlelegibility tests plus unchangednumericthresholds on first actualfootagepanel. No global thresholds or priorreels changed."
+}

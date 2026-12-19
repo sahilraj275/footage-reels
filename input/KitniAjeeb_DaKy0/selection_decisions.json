@@ -1,0 +1,17 @@
+{
+  "rejected": [
+    {
+      "title": "Crescent through a window and branches",
+      "sha256": "030c5c0c91fb9bf7727833606ce82d445d4c1f4780e4e2ad14829e1b3db1849f",
+      "reason": "Large high-contrast crescent in an otherwise wide window/landscape scene leaves scale/compositing uncertain; not claimed definitively synthetic, not approved for this reel."
+    }
+  ],
+  "replacement": {
+    "title": "Warm street lamps and string lights at night",
+    "sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+    "reason": "Practical warm lights and personal upward street viewpoint; ample source coverage and dark lyric space, pending exact composed review."
+  },
+  "sources_preserved": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\revisions\\window_authenticity_uncertain",
+  "immediately_previous_reel": "NaKhudSamajh_Da18X",
+  "no_immediate_source_reuse": true
+}

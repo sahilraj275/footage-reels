@@ -1,0 +1,40 @@
+{
+  "evidence_id": "9b413414a7f06108c11ca669c19bae442cae1e3188419aa6f651c5adda9842fd",
+  "clip_sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+  "shot_fingerprint": "f5f9d4fe15524e580ce1d6653f96b6773347af7a33c3da6dc05dc158df067be0",
+  "reviewer": "",
+  "method": "manual_frames",
+  "inspected_frames": [],
+  "motion_inspected": false,
+  "confidence": "uncertain",
+  "authenticity": "uncertain",
+  "violations": [],
+  "checks": {
+    "natural_lighting": null,
+    "plausible_objects_scale": null,
+    "no_synthetic_signs": null,
+    "no_space_fantasy": null,
+    "no_drone_timelapse": null,
+    "no_polished_commercial_look": null,
+    "no_embedded_text_logos": null,
+    "gentle_motion": null,
+    "scene_emotion_relevant": null,
+    "crop_preserves_subject": null,
+    "lyric_space_usable": null
+  },
+  "scores": {
+    "authenticity": null,
+    "reference_similarity": null,
+    "emotional_relevance": null,
+    "composition": null,
+    "framing_motion": null
+  },
+  "observations": {
+    "authenticity": "",
+    "reference_similarity": "",
+    "emotional_relevance": "",
+    "composition": "",
+    "framing_motion": ""
+  },
+  "notes": "Fill only after actually inspecting the full context, proposed crops and ordered motion samples."
+}

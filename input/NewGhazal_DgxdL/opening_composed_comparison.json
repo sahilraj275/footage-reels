@@ -1,0 +1,26 @@
+[
+  {
+    "in_point": 0.1,
+    "brightness": 123.11892841676311,
+    "contrast": 29.898200945922053,
+    "colourfulness": 30.17681530075303
+  },
+  {
+    "in_point": 2.8,
+    "brightness": 119.91519915364583,
+    "contrast": 39.64123168261905,
+    "colourfulness": 35.566090158448645
+  },
+  {
+    "in_point": 2.9,
+    "brightness": 120.18342710262345,
+    "contrast": 40.103487459261025,
+    "colourfulness": 35.51146480723878
+  },
+  {
+    "in_point": 3.0,
+    "brightness": 120.05761614824459,
+    "contrast": 40.55405478372199,
+    "colourfulness": 35.82126945377858
+  }
+]

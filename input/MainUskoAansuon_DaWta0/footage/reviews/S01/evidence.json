@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\picks\\library_01.mp4",
+  "clip_sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+  "shot_id": "S01",
+  "shot_fingerprint": "2e6330e093f22b75229afc557ef12d8de00111d68157b12849c2c5846daf58d1",
+  "source_info": {
+    "width": 720,
+    "height": 1280,
+    "duration": 10.011236,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.0,
+  "speed": 0.885,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 11.263084,
+  "native_crop_width": 720.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\00_context.jpg",
+      "sha256": "d86699ee5a5bccc807420b3ca75a608cd873dcb256a3ef81bb754493a3f6c745",
+      "time": 0.04
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\00_crop.jpg",
+      "sha256": "d86699ee5a5bccc807420b3ca75a608cd873dcb256a3ef81bb754493a3f6c745",
+      "time": 0.04
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\01_context.jpg",
+      "sha256": "74896ab9823a5d9d3f794194fef0eb2b681cca944465480737e0edd86d39d63b",
+      "time": 2.509457
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\01_crop.jpg",
+      "sha256": "74896ab9823a5d9d3f794194fef0eb2b681cca944465480737e0edd86d39d63b",
+      "time": 2.509457
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\02_context.jpg",
+      "sha256": "c57af30398000ef55212ffa0f33958bf8a6eece71cf9ef48fa59786fe551726f",
+      "time": 4.978915
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\02_crop.jpg",
+      "sha256": "c57af30398000ef55212ffa0f33958bf8a6eece71cf9ef48fa59786fe551726f",
+      "time": 4.978915
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\03_context.jpg",
+      "sha256": "a105e1bc0180c4454c64ea07bd5dae3c4c607480a09e8f3b19d2c462d5a442e5",
+      "time": 7.448372
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\03_crop.jpg",
+      "sha256": "a105e1bc0180c4454c64ea07bd5dae3c4c607480a09e8f3b19d2c462d5a442e5",
+      "time": 7.448372
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\04_context.jpg",
+      "sha256": "91df39ac53b5ebffc2a30a75b252d8b94f7d801c073217e394ffff8070dda1fe",
+      "time": 9.917829
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\04_crop.jpg",
+      "sha256": "91df39ac53b5ebffc2a30a75b252d8b94f7d801c073217e394ffff8070dda1fe",
+      "time": 9.917829
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\motion.jpg",
+    "sha256": "382dd765a02f23db267b44a2fa679a494bec898d02d74abf425dd647e6d0d358",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\frames.jpg",
+    "sha256": "8bff3b01807211735038cbfec256dfb3c2dfa5e632ffe7ab877951c7a4c6caa2"
+  },
+  "statistics": {
+    "luminance": 0.1737,
+    "temperature": -0.0432,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.1468,
+    "lyric_edge_density": 0.1516,
+    "sampled_motion_difference": 0.0187
+  },
+  "warnings": [
+    "Busy proposed lyric region; inspect readability"
+  ],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "4ca80f193b145dae0c02fda464b77c4a261b271abe29da5cac9762cca6bafa44"
+}

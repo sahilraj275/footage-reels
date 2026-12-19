@@ -1,0 +1,13 @@
+{
+  "files": {
+    "song.mp3": "d3449e31faf14a7cc83f6bcf555eaa9a0f3160007155fa76abc32778cad81845",
+    "lyrics_layout.json": "a4022a056acc2271842ca5d82927ac89d1bc9e55e649cdbcd003cb4db9e3ceea",
+    "typography_override.json": "899e97769d4d160eec49d154f747aa6cfe1e26748f3840532cd6609daaa6dc43",
+    "picks\\library_01.mp4": "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5",
+    "picks\\library_02.mp4": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+    "picks\\library_03.mp4": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+    "picks\\library_04.mp4": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+    "fonts\\Allison-Regular.ttf": "990750bc970472808cef2fceaed3424c922e781aee99e57907a68a9932d3a066",
+    "fonts\\ArchivoBlack-Regular.ttf": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180"
+  }
+}

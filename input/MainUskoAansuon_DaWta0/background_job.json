@@ -1,0 +1,12 @@
+{
+  "launcher_pid": 12284,
+  "renderer_pid": 16500,
+  "launcher": "input\\MainUskoAansuon_DaWta0\\launch_final.py",
+  "stdout": "input\\MainUskoAansuon_DaWta0\\build_stdout.log",
+  "stderr": "input\\MainUskoAansuon_DaWta0\\build_stderr.log",
+  "status": "COMPLETE",
+  "priority": "BelowNormal",
+  "next": "Wait completion, review encodedQA. No duplicate render.",
+  "delivery_pid": 10560,
+  "delivery_complete": true
+}

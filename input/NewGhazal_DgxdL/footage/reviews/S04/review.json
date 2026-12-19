@@ -1,0 +1,51 @@
+{
+  "evidence_id": "ed164571384dc4f8c8b6bba14a389b863c7c1adae9243439307e9d84669a8e7c",
+  "clip_sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+  "shot_fingerprint": "3615f1d45a954d014641c434956310dcb43a89eaf00f7ebbe69631be8f22a391",
+  "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Fire changes shape, lake ripples and chair/table geometry remain plausible in every sampled interval.",
+    "reference_similarity": "Ground-level seated lakeshore context with small bonfire and everyday furniture.",
+    "emotional_relevance": "Small warmth against blue-hour emptiness supports the heartbreak phrase.",
+    "composition": "Wide clear sky above distant hills carries text, fire and chair retained below.",
+    "framing_motion": "Restrained framing, natural fire movement; no sampled cut or synthetic repetition;720detail."
+  },
+  "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+}

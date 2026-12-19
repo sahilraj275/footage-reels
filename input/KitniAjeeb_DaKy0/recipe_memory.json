@@ -1,0 +1,41 @@
+{
+  "active_project": "KitniAjeeb_DaKy0",
+  "status": "DELIVERED_LIBRARY_RECORDED_SCOPED_CLEANUP_COMPLETE",
+  "duration": 19.575828,
+  "audio_sha256": "b4441c30aa19cc3b9d788a22da73168840d2327c6faf1456a57b9bc4ab65e9ec",
+  "user_request": "Newest Downloads audio; select best four shots; keep same typography; text must appear as lyrics are spoken.",
+  "user_source_answer": "Use four Pinterest clips and upscale",
+  "typography": "Same ArchivoBlack/Allison; individual word onsets for38spoken words.21right-script masks tested no future pixels; spoken initial words use bold caps before replacing with keyword. Dark caps on bright shots1/2, warm-grey on shots3/4. Script white. Existing pop/loop retained.",
+  "asr_pid": null,
+  "next_action": "No pending render, delivery, library refresh or cleanup. Preserve exact final and frozen source/style/word-timing approvals.",
+  "previous_reel": "NaKhudSamajh_Da18X",
+  "possible_candidates": null,
+  "selection_status": "All4source actual context/crop/motion reviews and composed phone/wordtiming reviews approved; exact sources/intervals pinned.",
+  "unknowns": "Poet/recording performer/version and pin creator/country/licence unknown; do not fabricate.",
+  "sources": "selected_sources.json: gold cloud birds2.8s, evening lamp/birds.1s, warm street string lights.2s, rooftop crescent.1s",
+  "shot_starts": [
+    0,
+    2.85,
+    7.78,
+    14.4
+  ],
+  "rejected": "Window crescent scale/compositing uncertain; full previous state/source/evidence preserved under footage/revisions/window_authenticity_uncertain. Rain car and orange moon rejected as opening due darkness; evening lamp first-second motion too small to be strongest opener.",
+  "background_pid": null,
+  "frames": 588,
+  "source_scores": [
+    90,
+    92,
+    91,
+    93
+  ],
+  "sequence_status": "PASSED no warnings",
+  "video": "C:\\footage-reels\\output\\KitniAjeeb_DaKy0\\KitniAjeeb_DaKy0_UPLOAD.mp4",
+  "sha256": "9ed6c475072cbbf93b09d392ca8908452dc0c18bf4b1702e45db6ad44b9afe41",
+  "bytes": 22810412,
+  "qa_report": "C:\\footage-reels\\output\\KitniAjeeb_DaKy0\\qa_upload\\report.json",
+  "delivery_receipt": "C:\\footage-reels\\output\\KitniAjeeb_DaKy0\\delivery_manifest.json",
+  "cloud_upload_confirmed": false,
+  "library_preservation": "All295 prior library paths/sizes/mtimes/catalogMD5 preserved; all4selected archives MD5/SHA256 verified; Pinterest35clips.",
+  "cleanup": "Five verified redundant Downloads/audio/pass files recycled; no permanent deletion or bin emptying.",
+  "completion_receipt": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\delivery_complete.json"
+}

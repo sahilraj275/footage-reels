@@ -1,0 +1,7 @@
+{
+  "status": "PASSED",
+  "local_slots": 8,
+  "global_limit_unchanged": 3,
+  "frozen_snapshot_verified": true,
+  "source_mix_validator_passed": true
+}

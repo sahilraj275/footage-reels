@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Suna Hai Log Use",
+  "duration": 15.256916,
+  "analysis": {
+    "meaning": "Romantic curiosity and admiration for the beloved, visiting their city and hoping to speak.",
+    "lyrical_context": "Dual Hindi/Urdu ASR supports four spoken lines; published wording and poet Ahmad Faraz crosschecked Rekhta. Recording identity unknown; no direct listening claim.",
+    "emotional_progression": "Admiration, imagined visit, then flowers and hopeful conversation.",
+    "musical_intensity": "Spoken recitation over quiet accompaniment; all source audio retained. Timing from dual ASR plus vocal evidence, not direct listening.",
+    "nostalgia": "Private rain observation and an inhabited courtyard at night.",
+    "romantic_melancholic_atmosphere": "Tender romantic longing, gently hopeful.",
+    "story": "Pale flowers against night sky, a warm inhabited courtyard, then intimate night rain."
+  },
+  "previous_reel": "JoNaseeb_DfsPC",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 3.98,
+      "lyrics": "Suna hai log use aankh bhar ke dekhte hain",
+      "emotional_intent": "Strongest eligible clean opening: actual coherent leaf/camera movement, open right sky and phone-readable text; gamma.5 exposure fit passes actual composed first-second gates.",
+      "scene": "Pale flowers beside a house against the dark night sky",
+      "lighting": "Soft practical light on pale flowers beside house",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Gentle independent leaves and camera breathing",
+      "lyric_region": [
+        0.46,
+        0.1,
+        0.96,
+        0.3
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "dark sky palms trees",
+        "night sky green trees",
+        "palm branches night sky"
+      ],
+      "required_duration": 3.98,
+      "fingerprint": "f0ee13648ef4859c81178358103caf799d79a84879591a010adb7760f3e01a3f"
+    },
+    {
+      "id": "S02",
+      "start": 3.98,
+      "end": 7.94,
+      "lyrics": "So us ke shehar mein kuch din thehar ke dekhte hain",
+      "emotional_intent": "Warm lived-in courtyard and bicycle support lingering in the beloved city.",
+      "scene": "Warm flowering vines and a bicycle in an everyday courtyard",
+      "lighting": "Warm string lights over flowering vines beside a bicycle",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Gentle camera breathing with natural exposure variation",
+      "lyric_region": [
+        0.12,
+        0.19,
+        0.9,
+        0.38
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "rain balcony roof trees",
+        "rain practical lamp night",
+        "night rain beneath roof"
+      ],
+      "required_duration": 3.96,
+      "fingerprint": "a61ec5c16f7bbd540418832e4697ac8b4bbfd4282f7205e84f3db211916437d4"
+    },
+    {
+      "id": "S03",
+      "start": 7.94,
+      "end": 15.256916,
+      "lyrics": "Suna hai bole to baaton se phool jhadte hain / Ye baat hai to chalo baat kar ke dekhte hain",
+      "emotional_intent": "Original dark rain atmosphere supports lingering romantic words without damaging exposure lift.",
+      "scene": "Illuminated night rain beside green leaves",
+      "lighting": "A practical light catches falling rain and green leaves",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Continuous natural rain and subtle drift",
+      "lyric_region": [
+        0.1,
+        0.33,
+        0.9,
+        0.52
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "small bonfire city night",
+        "fire ground distant lights",
+        "bonfire embers night"
+      ],
+      "required_duration": 7.316916,
+      "fingerprint": "52756c787e1019fe522427c4ae6286e80845e85d9d00d185620fdcc5516e0a38"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

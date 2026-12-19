@@ -1,0 +1,25 @@
+{
+  "approved": true,
+  "version": "1.0.0",
+  "user_answer": "ok good enhance them and make the final video",
+  "context": "User selected Pinterest-only V3; native720x1280 disclosed immediately before approval. Current final/enhancement request authorizes these exact selected bytes scaled to established1080x1920 export. No blanket resolution exception.",
+  "preview_sha256": "9afd2c1937581e30a638a6ab85529413943034ce88a884c1e233ada7dbdb8f1a",
+  "scope": {
+    "S01": {
+      "sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+      "shot_fingerprint": "87a1489b13657d8b863b9743b6d4848ee9990e53e31788c09b6ce17b1d967e37",
+      "native_width": 720
+    },
+    "S02": {
+      "sha256": "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7",
+      "shot_fingerprint": "880f4314582a74de78ea484ac01e5488588bce9ec7fe575335d57e7f9d99030b",
+      "native_width": 720
+    },
+    "S03": {
+      "sha256": "99014f95c5e4058593dce9e3a20e912e2d96d45a6cabd5c6fba83594a2209af9",
+      "shot_fingerprint": "b098c4556caa522b3c686e9982d1423a0da6fafc528a50010a7b35f0a6b584ac",
+      "native_width": 720
+    }
+  },
+  "provenance": "Explicit Pinterest-only choice. Pin/creator/country/licence/device remain unknown; no India claim."
+}

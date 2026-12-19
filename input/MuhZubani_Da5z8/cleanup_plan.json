@@ -1,0 +1,21 @@
+{
+  "authorization": "Standing2026-12-10scoped cleanup after final delivery and archive verification",
+  "method": "RecycleBin only; unmatched/unselected Downloads retained",
+  "files": [
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\at-faisal-clicks-muh-zubani-na-jetata-ki-muhabba-Da5z8xwBjqO.mp3",
+      "sha256": "275a2ea1d940ed707660f1bd45185f3c9b86f6b363f5195ff0df773d34dd8799",
+      "archive": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\song.mp3"
+    },
+    {
+      "path": "C:\\footage-reels\\output\\MuhZubani_Da5z8\\upload_2pass-0.log",
+      "sha256": "f62662216ddaeb979ab97019fc1a9d0474a3c507be132c08185c1e2de586c14c",
+      "archive": null
+    },
+    {
+      "path": "C:\\footage-reels\\output\\MuhZubani_Da5z8\\upload_2pass-0.log.mbtree",
+      "sha256": "263fdf4466d60b74588f5d20d60da2133030f76f67e977ad8eab59555c2668e0",
+      "archive": null
+    }
+  ]
+}

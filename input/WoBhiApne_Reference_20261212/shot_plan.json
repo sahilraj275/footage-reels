@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Wo Bhi Apne Na Hue",
+  "duration": 14.162721,
+  "analysis": {
+    "meaning": "They never became mine, and the heart also slipped away.",
+    "lyrical_context": "Visible reference Roman text and dualHindi/Urdu ASR agree on3phrases. Current user selects the reference audio; singer/version unverified. No direct-listening claim.",
+    "emotional_progression": "A bedtime title leads to living fire and then a quiet rain-window perspective.",
+    "musical_intensity": "Full14.277415s supplied reference AAC retained with intro and ending; visible word changes calibrated against actual reference frames.",
+    "nostalgia": "Fire embers and a personal rainy-car window suggest private late-night remembrance.",
+    "romantic_melancholic_atmosphere": "Restrained qawwali-labeled longing and loss.",
+    "story": "One last song before bed, moving from warmth to rain."
+  },
+  "previous_reel": "TujheSochen_DgIvB",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 8.4,
+      "lyrics": "Black title card, then Wo bhi apne na hue",
+      "emotional_intent": "Quiet longing and loss",
+      "scene": "Firepit option",
+      "lighting": "Warm practical fire at night",
+      "palette": "Warm orange fire and deep shadow",
+      "perspective": "Approved personal close view of fire",
+      "movement": "Natural changing flames and drifting sparks",
+      "lyric_region": [
+        0.12,
+        0.42,
+        0.88,
+        0.62
+      ],
+      "search_queries": [
+        "small fire logs night",
+        "fire embers warm night",
+        "firepit dark coals"
+      ],
+      "source_preference": "library",
+      "required_duration": 8.4,
+      "fingerprint": "5f7a5c206a5fa3491c0b416aff1fa22f79c9d30b2848b3119c829417fd1ddd84"
+    },
+    {
+      "id": "S02",
+      "start": 8.4,
+      "end": 14.162721,
+      "lyrics": "Dil bhi gaya / Haathon se",
+      "emotional_intent": "Quiet longing and loss",
+      "scene": "Unused rain-window option",
+      "lighting": "Overcast natural light through rain on a car window",
+      "palette": "Muted green grey rain and dark car interior",
+      "perspective": "Personal view from inside a car",
+      "movement": "Natural droplets and passing roadside detail",
+      "lyric_region": [
+        0.12,
+        0.42,
+        0.88,
+        0.62
+      ],
+      "search_queries": [
+        "rain car window trees",
+        "raindrops passenger window",
+        "car window rainy road"
+      ],
+      "source_preference": "library",
+      "required_duration": 5.762721,
+      "fingerprint": "a6c2b199f208b4acc917bedcd3f91d5b72b442c3dd417421f88ea8dbb9c17906"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

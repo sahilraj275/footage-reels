@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "user_request": "in the qawali wo bhi apne na hue we have used a screen foor 2sec check i want like that",
+  "timing_answer": "Show card first, then start the complete rain reel and audio",
+  "title": "One last thought before bed",
+  "card_frames": 60,
+  "card_duration": 2,
+  "base_frames": 338,
+  "output_frames": 398,
+  "audio_offset_seconds": 2,
+  "full_original_audio": true,
+  "base_video": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\MainUskoAansuon_DaWta0_UPLOAD.mp4",
+  "base_sha256": "073a93e4dfd2db7eb4ee8a18af519725d78f084193f62576d233dcb56733bf25",
+  "title_png_sha256": "db65639be75d3c74c70bed45f7468a3547e16282a4c05d584de1a9e6e946ecf5",
+  "renderer_sha256": "92764482b5193ca26bffc5f0e51ee3624c6d4d60e3a02e84146789f292d07bd4",
+  "style_reference": "input/WoBhiApne_Reference_20261212/composition.json",
+  "style_scope": "Intro only: black screen, centered Times36 white title/speaker, original warm flash0.32-0.92s, fixed watermark. Complete rain reel/audio follows unchanged; no repeated grade/grain.",
+  "export": "1080x1920/30fps/9Mbps2pass sole UPLOAD. Original full song decoded once,2s silence prefix, AAC256k48k; original video composition preserved.",
+  "preserve": "All completed versions and deliveries retained",
+  "audio_fix": "Offset stream-copy exposed AAC priming as extra1067 decoded samples. Failedfile/QA preserved; video packets copied unchanged while encoding full original audio with exact96000sample silence prefix. Future renderer encodes this directly."
+}

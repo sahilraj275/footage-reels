@@ -1,0 +1,25 @@
+{
+  "sequence_id": "4cfadf802706e2ca22153c8f49a5fb8723719b062650172b99c02cbee83b38be",
+  "reviewer": "Codex actual four-source and composed phone-frame review",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Personal evening sky/roof/balcony/lantern scenes suit quiet longing and unsaid feeling.",
+    "colour_temperature": "Warm sky and gold roof settle into blue moonlight and warm practical lanterns; protected grade retained.",
+    "emotional_progression": "Departing flock, solitary roof bird, reflective balcony and remembered lanterns.",
+    "scene_connections": "Exactly four source shots, cuts0/3.4/7.8/13.1 on clause/vocal-band rises; full audio retained.",
+    "quality": "Native720 portraits upscaled under current exact-byte user approval, scores89-92, no threshold change.",
+    "repetition": "Four unique source bytes, none from immediately preceding NewGhazal_DgxdL. Four-library allocation explicitly requested for this project only.",
+    "lyric_framing": "Actual11initial phone stills plus revised moon/lantern/loop frames inspected. Lantern words moved from lamp collision to middle-left dark gap. No style/grade/font/animation/export change."
+  },
+  "warning_resolutions": {
+    "temperature_jump:S02->S03": "Intentional evening progression between warm sky, blue balcony and practical night lamps; same grade/typography, each subject preserved and readable."
+  }
+}

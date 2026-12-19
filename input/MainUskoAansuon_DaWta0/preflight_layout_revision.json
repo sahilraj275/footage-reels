@@ -1,0 +1,12 @@
+{
+  "reason": "First actual phone composition puts grey caps over bright rain/leafboundary; shift wordcluster into clear lower-left sky above watermark. Fonts/size/colour/grade unchanged.",
+  "original_cap_center": [
+    0.39,
+    0.54
+  ],
+  "revised_cap_center": [
+    0.27,
+    0.65
+  ],
+  "status": "Revised19phoneframes actually inspected; readable lower-left cluster"
+}

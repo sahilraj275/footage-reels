@@ -1,0 +1,35 @@
+"""Persist actual inspected context/crop/motion and composed-phone judgments."""
+from pathlib import Path
+import sys
+P=Path(__file__).resolve().parent;ROOT=P.parents[1];sys.path[:0]=[str(ROOT/'engine'),str(P)]
+from footage.config import read_json,write_json,file_hash,load_profile
+from footage.workflow import FootageWorkflow
+from footage.metadata import library_candidates
+from footage.approved_library import ApprovedFootageLibrary
+from footage.ranking import sequence_check
+from footage.render_handoff import bind_renderer
+import authorized_review
+
+def main():
+ authorized_review.install();profile=load_profile();plan=read_json(P/'shot_plan.json');sources=read_json(P/'selected_sources.json')
+ wf=FootageWorkflow(P,P/'shot_plan.json',profile);state=wf.load();pool=library_candidates();archives=[]
+ observations=[
+ ['Fire shape and sparks change naturally while distant mountain/lake/empty-chair geometry stays coherent across5context and18motion samples.','Still human-height lakeshore framing, open cloud sky, gentle water ripples and a small practical fire; no gloss/drone/timelapse signs in inspected intervals.','Warm fire beside cool water suits sleepless remembrance; the solitary empty chair supports absence without literal acting.','Actual revised first-shot phone samples show dark caps on lifted blue sky, white Allison context and a fixed unobstructed watermark. Fire/horizon remain separate from text.','Three bursts show fluctuating flames/sparks and small lake ripples. Native720 softness preserved honestly; mild source enhancement and standard push only.'],
+ ['Flock wing positions and relative sizes change coherently; warm balcony railing persists at the lower-left while the camera remains stable.','Personal night view with practical warm foreground lighting and naturally dark water/sky; recording device/country unknown.','Moving birds in night accompany the turn from sleeplessness to describing the heart.','Large clear upper dark area supports light caps and fine white handwriting; inspected phone samples keep text above the flock and watermark readable.','Three bursts show independent wingbeats and flowing flock movement, no observed synthetic transitions. Large black area is an intentional night composition, not a missing shot.'],
+ ['Small orange disc, utility wires, garden wall and branches shift together with gentle genuine camera drift in sampled intervals.','Ordinary garden-wall viewpoint at night; leaves/rose stems establish environmental context rather than an isolated synthetic moon background.','Quiet orange moon closes the reflection about tears and the heart; full spoken tail/pauses retained.','Actual composed stills lift wall/leaf detail gently, retain night sky and place light caps/script above the moon, clear of wire/flowers/footer.','Five context/crop pairs and three bursts show restrained handheld reframing. No observed embedded text or anomalous scene jump; provenance remains unknown.']]
+ scores=[(33,23,14,14,7),(29,22,13,14,8),(31,23,13,14,7)]
+ for shot,s,obs,score in zip(plan['shots'],sources,observations,scores):
+  folder=P/'footage/reviews'/shot['id'];ev=read_json(folder/'evidence.json');r=read_json(folder/'review_template.json')
+  r.update(reviewer='Codex actual5context+5crop+18ordered-motion samples per shot and29composed-phone stills',method='vision_agent_frames',inspected_frames=[f['id'] for f in ev['frames']],motion_inspected=True,confidence='medium',authenticity='real_world',checks={k:True for k in r['checks']},scores=dict(zip(profile['weights'],score)),observations=dict(zip(profile['weights'],obs)),notes='Sparse actual-frame attestation, not continuous playback or provenance proof. Current user approved exact3PinterestV3 shots after native720 disclosure and requested enhancement/final. No new scene selection or frame fabrication. Pin/creator/country/licence/device unknown.')
+  write_json(folder/'review.json',r);candidate=next(x for x in pool if x['md5']==s['md5']);candidate.update(path=str(P/'picks'/s['pick']),sha256=s['sha256'],source_provider='Pinterest',country='UNVERIFIED',author='UNVERIFIED',licence='UNVERIFIED')
+  result=authorized_review.evaluate(candidate,shot,profile,ev,r,plan['previous_reel']);assert result['status']=='eligible_for_selection',result
+  write_json(folder/'candidate.json',candidate);write_json(folder/'evaluation.json',result);state['shots'][shot['id']].update(status='APPROVED',selected=result)
+  entry=ApprovedFootageLibrary().add(result,shot,P.name);assert file_hash(entry['path'])==s['sha256'] and file_hash(entry['path'],'md5')==s['md5']
+  archives.append(dict(shot_id=shot['id'],library_path=entry['path'],sha256=s['sha256'],md5=s['md5']))
+ wf.save(state);rows=[state['shots'][s['id']]['selected'] for s in plan['shots']];seq=sequence_check(plan,rows,profile);r=seq['editorial_review_template']
+ r.update(reviewer='Codex actual3source context/crop/motion and29composed-phone still review',checks={k:True for k in r['checks']},notes=dict(atmosphere='User-approved Pinterest sequence: lakeside fire, night birds, orange garden moon. Quiet unpolished night views for shayari.',colour_temperature='Cool lifted blue hour with warm fire moves into dark night and warm orange moon. House moody_cinema unchanged.',emotional_progression='Sleepless remembrance, movement of thoughts, then the heart and tears in a quiet garden.',scene_connections='Exact approvedV3 cuts0/8.8/13.65 retained; full20.876145s audio and natural pauses held. No literal travel continuity claimed.',quality='Native720x1280 disclosed before current enhancement/final approval. Mild spatial denoise/detail and per-shot exposure; no invented resolution detail or synthetic motion. Actual scores91/86/88.',repetition='Three unique archive bytes; none used in immediately precedingKitni. Replacements have no prior recorded collection deliveries. Rejected repeated balcony/gardenlight sources preserved only as previous previews.',lyric_framing='ExistingArchivoBlack78/Allison72 with background-responsive darkcaps on first sky and warm-grey on black night. Full29composed stills inspected with14script-word mask/onset checks and pass-reset. Moon/fire/birds separated from text.'),warning_resolutions={w:'User-approved sequence intentionally moves from blue-hour fire into deep night; shared grade/typography and warm light connect the three observed settings. Exact sequence retained and readable in composed phone checks.' for w in seq['warnings']})
+ write_json(P/'footage/sequence_review.json',r);seq=sequence_check(plan,rows,profile,r);assert not seq['errors'],seq;write_json(P/'footage/reports/sequence.json',seq)
+ write_json(P/'source_library_preservation.json',dict(status='ALL_THREE_MD5_SHA256_VERIFIED',files=archives));bind_renderer(P,plan,ROOT/'engine/render_tujhe_sochen.py')
+ base=read_json(P/'validation_baseline.json');base.update(renderer_sha256=file_hash(ROOT/'engine/render_tujhe_sochen.py'),source_authorization_sha256=file_hash(P/'source_authorization.json'));write_json(P/'validation_baseline.json',base)
+ print('Three actual source reviews, exact archives and sequence review passed.',flush=True)
+if __name__=='__main__':main()

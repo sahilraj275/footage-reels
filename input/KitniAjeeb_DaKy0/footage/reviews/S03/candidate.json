@@ -1,0 +1,31 @@
+{
+  "candidate_id": "md5:a2dae3538211004f448a4af71b52e02d",
+  "source_id": "md5:a2dae3538211004f448a4af71b52e02d",
+  "provider": "library",
+  "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_03.mp4",
+  "md5": "a2dae3538211004f448a4af71b52e02d",
+  "width": 720,
+  "height": 1280,
+  "duration": 10.0,
+  "tags": "Pinterest; street lamps; string lights; night; bunting; trees; warm light",
+  "description": "Warm street lamps and string lights at night",
+  "ai_flag": null,
+  "watermarked": null,
+  "source_url": "",
+  "author": "UNVERIFIED",
+  "licence": "UNVERIFIED",
+  "prior_reels": [
+    "NewGhazal_DgxdL"
+  ],
+  "catalog_status": "candidate",
+  "legacy_search": "Warm street lamps and string lights at night",
+  "sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+  "source_provider": "Pinterest",
+  "country": "UNVERIFIED",
+  "approved_library": true,
+  "quality_score": null,
+  "prior_quality_score": 88,
+  "visual_verification_status": "unverified_for_current_shot",
+  "acceptance_reason": null,
+  "published_use_count": 1
+}

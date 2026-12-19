@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "title": "Small bonfire overlooking distant city lights",
+      "source_in": 0,
+      "gamma": 1.0,
+      "brightness": 24.964669203317897,
+      "contrast": 31.734500043325102,
+      "colourfulness": 28.459015221287082
+    },
+    {
+      "title": "Small bonfire overlooking distant city lights",
+      "source_in": 0,
+      "gamma": 0.8,
+      "brightness": 30.202512712191357,
+      "contrast": 33.20300999489509,
+      "colourfulness": 28.577251548158983
+    },
+    {
+      "title": "Small bonfire overlooking distant city lights",
+      "source_in": 0,
+      "gamma": 0.65,
+      "brightness": 37.747119326292434,
+      "contrast": 34.048921149536866,
+      "colourfulness": 27.916358416215196
+    },
+    {
+      "title": "Night rain seen beneath a balcony roof",
+      "source_in": 1,
+      "gamma": 1.0,
+      "brightness": 26.21548300298997,
+      "contrast": 18.36217316503215,
+      "colourfulness": 16.234387755974765
+    },
+    {
+      "title": "Night rain seen beneath a balcony roof",
+      "source_in": 1,
+      "gamma": 0.8,
+      "brightness": 33.231071583236876,
+      "contrast": 23.01599876678598,
+      "colourfulness": 18.61901845455359
+    },
+    {
+      "title": "Night rain seen beneath a balcony roof",
+      "source_in": 1,
+      "gamma": 0.65,
+      "brightness": 42.147864412133494,
+      "contrast": 27.368640601711334,
+      "colourfulness": 21.367662884653818
+    }
+  ],
+  "scope": "First graded native source frame only; no lyrics/motion/final hook pass claimed. Existing per-shot controls and unchanged house grade."
+}

@@ -1,0 +1,112 @@
+{
+  "project": "JoNaseeb_DfsPC",
+  "current_stage": "COMPLETE_DELIVERED_FOLDER_VERIFIED",
+  "audio": "song.mp3",
+  "duration_container": 20.086667,
+  "expected_frames": 603,
+  "user_authorization": "Yes, build with these three shots",
+  "selection": "shot_selection.json",
+  "renderer": "engine/render_jo_naseeb.py",
+  "source_authorization": "source_authorization.json",
+  "baseline": "validation_baseline.json",
+  "protected": "ExistingArchivoBlack78/Allison72/grade/push/pop/loop/fixedwatermark/fullaudio/sole1080x1920/30/9Mbps2pass",
+  "next": "No pending work. Future sync copies completed package unchanged; no rerender/reselection/repeated cleanup.",
+  "video": "C:\\footage-reels\\output\\JoNaseeb_DfsPC\\JoNaseeb_DfsPC_UPLOAD.mp4",
+  "video_sha256": "cf7c294eb23584a49be5782e465614ef29bc2ca22601646e0541c70140da4d99",
+  "delivery": {
+    "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+    "date": "2026-12-13",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\JoNaseeb_ChangedFate",
+    "drive": "H:\\My Drive\\Footage Reels\\JoNaseeb_ChangedFate",
+    "files": [
+      {
+        "file": "JoNaseeb_ChangedFate_UPLOAD.mp4",
+        "bytes": 23177963,
+        "sha256": "cf7c294eb23584a49be5782e465614ef29bc2ca22601646e0541c70140da4d99"
+      },
+      {
+        "file": "JoNaseeb_cover1_fire.jpg",
+        "bytes": 159642,
+        "sha256": "6d34679656126d8c7e77414efec361e9ef810cb3e7b561804525c772c785a3e3"
+      },
+      {
+        "file": "JoNaseeb_cover2_nightsky.jpg",
+        "bytes": 217187,
+        "sha256": "e2d25380aea7be5cb8164ad7f1a67a53ba4ea8950f580fc44bd39c9f559137f9"
+      },
+      {
+        "file": "Captions/Instagram_Reels.txt",
+        "bytes": 1075,
+        "sha256": "0443c64725558be2f08441a72d0f30f9c4b2c1e156bf6730e93bf3a246f73841"
+      },
+      {
+        "file": "Captions/YouTube_Shorts.txt",
+        "bytes": 1172,
+        "sha256": "93e3f16d010fcbd6448d47fc30f68b1e78cd4fcc3c2315da73ccaec354ca43be"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "cloud_upload_confirmed": false,
+    "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+    "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+  },
+  "shots": [
+    {
+      "shot_id": "S01",
+      "title": "Small bonfire overlooking distant city lights",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\small_bonfire_overlooking_distant_city_lights_82a9dccfdd.mp4",
+      "sha256": "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96",
+      "md5": "3aa6072587156ebe1e80c84ce2a540da",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 20.966667,
+      "start": 0,
+      "end": 4.9,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "Strongest immediate genuine motion: warm flickering fire with ordinary distant city lights; loss of shared conversations.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "APPROVED_FOR_THIS_PROJECT"
+    },
+    {
+      "shot_id": "S02",
+      "title": "Night rain seen beneath a balcony roof",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\night_rain_seen_beneath_a_balcony_roof_da620cac0b.mp4",
+      "sha256": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+      "md5": "a0ede37719851deb22fe755fa163ac0b",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 13.333333,
+      "start": 4.9,
+      "end": 14.04,
+      "source_in": 1.0,
+      "speed": 1,
+      "reason": "Personal sheltered viewpoint for lonely evenings and a hand slipping away. Source-in1 excludes the initial lightning flash near.3s.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "APPROVED_FOR_THIS_PROJECT"
+    },
+    {
+      "shot_id": "S03",
+      "title": "Dark night sky framed by palms and green leaves",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\dark_night_sky_framed_by_palms_and_green_leaves_6cd93e57bf.mp4",
+      "sha256": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+      "md5": "e76ba1d8ad8807beac09125a4cadc3a6",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 10.2,
+      "start": 14.04,
+      "end": 20.086667,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "A still dark sky and gentle real leaf/camera movement let the final changed-fate lines settle in clear lyric space.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "APPROVED_FOR_THIS_PROJECT"
+    }
+  ]
+}

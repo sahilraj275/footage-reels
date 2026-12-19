@@ -1,0 +1,69 @@
+{
+    "method":  "SendToRecycleBin",
+    "files":  [
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\03f6d518b6c068d2175e53439229cf67_720w.mp4",
+                      "sha256":  "0a972fe74c0e8bf573c713865eba1a04f5abd7d6ccee78b4a5740c9fe61f7e44",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\string_lights_above_a_courtyard_at_dusk_0a972fe74c.mp4",
+                      "bytes":  1150702
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\05aa3f830f468db34d838d0dfd6d002e.mp4",
+                      "sha256":  "91246b4e426ffd2c85c8d432fd173c7509d38302e4e7aec949666575559609aa",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\hanging_branches_through_an_open_window_at_blue_hour_91246b4e42.mp4",
+                      "bytes":  2009584
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\819a7c1eb8ccb735b5b04b4e8dfa5aed.mp4",
+                      "sha256":  "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\user_selected_pinterest_819a7c1e_pending_scene_review_84d3e248f2.mp4",
+                      "bytes":  2465510
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\be9d73913f61273645865a8801798c74_720w.mp4",
+                      "sha256":  "6862fdc149104f7c8a602914a06919c5b91c1a55f96ad3100b8ef7fc3e8ff13c",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\small_crescent_through_leaf_silhouettes_in_purple_dusk_6862fdc149.mp4",
+                      "bytes":  974193
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\bfed1f1f2c10b094b2d9021151c94aa0_720w.mp4",
+                      "sha256":  "dc9d07da9242e913cba22847718df88124232fef745d17d528a89aa9d1efb1ef",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\traffic_along_a_divided_road_beneath_cloudy_skies_dc9d07da92.mp4",
+                      "bytes":  3156111
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\cd7661a069b84ec9ae83d4b11207274b.mp4",
+                      "sha256":  "8e90ef58f38edfbecfb71694769c10b1604f1faa83802d150b043f69da3d6c3d",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\quiet_night_road_beneath_an_overpass_with_trucks_8e90ef58f3.mp4",
+                      "bytes":  985723
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\d2a2485c13abf8d9bc5991552d54f862.mp4",
+                      "sha256":  "eca2a55889a482a0f75bcb98a48cf4c1fffd15f3e10350988400710b7b9bd9aa",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\moon_above_trees_and_a_tiled_roof_eca2a55889.mp4",
+                      "bytes":  740339
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\dd4d34fb6fe5066f3d7c176ac0462ef0.mp4",
+                      "sha256":  "bd257851d8637ee7f529e149cbe78951918ebedd068fcba5a374b2b3037efdd8",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\passenger_view_of_roadside_trees_under_a_dusk_sky_bd257851d8.mp4",
+                      "bytes":  1800169
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\f514a96560dec4599f86f5d2febb54c5_720w.mp4",
+                      "sha256":  "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\rain_falling_beside_a_warmly_lit_tree_at_night_67acccec47.mp4",
+                      "bytes":  4967885
+                  }
+              ],
+    "bin_emptied":  false
+}

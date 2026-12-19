@@ -1,0 +1,78 @@
+{
+  "status": "PREVIEW_ONLY_AWAITING_USER",
+  "audio": {
+    "path": "C:\\Users\\shahi\\Downloads\\DgIvBUWz6xk.mp3",
+    "sha256": "2399967f04e897cfc39941d4b11edca69f924d107b625baa44695071c30250bb",
+    "duration": 20.876145
+  },
+  "shots": [
+    {
+      "id": "12518558",
+      "path": "C:\\footage-reels\\library\\night_road_city\\night_road_city_mumbai-night-rain-street_pexels12518558.mp4",
+      "sha256": "11c0474eccd4263e29823da3a71dd7cf2d315b643e06b9df72cf2fbc54685837",
+      "native": [
+        1080,
+        1920
+      ],
+      "orientation": "portrait",
+      "reel_start": 0.0,
+      "reel_end": 8.8,
+      "source_in": 0.3,
+      "speed": 1,
+      "title": "Mumbai night rain",
+      "country": {
+        "country": "India; Mumbai tag reported in saved source-page snippet",
+        "evidence": "input/MohabbatKiRaahon/shortlist.md; Mumbai tag snippet only; exact city remains provisional",
+        "url": "https://www.pexels.com/video/12518558/"
+      },
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "id": "40316687",
+      "path": "C:\\footage-reels\\library\\night_road_city\\night_road_city_nighttime-rain-on-bustling-city-streets_pexels40316687.mp4",
+      "sha256": "5c5cb4a9cd548bae39dc25a4e6cb5e04d5b4ad1e1b6638c4b35ee9d7c1fa8951",
+      "native": [
+        1080,
+        1920
+      ],
+      "orientation": "portrait",
+      "reel_start": 8.8,
+      "reel_end": 13.65,
+      "source_in": 0.2,
+      "speed": 1,
+      "title": "Kerala rain street",
+      "country": {
+        "country": "India",
+        "evidence": "input/JabChaliSardHawa/shotlist.json: source-page India Rain and Kerala Rain tags",
+        "url": "https://www.pexels.com/video/nighttime-rain-on-bustling-city-streets-40316687/"
+      },
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "id": "35010963",
+      "path": "C:\\footage-reels\\library\\night_road_city\\night_road_city_quiet-night-street-with-soft-lamplight_pexels35010963.mp4",
+      "sha256": "027d4841a587ad628fba6b16b6a65f448bf2bdc3414969848d43025eabd5a4ba",
+      "native": [
+        1080,
+        1920
+      ],
+      "orientation": "portrait",
+      "reel_start": 13.65,
+      "reel_end": 20.876145,
+      "source_in": 0.3,
+      "speed": 1,
+      "title": "Quiet warm-lit street",
+      "country": {
+        "country": "India; exact city unresolved",
+        "evidence": "input/JabChaliSardHawa/shotlist.json: Mumbai Night tag; Bangalore preview filename; both India",
+        "url": "https://www.pexels.com/video/quiet-night-street-with-soft-lamplight-35010963/"
+      },
+      "status": "PROPOSED_NOT_APPROVED"
+    }
+  ],
+  "source_mix": "3 library positions, within global maximum3",
+  "previous_reel": "KitniAjeeb_DaKy0; no repeated selected sources",
+  "text": "Illustrative phrase placement using existing ArchivoBlack/Allison; exact wording/onsets remain draft",
+  "opening_comparison": "Actual source frames: Mumbai rain provides immediately visible falling water and darker left space; Kerala rain has brighter buildings/signs and camera swing; lamp is calmer with less immediate movement. Cafe rejected for daylight. No production quality pass claimed.",
+  "preview": "Motion video is ungraded source-only, full audio, 540x960/15fps review proxy. Composed stills show existing moody_cinema grade and sample text. Not a production render or source approval."
+}

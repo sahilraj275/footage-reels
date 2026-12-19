@@ -1,0 +1,9 @@
+Kisi ko nafrat hai mujh se
+Koi pyar kar baitha hai
+Kisi ko yaqeen nahin mujh pe
+Koi aitbaar kar baitha hai
+Kitni ajeeb hai na yeh duniya
+Koi milna nahin chahta
+Aur koi intezaar kar baitha hai
+
+Roman display text cross-checked against dual localASR. Chahta/baitha follow clear Urdu ASR, correcting Hindi jata/beta errors. Poet, performer and recording version unverified.

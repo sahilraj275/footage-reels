@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "authorization": "ok good enhance them and make the final video",
+  "source_preserved": true,
+  "source_in_speed_order": "Exact approvedV3 unchanged",
+  "spatial_denoise": "hqdn3d0.8:0.8:0:0; no temporal smoothing",
+  "upscale": "Lanczos720to1080",
+  "detail": "unsharp5:5:0.20:5:5:0.0 mild",
+  "per_shot_gamma": [
+    0.85,
+    0.9,
+    0.78
+  ],
+  "per_shot_saturation": {
+    "S01": 1.15
+  },
+  "protected": "Existing moody_cinema unchanged; ArchivoBlack/Allison/fonts/sizes/push.07/pop/loop/watermark/full audio/direct9Mbps2pass export retained."
+}

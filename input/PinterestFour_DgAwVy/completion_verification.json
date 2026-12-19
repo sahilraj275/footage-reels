@@ -1,0 +1,126 @@
+{
+  "status": "COMPLETE",
+  "date": "2026-12-13",
+  "video": "C:\\footage-reels\\output\\PinterestFour_DgAwVy\\PinterestFour_DgAwVy_UPLOAD.mp4",
+  "video_sha256": "40223bc9260f328ff840f36cc6f71863b31beaede1895868df6cf3c02c108084",
+  "bytes": 21264564,
+  "frames": 557,
+  "technical_checks": 15,
+  "audio": {
+    "source_samples_48k": 890600,
+    "output_samples_48k": 890600,
+    "delay_samples": 0,
+    "correlation": 0.9999912582734466,
+    "gain_db": -0.00545410839915825
+  },
+  "manual_review": "48encodedphone+24motion+7hook+2covers actualvisionPASS",
+  "hook_output": "PinterestFour_DgAwVy_UPLOAD\n  frame0: brightness 50, contrast 32, colourfulness 26\n  motion: first 1 s 5.1%  |  first 3 s 5.2%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\PinterestFour_DgAwVy\\qa_upload\\PinterestFour_DgAwVy_UPLOAD_hook.jpg\n",
+  "delivery": {
+    "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+    "date": "2026-12-13",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\YaadeinPagal_LonelyNights",
+    "drive": "H:\\My Drive\\Footage Reels\\YaadeinPagal_LonelyNights",
+    "files": [
+      {
+        "file": "YaadeinPagal_LonelyNights_UPLOAD.mp4",
+        "bytes": 21264564,
+        "sha256": "40223bc9260f328ff840f36cc6f71863b31beaede1895868df6cf3c02c108084"
+      },
+      {
+        "file": "Yaadein_cover1_rain.jpg",
+        "bytes": 294457,
+        "sha256": "96a52f38268e19a2135e249c3fdae6f30aff2388e2c327ceca8799faa79083da"
+      },
+      {
+        "file": "Yaadein_cover2_moonlight.jpg",
+        "bytes": 121306,
+        "sha256": "b45814020f3b78c6f09ce19b8c49e66a49ea03ab9a9c003655d3475185f5b61b"
+      },
+      {
+        "file": "Captions/Instagram_Reels.txt",
+        "bytes": 1144,
+        "sha256": "ebbcd17bf714abf30872418379a3e4554dd14e7c1d94a5502e6705708646a525"
+      },
+      {
+        "file": "Captions/YouTube_Shorts.txt",
+        "bytes": 1203,
+        "sha256": "5c57ba3f4a444f0cb02759f09281dd6d58d8e2a9d427a5395d86fc6b9202452c"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "cloud_upload_confirmed": false,
+    "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+    "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+  },
+  "verified_delivery_paths": [
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\YaadeinPagal_LonelyNights\\YaadeinPagal_LonelyNights_UPLOAD.mp4",
+    "H:\\My Drive\\Footage Reels\\YaadeinPagal_LonelyNights\\YaadeinPagal_LonelyNights_UPLOAD.mp4",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\YaadeinPagal_LonelyNights\\Yaadein_cover1_rain.jpg",
+    "H:\\My Drive\\Footage Reels\\YaadeinPagal_LonelyNights\\Yaadein_cover1_rain.jpg",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\YaadeinPagal_LonelyNights\\Yaadein_cover2_moonlight.jpg",
+    "H:\\My Drive\\Footage Reels\\YaadeinPagal_LonelyNights\\Yaadein_cover2_moonlight.jpg",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\YaadeinPagal_LonelyNights\\Captions\\Instagram_Reels.txt",
+    "H:\\My Drive\\Footage Reels\\YaadeinPagal_LonelyNights\\Captions\\Instagram_Reels.txt",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\YaadeinPagal_LonelyNights\\Captions\\YouTube_Shorts.txt",
+    "H:\\My Drive\\Footage Reels\\YaadeinPagal_LonelyNights\\Captions\\YouTube_Shorts.txt"
+  ],
+  "library": {
+    "old_catalog_paths_sizes_mtimes_md5_preserved": 322,
+    "catalog_entries": 322,
+    "selected_sources_md5_sha256_verified": [
+      {
+        "shot_id": "S01",
+        "library_path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_808850421423e41bf9d632db316cb2f6_34f28becbd.mp4",
+        "sha256": "34f28becbd1b037e60cebdad6c45b90ccf1c08ad21577a5f838326a69194b3d5",
+        "md5": "808850421423e41bf9d632db316cb2f6"
+      },
+      {
+        "shot_id": "S02",
+        "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_f4bd9c378ff8ee0be93e1e840facc12b_537e8e7e24.mp4",
+        "sha256": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+        "md5": "f4bd9c378ff8ee0be93e1e840facc12b"
+      },
+      {
+        "shot_id": "S03",
+        "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_2e1d6c614cde9447b08049a865864b0c_b28d1e4cdb.mp4",
+        "sha256": "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+        "md5": "2e1d6c614cde9447b08049a865864b0c"
+      },
+      {
+        "shot_id": "S04",
+        "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_7ac8f938f831b451a04c2cb9612c0938_aef8647ae1.mp4",
+        "sha256": "aef8647ae146b8b76ae5fc6210e54856a76303194c71cdddaf7bda01c6ff8e76",
+        "md5": "7ac8f938f831b451a04c2cb9612c0938"
+      }
+    ],
+    "delivery_files_verified": 5
+  },
+  "pinterest_collection_count": 62,
+  "cleanup": {
+    "method": "SendToRecycleBin",
+    "files": [
+      {
+        "archive": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\song.mp3",
+        "path": "C:\\Users\\shahi\\Downloads\\islamabad-rainy-nightthese-word-islamabadbeauty--DgAwVyORc6r.mp3",
+        "sha256": "f98e059f624daab69f7ce8651807aaed0adaad3cc89a048aee35200c979ae2aa",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\PinterestFour_DgAwVy\\upload_2pass-0.log",
+        "sha256": "4acab652e18a14690f66796bedf1c29fa3a8f7620d2ea7c0358ef38f9a96efb7",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\PinterestFour_DgAwVy\\upload_2pass-0.log.mbtree",
+        "sha256": "173a52c88368a03a6309ca65c2c09c34fa4c73c0fcc36296b44616601c37803e",
+        "status": "RECYCLED"
+      }
+    ],
+    "bin_emptied": false
+  },
+  "cloud_upload_confirmed": false,
+  "shared_validation": "passed:0errors",
+  "next": "No pendingrender/sync/library/cleanup. Future requestedresync copies completedpackage unchanged."
+}

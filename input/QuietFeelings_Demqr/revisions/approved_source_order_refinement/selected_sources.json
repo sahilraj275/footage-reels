@@ -1,0 +1,132 @@
+[
+  {
+    "sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+    "md5": "951355ed55e5fd25851a9b79cfce08c4",
+    "title": "Night rain beside illuminated green leaves",
+    "file": "clips/user_selected_pinterest_819a7c1e_pending_scene_review_84d3e248f2.mp4",
+    "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\user_selected_pinterest_819a7c1e_pending_scene_review_84d3e248f2.mp4",
+    "source_id": "md5:951355ed55e5fd25851a9b79cfce08c4",
+    "native_size": "720x1280",
+    "duration": 9.533333,
+    "orientation": "portrait",
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "night",
+      "rain",
+      "green leaves",
+      "practical light",
+      "dark lyric space",
+      "user-selected"
+    ],
+    "download_origins": [
+      "C:\\Users\\shahi\\Downloads\\819a7c1eb8ccb735b5b04b4e8dfa5aed.mp4"
+    ],
+    "selection_cautions": [
+      "Native720x1280; production upscale requires project-specific authorization.",
+      "9.533333s video shorter than11.263s audio; timing decision pending.",
+      "Country, creator, pin URL, licence and recording device unverified.",
+      "13sampled source frames inspected; full production motion/phone review pending."
+    ],
+    "review_status": "ARCHIVED_UNREVIEWED",
+    "approved_in": [],
+    "usage_history": [],
+    "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted.",
+    "shot_id": "S01",
+    "pick": "library_01.mp4",
+    "in_point": 0,
+    "speed": 1.0,
+    "reel_start": 0,
+    "reel_end": 3.98
+  },
+  {
+    "sha256": "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5",
+    "md5": "7d0a0f92823366726f97e257542d65c3",
+    "title": "Warm lights over flowering vines and a bicycle",
+    "file": "clips/warm_lights_over_flowering_vines_and_a_bicycle_9650d7fa05.mp4",
+    "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\warm_lights_over_flowering_vines_and_a_bicycle_9650d7fa05.mp4",
+    "source_id": "md5:7d0a0f92823366726f97e257542d65c3",
+    "native_size": "720x1280",
+    "duration": 11.6,
+    "orientation": "portrait",
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "flowers",
+      "warm lights",
+      "bicycle",
+      "night"
+    ],
+    "download_origins": [
+      "C:\\Users\\shahi\\Downloads\\3654484c8d69ba5c7b7c7b2498212be0_720w.mp4"
+    ],
+    "selection_cautions": [
+      "Archive only: one actual context frame inspected for descriptive naming; full motion and production review pending.",
+      "Native dimensions recorded; no upscale or source quality exception granted.",
+      "Pin URL, creator, country, licence and capture device unverified.",
+      "Byte uniqueness does not establish a new scene; compare existing shots before production use."
+    ],
+    "review_status": "ARCHIVED_UNREVIEWED",
+    "approved_in": [],
+    "usage_history": [],
+    "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted.",
+    "shot_id": "S02",
+    "pick": "library_02.mp4",
+    "in_point": 0,
+    "speed": 1.0,
+    "reel_start": 3.98,
+    "reel_end": 7.94
+  },
+  {
+    "sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+    "md5": "39d48cf17f1267b737e94808a44a4f88",
+    "title": "Pale flowers beside a house against the night sky",
+    "file": "clips/pale_flowers_beside_a_house_against_the_night_sky_a29988efcb.mp4",
+    "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\pale_flowers_beside_a_house_against_the_night_sky_a29988efcb.mp4",
+    "source_id": "md5:39d48cf17f1267b737e94808a44a4f88",
+    "native_size": "720x1280",
+    "duration": 10.933008,
+    "orientation": "portrait",
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "flowers",
+      "house",
+      "night"
+    ],
+    "download_origins": [
+      "C:\\Users\\shahi\\Downloads\\6bfaf0b4fe2ed1ef3a1ba7b29ff418a4_720w.mp4"
+    ],
+    "selection_cautions": [
+      "Archive only: one actual context frame inspected for descriptive naming; full motion and production review pending.",
+      "Native dimensions recorded; no upscale or source quality exception granted.",
+      "Pin URL, creator, country, licence and capture device unverified.",
+      "Byte uniqueness does not establish a new scene; compare existing shots before production use."
+    ],
+    "review_status": "ARCHIVED_UNREVIEWED",
+    "approved_in": [],
+    "usage_history": [],
+    "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted.",
+    "shot_id": "S03",
+    "pick": "library_03.mp4",
+    "in_point": 0,
+    "speed": 1.0,
+    "reel_start": 7.94,
+    "reel_end": 15.256916
+  }
+]

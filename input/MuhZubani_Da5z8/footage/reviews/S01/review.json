@@ -1,0 +1,51 @@
+{
+  "evidence_id": "ba932166542a2e10324efd0cdda3632f925c524157a479f610dd3d305dde06e8",
+  "clip_sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+  "shot_fingerprint": "20ebf56b88e361720fdc5492f708dd5a4c424bc5cd70c00db6e9b70fb40db5d1",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and36composedphoneframes for four-shot revision",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Rain streaks change independently around stable branches, flowers and pavement; cars move continuously with plausible headlight and wet-road reflections. No object discontinuity in sampled interval; provenance unknown.",
+    "reference_similarity": "Everyday street seen by a person standing beneath leafy flowering trees, imperfect real low-light exposure and practical lamp.",
+    "emotional_relevance": "Rain and warm light frame the opening promise of devotion with restrained longing.",
+    "composition": "Full portrait retains flowering canopy, road and open dark sky. Text at.37 occupies the sky away from the upper-left lamp and lower vehicle reflections; fixed watermark retained.",
+    "framing_motion": "Changing rain and genuine camera drift, with moving cars later in the interval. Native720softness explicitly approved; no added shake or speed change."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "sha256": "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5",
+    "md5": "193d6b1dbb5986beba1c34a82ba3d4aa",
+    "title": "Birds and crimson sunset over water",
+    "file": "clips/birds_and_crimson_sunset_over_water_55affdb3a3.mp4",
+    "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\birds_and_crimson_sunset_over_water_55affdb3a3.mp4",
+    "source_id": "md5:193d6b1dbb5986beba1c34a82ba3d4aa",
+    "native_size": "720x1280",
+    "duration": 23.066667,
+    "orientation": "portrait",
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "birds",
+      "sunset",
+      "red clouds",
+      "water",
+      "romantic",
+      "open sky"
+    ],
+    "download_origins": [
+      "C:\\Users\\shahi\\Downloads\\df5a8b931f544eb9c99591fc0d6d6410_720w.mp4"
+    ],
+    "selection_cautions": [
+      "Full motion/authenticity, lyric-space and interval review pending",
+      "Native resolution below usual1080pminimum; no production exception granted",
+      "Changing sky/exposure across samples; inspect actual motion and time compression"
+    ],
+    "review_status": "ARCHIVED_UNREVIEWED",
+    "approved_in": [],
+    "usage_history": [],
+    "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted.",
+    "shot_id": "S01",
+    "pick": "library_01.mp4",
+    "in_point": 0.1,
+    "reel_start": 0,
+    "reel_end": 3.4
+  },
+  {
+    "sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+    "md5": "1524d0d690d1c7619e1fee971b32bd9a",
+    "title": "Birds on a roof beneath hazy hills",
+    "file": "clips/birds_on_a_roof_beneath_hazy_hills_7ad48a2307.mp4",
+    "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\birds_on_a_roof_beneath_hazy_hills_7ad48a2307.mp4",
+    "source_id": "md5:1524d0d690d1c7619e1fee971b32bd9a",
+    "native_size": "720x1280",
+    "duration": 8.395833,
+    "orientation": "portrait",
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "rooftop",
+      "birds",
+      "hills",
+      "golden hour",
+      "warm",
+      "nostalgic"
+    ],
+    "download_origins": [
+      "C:\\Users\\shahi\\Downloads\\14b3b73b1483df50a06827f32b2df151_720w.mp4"
+    ],
+    "selection_cautions": [
+      "Full motion/authenticity, lyric-space and interval review pending",
+      "Native resolution below usual1080pminimum; no production exception granted"
+    ],
+    "review_status": "ARCHIVED_UNREVIEWED",
+    "approved_in": [],
+    "usage_history": [],
+    "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted.",
+    "shot_id": "S02",
+    "pick": "library_02.mp4",
+    "in_point": 0.1,
+    "reel_start": 3.4,
+    "reel_end": 7.8
+  },
+  {
+    "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+    "md5": "7a2595c8f532a327edcf41aafd34e35e",
+    "title": "Moon beside glass balcony",
+    "file": "clips/moon_beside_glass_balcony_b6f3569224.mp4",
+    "archived_path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_b6f35692242c091f8276_b6f3569224.mp4",
+    "source_id": "user_supplied:b6f35692242c091f8276",
+    "native_size": "720x1280",
+    "duration": 7.533008,
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download; pin URL unverified unless supplied",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "moon",
+      "balcony",
+      "glass",
+      "leaf silhouettes",
+      "blue hour",
+      "night",
+      "romantic",
+      "nostalgic",
+      "quiet",
+      "upper sky lyric space"
+    ],
+    "approved_in": [
+      {
+        "project": "NewSong_ThreeClips_DfHl9",
+        "shot_id": "S01",
+        "shot_fingerprint": "60284719125907636e64f82283d114edc9a050b00f21c82fc7e2a735e2bb6e63",
+        "score": 89
+      }
+    ],
+    "usage_history": [
+      {
+        "project": "NewSong_ThreeClips_DfHl9",
+        "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
+      }
+    ],
+    "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific.",
+    "review_status": "REVIEWED_FOR_RECORDED_SHOT",
+    "shot_id": "S03",
+    "pick": "library_03.mp4",
+    "in_point": 0.1,
+    "reel_start": 7.8,
+    "reel_end": 13.1
+  },
+  {
+    "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+    "md5": "66b2618d2d2616f383caa8b4e80ef1d5",
+    "title": "Canopy lanterns beside green trees",
+    "file": "clips/canopy_lanterns_beside_green_trees_84fcf4ba0c.mp4",
+    "archived_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_84fcf4ba0c8a2703b8be_84fcf4ba0c.mp4",
+    "source_id": "user_supplied:84fcf4ba0c8a2703b8be",
+    "native_size": "720x1280",
+    "duration": 9.166667,
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download; pin URL unverified unless supplied",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "night",
+      "hanging lanterns",
+      "canopy",
+      "green trees",
+      "warm light",
+      "romantic",
+      "nostalgic",
+      "quiet",
+      "lyric space"
+    ],
+    "approved_in": [
+      {
+        "project": "MulaqaatHoNaHo_DfMNd",
+        "shot_id": "S01",
+        "shot_fingerprint": "0d3c67ff03fd870de85117463eb3bad5f36538cb218f28f2d931f361f610087d",
+        "score": 91
+      }
+    ],
+    "usage_history": [
+      {
+        "project": "MulaqaatHoNaHo_DfMNd",
+        "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
+      }
+    ],
+    "reuse_status": "Candidate for a fitting future reel; fresh interval/motion/lyric review required. Prior resolution and hook exceptions are project-specific.",
+    "review_status": "REVIEWED_FOR_RECORDED_SHOT",
+    "shot_id": "S04",
+    "pick": "library_04.mp4",
+    "in_point": 0.1,
+    "reel_start": 13.1,
+    "reel_end": 16.139274
+  }
+]

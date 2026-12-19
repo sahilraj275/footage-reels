@@ -1,0 +1,51 @@
+{
+  "evidence_id": "2a5856081931271c8807513e93b2bcd0949b50726981720999932604b6f03751",
+  "clip_sha256": "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9",
+  "shot_fingerprint": "e2a49ba9a4e1cb22e042ba7eb3390dcc9e3fb9f6b270f98dddb01bc208b4c765",
+  "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Palms, wires, roof corner, overcast clouds and moving birds retain coherent shapes across samples.",
+    "reference_similarity": "Ordinary roof-side upward viewpoint with foreground palms and utility wires.",
+    "emotional_relevance": "Wind and cold grey light support recollection in Maine tujhe yaad kiya.",
+    "composition": "Upper sky provides lyric room above palm silhouettes; native full portrait crop preserved.",
+    "framing_motion": "Birds and foliage move gently; no time compression apparent in ordered samples;720detail."
+  },
+  "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+}

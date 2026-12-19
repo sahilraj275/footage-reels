@@ -1,0 +1,23 @@
+{
+  "preview_approval": "ok good enhance them and make the final video",
+  "selected": {
+    "compared": [
+      "Bonfire beside a lake at blue hour",
+      "Night birds above a warm-lit balcony",
+      "Orange moon above a garden wall",
+      "Rain on a car window by roadside trees"
+    ],
+    "selected": "Bonfire beside a lake at blue hour",
+    "source_interval": [
+      0.3,
+      9.1
+    ],
+    "reason": "Actual3context samples of4candidates inspected; priorv2firstsecond comparison retained for bonfire/nightbirds only. Bonfire has visible changing flames, lake ripples, distant mountains and wide uncluttered blue-hour sky. Replacements chosen after actual context inspection and collection delivery-history audit. Night birds have visible flock movement over a warm-lit balcony; orange moon is a calm garden-wall closer. Both have zero recorded collection delivery uses. Dark car-window candidate not selected. Preserve original bonfire opener."
+  },
+  "unchanged_interval": [
+    0.3,
+    9.1
+  ],
+  "evidence": "C:\\footage-reels\\reports\\shayari_audio_advice_20261212\\pinterest_v2\\opening_motion_comparison.jpg",
+  "notes": "User kept exactbonfire opener across replacements; retain exactinterval. Actual composed/encoded hook remains mandatory; no threshold waiver."
+}

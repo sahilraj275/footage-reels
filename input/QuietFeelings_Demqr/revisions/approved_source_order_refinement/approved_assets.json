@@ -1,0 +1,15 @@
+{
+  "files": {
+    "song.mp3": "ac6f0636f5e65aa7b73d0b61895547e50be30879029689cb1409890ef6d3ae54",
+    "lyrics_layout.json": "e8304fdeb439f2914732d85885c8758b8f6f3a9a2b0110bda0c810e758c869b1",
+    "typography_override.json": "d7b0521e31098b283f1fe18071e6008ce178621894c584e469efcc451e5efac9",
+    "composition.json": "b0e4dfabd52498143a3c2b67bf982f18aa994af575bc7f27517c00800e213b3f",
+    "picks\\library_01.mp4": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+    "picks\\library_02.mp4": "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5",
+    "picks\\library_03.mp4": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+    "fonts\\Allison-Regular.ttf": "990750bc970472808cef2fceaed3424c922e781aee99e57907a68a9932d3a066",
+    "fonts\\ArchivoBlack-Regular.ttf": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "fonts\\times.ttf": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804"
+  },
+  "stage": "Current project exposure/framing revision; exact approved source bytes/style retained"
+}

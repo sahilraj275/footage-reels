@@ -1,0 +1,235 @@
+{
+  "candidate_id": "md5:a0ede37719851deb22fe755fa163ac0b",
+  "source_id": "md5:a0ede37719851deb22fe755fa163ac0b",
+  "shot_id": "S02",
+  "shot_fingerprint": "c3993131573cd6d1e35adc717d9c671bdaa25f80843af2bbfce5f6f88efcfb93",
+  "candidate": {
+    "candidate_id": "md5:a0ede37719851deb22fe755fa163ac0b",
+    "source_id": "md5:a0ede37719851deb22fe755fa163ac0b",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\picks\\library_02.mp4",
+    "md5": "a0ede37719851deb22fe755fa163ac0b",
+    "width": 720,
+    "height": 1280,
+    "duration": 13.3,
+    "tags": "Pinterest; rain; balcony; trees; night",
+    "description": "Night rain seen beneath a balcony roof",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Night rain seen beneath a balcony roof",
+    "sha256": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "balcony",
+      "beneath",
+      "night",
+      "rain",
+      "roof",
+      "trees"
+    ],
+    "personal_context": [
+      "balcony",
+      "roof"
+    ],
+    "retrieval_priority": 28.667,
+    "visual_score": null
+  },
+  "score": 89,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\picks\\library_02.mp4",
+    "clip_sha256": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+    "shot_id": "S02",
+    "shot_fingerprint": "c3993131573cd6d1e35adc717d9c671bdaa25f80843af2bbfce5f6f88efcfb93",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 13.333333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 1.0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 9.14,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\00_context.jpg",
+        "sha256": "076ada6d9452daf59ee6c0264850800a9154f4758f01bec789f7190d9cd54861",
+        "time": 1.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\00_crop.jpg",
+        "sha256": "076ada6d9452daf59ee6c0264850800a9154f4758f01bec789f7190d9cd54861",
+        "time": 1.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\01_context.jpg",
+        "sha256": "55f2c2f2c27bbe42a3c154ee8e627723200bbe909390ead7d2a49ce81a90b21d",
+        "time": 3.3025
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\01_crop.jpg",
+        "sha256": "55f2c2f2c27bbe42a3c154ee8e627723200bbe909390ead7d2a49ce81a90b21d",
+        "time": 3.3025
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\02_context.jpg",
+        "sha256": "c1ec9a6f6b24596ee8536d4cf30cf714aa20716632e0306971f44c29942e7d3b",
+        "time": 5.565
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\02_crop.jpg",
+        "sha256": "c1ec9a6f6b24596ee8536d4cf30cf714aa20716632e0306971f44c29942e7d3b",
+        "time": 5.565
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\03_context.jpg",
+        "sha256": "1d5e9a9595e5709be717f0f28804e845516ce0ed7e6926b476792c2f0d7c2d70",
+        "time": 7.8275
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\03_crop.jpg",
+        "sha256": "1d5e9a9595e5709be717f0f28804e845516ce0ed7e6926b476792c2f0d7c2d70",
+        "time": 7.8275
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\04_context.jpg",
+        "sha256": "cd0f08cd5a127085bdad444672d584d0a9ebceb15633c4ff941997b00e9f776c",
+        "time": 10.09
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\04_crop.jpg",
+        "sha256": "cd0f08cd5a127085bdad444672d584d0a9ebceb15633c4ff941997b00e9f776c",
+        "time": 10.09
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\motion.jpg",
+      "sha256": "22d8fcaf586a549cf8d30de2184c016027b4d33d3578e207a7e9cae6c006d331",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S02\\frames.jpg",
+      "sha256": "88efc75768d2287732177cf12e2ffb4f4d45ff4bdd65e8c428f4f086561940b5"
+    },
+    "statistics": {
+      "luminance": 0.0823,
+      "temperature": -0.0381,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0204,
+      "lyric_edge_density": 0.0142,
+      "sampled_motion_difference": 0.0057
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "3d06f04f0e303d53a6ab076489870d0ac72bc7fc71220659ba099eed279a1ccc"
+  },
+  "review": {
+    "evidence_id": "3d06f04f0e303d53a6ab076489870d0ac72bc7fc71220659ba099eed279a1ccc",
+    "clip_sha256": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+    "shot_fingerprint": "c3993131573cd6d1e35adc717d9c671bdaa25f80843af2bbfce5f6f88efcfb93",
+    "reviewer": "Codex actual5context+5crop+18orderedmotion per source and45composedphoneframes plus nativeintervaledgeaudits",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 7
+    },
+    "observations": {
+      "authenticity": "Roof, column, irregular tree branches and practical light remain coherent while rain streaks vary independently. Original blue lighting flashes appear within source interval; no geometry discontinuity observed.",
+      "reference_similarity": "Ordinary sheltered balcony/roof viewpoint, practical light and imperfect low-light exposure match the personal benchmark.",
+      "emotional_relevance": "Rain seen from shelter supports lonely evenings and the line about a hand slipping away.",
+      "composition": "Text band at.44 lies in clear sky away from roof and lower trees. Text remains readable during original blue flash around reel7.2-8.4s in actualphone samples. Native top/bottom interval audits found no embedded source mark.",
+      "framing_motion": "Continuous genuine rain and gentle camera drift through selectedsource1-10.14s. Initial.3sflash excluded; lateroriginalflash retained without added lighting. Exact720approved."
+    },
+    "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. User Yes build with these three shots explicitly approves shown exactthree720sources/upscale. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\source_authorization.json",
+    "sha256": "93b578e8e5e912fdc10802c4ea4a9e6f306a106832d2b8c09846aa964094ddb5",
+    "scope": "Native720resolution; exact3Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Yes, build with these three shots"
+  }
+}

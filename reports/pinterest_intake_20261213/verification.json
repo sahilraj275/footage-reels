@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "moved": 10,
+  "added": 10,
+  "collection_count": 72,
+  "all_collection_dual_hash_verified": true,
+  "unrelated_downloads_preserved": 1043,
+  "prior_library_state_preserved": true,
+  "originals_recycled": true,
+  "recycle_bin_emptied": false
+}

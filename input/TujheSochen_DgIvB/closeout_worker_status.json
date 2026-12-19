@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE",
+  "verification": {
+    "status": "DELIVERED_LIBRARY_PRESERVED_SCOPED_CLEANUP_COMPLETE",
+    "video_sha256": "6d0592ef4f964db8edfd17cd79f307527f884bb877bb6907f91f94e88236f1ed",
+    "files_verified": 5,
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TujheSochen_SleeplessNights",
+    "drive": "H:\\My Drive\\Footage Reels\\TujheSochen_SleeplessNights",
+    "cloud_upload_confirmed": false,
+    "library_catalog_entries": 295,
+    "old_paths_preserved": 295,
+    "pinterest_clips": 35,
+    "recycled_files": 3,
+    "all_three_archives_md5_sha256_verified": true
+  },
+  "shared_documents_updated": true
+}

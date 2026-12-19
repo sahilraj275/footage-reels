@@ -1,0 +1,51 @@
+{
+  "evidence_id": "e53c5faa8c9bebeef3aa161ba0128ba3154cd18bd8f3c0fe2ee0c7509506d2cb",
+  "clip_sha256": "66cee142001baba3ab3ed1477f44d395f2a278a62cfe91b423fd1f4577aa632d",
+  "shot_fingerprint": "36f206afbabc30029b674b4fd1fc58d69ed08844224eab176988777e2a638380",
+  "reviewer": "Codex actual5context+5crop+18ordered motion and composed word-onset phone review",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 15,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Small crescent, ordinary wires, poles, roof plants and terrace lamp remain coherent as the camera gently reframes.",
+    "reference_similarity": "Ground/rooftop personal viewpoint with everyday utility wires, natural dusk and imperfect framing.",
+    "emotional_relevance": "Quiet rooftop sky supports not wanting to meet versus waiting for someone.",
+    "composition": "Broad upper sky carries warm-grey caps and fine white text; small crescent, plants and watermark remain separate.",
+    "framing_motion": "Natural handheld pan becomes visible later in interval; no sampled jump or time compression;720detail."
+  },
+  "notes": "Actual sparse-frame review, not continuous playback or provenance proof. Current user explicitly authorizes four Pinterest clips/upscale. Pin/creator/country/licence/device remain unknown. No previous-reel source reuse; rejected uncertain window-moon source preserved separately."
+}

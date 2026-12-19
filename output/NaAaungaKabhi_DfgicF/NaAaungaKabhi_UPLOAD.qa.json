@@ -1,0 +1,23 @@
+{
+  "video_frames": 819,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "song_start": 0,
+  "picture_cut": 2.6333333333333333,
+  "overlap_samples": 0,
+  "reveal": null,
+  "opening_fix": null,
+  "opening_checked_frames": 14,
+  "opening": {
+    "zero_lag_correlation": 0.999809,
+    "lag_samples": 0
+  },
+  "main": {
+    "zero_lag_correlation": 0.999906,
+    "lag_samples": 0
+  },
+  "title": "Itni door aakar kya mila tumhe? 🥀",
+  "accent": "mila"
+}

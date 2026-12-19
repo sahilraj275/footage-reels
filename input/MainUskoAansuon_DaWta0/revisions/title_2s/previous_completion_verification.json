@@ -1,0 +1,136 @@
+{
+  "status": "COMPLETE",
+  "video_sha256": "073a93e4dfd2db7eb4ee8a18af519725d78f084193f62576d233dcb56733bf25",
+  "bytes": 13037429,
+  "frame_count": 338,
+  "qa": {
+    "video": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\MainUskoAansuon_DaWta0_UPLOAD.mp4",
+    "sha256": "073a93e4dfd2db7eb4ee8a18af519725d78f084193f62576d233dcb56733bf25",
+    "bytes": 13037429,
+    "checks": {
+      "native_1080x1920": true,
+      "fps30": true,
+      "ceil_frames": true,
+      "bt709": true,
+      "tv_range": true,
+      "aac48k": true,
+      "complete_decode": true,
+      "full_audio_not_truncated": true,
+      "zero_delay": true,
+      "audio_correlation": true,
+      "audio_gain_unchanged": true,
+      "matches_checked_first_frame": true,
+      "ending_matches_checked_scene": true,
+      "no_black_cut_or_loop_samples": true,
+      "faststart": true
+    },
+    "technical_status": "PASSED",
+    "audio": {
+      "source_samples_48k": 540629,
+      "output_samples_48k": 540629,
+      "delay_samples": 0,
+      "correlation": 0.9998906773854153,
+      "gain_db": -0.01380762876831502
+    },
+    "frame_count": 338,
+    "first_frame_mean_rgb_difference": 2.4189962705761316,
+    "ending_background_mean_rgb_difference": 3.4874867724867724,
+    "loop_note": "One continuous rainshot, no scene cuts; opening words return during final.20s, full source audio uninterrupted.",
+    "hook_exit_code": 0,
+    "hook_output": "MainUskoAansuon_DaWta0_UPLOAD\n  frame0: brightness 47, contrast 31, colourfulness 33\n  motion: first 1 s 11.8%  |  first 3 s 11.9%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\qa_upload\\MainUskoAansuon_DaWta0_UPLOAD_hook.jpg\n",
+    "manual_status": "PASSED",
+    "manual_review": {
+      "reviewer": "Codex actualencodedvision inspection",
+      "phone_frames": 33,
+      "ordered_motion_frames": 24,
+      "exact_word_boundaries": 13,
+      "exact_word_boundary_frames": 26,
+      "covers": 2,
+      "hook_samples": 7,
+      "observations": [
+        "Rain and leaf motion remain coherent across encodedtemporal samples; no scenechange/blackframe.",
+        "Caps and smallscript remain readable over lower-left bluesky; warmrightlamp and wires stayclear; watermarkfixed andvisible.",
+        "Exactdecodedframeindices verify13word-boundaries before/after. Timestampseek labels can round up oneframe, so exactPNGframes are authoritative.",
+        "Finalphrase holds through tail, thenopeningMAINreturns duringacceptedloop; fullaudio unchanged.",
+        "Both actualencodedcovers inspected. Native720softness remains honest; no claimofgenuine1080sourcedetail."
+      ],
+      "limits": "Sampled frame/motion review, not a provenance certification or directaudio-listening claim. Audible wordtimes use dualASR, vocallevels andpublishedwording."
+    }
+  },
+  "delivery": {
+    "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+    "date": "2026-12-12",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MainUskoAansuon_RainMemories",
+    "drive": "H:\\My Drive\\Footage Reels\\MainUskoAansuon_RainMemories",
+    "files": [
+      {
+        "file": "MainUskoAansuon_RainMemories_UPLOAD.mp4",
+        "bytes": 13037429,
+        "sha256": "073a93e4dfd2db7eb4ee8a18af519725d78f084193f62576d233dcb56733bf25"
+      },
+      {
+        "file": "MainUsko_cover1_rain.jpg",
+        "bytes": 291621,
+        "sha256": "d9820f4c3fb88562df7bca2ed67901d8a51ab46ada35d2c6278e60dc3d7ee3dc"
+      },
+      {
+        "file": "MainUsko_cover2_lamplight.jpg",
+        "bytes": 248682,
+        "sha256": "7f1f5921e8fd3432b88d4ebd8d1c24ac07838a470dc6a15ebc13cfd30c27c859"
+      },
+      {
+        "file": "Captions/Instagram_Reels.txt",
+        "bytes": 1113,
+        "sha256": "50f1c7dfda4bf9f687a9795cfd75c7a983d29459a85028552a199302f4a190e1"
+      },
+      {
+        "file": "Captions/YouTube_Shorts.txt",
+        "bytes": 1149,
+        "sha256": "725c398b8362a75ca09488f96f54da65fade900a3344d86847f4f234894a0793"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "cloud_upload_confirmed": false,
+    "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+    "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+  },
+  "library_preservation": {
+    "old_catalog_paths_sizes_mtimes_md5_preserved": 304,
+    "catalog_entries": 304,
+    "selected_sources_md5_sha256_verified": [
+      {
+        "shot_id": "S01",
+        "library_path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_56bdfe2898f0a8b9ef875ea924c112a2_67acccec47.mp4",
+        "sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+        "md5": "56bdfe2898f0a8b9ef875ea924c112a2"
+      }
+    ],
+    "delivery_files_verified": 5
+  },
+  "cleanup": {
+    "method": "SendToRecycleBin",
+    "files": [
+      {
+        "archive": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\song.mp3",
+        "path": "C:\\Users\\shahi\\Downloads\\main-usko-aansuon-se-likh-raha-hu-n-nbrokenheart-DaWta0eP3qw.mp3",
+        "sha256": "75566e43b96bd08293d74df5ed2f9290cf90858526ccc9ef0fa30c6b7ccde585",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\upload_2pass-0.log",
+        "sha256": "8607efbd4a48f6e6d233c10bfcec61e4fce74c5b9117226889ccd81535df283e",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\upload_2pass-0.log.mbtree",
+        "sha256": "c3aadff7f7e1c261ecb8ccd546d8c343abbc00b3854928367d36782b202e19e6",
+        "status": "RECYCLED"
+      }
+    ],
+    "bin_emptied": false
+  },
+  "cloud_upload_confirmed": false,
+  "no_pending_task_work": true
+}

@@ -1,0 +1,41 @@
+# Pinterest four-shot selection
+
+## COMPLETE — delivered 2026-12-13
+
+User's requested final and sync are complete. Sole `output/PinterestFour_DgAwVy/PinterestFour_DgAwVy_UPLOAD.mp4`, 21,264,564bytes,557frames1080x1920/30fps/direct9Mbps2pass, SHA256 `40223bc9260f328ff840f36cc6f71863b31beaede1895868df6cf3c02c108084`. All15technicalchecksPASS; full890600/89060048k audiosamples,0delay,correlation.9999912583,gain-.00545dB. EncodedhookPASS: brightness50/contrast32/colour26/motion5.1percent. No waiver or sharedthresholdchange.
+
+Actually inspected48encodedphoneframes,24orderedmotion samples,7hookframes and2covers; manualPASS. Fourexactapprovedsources/in0/0/1/0/speed1 andcuts6.2/10.5/13.4 retained. Openinggamma.5 fromexistingper-shotcontrol fits exposure; remaininggamma1 andhousegrade/fonts78/72/push/pop/loop/watermark unchanged. Originalnaturalbrief lightningflash near3.3s is retained, including transientwhite-scriptcontrast reduction; immediate recovery inspected. Closingtext loweredbelowreflection. No blackcard or newstyle.
+
+Exact5filepackage (oneUPLOAD,2covers,Captions/2files) in `C:/Users/shahi/OneDrive/Desktop/Footage Reels/YaadeinPagal_LonelyNights` and `H:/My Drive/Footage Reels/YaadeinPagal_LonelyNights`. All10Desktop/DrivefolderSHA256checks freshlyPASS. Independentcloudcompletionunconfirmed. `completion_verification.json`, `output/PinterestFour_DgAwVy/delivery_manifest.json`, `delivery_complete.json`, `encoded_review.json`, recipe andprogress authoritative.
+
+All322priorcatalogpaths/sizes/mtimes/MD5 preserved; catalog322/Pinterest62. FourselectedsourcearchivesMD5/SHA256verified anddeliveryuse recorded. ScopedPinterestrefresh used becauseall4sourcesalreadyarchived/catalogued; no unnecessaryfullunrelatedlibraryscan. Threeverifiedredundantaudio/passfiles recycled afterdeliveryverification; allsourcearchives/projectstate/finalpackages retained, no permanentdelete orbinemptying. Sharedvalidatorpassed0errors. Poetry Noon Meem Danish verifiedRekhta; reciter/version/location/licence remainunknown. Localmaxlibrary4/native720authorization remains exactproject-only.
+
+NEXT: no pendingrender/sync/library/cleanup. Ifuserrequestsresync, copyexistingcompletedpackage unchanged through`engine/deliver_yaadein_pagal.py sync`; neverrerender/reselect/repeatcleanup. Earlierin-progress/selection-onlynotes belowarehistory.
+
+## Final build authorized
+
+Latest user (2026-12-12): "make the final video and sync it" after the exact4shot preview and native720x1280disclosure. This supersedes selection-only limits below: authorizes exactsources upscale to established1080upload, fourPinterest library shots, fulloriginalaudio, same sourcein0/0/1/0, speed1, existingArchivoBlack78/Allison72/grade/push/pop/loop/watermark. No blackcard or global style change.
+
+`prepare_final.py` created the plan, immutable configuration snapshot and four source evidence sets plus29composedphone stills. Local frozen `footage/configuration/project.json` max_library_shots4 records the explicitfourPinterestrequest; its manifest identity and localbaseline pin the change. Shared config/defaultmax3/visualprofile unchanged. `source_authorization.json` hash/fingerprint binds only native720permission for these4sources. Renderer `engine/render_yaadein_pagal.py`; helper `setup_helpers.py` adapts existing QA/delivery/wordtests. Publishedpoem crosscheck confirms Noon Meem Danish/Rekhta; reciter/version unknown. ASRwordonsets and approved approximatecuts retained. Firstword visibleframe0 under existinghousehook rule; no audio prefix/trim.
+
+Preflight PASS: inspectedall4x5context/5crop and18orderedmotion samples, with naturalrain/briefnatural lightning inshot1, genuinebenchupwarddrift, subtlesunsetcloudmotion, flickeringfire/reflection. Exactfullinterval productionevidence under `footage/reviews/S01..S04`. All29composedphoneframes inspected; closingtext loweredfrom.46to.56 toavoidbrightreflection, revisedframesinspected. Source scores89/87/88/89; all4APPROVED andsequencePASS. SourcearchivesMD5/SHA256verified.11handwrittenwordmask/onsetchecks and deterministicloop/passresetPASS. Baseline1.0.1 pins finalrenderer/layout. Sharedvalidator0errors.
+
+The initial nullsinkpass1 was stopped after a closer preflightstill check found openinggamma1 contrast17.89/colour20.90 below unchangedgate. No finalvideo had been created. Incompletepassstats/renderer/log retained under `revisions/dim_preflight/`. Routineper-shotexposurefit was disclosed in commentary; openinggamma.5beforeunchangedmoody_cinema, othergamma1. Actual8revisedphoneframes inspected. `check_opening.py` rendered actual31composedframes: brightness51.38/contrast31.51/colour25.91/motion5.31percent, allunchangedpreflightthresholdsPASS. Finalencodedhook stillrequired. Its firstwritehit a numpyboolserializationerror, correctedwithboolcast; complete rerunPASS.
+
+`restart_final.py` hidden/BelowNormal sequences `freeze_exposure.py` (composition1.0.1/baseline1.0.2/rebind), currentrendererwordtests, guarded`launch_final.py` sole557frame1080x1920/30fps/direct9Mbps2passUPLOAD. Logs `build_stdout.log`/`build_stderr.log`. NEXT awaitbuild/technicalQA, actuallyinspect encodedphone/motion/onset/hook/covers, recordmanualQA, then existing`deliver_after_review.py` forautomaticDesktopDrive5filepackage andscopedmaintenance. Do not duplicate render. No hookthreshold exception is authorized; report any actualfailure honestly. Sources/order/in/speed/housegrade/fonts/animation/audio remainunchanged.
+
+## Earlier preview history
+
+User request (2026-12-12): choose the best four shots from the Pinterest library for the downloaded audio and show them. This authorizes selection and a source preview only.
+
+Audio: `song.mp3`, copied from Downloads `islamabad-rainy-nightthese-word-islamabadbeauty--DgAwVyORc6r.mp3`; container duration18.554150s. Original retained. `intake.json` pins SHA256. Dual Hindi/Urdu medium ASR saved in `asr/`; broad text concerns memories, conversations, the passing day and difficult nights. Both ASR versions have errors (pagal/khair); no final lyric certification or performer/poet attribution. Direct listening was unavailable to the model.
+
+All62 Pinterest collection stills plus primary reference and TuBhiTadpe reference contact inspected. Eight candidates compared using six actual ordered source frames each (0/.3/.8/1.5/3/5s). `candidate_audit.json`, `candidates_1.jpg`, `candidates_2.jpg` preserve samples/scope. Editorial order: warm-lit rain/flower basket → empty lamplit bench → fading sunset/crescent → fire beside moonlit water. All four have no recorded collection delivery uses. Bench has a genuine upward camera drift; lightning alternatives are more abrupt, crescent through leaves very dark. Rain selected as opener for immediate rain and warm light with dark lyric space. No numerical hook pass claimed.
+
+`shot_selection.json` pins paths/hashes/source-in/speed1 and approximate phrase cuts6.2/10.5/13.4. Full audio retained in `Four_Shots_SOURCE_PREVIEW.mp4`, 540x960/15fps ungraded source preview without lyric overlay. `four_shots.jpg` is the four-column selection sheet. `preview_receipt.json` confirms successful preview creation. No final render, protected style changes, Drive delivery or library approval/use records.
+
+User explicitly requested all four from Pinterest; this is a local selection choice beyond the usual three library-shot cap, not a global configuration change. All four are native720x1280/9:16 and country/creator/licence remain unverified. Future final production requires exact audio/lyrics/onsets, actual full interval source/sequence/phone QA, appropriate source resolution authorization, and protected composition rules. Do not rerun sourcing or replace these selections without user steering.
+
+Preview checks PASS: 540x960/15fps video with audio stream; original audio copy SHA256 matches Downloads. Actually inspected9 encoded preview samples at0/3/6.3/8/10.6/12/13.6/16/18.3s: correct ordered sources and visible motion, bench's upward drift retained. Shared project validator passed0errors. This is preview verification only, not production QA. `preview_check.json` and `encoded_preview_review.jpg` retain evidence.
+
+Next: user feedback on shown source preview and selection sheet. No final-build authorization yet.

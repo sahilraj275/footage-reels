@@ -1,0 +1,237 @@
+{
+  "candidate_id": "md5:a2dae3538211004f448a4af71b52e02d",
+  "source_id": "md5:a2dae3538211004f448a4af71b52e02d",
+  "shot_id": "S03",
+  "shot_fingerprint": "7f2afb1e1b503432c859854f1cfe3a035a0cc3b07a80e69244d2788af216e802",
+  "candidate": {
+    "candidate_id": "md5:a2dae3538211004f448a4af71b52e02d",
+    "source_id": "md5:a2dae3538211004f448a4af71b52e02d",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_03.mp4",
+    "md5": "a2dae3538211004f448a4af71b52e02d",
+    "width": 720,
+    "height": 1280,
+    "duration": 10.0,
+    "tags": "Pinterest; street lamps; string lights; night; bunting; trees; warm light",
+    "description": "Warm street lamps and string lights at night",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [
+      "NewGhazal_DgxdL"
+    ],
+    "catalog_status": "candidate",
+    "legacy_search": "Warm street lamps and string lights at night",
+    "sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED",
+    "approved_library": true,
+    "quality_score": null,
+    "prior_quality_score": 88,
+    "visual_verification_status": "unverified_for_current_shot",
+    "acceptance_reason": null,
+    "published_use_count": 1
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "warm"
+    ],
+    "personal_context": [
+      "street"
+    ],
+    "retrieval_priority": 3.667,
+    "visual_score": null
+  },
+  "score": 91,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_03.mp4",
+    "clip_sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+    "shot_id": "S03",
+    "shot_fingerprint": "7f2afb1e1b503432c859854f1cfe3a035a0cc3b07a80e69244d2788af216e802",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 10.033333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 6.62,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\00_context.jpg",
+        "sha256": "e0b18c3b139fe73de1ca983b6527ee7b0f1c8ef10c7e7600e8214d89e3bc394f",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\00_crop.jpg",
+        "sha256": "e0b18c3b139fe73de1ca983b6527ee7b0f1c8ef10c7e7600e8214d89e3bc394f",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\01_context.jpg",
+        "sha256": "1cc157c9d56aa15480309bc0650f1033aaf8c5e0adc3592aa091ee3561952289",
+        "time": 1.8725
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\01_crop.jpg",
+        "sha256": "1cc157c9d56aa15480309bc0650f1033aaf8c5e0adc3592aa091ee3561952289",
+        "time": 1.8725
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\02_context.jpg",
+        "sha256": "dc125ec566efff4199d54c2212afbaf3e83f9e9b2d88c6518c7272dbf859780d",
+        "time": 3.505
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\02_crop.jpg",
+        "sha256": "dc125ec566efff4199d54c2212afbaf3e83f9e9b2d88c6518c7272dbf859780d",
+        "time": 3.505
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\03_context.jpg",
+        "sha256": "7d393492f8bfc7ea7b34d84ea4d7b9f89d9a53f7e7fd54ae359062ce6821ed4f",
+        "time": 5.1375
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\03_crop.jpg",
+        "sha256": "7d393492f8bfc7ea7b34d84ea4d7b9f89d9a53f7e7fd54ae359062ce6821ed4f",
+        "time": 5.1375
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\04_context.jpg",
+        "sha256": "6266ed3c7b47c31826244ad8241fa8bc21a9c9d4c8220fbe59eba0a3dcc9a5f9",
+        "time": 6.77
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\04_crop.jpg",
+        "sha256": "6266ed3c7b47c31826244ad8241fa8bc21a9c9d4c8220fbe59eba0a3dcc9a5f9",
+        "time": 6.77
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\motion.jpg",
+      "sha256": "285559199d00710bbfc0bb6ffdb0863889edb6c556f7ebced9c743c4095051a6",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S03\\frames.jpg",
+      "sha256": "6f4fa66c4309730bb36e1e2233b625c9c358dc04118e27fe49726e3647e3e2de"
+    },
+    "statistics": {
+      "luminance": 0.0435,
+      "temperature": 0.0036,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0515,
+      "lyric_edge_density": 0.0076,
+      "sampled_motion_difference": 0.0153
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "b9793e74df9e6fb7de3b1e73ced385b82bb486835c04cc92a221c2b7173d5dee"
+  },
+  "review": {
+    "evidence_id": "b9793e74df9e6fb7de3b1e73ced385b82bb486835c04cc92a221c2b7173d5dee",
+    "clip_sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+    "shot_fingerprint": "7f2afb1e1b503432c859854f1cfe3a035a0cc3b07a80e69244d2788af216e802",
+    "reviewer": "Codex actual5context+5crop+18ordered motion and composed word-onset phone review",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 7
+    },
+    "observations": {
+      "authenticity": "Practical bulbs, string wires, bunting, poles and leaves retain coherent scale while viewpoint gently shifts.",
+      "reference_similarity": "Upward personal street/courtyard view rather than a polished tourism composition.",
+      "emotional_relevance": "Warm practical lights provide a believable remembered place for trust and reflection.",
+      "composition": "Upper dark sky band above the practical-light string carries warm-grey caps and white individually revealed words clear of largest lamps in inspected composed frames.",
+      "framing_motion": "Real handheld drift and small foliage/flag movement across three bursts; native720 soft detail."
+    },
+    "notes": "Actual sparse-frame review, not continuous playback or provenance proof. Current user explicitly authorizes four Pinterest clips/upscale. Pin/creator/country/licence/device remain unknown. No previous-reel source reuse; rejected uncertain window-moon source preserved separately."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\source_authorization.json",
+    "sha256": "bcf005ca6fa982bae743fe0d326756ebf16bdfe74d1644e691c9f3e6b10ecfaf",
+    "scope": "Native720resolution; exact4Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Use four Pinterest clips and upscale"
+  }
+}

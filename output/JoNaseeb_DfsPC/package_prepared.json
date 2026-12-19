@@ -1,0 +1,33 @@
+{
+  "status": "DESKTOP_PACKAGE_SHA256_VERIFIED",
+  "video_sha256": "cf7c294eb23584a49be5782e465614ef29bc2ca22601646e0541c70140da4d99",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\JoNaseeb_ChangedFate",
+  "files": [
+    {
+      "file": "JoNaseeb_ChangedFate_UPLOAD.mp4",
+      "bytes": 23177963,
+      "sha256": "cf7c294eb23584a49be5782e465614ef29bc2ca22601646e0541c70140da4d99"
+    },
+    {
+      "file": "JoNaseeb_cover1_fire.jpg",
+      "bytes": 159642,
+      "sha256": "6d34679656126d8c7e77414efec361e9ef810cb3e7b561804525c772c785a3e3"
+    },
+    {
+      "file": "JoNaseeb_cover2_nightsky.jpg",
+      "bytes": 217187,
+      "sha256": "e2d25380aea7be5cb8164ad7f1a67a53ba4ea8950f580fc44bd39c9f559137f9"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1075,
+      "sha256": "0443c64725558be2f08441a72d0f30f9c4b2c1e156bf6730e93bf3a246f73841"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1172,
+      "sha256": "93e3f16d010fcbd6448d47fc30f68b1e78cd4fcc3c2315da73ccaec354ca43be"
+    }
+  ],
+  "authorization": "User requested final; standing automatic Drive delivery2026-12-08; upload-only2026-12-11"
+}

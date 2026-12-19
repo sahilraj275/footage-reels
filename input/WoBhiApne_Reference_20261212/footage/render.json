@@ -1,0 +1,200 @@
+{
+  "renderer": "C:\\footage-reels\\engine\\render_wo_bhi_apne.py",
+  "renderer_sha256": "c6f86fa959f1899ef80a4b4963826587c36db608caa1409ee15fec83be174a6c",
+  "plan_fingerprint": "a4021b110678d432251f94a5296d53ff5419d3ea49b007c41c903bf174e7c113",
+  "project": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212",
+  "audio_sha256": "8e5ca8e289acf41dcb45dc6482ef7d807ca2046a823018420b2b760c1cc398aa",
+  "shots": [
+    [
+      0.0,
+      "library_01.mp4",
+      1.0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      8.4,
+      "library_02.mp4",
+      0.2,
+      1.0,
+      0.5,
+      0.85
+    ]
+  ],
+  "output": "C:\\footage-reels\\output\\WoBhiApne_Reference_20261212\\WoBhiApne_Reference_20261212_UPLOAD.mp4",
+  "shared": {
+    "configuration_snapshot_id": "d065ffef30786ced00abc75e940753021b9c90621e3541a3b6856227cdd510dd",
+    "configuration_version": "2026-12-10.3",
+    "parameters": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "look": "moody_cinema",
+      "seeds": [
+        7
+      ],
+      "flags": {
+        "-v": [
+          "error",
+          "error",
+          "error",
+          "error"
+        ],
+        "-threads": [
+          "2",
+          "2"
+        ],
+        "-filter_threads": [
+          "1",
+          "1"
+        ],
+        "-map": [
+          "0:v:0",
+          "0:v:0",
+          "1:a:0"
+        ],
+        "-an": [
+          "-sn",
+          "-pass"
+        ],
+        "-sn": [
+          "-dn"
+        ],
+        "-dn": [
+          "-vf"
+        ],
+        "-f": [
+          "rawvideo",
+          "rawvideo",
+          "null"
+        ],
+        "-pix_fmt": [
+          "rgb24",
+          "rgb24",
+          "yuv420p"
+        ],
+        "-show_entries": [
+          "format=duration",
+          "stream=width,height"
+        ],
+        "-of": [
+          "csv=p=0",
+          "csv=p=0"
+        ],
+        "-y": [
+          "-threads"
+        ],
+        "-i": [
+          "-"
+        ],
+        "-": [
+          "-i"
+        ],
+        "-vf": [
+          "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+        ],
+        "-c:v": [
+          "libx264"
+        ],
+        "-preset": [
+          "slow"
+        ],
+        "-tune": [
+          "film"
+        ],
+        "-profile:v": [
+          "high"
+        ],
+        "-level": [
+          "4.2"
+        ],
+        "-color_range": [
+          "tv"
+        ],
+        "-colorspace": [
+          "bt709"
+        ],
+        "-color_primaries": [
+          "bt709"
+        ],
+        "-color_trc": [
+          "bt709"
+        ],
+        "-bsf:v": [
+          "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0"
+        ],
+        "-b:v": [
+          "9M"
+        ],
+        "-maxrate": [
+          "12M"
+        ],
+        "-bufsize": [
+          "18M"
+        ],
+        "-g": [
+          "60"
+        ],
+        "-threads:v": [
+          "2"
+        ],
+        "-pass": [
+          "1",
+          "2"
+        ],
+        "-c:a": [
+          "aac"
+        ],
+        "-b:a": [
+          "256k"
+        ],
+        "-ar": [
+          "48000"
+        ],
+        "-movflags": [
+          "+faststart"
+        ],
+        "-select_streams": [
+          "v:0"
+        ]
+      },
+      "saved_effects": {
+        "PUSH": 0.07,
+        "SAT": {},
+        "LOOP_OUT": 0.0,
+        "LOOP_IN": 0.0
+      }
+    },
+    "runtime": {
+      "python": "3.10.7",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.2.6",
+        "Pillow": "11.1.0",
+        "opencv-python": null,
+        "opencv-python-headless": "5.0.0.93",
+        "faster-whisper": "1.2.1"
+      },
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+      "fonts": {
+        "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+        "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+        "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+      },
+      "text_browser": {
+        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+        "installed_version_directories": [
+          "158.0.4370.61"
+        ]
+      }
+    }
+  },
+  "layout_adapter": {
+    "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\layout_adapter.py",
+    "sha256": "4a721d03dc22ef7229d5f937093944fb6bc82c8b917412754f6f581fe3125e16",
+    "authorization_sha256": "92f3fa2e091cfae9be4661507234111f36d7a53925b6125ad4dfdd0aa02f4b35"
+  }
+}

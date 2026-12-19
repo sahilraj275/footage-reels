@@ -1,5 +1,18 @@
 # Footage reel captions
 
+## Current standard — relatable + SEO (user request 2026-12-16)
+
+User: captions must not read like "xyz song lyrics"; make them relatable to each reel's content, short and brief, SEO optimized, with multiple hashtags, keywords and tags on YouTube and Instagram, to grow views, engagement and reach. This supersedes the 2026-12-08 editorial rules below wherever they conflict. Apply it to every new reel's Captions pack.
+
+- Catalog: `config/captions_2026-12-16.json` (one row per Desktop reel folder; `same_as` for variant exports). Builder: `python engine/build_captions_relatable.py [--sync]`. It validates, backs up differing old files to `reports/captions/2026-12-16/previous/`, writes Desktop + matching `input/<Project>/Captions` + (with `--sync`) existing Drive folders, SHA-checked. Alt text and private notes carry over from the previous files via `reports/captions/2026-12-16/extracted.json`.
+- Caption shape (both platforms): a relatable Roman Hindi/Urdu hook line with one emoji that names the viewer's own situation, one short supporting line, then `🎵 <song/poem> lyrics — <audible line>` so the searchable keyword lands in the first ~125 characters, one send/save/tag invitation, short credits, `Edit: @scenebysahil`.
+- Instagram: exactly 5 hashtags in the caption (Instagram has been reported to enforce a 5-per-post cap since Dec 2025; more may be rejected). Two 5-tag rotation sets (B/C) and a search-keyword line live outside the caption. Instagram search reads caption text, so keywords go in the wording, not in extra hashtags.
+- YouTube Shorts: keyword-first title <=100 chars with emoji and a "lyrics status / shayari status / old song status" suffix where it fits; description = hook + song line + credits + subscribe line + one short 🔎 keyword line (5 phrases, no keyword wall: YouTube spam policy) + 10–15 hashtags (first three show above the title: song tag, category tag, #Shorts). YouTube ignores all hashtags on a video with more than 60. Studio tags <=500 chars: spelling variants from YouTube autocomplete (India) plus category terms.
+- Keep: no #viral/#fyp/#explore/#trending; no unverified singer/performer credits or artist hashtags for unverified recordings; original-composition credits only where verified; stock footage credited as stock; no claim the editor filmed clips; no promised reach.
+- Research 2026-12-16: YouTube autocomplete (India) showed strong "lyrics status", "shayari status", "black screen status" patterns and spellings such as "dil ibadat", "alfaz", "muh zubani na jatata ki", "yaadein pagal kar deti hai". These are spelling/phrasing signals, not search-volume data.
+
+## History — 2026-12-08 pack (superseded editorial rules)
+
 User request, 2026-12-08: create Instagram captions and YouTube titles/descriptions/hashtags for all 11 finished footage reels and sync them inside each video folder. Page identity is the existing @scenebysahil watermark. This is separate from the illustrated @alfaaz.in.motion project.
 
 ## Files and reproduction

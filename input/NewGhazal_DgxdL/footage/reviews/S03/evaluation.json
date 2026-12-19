@@ -1,0 +1,237 @@
+{
+  "candidate_id": "md5:a91f97c518ec001d5eff8d7090260363",
+  "source_id": "md5:a91f97c518ec001d5eff8d7090260363",
+  "shot_id": "S03",
+  "shot_fingerprint": "8766bafe3b7519b2c93865929aa6f59dcfb987a158796d72ca39f3e6bd44f50a",
+  "candidate": {
+    "candidate_id": "md5:a91f97c518ec001d5eff8d7090260363",
+    "source_id": "md5:a91f97c518ec001d5eff8d7090260363",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_03.mp4",
+    "md5": "a91f97c518ec001d5eff8d7090260363",
+    "width": 720,
+    "height": 1280,
+    "duration": 7.8,
+    "tags": "Pinterest; rain; street; storm clouds; reflections; cars; warm lights; melancholic",
+    "description": "Rainy street under dark storm clouds",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Rainy street under dark storm clouds",
+    "sha256": "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED",
+    "approved_library": true,
+    "quality_score": null,
+    "prior_quality_score": 88,
+    "visual_verification_status": "unverified_for_current_shot",
+    "acceptance_reason": null,
+    "published_use_count": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "clouds",
+      "street",
+      "warm"
+    ],
+    "personal_context": [
+      "street"
+    ],
+    "retrieval_priority": 14.667,
+    "visual_score": null
+  },
+  "score": 88,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_03.mp4",
+    "clip_sha256": "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222",
+    "shot_id": "S03",
+    "shot_fingerprint": "8766bafe3b7519b2c93865929aa6f59dcfb987a158796d72ca39f3e6bd44f50a",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 7.8,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 5,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\00_context.jpg",
+        "sha256": "0486340d05fd7dc8c47d0fde366aeb0ead39e83e8ca77e24b911211445687600",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\00_crop.jpg",
+        "sha256": "0486340d05fd7dc8c47d0fde366aeb0ead39e83e8ca77e24b911211445687600",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\01_context.jpg",
+        "sha256": "c28a7e35202e8276ea0825290f94587da6109cbb6e7ded29ee0f27065a659724",
+        "time": 1.4675
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\01_crop.jpg",
+        "sha256": "c28a7e35202e8276ea0825290f94587da6109cbb6e7ded29ee0f27065a659724",
+        "time": 1.4675
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\02_context.jpg",
+        "sha256": "2502823e4c921b2d06d4ca66fb22a9397c9f0ace60879fd0bc6b68da98303821",
+        "time": 2.695
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\02_crop.jpg",
+        "sha256": "2502823e4c921b2d06d4ca66fb22a9397c9f0ace60879fd0bc6b68da98303821",
+        "time": 2.695
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\03_context.jpg",
+        "sha256": "4c1136e54194cfbfd3bbdd3a6ea4a6b548a44b5b9dabc995b6ab9159f6e95a10",
+        "time": 3.9225
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\03_crop.jpg",
+        "sha256": "4c1136e54194cfbfd3bbdd3a6ea4a6b548a44b5b9dabc995b6ab9159f6e95a10",
+        "time": 3.9225
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\04_context.jpg",
+        "sha256": "557d5f9536f40b7bfe40d286f5855ff0a5e7a7311617c64987c9162cbbde52ef",
+        "time": 5.15
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\04_crop.jpg",
+        "sha256": "557d5f9536f40b7bfe40d286f5855ff0a5e7a7311617c64987c9162cbbde52ef",
+        "time": 5.15
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\motion.jpg",
+      "sha256": "1992ab0980e59704f63957ecfd2053f4c8e6e6354ab4116698b02de50464c07d",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S03\\frames.jpg",
+      "sha256": "1376618f6c2e80d3ac699eb2d1b5376cf930333e095c26f3bc074a044f39d213"
+    },
+    "statistics": {
+      "luminance": 0.1776,
+      "temperature": 0.0246,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0875,
+      "lyric_edge_density": 0.0145,
+      "sampled_motion_difference": 0.0136
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "bf9d2cc3f4da739c0ea51c7d9996193673da02e15bcb98011f7f93bd32898044"
+  },
+  "review": {
+    "evidence_id": "bf9d2cc3f4da739c0ea51c7d9996193673da02e15bcb98011f7f93bd32898044",
+    "clip_sha256": "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222",
+    "shot_fingerprint": "8766bafe3b7519b2c93865929aa6f59dcfb987a158796d72ca39f3e6bd44f50a",
+    "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Cars pass on a wet road beneath storm clouds; headlight reflections track vehicles naturally. Distant premises signs remain environmental context.",
+      "reference_similarity": "Ground-side street view with ordinary traffic and imperfect low-light exposure.",
+      "emotional_relevance": "Rain and brooding sky suit the hurt of Iska rona nahin.",
+      "composition": "Lyrics lie in broad dark sky, clear of shop lights, cars and signs.",
+      "framing_motion": "Continuous plausible traffic and foliage movement in3bursts; source detail limited720."
+    },
+    "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\source_authorization.json",
+    "sha256": "1964e78b99594ae2e9563fe0933b88012693c9aaa97c85bac2ab4cee9cf7bb6e",
+    "scope": "Native720resolution; exact8librarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Use6–8suitable libraryshots and makefinal; inherited localPinterest upscale workflow."
+  }
+}

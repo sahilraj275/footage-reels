@@ -1,0 +1,61 @@
+{
+  "authorization": "Standing2026-12-10scoped cleanup after final delivery and archive verification",
+  "method": "RecycleBin only; unmatched/unselected Downloads retained",
+  "files": [
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\0a182aa41eb56d6b3c213db7fb47fc65_720w.mp4",
+      "sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+      "archive": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_141948ce92966e6bb3116544634ad0ff_516a31a633.mp4"
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\a5165aa66917938d18545e54b725617e.mp4",
+      "sha256": "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9",
+      "archive": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_8266c17221c42e598285ae8be279b144_d8607f032f.mp4"
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\73954a3f8a48390b7b608c89336d5d61.mp4",
+      "sha256": "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222",
+      "archive": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_a91f97c518ec001d5eff8d7090260363_34a8ad9170.mp4"
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\8441d71d40d1d6cadb2fd872504cbf8e.mp4",
+      "sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+      "archive": "C:\\footage-reels\\library\\approved\\rooftops\\md5_00d10a397907404fb90e6ba8796f27f0_499a7d6886.mp4"
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\9d67ffe4e1f0eea20adecfbbf7b14768_720w.mp4",
+      "sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+      "archive": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_a2dae3538211004f448a4af71b52e02d_4e6c8e0d72.mp4"
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\87e0f887ba83ade7f5ebfa84d7464e0e.mp4",
+      "sha256": "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871",
+      "archive": "C:\\footage-reels\\library\\approved\\rooftops\\md5_80f675d95c323c5dde8b43643d1a1a02_b8badd4c4e.mp4"
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\5b8b1c54594bdcfae62cca168af3d2e0.mp4",
+      "sha256": "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8",
+      "archive": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_f1c825cc85e4bd3a2c18b00539212f5d_4a69821aea.mp4"
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\6a2ca880f7b27492cbd055363d8333fc_720w.mp4",
+      "sha256": "6600fabb61ed0bf52eb05853a60a93d617aefaf8450c034541358a81f0f8838d",
+      "archive": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_f3a04cfc4336533e455ad390c6503f51_6600fabb61.mp4"
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\brf-aor-ghlam-aaly-ky-ghzly-ghulamali-ghazal-ree-DgxdLfsSBpl.mp3",
+      "sha256": "435ccef976768de86dd12dabf0d768e7ed4e345c2fc1faee695f932c915e8034",
+      "archive": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\song.mp3"
+    },
+    {
+      "path": "C:\\footage-reels\\output\\NewGhazal_DgxdL\\upload_2pass-0.log",
+      "sha256": "a91a8cb29131405ca73ba3d27ff13474988516eadbd17f7c5659fd9078cf4cbd",
+      "archive": null
+    },
+    {
+      "path": "C:\\footage-reels\\output\\NewGhazal_DgxdL\\upload_2pass-0.log.mbtree",
+      "sha256": "e57a299cc6f74855584226cf776b4b79fba6d8d46eaf1871e532b83496746a09",
+      "archive": null
+    }
+  ]
+}

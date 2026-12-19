@@ -1,0 +1,33 @@
+{
+  "status": "DESKTOP_PACKAGE_SHA256_VERIFIED",
+  "video_sha256": "9ed6c475072cbbf93b09d392ca8908452dc0c18bf4b1702e45db6ad44b9afe41",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\KitniAjeebHai_DifferentHearts",
+  "files": [
+    {
+      "file": "KitniAjeebHai_DifferentHearts_UPLOAD.mp4",
+      "bytes": 22810412,
+      "sha256": "9ed6c475072cbbf93b09d392ca8908452dc0c18bf4b1702e45db6ad44b9afe41"
+    },
+    {
+      "file": "KitniAjeeb_cover1_birds.jpg",
+      "bytes": 229932,
+      "sha256": "db7cd6e9775188bd29f8fd8a0443ed7a427d0f172f5443604e861d1fbdd51f3c"
+    },
+    {
+      "file": "KitniAjeeb_cover2_crescent.jpg",
+      "bytes": 165136,
+      "sha256": "e0617a089d720ef5b98c813afc60ce249bb28b66d17d38f3b5d2b6ed6537f777"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1028,
+      "sha256": "33f1017c85cee462f4c29e9cb3f50ed21948e1a8bd2d0aecc2e92dec37032642"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1070,
+      "sha256": "282423d2a5d97a1a170dfe1c5bca0beeca1529e573e3e68def167ec8d61781ba"
+    }
+  ],
+  "authorization": "User requested final; standing automatic Drive delivery2026-12-08; upload-only2026-12-11"
+}

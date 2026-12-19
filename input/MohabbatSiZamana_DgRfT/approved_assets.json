@@ -1,0 +1,13 @@
+{
+  "authorization": "APPROVED 2026-12-17 review v3: 'approved, build the final reel and sync it'.",
+  "files": {
+    "song.mp3": "018c5235ab16e56023d4c2523fa94ebd92d5559146218aa49a0852ac29f8b36e",
+    "lyrics_layout.json": "3758fbe19631173373c083ccdcfba4f1adbdf289d2e2cede3384ce5f6f187525",
+    "verified_lyrics.txt": "9d9cda43a5c383da8462a982ed90aed1133c34906df8b532f2b675b89669df98",
+    "picks/shot_01.mp4": "3d119cfbdf66367bc997bcc19be7f3c838ab4bf15bcfda73ee983eaa887cdd24",
+    "picks/shot_02.mp4": "f7816091a922020099ce5b1036ac185d8aa02f9d5bcef551829f8c088ec65484",
+    "picks/shot_03.mp4": "b7f95ab4f89fba4c688d451dda786552cb46d9eba325480c5e6865a7af4c415a",
+    "picks/shot_04.mp4": "8c2698d0575a9c51fdf577585812c283b2404e85dbddb4e6ba7f48bf34dd0bb8",
+    "picks/shot_05.mp4": "a48f87b96415deba1cf3d7e751a61bafba1915b5b5b59809c6942c06bbf78f36"
+  }
+}

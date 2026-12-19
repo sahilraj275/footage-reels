@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Kitni Ajeeb Hai Na Yeh Duniya",
+  "duration": 19.575828,
+  "analysis": {
+    "meaning": "Different people feel hate, love, doubt or trust; one avoids meeting while another waits.",
+    "lyrical_context": "Dual prompt-free Hindi/Urdu ASR with word timestamps; published-text search did not establish a reliable poet/performer. Urdu chahta and baitha resolve Hindi ASR errors.",
+    "emotional_progression": "Moving birds in gold clouds lead into evening lamps, a reflective home window and a quiet rooftop crescent.",
+    "musical_intensity": "Full19.575828second supplied spoken-poetry recording retained, with clause pauses.",
+    "nostalgia": "Ordinary upward sky, street lamps and a window suggest private memories.",
+    "romantic_melancholic_atmosphere": "Reflective longing, conflicting feelings and waiting.",
+    "story": "The same evening holds different feelings for different people."
+  },
+  "previous_reel": "NaKhudSamajh_Da18X",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 2.85,
+      "lyrics": "Kisi ko nafrat hai mujhse",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Birds over gold clouds and a hillside",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.4
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library",
+      "required_duration": 2.85,
+      "fingerprint": "f4c1118e0a25e7d66ccded3a4730031ec20b5a5ef95dff719d41aae0373fe8dc"
+    },
+    {
+      "id": "S02",
+      "start": 2.85,
+      "end": 7.78,
+      "lyrics": "Koi pyar kar baitha hai; kisi ko yaqeen nahin mujh pe",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Warm street lamps and evening birds",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.4
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library",
+      "required_duration": 4.93,
+      "fingerprint": "55651a9ecc1d89c892418bfff961b5f24e4dc2bd10e6ad436975f46491a64488"
+    },
+    {
+      "id": "S03",
+      "start": 7.78,
+      "end": 14.4,
+      "lyrics": "Koi aitbaar kar baitha hai; kitni ajeeb hai na yeh duniya",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Crescent through a window and branches",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.48,
+        0.92,
+        0.72
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library",
+      "required_duration": 6.62,
+      "fingerprint": "092596847ead1731bd162c61afc18cf1ba2a7bd5b9d675a25e34c210461891b9"
+    },
+    {
+      "id": "S04",
+      "start": 14.4,
+      "end": 19.575828,
+      "lyrics": "Koi milna nahin chahta aur koi intezaar kar baitha hai",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Crescent over rooftop wires and plants",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.4
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library",
+      "required_duration": 5.175828,
+      "fingerprint": "36f206afbabc30029b674b4fd1fc58d69ed08844224eab176988777e2a638380"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

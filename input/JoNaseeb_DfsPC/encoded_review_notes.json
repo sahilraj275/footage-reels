@@ -1,0 +1,18 @@
+{
+  "status": "PASSED",
+  "reviewer": "Codex actual encoded vision inspection",
+  "date": "2026-12-13",
+  "video_sha256": "cf7c294eb23584a49be5782e465614ef29bc2ca22601646e0541c70140da4d99",
+  "encoded_phone_samples": 55,
+  "motion_samples": 18,
+  "opening_samples": 7,
+  "covers": 2,
+  "observations": [
+    "Actually inspected all55 encoded phone samples (including exactcut-adjacent frames, word states, originalrainflash and lastwordloop),18orderedmotion samples,7opening samples and2fullsizecovers.",
+    "Correctapproved3sourceorder/in0/1/0/speed1/cuts4.90/14.04 retained; genuineflickeringfire/rain/leafmotion matches nativeevidence. No unexpected blackcut or freeze in inspected samples.",
+    "OpeningHUI/caps and handwriting read over clear darkbands. Rain original blue lighting at reel7.15-8.47s remains visible with readabletext; no syntheticlighting or shake added.",
+    "Fixed@scenebysahil pagewatermark retained atprotectedlocation/opacity; its apparentcontrast varies over flames/leaves. No separateembedded sourcecreator mark observed in nativeaudits or fullsizeencodedframes/covers; no watermark/hook exception used.",
+    "ClosingBADAL/gaye phrase held through the audioending and openingHUI returns over the final.20s asestablished. All11 handwrittenwordmask/onset/passresetchecks passed; ASR-based wordtiming, no directlistening claim.",
+    "Both fullsize covers inspected (firefirstframe and closingpalms17.6s); they match the encodedvideo and approvednative720softness. Sourcecountry/creator/licence/recordingcredits unknown."
+  ]
+}

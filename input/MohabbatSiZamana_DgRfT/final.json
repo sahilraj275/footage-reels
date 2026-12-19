@@ -1,0 +1,122 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/MohabbatSiZamana_DgRfT/MohabbatSiZamana_main.mp4",
+  "intro": {
+    "duration": 3.066667
+  },
+  "signature": {
+    "reel_id": "MohabbatSiZamana_DgRfT",
+    "source": "input/MohabbatSiZamana_DgRfT/verified_lyrics.txt",
+    "passage": "Mohabbat si, zamana si, ye dil tera deewana si / Mera ye haal hona si, tera milna bahana si / Mohabbat si, zamana si, ye dil tera deewana si",
+    "reply": "ye dil tera deewana si",
+    "meaning": "Past-tense confession (si = tha): there was love, there was that time, and this heart was crazy for you; ending up like this was fated and meeting you was only the excuse. Friends calling the speaker 'pagal' is answered at the reveal by 'ye dil tera deewana si'.",
+    "candidates": [
+      {
+        "style": "conversation",
+        "text": "Sab kehte hain, tum pagal ho gaye ho. ❤️",
+        "accent": "pagal",
+        "score": 92,
+        "breakdown": {
+          "lyrics": 33,
+          "relatability": 22,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "lyric_reply",
+        "text": "Tab bhi itna hi pyaar tha kya? 🥹",
+        "accent": "pyaar",
+        "score": 89,
+        "breakdown": {
+          "lyrics": 31,
+          "relatability": 21,
+          "curiosity": 17,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Kaun mila tha, jisse sab badal gaya? ❤️",
+        "accent": "mila",
+        "score": 88,
+        "breakdown": {
+          "lyrics": 31,
+          "relatability": 22,
+          "curiosity": 17,
+          "language": 9,
+          "readability": 9
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Mujhe toh pehle din se pata tha. 🙂",
+        "accent": "pata",
+        "score": 86,
+        "breakdown": {
+          "lyrics": 28,
+          "relatability": 21,
+          "curiosity": 17,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Uske naam, jise dekhte hi dil haara tha. 🤍",
+        "accent": "haara",
+        "score": 78,
+        "breakdown": {
+          "lyrics": 26,
+          "relatability": 21,
+          "curiosity": 13,
+          "language": 9,
+          "readability": 9
+        }
+      }
+    ]
+  },
+  "review": {
+    "version": "v3",
+    "status": "APPROVED",
+    "prepared": "2026-12-17",
+    "recommended_hook": 1,
+    "measured_reveal_frame": 92,
+    "reveal_reason": "phrase (sung 'ye' at 3.05 s)",
+    "previews": {
+      "transition_hd": "output/MohabbatSiZamana_DgRfT/review_v1_transition_hd.mp4",
+      "transition": "output/MohabbatSiZamana_DgRfT/review_v1_transition.mp4",
+      "shots_sheet": "output/MohabbatSiZamana_DgRfT/review_v1_shots.jpg",
+      "shots_montage": "output/MohabbatSiZamana_DgRfT/review_v1_shots_montage.mp4",
+      "typography_stills": "output/MohabbatSiZamana_DgRfT/review_v3_typography.jpg",
+      "urdu_closeup": "output/MohabbatSiZamana_DgRfT/review_v3_urdu_closeup.jpg"
+    },
+    "shots": "input/MohabbatSiZamana_DgRfT/shot_selection.json",
+    "needs_user": [
+      "approve hook/intro/5 ordered shots together",
+      "confirm lyric wording ('si')",
+      "authorize 720->1080 upscale"
+    ],
+    "change_from_v1": "User: lyric font must match Jab Chali Sard Hawa and other reels. Lyrics now built by engine/render_mohabbat_si_zamana.py (clone of render_jab_chali_sard_hawa.py: red Bebas 210 per sung word + white Urdu Nastaliq 92 phrase, house grade/push/watermark/loop). Final = that main edit + intezaar-song title via main_reel. Shot 1 now shows source 3.07-6.07 s (main edit runs from 0 under the title). Hooks, shots, order, cuts unchanged.",
+    "build_plan": [
+      "python engine/render_mohabbat_si_zamana.py (main edit, after approval only)",
+      "signature job with main_reel -> output/MohabbatSiZamana_DgRfT/MohabbatSiZamana_main.mp4, reveal locked to approved frame 92",
+      "sole UPLOAD 1080x1920 30fps 9Mbps two-pass per VIDEO_GENERATION"
+    ],
+    "change_from_v2": "User 2026-12-17: 'make the urdu one small or thin'. Urdu phrase 92->64 px and thinning 0.65/0.35 -> 0.35 original/0.65 eroded (the approved Kya Yeh Mumkin 4.0.1 values), this reel only. Everything else unchanged.",
+    "approved": "2026-12-17",
+    "user_text": "approved, build the final reel and sync it",
+    "scope": "review v3: hook #1, intro reveal frame 92, red Bebas + 64px thin white Urdu lyrics, five ordered shots/trims, 720->1080 upscale, final build and Drive sync"
+  },
+  "export": {
+    "type": "UPLOAD direct two-pass x264 9Mbps 1080x1920 30fps",
+    "reveal_locked_frame": 92,
+    "reason": "identical to approved review v3 measured reveal (phrase, sung 'ye' at 3.05 s)"
+  },
+  "main_edit": {
+    "renderer": "engine/render_mohabbat_si_zamana.py",
+    "layout": "input/MohabbatSiZamana_DgRfT/lyrics_layout.json"
+  }
+}

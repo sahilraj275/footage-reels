@@ -1,0 +1,37 @@
+{
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "date": "2026-12-16",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\BhulaNaPaoge_MoonlitMemories",
+  "drive": "H:\\My Drive\\Footage Reels\\BhulaNaPaoge_MoonlitMemories",
+  "files": [
+    {
+      "file": "BhulaNaPaoge_MoonlitMemories_UPLOAD.mp4",
+      "bytes": 54705489,
+      "sha256": "bc2d2d65655cc2ffd953bafcf9bb5253f84b0b48f9ba172c74256a0385b695d5"
+    },
+    {
+      "file": "BhulaNaPaoge_cover1_moonlit_blossoms.jpg",
+      "bytes": 265446,
+      "sha256": "6c2329682b3784f93332a90d2d6ee88ba751080537286fbc54f83c15b096397a"
+    },
+    {
+      "file": "BhulaNaPaoge_cover2_birds_moon.jpg",
+      "bytes": 150078,
+      "sha256": "efcef3e4489757fd304fd358adaf8616647ed37435f8d775b4254cf95b215360"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1447,
+      "sha256": "8ec7222bde5072aa9823136f9d03e9e024dcd60e53cb07977b76139d3b07f09b"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1175,
+      "sha256": "72b26157c80716f66348e266f64d2de42b7ecd9aeb72e5794a354d12cf65d91c"
+    }
+  ],
+  "cloud_upload_confirmed": false,
+  "note": "H: Google Drive mount not present at delivery time; local package retained for scoped robocopy + SHA256 retry.",
+  "robocopy_exit_code": 1,
+  "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed."
+}

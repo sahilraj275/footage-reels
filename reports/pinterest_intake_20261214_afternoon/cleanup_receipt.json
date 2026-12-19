@@ -1,0 +1,335 @@
+{
+  "method": "SendToRecycleBin",
+  "files": [
+    {
+      "bytes": 2010745,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_001b54bd_1ec04fb053.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\001b54bdc23a35542f407aa28e8494b2_720w.mp4",
+      "sha256": "1ec04fb05361a6660d90a8a18d34b9722e439d346614072cf836e08276673a18",
+      "recycled": true
+    },
+    {
+      "bytes": 6916040,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_00636540_f7816091a9.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\006365405d2bfd58ae00da318bcf9801_720w.mp4",
+      "sha256": "f7816091a922020099ce5b1036ac185d8aa02f9d5bcef551829f8c088ec65484",
+      "recycled": true
+    },
+    {
+      "bytes": 1150702,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\string_lights_above_a_courtyard_at_dusk_0a972fe74c.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\03f6d518b6c068d2175e53439229cf67_720w.mp4",
+      "sha256": "0a972fe74c0e8bf573c713865eba1a04f5abd7d6ccee78b4a5740c9fe61f7e44",
+      "recycled": true
+    },
+    {
+      "bytes": 1395288,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_043495f4_3e21da01d5.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\043495f4fe9741674e38d18d907ecc9c.mp4",
+      "sha256": "3e21da01d5be3dcbb427fa75d647667ced3bfb6624da74fda487f2b91102d3c3",
+      "recycled": true
+    },
+    {
+      "bytes": 2429218,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_0ad3dcb3_0f58003015.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\0ad3dcb37b7577c47d0074e48cc85d2b.mp4",
+      "sha256": "0f580030153f58ce08de470dadca44d6ac32381e1e5c46cd348224947e663b9f",
+      "recycled": true
+    },
+    {
+      "bytes": 2248797,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_0d499f4a_4c4c30e39c.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\0d499f4a17749848b60cd15af8e5ed3d_720w.mp4",
+      "sha256": "4c4c30e39c21fccfd020c2e64c8bf02f9b6864ddc3245f4697972ebf6c867876",
+      "recycled": true
+    },
+    {
+      "bytes": 5705382,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_128bb4f1_f23248d3c6.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\128bb4f1350637249a52b20a7dc12421_720w.mp4",
+      "sha256": "f23248d3c62db2e1eba09f63e57b621a333bb642a3645c4520452dafa47ed067",
+      "recycled": true
+    },
+    {
+      "bytes": 1240899,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_1c9ea96d_8c2698d057.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\1c9ea96d5ca537a63ede37f773a49af0_720w.mp4",
+      "sha256": "8c2698d0575a9c51fdf577585812c283b2404e85dbddb4e6ba7f48bf34dd0bb8",
+      "recycled": true
+    },
+    {
+      "bytes": 7371042,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_1f9333fd_3e52d3b9a9.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\1f9333fd99342b5458c25078bc05bfb4.mp4",
+      "sha256": "3e52d3b9a90283b11d1b3b39be29129e852af71e043a343c088888ab6a51bef3",
+      "recycled": true
+    },
+    {
+      "bytes": 2913165,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_2a59006c_a1113579bb.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\2a59006c94ea2163aac35cd1ee27833f.mp4",
+      "sha256": "a1113579bbde6d49500a6b642f05259125b3052c858e7cb33156cb2ad0ce62d2",
+      "recycled": true
+    },
+    {
+      "bytes": 542590,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_2d341a12_2cacc5bf09.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\2d341a12fadfdbd9f4612df59400e8f6.mp4",
+      "sha256": "2cacc5bf09d38876a73a1077147f339bee85eb00170a22db958c88a5ff71dbca",
+      "recycled": true
+    },
+    {
+      "bytes": 757011,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_2eba7894_d29178e2d8.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\2eba789476908126a01cc64a369087e3.mp4",
+      "sha256": "d29178e2d860e1ec718054e26d398caca20c20dde85316e90d39bbb2ff82de41",
+      "recycled": true
+    },
+    {
+      "bytes": 2905870,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_3d3d2d07_915f21bb7f.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\3d3d2d07b203e1f705ac1441fdbf1014_720w.mp4",
+      "sha256": "915f21bb7f3fcf6e36c3d1c9149d1c81ff4cd16e3c1af97b24050cf8537d2242",
+      "recycled": true
+    },
+    {
+      "bytes": 910573,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_404f7736_b97a2f9f6a.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\404f7736b6d3135caf203fb74b376794.mp4",
+      "sha256": "b97a2f9f6a4c0ab4f19c405a381128cb1206cf838a0624634fa1a1547ded7da8",
+      "recycled": true
+    },
+    {
+      "bytes": 1150138,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_40e8769d_da77b6a8b7.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\40e8769d38b27233babfd947e7200366_720w.mp4",
+      "sha256": "da77b6a8b7f1b73f7d062664f21c381e75740b3b83720dfe00fe64437030b9e4",
+      "recycled": true
+    },
+    {
+      "bytes": 4197381,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_40f35e9a_5fdf35f9d5.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\40f35e9aa9717fcd4be15d3e519df0e5.mp4",
+      "sha256": "5fdf35f9d5ff3fdfacb3ad9f7241ce8de145c219cbcb0f9b99caa68c75fd3b84",
+      "recycled": true
+    },
+    {
+      "bytes": 4770251,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_43229221_a48f87b964.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\43229221db70b48a8a2e2c2efcb62257.mp4",
+      "sha256": "a48f87b96415deba1cf3d7e751a61bafba1915b5b5b59809c6942c06bbf78f36",
+      "recycled": true
+    },
+    {
+      "bytes": 3643847,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_47f4083d_4cb0304e8b.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\47f4083dc5af3c749fbd8aeeab45070c_720w.mp4",
+      "sha256": "4cb0304e8bba5a53ae054dafe3e66a6af7cf19667b20be66c32fa7be2cb812ba",
+      "recycled": true
+    },
+    {
+      "bytes": 546963,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_527c54dd_dd357783b9.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\527c54dd359ef4eea597e06b63ea2574.mp4",
+      "sha256": "dd357783b95fb7279390cc2241ed2ca14fef4ef21b17ae3d41c3710d53033ef0",
+      "recycled": true
+    },
+    {
+      "bytes": 2321430,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_53a37415_06c2f2a85f.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\53a3741521b2bc193a4f486c585eb153.mp4",
+      "sha256": "06c2f2a85fc63f085e4e5c130e5b272645f4f24eebd5157cad1f3eff3ef1e328",
+      "recycled": true
+    },
+    {
+      "bytes": 1371153,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_5b8102d4_c9b082da39.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\5b8102d467830af995c3cc1a1aff8edc_720w.mp4",
+      "sha256": "c9b082da3998a8ea65a6487fabc51177a354d365b966d5a7ee394a0bb8241cfa",
+      "recycled": true
+    },
+    {
+      "bytes": 3337142,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_5eafc705_a0ebf38f97.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\5eafc70571cc8caa56f1fcb8494b956b_720w.mp4",
+      "sha256": "a0ebf38f97cb0c9ed071d5ba01a49bca77c860db529ea5a024302f2ab74dd133",
+      "recycled": true
+    },
+    {
+      "bytes": 1808919,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_6734d24d_b7f95ab4f8.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\6734d24dfaa37a3307af1572aada37ac.mp4",
+      "sha256": "b7f95ab4f89fba4c688d451dda786552cb46d9eba325480c5e6865a7af4c415a",
+      "recycled": true
+    },
+    {
+      "bytes": 2178225,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_84729e66_6a64e48ba1.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\84729e6663190cf0db7ada331edab43a_720w.mp4",
+      "sha256": "6a64e48ba179bcfc8d5f651f2edc860056e5afbbd572d125dc008b30068d9c28",
+      "recycled": true
+    },
+    {
+      "bytes": 1248893,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_849a800c_db21173e1c.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\849a800c6b4b6495612f2885651f2b76_720w.mp4",
+      "sha256": "db21173e1c4c266b1e5d6347aa5feeae18f056c6f8c3b36951ac45bc2fd436b4",
+      "recycled": true
+    },
+    {
+      "bytes": 6864153,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_8ba56b86_b7f291a363.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\8ba56b86c68da63a76ae64beef0b606e.mp4",
+      "sha256": "b7f291a36371f4ff901332f4fd19f8512aca6754094fda7d6e1215c443dd6ef2",
+      "recycled": true
+    },
+    {
+      "bytes": 1258033,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_8c04bdac_ff40c265f3.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\8c04bdac6d43467b549e1d266da6576d_720w.mp4",
+      "sha256": "ff40c265f376c90ef7315f476eca7d4005c952274a2bf5a3578b05440893b8e1",
+      "recycled": true
+    },
+    {
+      "bytes": 1613853,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_a2ddbc4a_85f8157c06.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\a2ddbc4a1449dc749d1ea18df5d6533f.mp4",
+      "sha256": "85f8157c0645b75b0ec0ede9f7b2b47637a946cdf5cac4700c77674034b7a78b",
+      "recycled": true
+    },
+    {
+      "bytes": 886028,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_a91b7e3c_07702f72ca.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\a91b7e3c3a330a02be9b27a74f2e1090_720w.mp4",
+      "sha256": "07702f72cae156f656c95116424585e9a508eb97e9cfc745bd29db0044e7b7d2",
+      "recycled": true
+    },
+    {
+      "bytes": 1795014,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_ac73fdc8_3d119cfbdf.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\ac73fdc83764fe51a21e733ed73f3faa_720w.mp4",
+      "sha256": "3d119cfbdf66367bc997bcc19be7f3c838ab4bf15bcfda73ee983eaa887cdd24",
+      "recycled": true
+    },
+    {
+      "bytes": 5797997,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_ad0f9ff8_21aad4827e.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\ad0f9ff8a31e8bd2d4cbaab7831ec6f4.mp4",
+      "sha256": "21aad4827e9e3c322da1cef9768c71a9b9eee8063ac77725cbbfe4388f3a16f3",
+      "recycled": true
+    },
+    {
+      "bytes": 2650112,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_b747c21b_22a6e53bec.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\b747c21bb690c317aba92343dc03788c.mp4",
+      "sha256": "22a6e53bec36025cf7761f1093f4172801e13f1ffda195aac37bda3162d7935c",
+      "recycled": true
+    },
+    {
+      "bytes": 914838,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_bdafdd90_b1fa3ea0cc.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\bdafdd901f17e7a6be1c730bde5cd14c.mp4",
+      "sha256": "b1fa3ea0cc3eae3927c60d6c6d7924392c5c844537376eb457f0005ee03f1312",
+      "recycled": true
+    },
+    {
+      "bytes": 1717516,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_c6d1ad61_1180374985.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\c6d1ad61700e5fd894186ba3c687dda4 (1).mp4",
+      "sha256": "1180374985c03e63afb2b8b54bc0572a0abdf75eb19b119db11fbb8fca2246e7",
+      "recycled": true
+    },
+    {
+      "bytes": 1717516,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_c6d1ad61_1180374985.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\c6d1ad61700e5fd894186ba3c687dda4.mp4",
+      "sha256": "1180374985c03e63afb2b8b54bc0572a0abdf75eb19b119db11fbb8fca2246e7",
+      "recycled": true
+    },
+    {
+      "bytes": 2367022,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_c951e054_d3ab3b14aa.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\c951e0549342e090abbbccc55915a4aa.mp4",
+      "sha256": "d3ab3b14aa4feef1071d5f458419856d0ac55a60757a1b541961db0fca0d702c",
+      "recycled": true
+    },
+    {
+      "bytes": 989570,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_cc7df247_62603b5678.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\cc7df247d4940948dce3b909abf105e5_720w.mp4",
+      "sha256": "62603b5678d280e355c51e6c1a7d5b913a62e3c4a3a96130e5f4b658ccc08bc3",
+      "recycled": true
+    },
+    {
+      "bytes": 1303260,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_d3b5556d_e0d850637c.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\d3b5556dee534a51d08b635f0d726858.mp4",
+      "sha256": "e0d850637c028dc438b14869c2c4e0b5b3306dd46e983330ab5a2eac5cc754dd",
+      "recycled": true
+    },
+    {
+      "bytes": 1306507,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_db019916_385b74d942.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\db0199168e65b7b40aef50c70aa2c7e7.mp4",
+      "sha256": "385b74d9420f3ea986ff0f6e7601d7dd2b58f2148937f033a78929abe4b31d72",
+      "recycled": true
+    },
+    {
+      "bytes": 508773,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_dc6e36ee_d5f92ce64f.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\dc6e36ee3087f61e81305c07e4acd641.mp4",
+      "sha256": "d5f92ce64f4fd8ec127ab600d15f290e52d4f97032109a0cca888ce04f4c4e9f",
+      "recycled": true
+    },
+    {
+      "bytes": 5413171,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_dcfb0a75_1105f66910.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\dcfb0a75285ecd79c347ca1535b98047_720w.mp4",
+      "sha256": "1105f6691002aed63b07f4abc1c615b17d92ba64adbdaed57c69f65d430a9808",
+      "recycled": true
+    },
+    {
+      "bytes": 1626020,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_e6d91d0d_1da8dcc691.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\e6d91d0d32a9fbea14c919ce8d2f3e8a.mp4",
+      "sha256": "1da8dcc6913a46cd19b8caaa4617133da25c73da0e48da2519de49a39b5f789b",
+      "recycled": true
+    },
+    {
+      "bytes": 2171064,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_e7ab6762_a9eab1a3cb.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\e7ab67623f01c3740e110f751b6815fd_720w.mp4",
+      "sha256": "a9eab1a3cb743035a30258e65b837255e763a0fb6a66181d4f4cd1950d0ad805",
+      "recycled": true
+    },
+    {
+      "bytes": 7390439,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_e9297592_588eb16472.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\e9297592d102e8d6732ca7c43467c091.mp4",
+      "sha256": "588eb16472ce8458578041b02729d7368c59f8d0f48a4f99fb3eb5c4d347a9f9",
+      "recycled": true
+    },
+    {
+      "bytes": 1302545,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_ec3fdaff_ba3e8b6428.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\ec3fdaff44b76f1d80ee17fe6cfcc215_720w.mp4",
+      "sha256": "ba3e8b642856f92b8e829b289c05c8e4849e450d1cc3ab6eb7267dca42deff68",
+      "recycled": true
+    },
+    {
+      "bytes": 969753,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_f8f7101a_cd055c3574.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\f8f7101a0fefd9ea7cd1865932e2d5f2.mp4",
+      "sha256": "cd055c3574276fabcb53fac4669f7764894568c58b8f25953894aa4d190f3548",
+      "recycled": true
+    },
+    {
+      "bytes": 6684013,
+      "archive": "C:\\footage-reels\\library\\pinterest\\clips\\pinterest_afternoon_clip_f8ffd82d_3d8943a44f.mp4",
+      "path": "C:\\Users\\shahi\\Downloads\\f8ffd82d73e7800bd09ffd9619ee3250.mp4",
+      "sha256": "3d8943a44fd5c4d5b12410c941f05d7a654d5ab9097c30c542d02a8373769289",
+      "recycled": true
+    }
+  ],
+  "bin_emptied": false
+}

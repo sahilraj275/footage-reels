@@ -1,0 +1,6 @@
+{
+  "reason": "Composed firstframe contrast28.17below30; same source revised2.8s gives39.64, colour35.57. No grade/style/threshold change.",
+  "before": 1.2,
+  "after": 2.8,
+  "scope": "OnlyS01interval; oldbinding/evidence retained underrevisions."
+}

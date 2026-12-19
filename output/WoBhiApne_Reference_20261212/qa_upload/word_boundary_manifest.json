@@ -1,0 +1,127 @@
+{
+  "video_sha256": "c81d5fd61facad377572c3bf0997e420eedd8673c8551c5278bdfe7e3b7ed6c0",
+  "frames": [
+    {
+      "onset": 3.4,
+      "before": true,
+      "time": 3.3666666666666667,
+      "file": "word_3.40_0_3.367.jpg"
+    },
+    {
+      "onset": 3.4,
+      "before": false,
+      "time": 3.433333333333333,
+      "file": "word_3.40_1_3.433.jpg"
+    },
+    {
+      "onset": 3.95,
+      "before": true,
+      "time": 3.933333333333333,
+      "file": "word_3.95_0_3.933.jpg"
+    },
+    {
+      "onset": 3.95,
+      "before": false,
+      "time": 3.966666666666667,
+      "file": "word_3.95_1_3.967.jpg"
+    },
+    {
+      "onset": 4.35,
+      "before": true,
+      "time": 4.333333333333333,
+      "file": "word_4.35_0_4.333.jpg"
+    },
+    {
+      "onset": 4.35,
+      "before": false,
+      "time": 4.366666666666666,
+      "file": "word_4.35_1_4.367.jpg"
+    },
+    {
+      "onset": 4.9,
+      "before": true,
+      "time": 4.866666666666666,
+      "file": "word_4.90_0_4.867.jpg"
+    },
+    {
+      "onset": 4.9,
+      "before": false,
+      "time": 4.933333333333334,
+      "file": "word_4.90_1_4.933.jpg"
+    },
+    {
+      "onset": 5.1,
+      "before": true,
+      "time": 5.066666666666666,
+      "file": "word_5.10_0_5.067.jpg"
+    },
+    {
+      "onset": 5.1,
+      "before": false,
+      "time": 5.133333333333334,
+      "file": "word_5.10_1_5.133.jpg"
+    },
+    {
+      "onset": 8.55,
+      "before": true,
+      "time": 8.533333333333333,
+      "file": "word_8.55_0_8.533.jpg"
+    },
+    {
+      "onset": 8.55,
+      "before": false,
+      "time": 8.566666666666666,
+      "file": "word_8.55_1_8.567.jpg"
+    },
+    {
+      "onset": 8.95,
+      "before": true,
+      "time": 8.933333333333334,
+      "file": "word_8.95_0_8.933.jpg"
+    },
+    {
+      "onset": 8.95,
+      "before": false,
+      "time": 8.966666666666667,
+      "file": "word_8.95_1_8.967.jpg"
+    },
+    {
+      "onset": 9.4,
+      "before": true,
+      "time": 9.366666666666667,
+      "file": "word_9.40_0_9.367.jpg"
+    },
+    {
+      "onset": 9.4,
+      "before": false,
+      "time": 9.433333333333334,
+      "file": "word_9.40_1_9.433.jpg"
+    },
+    {
+      "onset": 10.95,
+      "before": true,
+      "time": 10.933333333333334,
+      "file": "word_10.95_0_10.933.jpg"
+    },
+    {
+      "onset": 10.95,
+      "before": false,
+      "time": 10.966666666666667,
+      "file": "word_10.95_1_10.967.jpg"
+    },
+    {
+      "onset": 11.15,
+      "before": true,
+      "time": 11.133333333333333,
+      "file": "word_11.15_0_11.133.jpg"
+    },
+    {
+      "onset": 11.15,
+      "before": false,
+      "time": 11.166666666666666,
+      "file": "word_11.15_1_11.167.jpg"
+    }
+  ],
+  "manual_status": "PASSED",
+  "review": "C:\\footage-reels\\output\\WoBhiApne_Reference_20261212\\qa_upload\\visual_qa.json"
+}

@@ -1,0 +1,101 @@
+{
+  "shots": [
+    {
+      "shot_id": "S01",
+      "title": "Rain beside a hanging flower basket and warm lamps",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\rain_beside_a_hanging_flower_basket_and_warm_lamps_34f28becbd.mp4",
+      "sha256": "34f28becbd1b037e60cebdad6c45b90ccf1c08ad21577a5f838326a69194b3d5",
+      "md5": "808850421423e41bf9d632db316cb2f6",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 10.766667,
+      "start": 0,
+      "end": 6.2,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "Memories: visible rain, warm glow and clear dark space.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "EDITORIAL_SELECTION_ONLY"
+    },
+    {
+      "shot_id": "S02",
+      "title": "Empty bench beneath a warm street lamp",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\empty_bench_beneath_a_warm_street_lamp_537e8e7e24.mp4",
+      "sha256": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+      "md5": "f4bd9c378ff8ee0be93e1e840facc12b",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 12.566667,
+      "start": 6.2,
+      "end": 10.5,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "Conversations remembered in an empty personal place; genuine upward camera drift.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "EDITORIAL_SELECTION_ONLY"
+    },
+    {
+      "shot_id": "S03",
+      "title": "Crescent above clouds and a fading sunset",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\crescent_above_clouds_and_a_fading_sunset_b28d1e4cdb.mp4",
+      "sha256": "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+      "md5": "2e1d6c614cde9447b08049a865864b0c",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 28.866667,
+      "start": 10.5,
+      "end": 13.4,
+      "source_in": 1,
+      "speed": 1,
+      "reason": "A brief day-passing transition with everyday roofs and quiet clouds.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "EDITORIAL_SELECTION_ONLY"
+    },
+    {
+      "shot_id": "S04",
+      "title": "Fire beside moonlit water",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\fire_beside_moonlit_water_aef8647ae1.mp4",
+      "sha256": "aef8647ae146b8b76ae5fc6210e54856a76303194c71cdddaf7bda01c6ff8e76",
+      "md5": "7ac8f938f831b451a04c2cb9612c0938",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 19.666667,
+      "start": 13.4,
+      "end": 18.55415,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "Lonely nights: moving embers and a moon reflection, with dark lyric space.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "EDITORIAL_SELECTION_ONLY"
+    }
+  ],
+  "full_audio_sha256": "f98e059f624daab69f7ce8651807aaed0adaad3cc89a048aee35200c979ae2aa",
+  "scope": "User explicitly requested four Pinterest-library shots; project-only source-mix choice. Source preview, no final build.",
+  "lyric_context": "ASR agrees on memories / conversations / day passes / nights. Pagal and khair are editorial interpretations of ASR errors, not final verified lyrics.",
+  "direct_audio_listening": false,
+  "approximate_phrase_boundaries": [
+    6.2,
+    10.5,
+    13.4
+  ],
+  "opening_review": {
+    "compared": "Eight candidates, actual ordered samples at 0/.3/.8/1.5/3/5 seconds.",
+    "selected": "34f28becbd1b037e60cebdad6c45b90ccf1c08ad21577a5f838326a69194b3d5",
+    "source_in": 0,
+    "reason": "Immediate visible rain and warm edge light; stronger readable composition than central fire, moving bench, dark crescent, or lightning flashes.",
+    "limitations": "Editorial comparison only; no numerical hook or production quality pass."
+  },
+  "limitations": [
+    "All sources native720x1280; future1080export requires upscale authorization.",
+    "Country/creator/licence unverified; explicitPinterestselection does not establishIndia.",
+    "No final lyric/onset, grade, typography or sequence production QA approval."
+  ]
+}

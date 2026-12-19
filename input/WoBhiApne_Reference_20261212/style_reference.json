@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "authorization": "User downloaded this reference and asks to make a video like it; explicitly answers Use the reference’s audio.",
+  "scope": "One new reference-based reel only; no global defaults/settings migration.",
+  "reference": "references/qawwali_square_20261212/reference.mp4",
+  "reference_sha256": "1eccbe72b8cec7ede1b2f9ff024b38ce47e8518ce17bd2de852a8ff68beb075d",
+  "canvas": [
+    720,
+    1280
+  ],
+  "footage_panel": {
+    "width": 720,
+    "height": 720,
+    "top": 280,
+    "bottom": 1000
+  },
+  "text": {
+    "style": "Small regular white serif Roman, centered single line, incremental word reveal; exact font unidentified. TimesNewRoman proposed visual approximation.",
+    "reference_font_pixels_approx": 24,
+    "center": [
+      360,
+      646
+    ],
+    "emoji": "Mending-heart emoji above line around[360,615]; staticmockup uses plainredheart as a placeholder, not finalglyph.",
+    "reveal_geometry": "Full phrase remains centered; words reveal from its fixed left edge rather than recentering each partial string. Approximate reference-size24-27px; calibrate actual source-frame glyph bounds before final."
+  },
+  "intro": "Black titlecard reading One last qawwali before bed, with short red/orange/yellow film-burn flashes. Reference initialblankframe noted; productionintro needs explicit reference-local QA treatment, not sharedhookthreshold modification.",
+  "timeline": {
+    "intro_approx": [
+      0,
+      3.2
+    ],
+    "fire_approx": [
+      3.2,
+      8.4
+    ],
+    "rainy_car": [
+      8.4,
+      14.166667
+    ]
+  },
+  "audio": "Full14.277415s AAC stream-copy extracted with no re-encode/trim/fade; referencevideo track is14.166667s. Preserve fullaudio in newbuild.",
+  "export": "Established1080x1920/30fps/direct9Mbps2pass soleUPLOAD retained. Existing@scenebysahil identity retained. Specificreference requests authorize newlayout/serif/reveal/intro; no globalgrade or futureproject changes.",
+  "status": "REFERENCE_ANALYZED_AUDIO_AUTHORIZED_SOURCES_PENDING"
+}

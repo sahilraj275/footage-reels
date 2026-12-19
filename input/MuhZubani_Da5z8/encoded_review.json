@@ -1,0 +1,45 @@
+{
+  "status": "PASSED",
+  "reviewer": "Codex actual encoded vision in preceding build turn; exact video bytes freshly reverified",
+  "date": "2026-12-13",
+  "video_sha256": "4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733",
+  "encoded_phone_samples": 42,
+  "motion_samples": 24,
+  "opening_samples": 7,
+  "covers": 2,
+  "source_mark_exception": {
+    "version": "1.0.0",
+    "approved": true,
+    "user_answer": "sync it",
+    "context": "Direct reply to explicit choice between clean replacement and syncing current rendered video with its disclosed tiny creator mark visible. User selects current video; no new footage or render.",
+    "source_sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+    "video": "C:\\footage-reels\\output\\MuhZubani_Da5z8\\MuhZubani_Da5z8_UPLOAD.mp4",
+    "video_sha256": "4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733",
+    "renderer_sha256": "42a4be78336fa0f2ebc5dcf1697dec18d8313d475f99ba417c05f47c2888b8b8",
+    "composition_sha256": "c077f5d830ffcc1f202e948932ae7a621868247d6434e9a91c156eb529c60503",
+    "scope": "Only visible lower-center calligraphic creator mark in current S04 and exact existing video. No removal/cropping, future source acceptance or shared gate change.",
+    "original_failed_manual_qa": "revisions/closing_source_mark/before_sync_approval_report.json"
+  },
+  "original_manual_status": "FAILED for disclosed closing-source creator mark; user explicitly accepts keeping it",
+  "observations": [
+    "Actually inspected 42 encoded phone samples, 24 ordered motion samples, seven opening frames and both full-size covers. Exact source order, words, fixed page watermark and closing loop retained; no unintended black cut/freeze in inspected samples.",
+    "Closing shot retains its small white calligraphic creator mark and transient right-edge blue flare. Original failed watermark check remains preserved. User sync it explicitly chooses this exact disclosed current video; no source cropping/removal or new render.",
+    "First three sources bottom details also inspected at start/middle/end without creator marks. Text remains in selected dark spaces, including dark water below the bench lamp.",
+    "All 15 technical checks, full 1187072 audio samples, zero delay and unchanged numeric opening thresholds pass. Fifteen handwritten word reveal/pass-reset tests pass. Word alignment follows dual ASR; no direct listening claim.",
+    "Both covers match current encoded video; approved native720softness and unknown source/recording provenance remain recorded."
+  ],
+  "files": {
+    "output\\MuhZubani_Da5z8\\qa_upload\\encoded_phone_sheet_1.jpg": "b5c8dd907a01b2698c9c5ef7c711df84b6bddebe8631d044bab53e820b883bd1",
+    "output\\MuhZubani_Da5z8\\qa_upload\\encoded_phone_sheet_2.jpg": "4df459c9a1910038d21f445b86a8cb8df6d6cc43aa69c0fb6d13f64b9d9921be",
+    "output\\MuhZubani_Da5z8\\qa_upload\\encoded_phone_sheet_3.jpg": "a3c6d55dd4068e8826b23348cb28919d9a33faae922169c9571883c2aa67a39d",
+    "output\\MuhZubani_Da5z8\\qa_upload\\encoded_phone_sheet_4.jpg": "eaedd5c87acf5259101f8a56bc89de595423f848bf79d6c63f72cead83f6ad4f",
+    "output\\MuhZubani_Da5z8\\qa_upload\\encoded_phone_sheet_5.jpg": "60a0bb3550d02923bc3b2453b2f6f84a30be3c00aa4cee1a5b8f0a9cc24f7865",
+    "output\\MuhZubani_Da5z8\\qa_upload\\encoded_phone_sheet_6.jpg": "fe219df25c642203219fa69fa03765a3cbbb94f67dfa94603582ddee88afc5fa",
+    "output\\MuhZubani_Da5z8\\qa_upload\\encoded_phone_sheet_7.jpg": "633cf4acb57d5e50b46f2c72ee526b4d48053487d87e05a0b481fbf8ff7cdf5e",
+    "output\\MuhZubani_Da5z8\\qa_upload\\encoded_motion_sheet.jpg": "d89a90836e1bd2db3902896c1d33b6b1e452618aa8768c3da658a99dd099289d",
+    "output\\MuhZubani_Da5z8\\qa_upload\\MuhZubani_Da5z8_UPLOAD_hook.jpg": "383cafe26a3f5cb19479f743ded7c1f6c7db843679c888e4dc1051717afaaa16",
+    "output\\MuhZubani_Da5z8\\MuhZubani_cover1_rain.jpg": "51c5368aefbbc438d7790cda7d1ef02ec1c8e093c9f5e266942efcca45a24af4",
+    "output\\MuhZubani_Da5z8\\MuhZubani_cover2_nightroad.jpg": "d89197ae7d661b3286b8c08235749e8cf8f98f38a659f4e623da8d91ddc2678e"
+  },
+  "limits": "Actual sampled encoded vision; no uninterrupted playback or direct audio-listening claim. Source country, creator, licence, poet and reciter remain unknown."
+}

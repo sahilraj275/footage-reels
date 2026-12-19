@@ -1,0 +1,31 @@
+{
+  "authorization": "Standing2026-12-10scoped cleanup after final delivery and archive verification",
+  "method": "RecycleBin only; unmatched/unselected Downloads retained",
+  "files": [
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\df5a8b931f544eb9c99591fc0d6d6410_720w.mp4",
+      "sha256": "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5",
+      "archive": "C:\\footage-reels\\library\\approved\\sunsets\\md5_193d6b1dbb5986beba1c34a82ba3d4aa_55affdb3a3.mp4"
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\14b3b73b1483df50a06827f32b2df151_720w.mp4",
+      "sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+      "archive": "C:\\footage-reels\\library\\approved\\rooftops\\md5_1524d0d690d1c7619e1fee971b32bd9a_7ad48a2307.mp4"
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\na-khud-samajh-saqaynna-tuhjay-samjha-saqaynnnnn-Da18X1YI47r.mp3",
+      "sha256": "d3449e31faf14a7cc83f6bcf555eaa9a0f3160007155fa76abc32778cad81845",
+      "archive": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\song.mp3"
+    },
+    {
+      "path": "C:\\footage-reels\\output\\NaKhudSamajh_Da18X\\upload_2pass-0.log",
+      "sha256": "575434794758f94ee593bc33ef9a1b8c4542d429022d9e1bbab35f19907e985e",
+      "archive": null
+    },
+    {
+      "path": "C:\\footage-reels\\output\\NaKhudSamajh_Da18X\\upload_2pass-0.log.mbtree",
+      "sha256": "add57d722d41ab0882d89ad3d9ddf19bd3804b78c7181543dbd632431f6ffe16",
+      "archive": null
+    }
+  ]
+}

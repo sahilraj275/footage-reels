@@ -216,3 +216,7 @@ Song-mood choice (user,2026-12-10): sometimes use calm night/dusk shots for sad 
 This is a flexible song-specific selection preference, not a requirement that every
 ghazal or sad song use only night footage. India evidence, source review, existing
 quality thresholds and protected typography/grade/render settings still apply.
+
+## Muh Zabani visible creator mark: exact delivered-video exception (2026-12-13)
+
+After full-size cover inspection disclosed the small original calligraphic creator mark at the bottom of the closing road shot, the user chose "sync it" in direct reply to keeping that marked video or replacing the shot. This explicitly accepts the existing `input/MuhZubani_Da5z8` video SHA256 `4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733`, with the mark visible. No source cropping, mark removal or new render is authorized by this choice. `visible_creator_mark_authorization.json`, `source_authorization.json`1.2.0, local review adapter/configuration and `validation_baseline.json`1.2.0 pin this exception to the exact source/video/renderer/composition bytes. Original failed source/manual-QA evidence remains saved. The source remains flagged as watermarked and ineligible for normal future selection; shared no-watermark gates and numeric thresholds are unchanged.

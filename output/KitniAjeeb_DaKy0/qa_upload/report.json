@@ -1,0 +1,70 @@
+{
+  "video": "C:\\footage-reels\\output\\KitniAjeeb_DaKy0\\KitniAjeeb_DaKy0_UPLOAD.mp4",
+  "sha256": "9ed6c475072cbbf93b09d392ca8908452dc0c18bf4b1702e45db6ad44b9afe41",
+  "bytes": 22810412,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "no_black_cut_or_loop_samples": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 939640,
+    "output_samples_48k": 939640,
+    "delay_samples": 0,
+    "correlation": 0.9999878427342266,
+    "gain_db": -0.003373087330872661
+  },
+  "frame_count": 588,
+  "first_frame_mean_rgb_difference": 1.9317589377572018,
+  "ending_background_mean_rgb_difference": 3.103468253968254,
+  "loop_note": "Intentional rooftop-crescent-to-gold-birds hard cut; opening words return during final.20s, full source audio uninterrupted.",
+  "hook_exit_code": 0,
+  "hook_output": "KitniAjeeb_DaKy0_UPLOAD\n  frame0: brightness 118, contrast 39, colourfulness 36\n  motion: first 1 s 6.8%  |  first 3 s 5.4%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\KitniAjeeb_DaKy0\\qa_upload\\KitniAjeeb_DaKy0_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_review": {
+    "reviewer": "Codex",
+    "date": "2026-12-11",
+    "evidence": [
+      "encoded_phone_sheet_1.jpg",
+      "encoded_phone_sheet_2.jpg",
+      "encoded_phone_sheet_3.jpg",
+      "encoded_phone_sheet_4.jpg",
+      "encoded_phone_sheet_5.jpg",
+      "encoded_motion_sheet.jpg",
+      "KitniAjeeb_DaKy0_UPLOAD_hook.jpg",
+      "encoded_word_boundaries_1.jpg",
+      "encoded_word_boundaries_2.jpg"
+    ],
+    "observations": [
+      "Actually inspected25encoded phone samples spanning phrase/word changes, both sides of all3cuts, closing fade and loop return.",
+      "24ordered temporal samples show natural birds, sky/camera/foliage movement and stable fullportrait crops with no sampled corruption or black frames.",
+      "Dark caps on bright opening and blue-hour lamp sky, warm-grey caps on dark string lights and dusk sky remain readable; white handwriting has clear space.",
+      "Twelve additional encoded before/after frames demonstrate hai/mujh/se/kar/duniya/finalhai absent before and appearing on/after intended onset. Whole right-hand phrases are not prematurely shown.",
+      "Initial currently spoken caps then keyword/context layout retains typography; full audio stays continuous; watermark fixed, loop returns only first word during outro.",
+      "Opening flock moving atframe0, large spoken KISI atframe0 and NAFRAT by1s; hook contrast39/colour36/motion6.8percent passes."
+    ],
+    "limitations": "Actual encoded still/ordered-temporal review, not continuous playback, human audio listening or provenance proof. Full word alignment supported by dual localASR/vocal-band evidence and exact mask/onset tests."
+  },
+  "covers_review": {
+    "status": "PASSED",
+    "reviewer": "Codex",
+    "observations": "Both actual encoded covers inspected. First spoken KISI over moving gold-sky birds; complete closing Aur koi INTEZAAR kar baitha hai over clear rooftop sky at18.95s. No lyric/bulb collision; watermark retained.",
+    "files": {
+      "KitniAjeeb_cover1_birds.jpg": "db7cd6e9775188bd29f8fd8a0443ed7a427d0f172f5443604e861d1fbdd51f3c",
+      "KitniAjeeb_cover2_crescent.jpg": "e0617a089d720ef5b98c813afc60ce249bb28b66d17d38f3b5d2b6ed6537f777"
+    }
+  }
+}

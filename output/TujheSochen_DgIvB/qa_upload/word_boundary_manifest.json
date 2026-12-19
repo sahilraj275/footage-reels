@@ -1,0 +1,105 @@
+{
+  "video_sha256": "6d0592ef4f964db8edfd17cd79f307527f884bb877bb6907f91f94e88236f1ed",
+  "manual_status": "PASSED",
+  "frames": [
+    {
+      "onset": 0.68,
+      "before": true,
+      "frame": 20,
+      "time": 0.6666666666666666,
+      "file": "word_0.68_0_0.667.jpg"
+    },
+    {
+      "onset": 0.68,
+      "before": false,
+      "frame": 21,
+      "time": 0.7,
+      "file": "word_0.68_1_0.700.jpg"
+    },
+    {
+      "onset": 1.32,
+      "before": true,
+      "frame": 39,
+      "time": 1.3,
+      "file": "word_1.32_0_1.300.jpg"
+    },
+    {
+      "onset": 1.32,
+      "before": false,
+      "frame": 40,
+      "time": 1.3333333333333333,
+      "file": "word_1.32_1_1.333.jpg"
+    },
+    {
+      "onset": 3.14,
+      "before": true,
+      "frame": 94,
+      "time": 3.1333333333333333,
+      "file": "word_3.14_0_3.133.jpg"
+    },
+    {
+      "onset": 3.14,
+      "before": false,
+      "frame": 95,
+      "time": 3.1666666666666665,
+      "file": "word_3.14_1_3.167.jpg"
+    },
+    {
+      "onset": 7.72,
+      "before": true,
+      "frame": 231,
+      "time": 7.7,
+      "file": "word_7.72_0_7.700.jpg"
+    },
+    {
+      "onset": 7.72,
+      "before": false,
+      "frame": 232,
+      "time": 7.733333333333333,
+      "file": "word_7.72_1_7.733.jpg"
+    },
+    {
+      "onset": 12.62,
+      "before": true,
+      "frame": 378,
+      "time": 12.6,
+      "file": "word_12.62_0_12.600.jpg"
+    },
+    {
+      "onset": 12.62,
+      "before": false,
+      "frame": 379,
+      "time": 12.633333333333333,
+      "file": "word_12.62_1_12.633.jpg"
+    },
+    {
+      "onset": 15.16,
+      "before": true,
+      "frame": 454,
+      "time": 15.133333333333333,
+      "file": "word_15.16_0_15.133.jpg"
+    },
+    {
+      "onset": 15.16,
+      "before": false,
+      "frame": 455,
+      "time": 15.166666666666666,
+      "file": "word_15.16_1_15.167.jpg"
+    },
+    {
+      "onset": 16.96,
+      "before": true,
+      "frame": 508,
+      "time": 16.933333333333334,
+      "file": "word_16.96_0_16.933.jpg"
+    },
+    {
+      "onset": 16.96,
+      "before": false,
+      "frame": 509,
+      "time": 16.966666666666665,
+      "file": "word_16.96_1_16.967.jpg"
+    }
+  ],
+  "notes": "Actual14encodedbefore/afterframes inspected: no sampled futurecontext word early, intendedword appears on/after own onset with existingpop."
+}

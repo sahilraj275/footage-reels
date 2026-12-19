@@ -1,0 +1,85 @@
+{
+  "files": [
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\03f6d518b6c068d2175e53439229cf67_720w.mp4",
+      "sha256": "0a972fe74c0e8bf573c713865eba1a04f5abd7d6ccee78b4a5740c9fe61f7e44",
+      "md5": "226d5aa37816e492c0de1ab9def05792",
+      "bytes": 1150702,
+      "native_size": "720x1280",
+      "duration": 6.7,
+      "already_archived": false
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\05aa3f830f468db34d838d0dfd6d002e.mp4",
+      "sha256": "91246b4e426ffd2c85c8d432fd173c7509d38302e4e7aec949666575559609aa",
+      "md5": "0f7c7b3d3c06094e382aa20466a6d659",
+      "bytes": 2009584,
+      "native_size": "720x1280",
+      "duration": 6.6,
+      "already_archived": false
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\819a7c1eb8ccb735b5b04b4e8dfa5aed.mp4",
+      "sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+      "md5": "951355ed55e5fd25851a9b79cfce08c4",
+      "bytes": 2465510,
+      "native_size": "720x1280",
+      "duration": 9.533333,
+      "already_archived": true
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\be9d73913f61273645865a8801798c74_720w.mp4",
+      "sha256": "6862fdc149104f7c8a602914a06919c5b91c1a55f96ad3100b8ef7fc3e8ff13c",
+      "md5": "d6eb2884c7e8cf46b494926b06c84ada",
+      "bytes": 974193,
+      "native_size": "720x1280",
+      "duration": 16.433008,
+      "already_archived": false
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\bfed1f1f2c10b094b2d9021151c94aa0_720w.mp4",
+      "sha256": "dc9d07da9242e913cba22847718df88124232fef745d17d528a89aa9d1efb1ef",
+      "md5": "6fda8d8839185e521f54ccad7fa4c892",
+      "bytes": 3156111,
+      "native_size": "720x1280",
+      "duration": 16.766667,
+      "already_archived": false
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\cd7661a069b84ec9ae83d4b11207274b.mp4",
+      "sha256": "8e90ef58f38edfbecfb71694769c10b1604f1faa83802d150b043f69da3d6c3d",
+      "md5": "dd60233e6d55bb924a6fc5ecb1cb36be",
+      "bytes": 985723,
+      "native_size": "720x1280",
+      "duration": 11.866667,
+      "already_archived": false
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\d2a2485c13abf8d9bc5991552d54f862.mp4",
+      "sha256": "eca2a55889a482a0f75bcb98a48cf4c1fffd15f3e10350988400710b7b9bd9aa",
+      "md5": "209d950abcb7d2f4cc67cbed9230f118",
+      "bytes": 740339,
+      "native_size": "576x1024",
+      "duration": 7.7,
+      "already_archived": false
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\dd4d34fb6fe5066f3d7c176ac0462ef0.mp4",
+      "sha256": "bd257851d8637ee7f529e149cbe78951918ebedd068fcba5a374b2b3037efdd8",
+      "md5": "d8abd1c7bc411fd9d0017cf7782ceadf",
+      "bytes": 1800169,
+      "native_size": "464x848",
+      "duration": 11.766667,
+      "already_archived": false
+    },
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\f514a96560dec4599f86f5d2febb54c5_720w.mp4",
+      "sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+      "md5": "56bdfe2898f0a8b9ef875ea924c112a2",
+      "bytes": 4967885,
+      "native_size": "720x1280",
+      "duration": 10.011236,
+      "already_archived": false
+    }
+  ]
+}

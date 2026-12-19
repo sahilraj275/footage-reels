@@ -1,0 +1,9 @@
+{
+  "reason": "Composed firstframe contrast28.17below30; same source revised2.8s gives39.64, colour35.57. No grade/style/threshold change.",
+  "before": 1.2,
+  "after": 2.8,
+  "scope": "OnlyS01interval; oldbinding/evidence retained underrevisions.",
+  "opening_choice": "Samegold-cloudbirdsource at2.8s; stronger graded contrast, warm horizon and grounded hillside; actual5context/5crop/18motion samples reviewed. Earlier1.2s candidate retained in revisions.",
+  "revised_raw_first_second_motion_percent": 7.707007137345679,
+  "raw_motion_note": "Preflight only, before grade and encode; final hook_check remains mandatory."
+}

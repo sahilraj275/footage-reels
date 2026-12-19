@@ -1,0 +1,24 @@
+{
+    "method":  "SendToRecycleBin",
+    "files":  [
+                  {
+                      "archive":  "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\song.mp3",
+                      "path":  "C:\\Users\\shahi\\Downloads\\main-usko-aansuon-se-likh-raha-hu-n-nbrokenheart-DaWta0eP3qw.mp3",
+                      "sha256":  "75566e43b96bd08293d74df5ed2f9290cf90858526ccc9ef0fa30c6b7ccde585",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  null,
+                      "path":  "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\upload_2pass-0.log",
+                      "sha256":  "8607efbd4a48f6e6d233c10bfcec61e4fce74c5b9117226889ccd81535df283e",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  null,
+                      "path":  "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\upload_2pass-0.log.mbtree",
+                      "sha256":  "c3aadff7f7e1c261ecb8ccd546d8c343abbc00b3854928367d36782b202e19e6",
+                      "status":  "RECYCLED"
+                  }
+              ],
+    "bin_emptied":  false
+}

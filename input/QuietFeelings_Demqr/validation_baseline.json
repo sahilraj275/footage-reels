@@ -1,0 +1,13 @@
+{
+  "version": "1.1.1",
+  "renderer_sha256": "67d019978a44175fa597d83786cd9d90867efe053744105bc252c2e900b1460d",
+  "typography_sha256": "d7b0521e31098b283f1fe18071e6008ce178621894c584e469efcc451e5efac9",
+  "composition_sha256": "ffe290e6d423f1aef5fc168bd724359a147778b2d93b2a9d1235a77ff0a92851",
+  "source_authorization_sha256": "6ba862b98aa0aa073f3ae6e2dca0ec545de929b2091241a1304c6c71ab1bbf2e",
+  "configuration_snapshot_id": "d065ffef30786ced00abc75e940753021b9c90621e3541a3b6856227cdd510dd",
+  "layout_revision": "Approved3sources at.20/.28/.44; gamma.5/1/1, sourcein0/0/0 speed1; existingstyle retained. Descriptive metadata corrected to match already-pinned renderer/composition; no renderinputs changed.",
+  "opening_preflight_sha256": "77d8c02f5d6d53fc78892d5ceadeec7d8b94febc8042206ac30b42f0bfb6b4c5",
+  "word_timing_sha256": "acfae182061febf42c4cbcf7dc3bba2388c5b911cc1136aa08a79f20d3e04eea",
+  "native_interval_audit_sha256": "49e7872e0d9ab3efb960b07e4832bad67c488318d83cd19ce9452249c71e8bfe",
+  "order_refinement_sha256": "51ebd348768c3b5d2f7fc272dde2c9973889343b13f5943f72838a897752f7cd"
+}

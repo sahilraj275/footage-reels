@@ -1,0 +1,38 @@
+{
+  "video": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_card_2s\\MainUskoAansuon_RainMemories_CARD_UPLOAD.mp4",
+  "sha256": "65b8fcf542d7808a25286cc79fa82385975796a60f9051be9271c1ab2042029b",
+  "bytes": 15395949,
+  "checks": {
+    "dimensions": true,
+    "fps": true,
+    "frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "audio48k": true,
+    "audio_starts_after_card": true,
+    "complete_decode": true,
+    "exact_complete_aac_payload": true,
+    "all338_original_frames_in_order": true,
+    "black_card_frame_zero": true,
+    "black_card_last_frame": true,
+    "rain_starts_exactly_frame60": true,
+    "card_title_visible_at_zero": false,
+    "faststart": true,
+    "unchanged_footage_hook_passed": true
+  },
+  "technical_status": "FAILED",
+  "manual_status": "PENDING",
+  "frame_count": 398,
+  "audio_start_time": "1.978667",
+  "audio_duration": "11.284437",
+  "aac_payload_sha256": "caa4a754902a47784eeaac0f4db7c4cf648f318418f2e7a5f5bf505b1eed0cdc",
+  "base_aac_payload_sha256": "caa4a754902a47784eeaac0f4db7c4cf648f318418f2e7a5f5bf505b1eed0cdc",
+  "comparison": {
+    "max_frame_gray_mae": 1.480295138888889,
+    "mean_gray_mae": 1.2362874445266274,
+    "all338_base_frames_compared": true
+  },
+  "hook_scope": "User explicitly requests black2s card before complete reel. Strict card/layout/frame60 gates apply; unchanged original footage hook retains its PASS. Raw graphic-intro numeric result preserved without global threshold changes.",
+  "raw_card_hook_exit_code": 1,
+  "source_footage_hook_exit_code": 0
+}

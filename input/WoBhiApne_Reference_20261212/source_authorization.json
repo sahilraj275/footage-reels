@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "approved": true,
+  "user_answer": "it is good and make the final video and sync to the drive",
+  "context": "User approved displayed general-library fire1080portrait and Pinterest rain720portrait layout after dimensions/platforms disclosed. Current request authorizes exact2sources and squarepanel scaling.",
+  "scope": {
+    "S01": {
+      "sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed",
+      "shot_fingerprint": "5f7a5c206a5fa3491c0b416aff1fa22f79c9d30b2848b3119c829417fd1ddd84",
+      "native_width": 1080,
+      "crop": [
+        0.0,
+        0.240625,
+        1.0,
+        0.803125
+      ]
+    },
+    "S02": {
+      "sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+      "shot_fingerprint": "a6c2b199f208b4acc917bedcd3f91d5b72b442c3dd417421f88ea8dbb9c17906",
+      "native_width": 720,
+      "crop": [
+        0.0,
+        0.240625,
+        1.0,
+        0.803125
+      ]
+    }
+  },
+  "country": "Unverified; user explicitly selected these proposed sources. No India claim."
+}

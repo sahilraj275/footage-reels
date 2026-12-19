@@ -1,0 +1,24 @@
+{
+  "selected": "Birds over gold clouds and a hillside",
+  "source_interval": [
+    2.8,
+    5.65
+  ],
+  "compared": [
+    "candidate_1.jpg",
+    "candidate_2.jpg",
+    "candidate_3.jpg",
+    "candidate_4.jpg",
+    "candidate_5.jpg",
+    "opening_gold_comparison.jpg"
+  ],
+  "observations": [
+    "Compared actual5context+5firstsecond samples of5new scenes and5source samples ofgoldbirds at2.8-5.6s.",
+    "Evening lamps/birds have natural movement but low changed-pixel motion .08-.35percent; retain second for warm atmosphere.",
+    "Rain/car view is very dark, orange-moon view has raw mean brightness14.89/contrast12.1; not strongest opening.",
+    "Window has visible personal camera motion but dim nearly monochrome light; chosen third for trust/reflection.",
+    "Gold birds at2.8s show a moving flock, textured glowing clouds and hillside with open lyric sky: strongest opening. Not used in immediately preceding NaKhudSamajh reel.",
+    "Rooftop crescent is calm and personal with clear lyric sky; chosen closer for waiting."
+  ],
+  "limits": "Sparse actual-frame review, not continuous playback or provenance proof. Actual composed and encoded hook QA remains mandatory."
+}

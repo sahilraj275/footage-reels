@@ -1,0 +1,24 @@
+{
+  "version": "1.1.0",
+  "approved": true,
+  "user_answer": "Yes, build with these three shots",
+  "scope": {
+    "S01": {
+      "sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+      "shot_fingerprint": "f0ee13648ef4859c81178358103caf799d79a84879591a010adb7760f3e01a3f",
+      "native_width": 720
+    },
+    "S02": {
+      "sha256": "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5",
+      "shot_fingerprint": "a61ec5c16f7bbd540418832e4697ac8b4bbfd4282f7205e84f3db211916437d4",
+      "native_width": 720
+    },
+    "S03": {
+      "sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+      "shot_fingerprint": "52756c787e1019fe522427c4ae6286e80845e85d9d00d185620fdcc5516e0a38",
+      "native_width": 720
+    }
+  },
+  "context": "User explicitly approves shown exactthree720sources and upscale to established1080delivery: Yes, build with these three shots. No creator-mark/hook exceptions. Country/creator/licence unknown.",
+  "order_refinement": "Within same user-approved threeclip edit, before any source/sequence productionapproval. Originalorder/failedtests preserved; no exception expanded."
+}

@@ -63,3 +63,9 @@ reports/git_whitespace_check.txt
 !/templates/intezaar-song/
 /reports/intezaar_v2/
 *.render.json
+
+# Licensed Windows fonts copied into projects stay local (not redistributable): Times New Roman, Arial
+**/fonts/times.ttf
+reports/shayari_audio_advice_20261212/review_ui.ttf
+# x264 two-pass leftovers
+*.temp

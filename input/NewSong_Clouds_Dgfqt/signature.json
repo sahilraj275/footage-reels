@@ -1,0 +1,95 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/NewSong_Clouds_Dgfqt/TeraMeraRishta_PhoneViews_FINAL.mp4",
+  "review_hd": true,
+  "signature": {
+    "reel_id": "NewSong_Clouds_Dgfqt",
+    "source": "input/NewSong_Clouds_Dgfqt/verified_lyrics.txt",
+    "passage": "Hai kya tadap, hai yeh kaisi saza / Tu kyun mujhe aaj yaad aa gaya / Bechain din mere, bechain raat hai / Kya main karun, kuch bata",
+    "reply": "Hai kya tadap, hai yeh kaisi saza / Tu kyun mujhe aaj yaad aa gaya",
+    "meaning": "A friend notices that something is wrong on an ordinary day. The answer is that the person he had moved on from came back to mind today, and it feels like a punishment.",
+    "candidates": [
+      {
+        "style": "conversation",
+        "text": "Sab theek tha, phir aaj kya hua? 🥺",
+        "accent": "aaj",
+        "score": 96,
+        "breakdown": {
+          "lyrics": 34,
+          "relatability": 24,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Socha tha, bhool gaya hoon usko. 🥀",
+        "accent": "bhool",
+        "score": 94,
+        "breakdown": {
+          "lyrics": 33,
+          "relatability": 24,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Aaj achanak kaun yaad aaya? 🥺",
+        "accent": "achanak",
+        "score": 89,
+        "breakdown": {
+          "lyrics": 29,
+          "relatability": 23,
+          "curiosity": 17,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "lyric_reply",
+        "text": "Yaad aana saza hai ya dua? 🥀",
+        "accent": "saza",
+        "score": 89,
+        "breakdown": {
+          "lyrics": 31,
+          "relatability": 21,
+          "curiosity": 17,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Uske liye jo bina bataye yaad aata hai. 🥀",
+        "accent": "bataye",
+        "score": 82,
+        "breakdown": {
+          "lyrics": 28,
+          "relatability": 23,
+          "curiosity": 14,
+          "language": 9,
+          "readability": 8
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "review": "adaptive_v1",
+    "drive_folder": "TeraMeraRishta_PhoneViews",
+    "drive_file": "TeraMeraRishta_PhoneViews_FINAL.mp4",
+    "status": "delivered_2026-12-16",
+    "approval": {
+      "date": "2026-12-16",
+      "user_text": "go ahead with the aaj kya hua hook and replace it",
+      "hook": "Sab theek tha, phir aaj kya hua? 🥺",
+      "reveal_frame": 84,
+      "filename": "keep TeraMeraRishta_PhoneViews_FINAL.mp4 (in place; 9 Mbps upload encode per upload-only rule)"
+    },
+    "backup": "output/NewSong_Clouds_Dgfqt/TeraMeraRishta_PhoneViews_FINAL.mp4 (original master, unchanged)",
+    "final": "output/NewSong_Clouds_Dgfqt/adaptive_v1/TeraMeraRishta_PhoneViews_FINAL.mp4",
+    "sync": "reports/adaptive_upgrade_20261215/drive_sync_terarishta.json"
+  }
+}

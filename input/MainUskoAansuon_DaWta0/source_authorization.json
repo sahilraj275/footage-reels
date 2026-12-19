@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "approved": true,
+  "user_answer": "make the final video",
+  "context": "User requests final immediately after exactselected720x1280/10.01s source andabout89percent playback recommendation were shown. Authorizes this exactsource to1080x1920 with0.885speed over fullaudio, one continuousshot. No globalexception.",
+  "scope": {
+    "S01": {
+      "sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+      "shot_fingerprint": "2e6330e093f22b75229afc557ef12d8de00111d68157b12849c2c5846daf58d1",
+      "native_width": 720
+    }
+  },
+  "provenance": "User-selectedPinterest; country/creator/licence/device unverified."
+}

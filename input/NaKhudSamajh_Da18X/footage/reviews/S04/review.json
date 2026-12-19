@@ -1,0 +1,51 @@
+{
+  "evidence_id": "41ee883f3a78cfaaaa14979e51e664d7247e2b153d95cce50929e772c65061b6",
+  "clip_sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+  "shot_fingerprint": "a5da25a8223044f7d94e052f835e41db0fad624279d641a55d3ec651425890a8",
+  "reviewer": "Codex actual5context+5crop+18ordered motion and composed phone review",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Woven shades, bulbs, wires, tree leaves and canopy spokes keep coherent shapes and practical light.",
+    "reference_similarity": "Casual upward canopy/terrace view with warm lamps beside a real tree.",
+    "emotional_relevance": "Warm remembered place closes the final unspoken explanation.",
+    "composition": "Initial middle placement collided with lamps; revised middle-left clear dark gap and matching incoming loop position inspected.",
+    "framing_motion": "Gentle source drift/leaf motion in all three bursts, no sampled edits, repeated animation or synthetic geometry;720detail."
+  },
+  "notes": "Sparse actual-frame inspection, not continuous playback or provenance proof. Pinterest explicitly requested; exact current user approval to upscale720. Creator/country/licence/capture device unknown."
+}

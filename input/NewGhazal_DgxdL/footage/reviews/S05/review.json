@@ -1,0 +1,51 @@
+{
+  "evidence_id": "0fd41c6b8afee64994c147bdc982ea3f207ea006349b7d6e4cea2445b8d4e66e",
+  "clip_sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+  "shot_fingerprint": "d175c80aaeacf2c5cd14fe16c4cb0a70898680ee27b471fc052ad25796aa9ead",
+  "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Real lamp bulbs, hanging string and flags maintain geometry while viewpoint shifts gently.",
+    "reference_similarity": "Upward personal street/courtyard angle rather than a polished travel panorama.",
+    "emotional_relevance": "Warm lamps suggest remembered companionship beneath Iska gham and bahut der.",
+    "composition": "Dark upper-middle gap keeps type away from largest practical lights.",
+    "framing_motion": "Mild handheld shift visible in ordered samples; low light and720reduce fine detail."
+  },
+  "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+}

@@ -1,0 +1,7 @@
+{
+  "status": "BLOCK_FINAL_RENDER_STALE_THREE_SHOT_PREPARATION",
+  "selection_sha256": "dfda42039929bc21a26c5e2b9cf0d85dad6ff4d148c2b6ed66042eba334fee6a",
+  "exact720approval_pending": true,
+  "requested_library_count": 4,
+  "previous_assets_preserved": true
+}

@@ -1,0 +1,231 @@
+{
+  "candidate_id": "md5:e76ba1d8ad8807beac09125a4cadc3a6",
+  "source_id": "md5:e76ba1d8ad8807beac09125a4cadc3a6",
+  "shot_id": "S03",
+  "shot_fingerprint": "da3dda1306e9d141ac2f20724dcb4c28ccb1c98993121ee7004d7feef385aa01",
+  "candidate": {
+    "candidate_id": "md5:e76ba1d8ad8807beac09125a4cadc3a6",
+    "source_id": "md5:e76ba1d8ad8807beac09125a4cadc3a6",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\picks\\library_03.mp4",
+    "md5": "e76ba1d8ad8807beac09125a4cadc3a6",
+    "width": 720,
+    "height": 1280,
+    "duration": 10.2,
+    "tags": "Pinterest; palms; leaves; night sky",
+    "description": "Dark night sky framed by palms and green leaves",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Dark night sky framed by palms and green leaves",
+    "sha256": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "dark",
+      "green",
+      "night",
+      "palms",
+      "sky"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 20.667,
+    "visual_score": null
+  },
+  "score": 88,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\picks\\library_03.mp4",
+    "clip_sha256": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+    "shot_id": "S03",
+    "shot_fingerprint": "da3dda1306e9d141ac2f20724dcb4c28ccb1c98993121ee7004d7feef385aa01",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 10.2,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 6.046667,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\00_context.jpg",
+        "sha256": "861b0aec89c2e293bbed832d524a454c52d44cbdd2ca9d132655bfb7fadd5329",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\00_crop.jpg",
+        "sha256": "861b0aec89c2e293bbed832d524a454c52d44cbdd2ca9d132655bfb7fadd5329",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\01_context.jpg",
+        "sha256": "fafed54a0db632a27d691ddfd1c2413576acc6c878fa1ce03a44ce05aea7fb06",
+        "time": 1.529167
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\01_crop.jpg",
+        "sha256": "fafed54a0db632a27d691ddfd1c2413576acc6c878fa1ce03a44ce05aea7fb06",
+        "time": 1.529167
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\02_context.jpg",
+        "sha256": "de9a2d5d6ceb0201244f59ce80e2c0a387dfcd8522720d5246502ffe909e5b7a",
+        "time": 3.018334
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\02_crop.jpg",
+        "sha256": "de9a2d5d6ceb0201244f59ce80e2c0a387dfcd8522720d5246502ffe909e5b7a",
+        "time": 3.018334
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\03_context.jpg",
+        "sha256": "a5296ea7bee84673da24c3c9207529612b5ba926b6e4e44e3816d8646faad48c",
+        "time": 4.5075
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\03_crop.jpg",
+        "sha256": "a5296ea7bee84673da24c3c9207529612b5ba926b6e4e44e3816d8646faad48c",
+        "time": 4.5075
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\04_context.jpg",
+        "sha256": "e833edc8d11e058ae0dee482cd59126260d661eb098f3b83d4cd3cdd80a10801",
+        "time": 5.996667
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\04_crop.jpg",
+        "sha256": "e833edc8d11e058ae0dee482cd59126260d661eb098f3b83d4cd3cdd80a10801",
+        "time": 5.996667
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\motion.jpg",
+      "sha256": "9c7b3cb7c51ce2c9ca9a3d5da4331ea50c2166cc079a18b12d7a53a069e4ad8c",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\footage\\reviews\\S03\\frames.jpg",
+      "sha256": "b4d28a1de5272e7319099dd6de18cb56b78f5772e1f20d9de787fee0294c252a"
+    },
+    "statistics": {
+      "luminance": 0.0766,
+      "temperature": 0.0507,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.01,
+      "lyric_edge_density": 0.004,
+      "sampled_motion_difference": 0.0206
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "1b8f1a45fab9c1bd7055d33016a30d6352f8840e24e2565e9eac9621471d9c74"
+  },
+  "review": {
+    "evidence_id": "1b8f1a45fab9c1bd7055d33016a30d6352f8840e24e2565e9eac9621471d9c74",
+    "clip_sha256": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+    "shot_fingerprint": "da3dda1306e9d141ac2f20724dcb4c28ccb1c98993121ee7004d7feef385aa01",
+    "reviewer": "Codex actual5context+5crop+18orderedmotion per source and45composedphoneframes plus nativeintervaledgeaudits",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Irregular palm fronds and leafy branches retain coherent shape and depth through gentle wind and camera drift; practical illumination falls off into a real darksky gap. No synthetic signs in sampledinterval.",
+      "reference_similarity": "Personal upward night view framed by ordinary trees and palms, understated and unpolished.",
+      "emotional_relevance": "Quiet empty sky lets the final changed-fate lines settle after the rain.",
+      "composition": "Lyric band at.34 occupies broad black sky away from palm fronds and lowerleaves. Fullnative context/top/bottom interval audits found no embedded source mark. Closingframe0word return remains readable.",
+      "framing_motion": "Gentle independent leaf changes and small coherent camera movement throughout6.046667sinterval; no fake shake or timecompression. Exact720approved."
+    },
+    "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. User Yes build with these three shots explicitly approves shown exactthree720sources/upscale. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\source_authorization.json",
+    "sha256": "93b578e8e5e912fdc10802c4ea4a9e6f306a106832d2b8c09846aa964094ddb5",
+    "scope": "Native720resolution; exact3Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Yes, build with these three shots"
+  }
+}

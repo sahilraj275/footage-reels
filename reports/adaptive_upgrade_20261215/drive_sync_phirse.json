@@ -1,0 +1,13 @@
+{
+  "checked": "2026-12-16T00:44:15",
+  "pending_operations": 0,
+  "files": {
+    "PhirSe_RainToNight": {
+      "cloud_metadata_md5_match": true,
+      "cloud_id_present": true,
+      "entries": 1,
+      "bytes": 43709517,
+      "md5": "30a6d25834508082d4012b7030b8b6e9"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": "1.1.0",
+  "shots": [
+    [
+      0,
+      "library_03.mp4",
+      0,
+      1,
+      0.5,
+      0.5
+    ],
+    [
+      3.98,
+      "library_02.mp4",
+      0,
+      1,
+      0.5,
+      1
+    ],
+    [
+      7.94,
+      "library_01.mp4",
+      0,
+      1,
+      0.5,
+      1
+    ]
+  ],
+  "grade": "Existingmoody_cinema",
+  "typography": "EstablishedArchivoBlack78/Allison72",
+  "lyric_positions": "Upperright.20 on flowers / .28 above vines / .44 on darkrain; fixedwatermark unchanged",
+  "export": "Sole1080x1920/30fps9Mbpsdirect2passUPLOAD",
+  "protected": "Existingpush.07/pop.12/loop.36,.20/watermark/fullaudio",
+  "exposure": "Existinggamma.5 floweropener, others1, before unchangedhousegrade. Failed/rejectedrainlift andcourtyardopening preserved."
+}

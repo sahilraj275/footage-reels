@@ -1,0 +1,75 @@
+{
+  "status": "PASSED",
+  "renderer_sha256": "dedb69b966d8486f2d598cca6fc1623f650378450e6e762ec0225a39d43f6d52",
+  "handwritten_words_checked": 11,
+  "checks": [
+    {
+      "phrase": "ke dekhte hain",
+      "word_onset": 2.36,
+      "first_visible_frame": 71,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke dekhte hain",
+      "word_onset": 2.56,
+      "first_visible_frame": 77,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke dekhte hain",
+      "word_onset": 3.34,
+      "first_visible_frame": 101,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "mein",
+      "word_onset": 5.04,
+      "first_visible_frame": 152,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke dekhte hain",
+      "word_onset": 6.28,
+      "first_visible_frame": 189,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke dekhte hain",
+      "word_onset": 6.46,
+      "first_visible_frame": 194,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke dekhte hain",
+      "word_onset": 7.02,
+      "first_visible_frame": 211,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "to",
+      "word_onset": 9.0,
+      "first_visible_frame": 270,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "jhadte hain",
+      "word_onset": 10.3,
+      "first_visible_frame": 309,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "jhadte hain",
+      "word_onset": 10.96,
+      "first_visible_frame": 329,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hain",
+      "word_onset": 14.76,
+      "first_visible_frame": 443,
+      "future_word_zero_before_onset": true
+    }
+  ],
+  "frame_zero_identical_after_loop_and_restart": true,
+  "scope": "Masks/onsets/pass reset; actual audible alignment follows dualASR plus vocal-band analysis and requires encoded visual review."
+}

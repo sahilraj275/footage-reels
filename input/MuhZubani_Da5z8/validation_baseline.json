@@ -1,0 +1,14 @@
+{
+  "version": "1.2.0",
+  "renderer_sha256": "42a4be78336fa0f2ebc5dcf1697dec18d8313d475f99ba417c05f47c2888b8b8",
+  "typography_sha256": "d209c68d28c200c3383b6b80105dfc73922fdb2ddeb2ac5ef8433a73d1e9eee9",
+  "composition_sha256": "c077f5d830ffcc1f202e948932ae7a621868247d6434e9a91c156eb529c60503",
+  "source_authorization_sha256": "6174e1168cb5d71c3ac5d1ff98b31a988af014a5f16fe90c18258c8077e77078",
+  "configuration_snapshot_id": "d7d787c582efa24467036ab429261f22965a3c0048808cfe6bbe30a73ddadc27",
+  "layout_revision": "Four-shot migration preserves sources, in0/speed1; text darkspace at.37/.29/.49/.27. Existingstyle unchanged.",
+  "opening_preflight_sha256": "210d94ec7f4219eb50f4edf711cfe0796e0a050d36914611e93463737c1ef983",
+  "word_timing_validation_sha256": "733d08d4cc0add8f15e583cb48d1c444949e002c5d7da62584a03e9a0eabe485",
+  "visible_creator_mark_authorization_sha256": "0a944104e3218199f9fbeb8aeab2a1bdd142827b2995df51755c0364f46b6758",
+  "review_adapter_sha256": "5d9885bfd612f255fcef975d5e7cd9f732773f93a277241e5d4bafad3d5a5294",
+  "approved_existing_video_sha256": "4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733"
+}

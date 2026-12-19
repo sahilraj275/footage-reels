@@ -1,0 +1,51 @@
+{
+  "evidence_id": "9b5034e94062bb982fa0d22a7554b9c33b7d688f6b65629006c866fd70036ae7",
+  "clip_sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+  "shot_fingerprint": "291b51efdb72b13b90e05a38ee15bd00a73ab1c10156c08d8963430a200b816b",
+  "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Coherent gold cloud edges, flock silhouettes and distant hillside emerge naturally as camera tilts; no added text in5context/crop and18ordered samples.",
+    "reference_similarity": "Personal upward sky view tilts to ordinary hills, with restrained imperfections.",
+    "emotional_relevance": "Birds moving through changing light make a strong memory/wind opening.",
+    "composition": "Clear upper-middle blue sky carries the first phrase away from flock and bright lower clouds.",
+    "framing_motion": "Natural pan and bird flight throughout sampled bursts;720native soft detail costs points."
+  },
+  "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+}

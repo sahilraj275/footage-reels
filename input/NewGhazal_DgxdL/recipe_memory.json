@@ -1,0 +1,16 @@
+{
+  "active_project": "NewGhazal_DgxdL",
+  "status": "DELIVERED_LIBRARY_RECORDED_SCOPED_CLEANUP_COMPLETE",
+  "video": "C:\\footage-reels\\output\\NewGhazal_DgxdL\\NewGhazal_DgxdL_UPLOAD.mp4",
+  "sha256": "c56a35a6b840e29d4692fce51ce4654fff531ee4b5d833063dee7ade212edbdb",
+  "bytes": 42687171,
+  "duration": 36.805034,
+  "frames": 1105,
+  "qa": "C:\\footage-reels\\output\\NewGhazal_DgxdL\\qa_upload\\report.json",
+  "delivery_receipt": "C:\\footage-reels\\output\\NewGhazal_DgxdL\\delivery_manifest.json",
+  "cloud_upload_confirmed": false,
+  "sources": "Eight exact approved library clips and intervals preserved; no reselection.",
+  "next_action": "No pending render, sync or cleanup. Preserve exact delivered video.",
+  "background_pid": null,
+  "resync_receipt": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\resync_receipt.json"
+}

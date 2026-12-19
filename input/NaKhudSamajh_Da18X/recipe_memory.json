@@ -1,0 +1,31 @@
+{
+  "active_project": "NaKhudSamajh_Da18X",
+  "status": "DELIVERED_LIBRARY_RECORDED_SCOPED_CLEANUP_COMPLETE",
+  "audio": "song.mp3",
+  "duration": 16.139274,
+  "audio_sha256": "d3449e31faf14a7cc83f6bcf555eaa9a0f3160007155fa76abc32778cad81845",
+  "sources": "selected_sources.json; exactly four native720x1280 Pinterest library clips; user Use four Pinterest clips and upscale",
+  "next_action": "No pending render, sync, library work or cleanup. Latest requested re-sync verified all5 files; cloud completion unconfirmed.",
+  "renderer": "engine/render_na_khud_four.py",
+  "user_authorization": "New audio, exactly four Pinterest library shots, make final; explicit720upscale permission. Standing autoDrive/scoped cleanup applies.",
+  "known_limits": "Pin URLs, creator, country, licence, poet, performer and recording version unverified. No India or filming claim.",
+  "background_pid": null,
+  "source_scores": [
+    92,
+    90,
+    89,
+    91
+  ],
+  "sequence": "Passed with reviewed intentional warm-roof to blue-balcony transition.",
+  "video": "C:\\footage-reels\\output\\NaKhudSamajh_Da18X\\NaKhudSamajh_Da18X_UPLOAD.mp4",
+  "sha256": "e1b2bc676abd5dfd6804656332acb0bb62c7ca27ccf962e1082de4b591efcb01",
+  "bytes": 18460163,
+  "frames": 485,
+  "qa_report": "C:\\footage-reels\\output\\NaKhudSamajh_Da18X\\qa_upload\\report.json",
+  "delivery_receipt": "C:\\footage-reels\\output\\NaKhudSamajh_Da18X\\delivery_manifest.json",
+  "cloud_upload_confirmed": false,
+  "library_preservation": "286 prior paths/sizes/mtimes/catalog MD5 preserved; all4 selected archives MD5/SHA256 verified; Pinterest26 clips.",
+  "cleanup": "5 verified redundant source/audio/pass files sent to Recycle Bin; no permanent deletion or bin emptying.",
+  "delivery_complete": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\delivery_complete.json",
+  "resync_receipt": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\resync_receipt.json"
+}

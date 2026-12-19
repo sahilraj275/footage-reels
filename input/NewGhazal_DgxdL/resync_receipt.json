@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "request": "sync",
+  "result": {
+    "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+    "date": "2026-12-11",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\JabChaliSardHawa_HumkoGham",
+    "drive": "H:\\My Drive\\Footage Reels\\JabChaliSardHawa_HumkoGham",
+    "files": [
+      {
+        "file": "JabChaliSardHawa_HumkoGham_UPLOAD.mp4",
+        "bytes": 42687171,
+        "sha256": "c56a35a6b840e29d4692fce51ce4654fff531ee4b5d833063dee7ade212edbdb"
+      },
+      {
+        "file": "JabChaliSardHawa_cover1_birds.jpg",
+        "bytes": 235706,
+        "sha256": "756bf7baae53e0b781ac862792d40d6b1cb47bedbecd471a9b91f56240de81af"
+      },
+      {
+        "file": "HumkoKiskeGham_cover2_courtyard.jpg",
+        "bytes": 154744,
+        "sha256": "c25d12ac8f108fa842d74f9c75e0610865bc1d49bd24a3db11e8f02c42b094a6"
+      },
+      {
+        "file": "Captions/Instagram_Reels.txt",
+        "bytes": 1287,
+        "sha256": "75bd5e0e2070717fe3109161dc506ba9d3217bd65afb8d581b239db11969cfb8"
+      },
+      {
+        "file": "Captions/YouTube_Shorts.txt",
+        "bytes": 1123,
+        "sha256": "fb926f4175a00abbd4e6630a691e434f1520b2344afb4fbc20633e7358a0ff48"
+      }
+    ],
+    "robocopy_exit_code": 0,
+    "cloud_upload_confirmed": false,
+    "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+    "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+  },
+  "rerendered": false
+}

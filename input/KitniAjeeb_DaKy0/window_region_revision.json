@@ -1,0 +1,17 @@
+{
+  "reason": "Match declared evidence/metrics region to composed lower clear window sky, avoiding hanging branches and moon.",
+  "old_region": [
+    0.08,
+    0.12,
+    0.92,
+    0.4
+  ],
+  "new_region": [
+    0.08,
+    0.48,
+    0.92,
+    0.72
+  ],
+  "source_and_interval_unchanged": true,
+  "prior_pending_state_preserved": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\revisions\\window_lyric_region"
+}

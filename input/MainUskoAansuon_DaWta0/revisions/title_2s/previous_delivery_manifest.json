@@ -1,0 +1,37 @@
+{
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "date": "2026-12-12",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MainUskoAansuon_RainMemories",
+  "drive": "H:\\My Drive\\Footage Reels\\MainUskoAansuon_RainMemories",
+  "files": [
+    {
+      "file": "MainUskoAansuon_RainMemories_UPLOAD.mp4",
+      "bytes": 13037429,
+      "sha256": "073a93e4dfd2db7eb4ee8a18af519725d78f084193f62576d233dcb56733bf25"
+    },
+    {
+      "file": "MainUsko_cover1_rain.jpg",
+      "bytes": 291621,
+      "sha256": "d9820f4c3fb88562df7bca2ed67901d8a51ab46ada35d2c6278e60dc3d7ee3dc"
+    },
+    {
+      "file": "MainUsko_cover2_lamplight.jpg",
+      "bytes": 248682,
+      "sha256": "7f1f5921e8fd3432b88d4ebd8d1c24ac07838a470dc6a15ebc13cfd30c27c859"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1113,
+      "sha256": "50f1c7dfda4bf9f687a9795cfd75c7a983d29459a85028552a199302f4a190e1"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1149,
+      "sha256": "725c398b8362a75ca09488f96f54da65fade900a3344d86847f4f234894a0793"
+    }
+  ],
+  "robocopy_exit_code": 1,
+  "cloud_upload_confirmed": false,
+  "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+  "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+}

@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "configuration_snapshot_id": "d065ffef30786ced00abc75e940753021b9c90621e3541a3b6856227cdd510dd",
+  "configuration_version": "2026-12-10.3",
+  "plan_fingerprint": "911c3a604c5ff9f8dcad77564a2a2efe392e56ec0d75e46eeea44ea763c37ddf",
+  "renderer": "C:\\footage-reels\\engine\\render_tujhe_sochen.py",
+  "renderer_sha256": "3433714dff3a704f0b319e87f1d2871a3f507bd1a21d4f7ad10e46900d9714fd",
+  "audio_sha256": "2399967f04e897cfc39941d4b11edca69f924d107b625baa44695071c30250bb",
+  "audio_duration_seconds": 20.876145,
+  "frame_count": 627,
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "count_rule": "ceil(audio_duration_seconds * fps)"
+  },
+  "random_seed": 7,
+  "parameters": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "look": "moody_cinema",
+    "seeds": [
+      7
+    ],
+    "flags": {
+      "-v": [
+        "error",
+        "error",
+        "error",
+        "error"
+      ],
+      "-threads": [
+        "2",
+        "2"
+      ],
+      "-filter_threads": [
+        "1",
+        "1"
+      ],
+      "-map": [
+        "0:v:0",
+        "0:v:0",
+        "1:a:0"
+      ],
+      "-an": [
+        "-sn",
+        "-pass"
+      ],
+      "-sn": [
+        "-dn"
+      ],
+      "-dn": [
+        "-vf"
+      ],
+      "-f": [
+        "rawvideo",
+        "rawvideo",
+        "null"
+      ],
+      "-pix_fmt": [
+        "rgb24",
+        "rgb24",
+        "yuv420p"
+      ],
+      "-show_entries": [
+        "format=duration",
+        "stream=width,height"
+      ],
+      "-of": [
+        "csv=p=0",
+        "csv=p=0"
+      ],
+      "-y": [
+        "-threads"
+      ],
+      "-i": [
+        "-"
+      ],
+      "-": [
+        "-i"
+      ],
+      "-vf": [
+        "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+      ],
+      "-c:v": [
+        "libx264"
+      ],
+      "-preset": [
+        "slow"
+      ],
+      "-tune": [
+        "film"
+      ],
+      "-profile:v": [
+        "high"
+      ],
+      "-level": [
+        "4.2"
+      ],
+      "-color_range": [
+        "tv"
+      ],
+      "-colorspace": [
+        "bt709"
+      ],
+      "-color_primaries": [
+        "bt709"
+      ],
+      "-color_trc": [
+        "bt709"
+      ],
+      "-bsf:v": [
+        "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0"
+      ],
+      "-b:v": [
+        "9M"
+      ],
+      "-maxrate": [
+        "12M"
+      ],
+      "-bufsize": [
+        "18M"
+      ],
+      "-g": [
+        "60"
+      ],
+      "-threads:v": [
+        "2"
+      ],
+      "-pass": [
+        "1",
+        "2"
+      ],
+      "-c:a": [
+        "aac"
+      ],
+      "-b:a": [
+        "256k"
+      ],
+      "-ar": [
+        "48000"
+      ],
+      "-movflags": [
+        "+faststart"
+      ],
+      "-select_streams": [
+        "v:0"
+      ]
+    },
+    "saved_effects": {
+      "PUSH": 0.07,
+      "SAT": {
+        "0": 1.15
+      },
+      "LOOP_OUT": 0.36,
+      "LOOP_IN": 0.2
+    }
+  },
+  "runtime": {
+    "python": "3.10.7",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "Pillow": "11.1.0",
+      "opencv-python": null,
+      "opencv-python-headless": "5.0.0.93",
+      "faster-whisper": "1.2.1"
+    },
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "fonts": {
+      "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+      "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+    },
+    "text_browser": {
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+      "installed_version_directories": [
+        "158.0.4370.61"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 8.8,
+      "candidate_id": "md5:00d10a397907404fb90e6ba8796f27f0",
+      "source_id": "md5:00d10a397907404fb90e6ba8796f27f0",
+      "source_path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\picks\\library_01.mp4",
+      "source_sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+      "in_point": 0.3,
+      "source_end": 9.100000000000001,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "276c23af5e395202857840ec76304809a0c94a70416bb507aed95ba26db444bf",
+      "score": 91
+    },
+    {
+      "id": "S02",
+      "start": 8.8,
+      "end": 13.65,
+      "candidate_id": "md5:fb5033ebc6a87e6e63c32cab5855e737",
+      "source_id": "md5:fb5033ebc6a87e6e63c32cab5855e737",
+      "source_path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\picks\\library_02.mp4",
+      "source_sha256": "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7",
+      "in_point": 1.0,
+      "source_end": 5.85,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "f5e13e943ee736bc6c026cd4e70bc3870ec45e082fe23ba411ce3d38f4635bfe",
+      "score": 86
+    },
+    {
+      "id": "S03",
+      "start": 13.65,
+      "end": 20.876145,
+      "candidate_id": "md5:54f8667f7f04d4a246a0f859ccb44ece",
+      "source_id": "md5:54f8667f7f04d4a246a0f859ccb44ece",
+      "source_path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\picks\\library_03.mp4",
+      "source_sha256": "99014f95c5e4058593dce9e3a20e912e2d96d45a6cabd5c6fba83594a2209af9",
+      "in_point": 1.0,
+      "source_end": 8.226144999999999,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "96bf071d639641582c26a50b645cfdd6f0a6c2bf55c5095079c459797b7c58f6",
+      "score": 88
+    }
+  ],
+  "render_inputs_id": "edc42a7e64d8b4a1b11c8ac04e9ba87db9788d1e0db6b604fa8314455dd11491"
+}

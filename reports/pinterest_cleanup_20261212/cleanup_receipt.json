@@ -1,0 +1,125 @@
+{
+    "method":  "SendToRecycleBin",
+    "files":  [
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\00d10a397907404fb90e6ba8796f27f0_720w.mp4",
+                      "sha256":  "5881011835f42cf7c7c74ec4ba5fd03277b5042343292fd1e3ac9045fc75087d",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\bonfire_beside_a_lake_at_blue_hour_alternate_download_5881011835.mp4",
+                      "bytes":  1336251
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\1a0c32550f8b2050792c3ab61b808a0e.mp4",
+                      "sha256":  "8709bb5de90f16d8c42638fc4467800a5c41ded532fdb42019f3c088c9ff913f",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\windy_palms_beneath_storm_clouds_8709bb5de9.mp4",
+                      "bytes":  2939268
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\1a45058885106cbd2fcae9e9c9537e66_720w.mp4",
+                      "sha256":  "38fb9a3e2f182e81a7ddf0d1c1eee92b2eb9fa9a0282616469c635ff8e45dd8c",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\storm_clouds_behind_a_roadside_tree_38fb9a3e2f.mp4",
+                      "bytes":  9184978
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\45e8b359a7492afe7efa84c6a9c91dca.mp4",
+                      "sha256":  "9e7251e33f926b618d6529270c018641a93e482b74d674c55ba4324a1157cdff",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\window_grid_framing_a_crescent_moon_9e7251e33f.mp4",
+                      "bytes":  303457
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\4fdbef686e036fadaa3afeb20d623bf2_720w.mp4",
+                      "sha256":  "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\white_birds_above_a_warmly_lit_balcony_at_night_c8cd97a8ee.mp4",
+                      "bytes":  904331
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\651029ef06066af505e77f7414944e07.mp4",
+                      "sha256":  "ca750399825d04c232acad4b3a7aebb3338a959cfb69fcd8db2f59297b002f08",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\magenta_flowers_framing_bright_sky_ca75039982.mp4",
+                      "bytes":  3176746
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\66788fd067098e03ceafa0def62062c3.mp4",
+                      "sha256":  "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\rain_on_a_car_window_beside_roadside_trees_10e7c72f48.mp4",
+                      "bytes":  1855912
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\71c8a06573805697ebd8327b94a18299.mp4",
+                      "sha256":  "a938a93909b9469f6087d1afcd6ee424348eef33dd2efed40c3b85ab2a700233",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\lit_ferris_wheel_against_a_night_sky_a938a93909.mp4",
+                      "bytes":  3014303
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\73ab4a8ae7db8858443090fe347c806f.mp4",
+                      "sha256":  "189c8e88de109ecb364bca403b73f3fa4f1aebb8c533905c7d580f976a9a633f",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\crescent_and_birds_in_pink_clouds_189c8e88de.mp4",
+                      "bytes":  1150150
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\75f3002fa8f0f3baeb509b073bcb2d78.mp4",
+                      "sha256":  "6266adaaa10670a01465cd22d587183b543bc83822bf8e97850c8221601343dc",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\crescent_moon_and_a_flying_silhouette_6266adaaa1.mp4",
+                      "bytes":  213967
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\7e66441610843629645e002a2b6860c4.mp4",
+                      "sha256":  "030c5c0c91fb9bf7727833606ce82d445d4c1f4780e4e2ad14829e1b3db1849f",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\crescent_and_hanging_branches_through_an_open_window_030c5c0c91.mp4",
+                      "bytes":  2093752
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\a33df81b78b5977b90ad4e2460029d7a_720w.mp4",
+                      "sha256":  "99014f95c5e4058593dce9e3a20e912e2d96d45a6cabd5c6fba83594a2209af9",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\orange_moon_above_a_garden_wall_and_roses_99014f95c5.mp4",
+                      "bytes":  566496
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\af48ebcc9a5d89ba12380547c082ebcd_720w.mp4",
+                      "sha256":  "999451b7851725c125113b8da1068c04181b7884d11d1c5212cb38ebe5358b29",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\large_moon_beside_a_palm_at_dusk_999451b785.mp4",
+                      "bytes":  498679
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\b54052c6e168337dd8f9afeb949fd011_720w.mp4",
+                      "sha256":  "9de0098c7b977e6a0cf449a09b81c3b2d45a34eec9fbb94cc9022961f5b2f62c",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\passenger_view_of_a_lit_road_at_night_9de0098c7b.mp4",
+                      "bytes":  2087192
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\b7cbd0fd45f784417004536cc69bf393.mp4",
+                      "sha256":  "221d5953211cadb6bdb07f0fa718a9da33d0136e6c1002a8261720ac88aa48dc",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\fireworks_bursting_against_a_dark_night_sky_221d595321.mp4",
+                      "bytes":  10768114
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\c9ce805724a4d8f1843a271ec0d50400.mp4",
+                      "sha256":  "1e3d71e454e9f43f1a302b4fe02337fdefd2856c5163ac482f16542ca3388104",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\birds_around_a_bright_moon_beside_a_roof_1e3d71e454.mp4",
+                      "bytes":  744133
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\f46632c4ea198e74a4766c56806dc806_720w.mp4",
+                      "sha256":  "a34abbb58b264ee29ffbf3026d81c1cf1eba72d98f81634ac66249390d56dae0",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\palm_silhouettes_beneath_orange_clouds_a34abbb58b.mp4",
+                      "bytes":  1336836
+                  }
+              ],
+    "bin_emptied":  false
+}

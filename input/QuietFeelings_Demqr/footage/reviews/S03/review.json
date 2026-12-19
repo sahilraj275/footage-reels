@@ -1,0 +1,51 @@
+{
+  "evidence_id": "cf330f537be86bbc52dd811883c14146e489467a856b58ab69d2309418cc8436",
+  "clip_sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+  "shot_fingerprint": "52756c787e1019fe522427c4ae6286e80845e85d9d00d185620fdcc5516e0a38",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and48composedphoneframes plus nativeintervaledgeaudits",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 31,
+    "reference_similarity": 22,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 8
+  },
+  "observations": {
+    "authenticity": "Rain streaks vary independently in direction/length across a coherent lit leafy branch and dark background; no discontinuous geometry or synthetic changes seen.",
+    "reference_similarity": "Intimate personal observation of practical-lit night rain, with ordinary irregular leaves and restrained framing.",
+    "emotional_relevance": "Intimate falling rain leaves the final invitation to talk lingering quietly.",
+    "composition": "Natural darkgamma1 rain preserves clean appearance; no gamma.25 lift. Lyricband.44 lies in darker midframe; text inspected against intermittent greenleaves/rain. Returningopeningword at.20 stays clear. Nativeintervaledgeaudits clean.",
+    "framing_motion": "Continuous independent rain and gentle camera drift across source0-7.316916s; no addedshake/timecompression. Sameapprovednative720source."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. User Yes build with these three shots explicitly approves shown exactthree720sources/upscale. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

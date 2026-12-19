@@ -1,0 +1,212 @@
+{
+  "renderer": "C:\\footage-reels\\engine\\render_muh_zubani.py",
+  "renderer_sha256": "42a4be78336fa0f2ebc5dcf1697dec18d8313d475f99ba417c05f47c2888b8b8",
+  "plan_fingerprint": "172c5afd2cd794d64548173d8d8ca37dd267ed4755aedb0a946db9ae8ff3ca61",
+  "project": "C:\\footage-reels\\input\\MuhZubani_Da5z8",
+  "audio_sha256": "275a2ea1d940ed707660f1bd45185f3c9b86f6b363f5195ff0df773d34dd8799",
+  "shots": [
+    [
+      0,
+      "library_01.mp4",
+      0,
+      1.0,
+      0.5,
+      0.75
+    ],
+    [
+      8.95,
+      "library_02.mp4",
+      0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      14.7,
+      "library_03.mp4",
+      0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      18.9,
+      "library_04.mp4",
+      0,
+      1.0,
+      0.5,
+      1.0
+    ]
+  ],
+  "output": "C:\\footage-reels\\output\\MuhZubani_Da5z8\\MuhZubani_Da5z8_UPLOAD.mp4",
+  "shared": {
+    "configuration_snapshot_id": "d7d787c582efa24467036ab429261f22965a3c0048808cfe6bbe30a73ddadc27",
+    "configuration_version": "2026-12-10.3",
+    "parameters": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "look": "moody_cinema",
+      "seeds": [
+        7
+      ],
+      "flags": {
+        "-v": [
+          "error",
+          "error",
+          "error",
+          "error"
+        ],
+        "-threads": [
+          "2",
+          "2"
+        ],
+        "-filter_threads": [
+          "1",
+          "1"
+        ],
+        "-map": [
+          "0:v:0",
+          "0:v:0",
+          "1:a:0"
+        ],
+        "-an": [
+          "-sn",
+          "-pass"
+        ],
+        "-sn": [
+          "-dn"
+        ],
+        "-dn": [
+          "-vf"
+        ],
+        "-f": [
+          "rawvideo",
+          "rawvideo",
+          "null"
+        ],
+        "-pix_fmt": [
+          "rgb24",
+          "rgb24",
+          "yuv420p"
+        ],
+        "-show_entries": [
+          "format=duration",
+          "stream=width,height"
+        ],
+        "-of": [
+          "csv=p=0",
+          "csv=p=0"
+        ],
+        "-y": [
+          "-threads"
+        ],
+        "-i": [
+          "-"
+        ],
+        "-": [
+          "-i"
+        ],
+        "-vf": [
+          "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+        ],
+        "-c:v": [
+          "libx264"
+        ],
+        "-preset": [
+          "slow"
+        ],
+        "-tune": [
+          "film"
+        ],
+        "-profile:v": [
+          "high"
+        ],
+        "-level": [
+          "4.2"
+        ],
+        "-color_range": [
+          "tv"
+        ],
+        "-colorspace": [
+          "bt709"
+        ],
+        "-color_primaries": [
+          "bt709"
+        ],
+        "-color_trc": [
+          "bt709"
+        ],
+        "-bsf:v": [
+          "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0"
+        ],
+        "-b:v": [
+          "9M"
+        ],
+        "-maxrate": [
+          "12M"
+        ],
+        "-bufsize": [
+          "18M"
+        ],
+        "-g": [
+          "60"
+        ],
+        "-threads:v": [
+          "2"
+        ],
+        "-pass": [
+          "1",
+          "2"
+        ],
+        "-c:a": [
+          "aac"
+        ],
+        "-b:a": [
+          "256k"
+        ],
+        "-ar": [
+          "48000"
+        ],
+        "-movflags": [
+          "+faststart"
+        ],
+        "-select_streams": [
+          "v:0"
+        ]
+      },
+      "saved_effects": {
+        "PUSH": 0.07,
+        "SAT": {},
+        "LOOP_OUT": 0.36,
+        "LOOP_IN": 0.2
+      }
+    },
+    "runtime": {
+      "python": "3.10.7",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.2.6",
+        "Pillow": "11.1.0",
+        "opencv-python": null,
+        "opencv-python-headless": "5.0.0.93",
+        "faster-whisper": "1.2.1"
+      },
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+      "fonts": {
+        "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+        "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+        "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+      },
+      "text_browser": {
+        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "binary_sha256": "16a60fd58dc3af1437acd28130f0b14e5bdeffb270ab2bebf2be5b40cdf7ff43",
+        "installed_version_directories": [
+          "158.0.4370.61",
+          "159.0.4402.55"
+        ]
+      }
+    }
+  }
+}

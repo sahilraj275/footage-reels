@@ -1,0 +1,30 @@
+{
+  "status": "FIRE_SOURCE_CHOICE_PENDING",
+  "shots": [
+    {
+      "title": "Firepit option",
+      "path": "C:\\footage-reels\\library\\night_road_city\\night_road_city_firepit-embers-night_pixabay385002.mp4",
+      "native": "1080x1920",
+      "platform": "General library / Pixabay",
+      "text": "Wo bhi apne na hue",
+      "time": 1.0,
+      "sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed",
+      "status": "PROPOSED_NOT_APPROVED",
+      "country": "UNVERIFIED"
+    },
+    {
+      "title": "Unused rain-window option",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\rain_on_a_car_window_beside_roadside_trees_10e7c72f48.mp4",
+      "native": "720x1280",
+      "platform": "Pinterest library",
+      "text": "Dil bhi gaya",
+      "time": 1.0,
+      "sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+      "status": "PROPOSED_NOT_APPROVED",
+      "country": "UNVERIFIED"
+    }
+  ],
+  "scope": "Review stills only; no final renderer or production source approvals. User explicitly chose reference audio. Pinterest-only preference from recent reel is respected by asking before using non-Pinterest fire option.",
+  "gap": "Pinterest collection35clips contains only the lakesidebonfire scene plusalternate download; it was used in immediatelypreviousTujheSochen and cannot be substituted as a fresh fire shot. General-library firepit option is not in the immediatelyprevious reel. UnusedPinterest rain-window clip available. Originalpin/creator/country/licence unverified forPinterest; countryunverified forfire option.",
+  "next_action": "User chooses existinggeneral-library fire option or supplies a newPinterest fire clip. Keep extractedreferenceaudio and this style; no footage reselection or render until choice resolved."
+}

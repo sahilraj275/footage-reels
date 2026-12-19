@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "approved": false,
+  "user_answer": "PENDING exact720source approval",
+  "scope": {
+    "S01": {
+      "sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+      "shot_fingerprint": "20ebf56b88e361720fdc5492f708dd5a4c424bc5cd70c00db6e9b70fb40db5d1",
+      "native_width": 720
+    },
+    "S02": {
+      "sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+      "shot_fingerprint": "055825e78d758e9abadafed102d1a02c8beaa6972dced920789dbd210778cf54",
+      "native_width": 720
+    },
+    "S03": {
+      "sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+      "shot_fingerprint": "8081957be013f61896f966524d4068c5ea59f9287689c748804d3cacdb656595",
+      "native_width": 720
+    }
+  },
+  "context": "User authorizes video build; separate exact720upscale question pending. No final until approval. Country/creator/licence unknown."
+}

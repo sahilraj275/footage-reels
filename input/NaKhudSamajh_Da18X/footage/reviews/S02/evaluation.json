@@ -1,0 +1,231 @@
+{
+  "candidate_id": "md5:1524d0d690d1c7619e1fee971b32bd9a",
+  "source_id": "md5:1524d0d690d1c7619e1fee971b32bd9a",
+  "shot_id": "S02",
+  "shot_fingerprint": "b49c76b3cc6f24f0e0a8ef0e9f72dd32c84d8aa8c67253261e96be8b4ff0f198",
+  "candidate": {
+    "candidate_id": "md5:1524d0d690d1c7619e1fee971b32bd9a",
+    "source_id": "md5:1524d0d690d1c7619e1fee971b32bd9a",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\picks\\library_02.mp4",
+    "md5": "1524d0d690d1c7619e1fee971b32bd9a",
+    "width": 720,
+    "height": 1280,
+    "duration": 8.4,
+    "tags": "Pinterest; rooftop; birds; hills; golden hour; warm; nostalgic",
+    "description": "Birds on a roof beneath hazy hills",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Birds on a roof beneath hazy hills",
+    "sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "birds",
+      "warm"
+    ],
+    "personal_context": [
+      "roof",
+      "rooftop"
+    ],
+    "retrieval_priority": 12.667,
+    "visual_score": null
+  },
+  "score": 90,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\picks\\library_02.mp4",
+    "clip_sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+    "shot_id": "S02",
+    "shot_fingerprint": "b49c76b3cc6f24f0e0a8ef0e9f72dd32c84d8aa8c67253261e96be8b4ff0f198",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 8.395833,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.1,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 4.4,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\00_context.jpg",
+        "sha256": "40bca47267e2e663da7b6949aebb785f4bbbd1bbe7b7a0f2e7f8bd1330bb3b01",
+        "time": 0.14
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\00_crop.jpg",
+        "sha256": "40bca47267e2e663da7b6949aebb785f4bbbd1bbe7b7a0f2e7f8bd1330bb3b01",
+        "time": 0.14
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\01_context.jpg",
+        "sha256": "5c822e57af9275268d55a14975a794912a7933fa1452bcd9ebc36703a6be0db1",
+        "time": 1.2175
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\01_crop.jpg",
+        "sha256": "5c822e57af9275268d55a14975a794912a7933fa1452bcd9ebc36703a6be0db1",
+        "time": 1.2175
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\02_context.jpg",
+        "sha256": "e41ff8384a5c202439c92a2bcab046136307f4c0ea0524070c33d1486d7c3502",
+        "time": 2.295
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\02_crop.jpg",
+        "sha256": "e41ff8384a5c202439c92a2bcab046136307f4c0ea0524070c33d1486d7c3502",
+        "time": 2.295
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\03_context.jpg",
+        "sha256": "829c709ccf53ac6513ff4ff7088814ef39fc92005d3e532b6698ebae27fbf55a",
+        "time": 3.3725
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\03_crop.jpg",
+        "sha256": "829c709ccf53ac6513ff4ff7088814ef39fc92005d3e532b6698ebae27fbf55a",
+        "time": 3.3725
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\04_context.jpg",
+        "sha256": "05df5bd4ba2bdbaa3ef75da912eea2c42a9b8d104c94cf47282a9a92434091db",
+        "time": 4.45
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\04_crop.jpg",
+        "sha256": "05df5bd4ba2bdbaa3ef75da912eea2c42a9b8d104c94cf47282a9a92434091db",
+        "time": 4.45
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\motion.jpg",
+      "sha256": "1f498c05a4b73163c3375982aedf94f4e9592999dd60e655b1b9f7909062e85d",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\footage\\reviews\\S02\\frames.jpg",
+      "sha256": "e5c17d27b6c87e656f8c239a55a9d5365a4c3dfc8357a05456deab4cad4b255b"
+    },
+    "statistics": {
+      "luminance": 0.4486,
+      "temperature": 0.2219,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0221,
+      "lyric_edge_density": 0.0,
+      "sampled_motion_difference": 0.0043
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "af70bb9d054dacca17e62fd9a3fe0349abd0ee5f8c48a01e549cc3bf26444dd3"
+  },
+  "review": {
+    "evidence_id": "af70bb9d054dacca17e62fd9a3fe0349abd0ee5f8c48a01e549cc3bf26444dd3",
+    "clip_sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+    "shot_fingerprint": "b49c76b3cc6f24f0e0a8ef0e9f72dd32c84d8aa8c67253261e96be8b4ff0f198",
+    "reviewer": "Codex actual5context+5crop+18ordered motion and composed phone review",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Two pigeons sit on a real corrugated roof; one takes off by1.1s, while roof trim and hazy ridge remain coherent.",
+      "reference_similarity": "Ordinary roof and distant hillside from a personal viewpoint, warm natural light.",
+      "emotional_relevance": "A bird leaving the other on the roof suits unspoken feeling without literal overstatement.",
+      "composition": "Broad warm sky above roof carries text with both birds and hillside preserved.",
+      "framing_motion": "Small real movement and bird departure, then quieter stillness; no sampled time compression.720detail."
+    },
+    "notes": "Sparse actual-frame inspection, not continuous playback or provenance proof. Pinterest explicitly requested; exact current user approval to upscale720. Creator/country/licence/capture device unknown."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\source_authorization.json",
+    "sha256": "fdc18c93f40c0c81b35883ade7d41f4d325ea2ca6c85359ebef0510a21856578",
+    "scope": "Native720resolution; exact4Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Use four Pinterest clips and upscale"
+  }
+}

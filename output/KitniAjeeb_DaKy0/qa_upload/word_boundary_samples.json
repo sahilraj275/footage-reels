@@ -1,0 +1,80 @@
+{
+  "video_sha256": "9ed6c475072cbbf93b09d392ca8908452dc0c18bf4b1702e45db6ad44b9afe41",
+  "status": "PASSED actual visual inspection",
+  "files": [
+    {
+      "word": "hai",
+      "time": 1.4,
+      "phase": "before",
+      "file": "word_boundary_0_0.jpg"
+    },
+    {
+      "word": "hai",
+      "time": 1.4333333333333333,
+      "phase": "after",
+      "file": "word_boundary_0_1.jpg"
+    },
+    {
+      "word": "mujh",
+      "time": 1.6333333333333333,
+      "phase": "before",
+      "file": "word_boundary_1_0.jpg"
+    },
+    {
+      "word": "mujh",
+      "time": 1.6666666666666667,
+      "phase": "after",
+      "file": "word_boundary_1_1.jpg"
+    },
+    {
+      "word": "se",
+      "time": 1.8333333333333333,
+      "phase": "before",
+      "file": "word_boundary_2_0.jpg"
+    },
+    {
+      "word": "se",
+      "time": 1.8666666666666667,
+      "phase": "after",
+      "file": "word_boundary_2_1.jpg"
+    },
+    {
+      "word": "kar",
+      "time": 3.5,
+      "phase": "before",
+      "file": "word_boundary_3_0.jpg"
+    },
+    {
+      "word": "kar",
+      "time": 3.566666666666667,
+      "phase": "after",
+      "file": "word_boundary_3_1.jpg"
+    },
+    {
+      "word": "duniya",
+      "time": 12.6,
+      "phase": "before",
+      "file": "word_boundary_4_0.jpg"
+    },
+    {
+      "word": "duniya",
+      "time": 12.666666666666666,
+      "phase": "after",
+      "file": "word_boundary_4_1.jpg"
+    },
+    {
+      "word": "hai",
+      "time": 18.733333333333334,
+      "phase": "before",
+      "file": "word_boundary_5_0.jpg"
+    },
+    {
+      "word": "hai",
+      "time": 18.8,
+      "phase": "after",
+      "file": "word_boundary_5_1.jpg"
+    }
+  ],
+  "reviewer": "Codex",
+  "notes": "All12before/after encoded samples actually inspected; expected word absent before and present after onset."
+}

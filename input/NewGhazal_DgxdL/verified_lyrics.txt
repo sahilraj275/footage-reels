@@ -1,0 +1,12 @@
+Complete recording:36.805034seconds; approximate phrase cues from dual Hindi/Urdu ASR.
+0.00 Jab chali sard hawa
+3.00 Maine tujhe yaad kiya
+9.00 Iska rona nahin
+12.96 Kyun tumne kiya dil barbaad
+18.86 Iska gham hai ke
+21.14 Bahut der mein
+23.26 Barbaad kiya
+25.50-31.08 Instrumental; previous phrase held
+31.08 Humko kiske gham ne maara
+
+Phrase layout displays sung phrases together, rather than claiming exact per-syllable timing. Hawa and gham ASR errors corrected using published text. Downloaded performer/version unverified.

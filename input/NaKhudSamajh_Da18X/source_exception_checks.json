@@ -1,0 +1,29 @@
+{
+  "status": "PASSED",
+  "checks": [
+    {
+      "shot": "S01",
+      "native720_user_exception_only": true,
+      "changed_shot_blocks": true,
+      "embedded_text_blocks": true
+    },
+    {
+      "shot": "S02",
+      "native720_user_exception_only": true,
+      "changed_shot_blocks": true,
+      "embedded_text_blocks": true
+    },
+    {
+      "shot": "S03",
+      "native720_user_exception_only": true,
+      "changed_shot_blocks": true,
+      "embedded_text_blocks": true
+    },
+    {
+      "shot": "S04",
+      "native720_user_exception_only": true,
+      "changed_shot_blocks": true,
+      "embedded_text_blocks": true
+    }
+  ]
+}

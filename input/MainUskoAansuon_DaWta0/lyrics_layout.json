@@ -1,0 +1,196 @@
+[
+  [
+    0,
+    2.26,
+    [
+      {
+        "kind": "en",
+        "text": "MAIN",
+        "cx": 0.27,
+        "cy": 0.65,
+        "size": 78,
+        "on": 0,
+        "end": 0.42
+      },
+      {
+        "kind": "en",
+        "text": "USKO",
+        "cx": 0.27,
+        "cy": 0.65,
+        "size": 78,
+        "on": 0.42,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Main",
+        "cx": 0.14,
+        "cy": 0.627,
+        "size": 72,
+        "on": 0.42,
+        "end": null,
+        "context_already_spoken": true
+      }
+    ]
+  ],
+  [
+    2.26,
+    3.8,
+    [
+      {
+        "kind": "en",
+        "text": "AANSUON",
+        "cx": 0.27,
+        "cy": 0.65,
+        "size": 78,
+        "on": 2.26,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "se",
+        "cx": 0.41,
+        "cy": 0.674,
+        "size": 72,
+        "on": 3.38,
+        "end": null,
+        "reveal_words": [
+          {
+            "text": "se",
+            "on": 3.38
+          }
+        ]
+      }
+    ]
+  ],
+  [
+    3.8,
+    6.28,
+    [
+      {
+        "kind": "en",
+        "text": "LIKH",
+        "cx": 0.27,
+        "cy": 0.65,
+        "size": 78,
+        "on": 3.8,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "raha hoon",
+        "cx": 0.41,
+        "cy": 0.674,
+        "size": 72,
+        "on": 4.22,
+        "end": null,
+        "reveal_words": [
+          {
+            "text": "raha",
+            "on": 4.22
+          },
+          {
+            "text": "hoon",
+            "on": 4.58
+          }
+        ]
+      }
+    ]
+  ],
+  [
+    6.28,
+    7.42,
+    [
+      {
+        "kind": "en",
+        "text": "KE",
+        "cx": 0.27,
+        "cy": 0.65,
+        "size": 78,
+        "on": 6.28,
+        "end": 6.46
+      },
+      {
+        "kind": "en",
+        "text": "MERE",
+        "cx": 0.27,
+        "cy": 0.65,
+        "size": 78,
+        "on": 6.46,
+        "end": 6.98
+      },
+      {
+        "kind": "en",
+        "text": "BAAD",
+        "cx": 0.27,
+        "cy": 0.65,
+        "size": 78,
+        "on": 6.98,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Ke mere",
+        "cx": 0.14,
+        "cy": 0.627,
+        "size": 72,
+        "on": 6.98,
+        "end": null,
+        "context_already_spoken": true
+      }
+    ]
+  ],
+  [
+    7.42,
+    11.263084,
+    [
+      {
+        "kind": "en",
+        "text": "KOI",
+        "cx": 0.27,
+        "cy": 0.65,
+        "size": 78,
+        "on": 7.42,
+        "end": 8.02
+      },
+      {
+        "kind": "en",
+        "text": "PADH",
+        "cx": 0.27,
+        "cy": 0.65,
+        "size": 78,
+        "on": 8.02,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Koi",
+        "cx": 0.14,
+        "cy": 0.627,
+        "size": 72,
+        "on": 8.02,
+        "end": null,
+        "context_already_spoken": true
+      },
+      {
+        "kind": "script",
+        "text": "na paaye",
+        "cx": 0.41,
+        "cy": 0.674,
+        "size": 72,
+        "on": 8.42,
+        "end": null,
+        "reveal_words": [
+          {
+            "text": "na",
+            "on": 8.42
+          },
+          {
+            "text": "paaye",
+            "on": 8.6
+          }
+        ]
+      }
+    ]
+  ]
+]

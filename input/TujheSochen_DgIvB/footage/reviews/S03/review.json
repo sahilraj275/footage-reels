@@ -1,0 +1,51 @@
+{
+  "evidence_id": "96bf071d639641582c26a50b645cfdd6f0a6c2bf55c5095079c459797b7c58f6",
+  "clip_sha256": "99014f95c5e4058593dce9e3a20e912e2d96d45a6cabd5c6fba83594a2209af9",
+  "shot_fingerprint": "b098c4556caa522b3c686e9982d1423a0da6fafc528a50010a7b35f0a6b584ac",
+  "reviewer": "Codex actual5context+5crop+18ordered-motion samples per shot and29composed-phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 31,
+    "reference_similarity": 23,
+    "emotional_relevance": 13,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Small orange disc, utility wires, garden wall and branches shift together with gentle genuine camera drift in sampled intervals.",
+    "reference_similarity": "Ordinary garden-wall viewpoint at night; leaves/rose stems establish environmental context rather than an isolated synthetic moon background.",
+    "emotional_relevance": "Quiet orange moon closes the reflection about tears and the heart; full spoken tail/pauses retained.",
+    "composition": "Actual composed stills lift wall/leaf detail gently, retain night sky and place light caps/script above the moon, clear of wire/flowers/footer.",
+    "framing_motion": "Five context/crop pairs and three bursts show restrained handheld reframing. No observed embedded text or anomalous scene jump; provenance remains unknown."
+  },
+  "notes": "Sparse actual-frame attestation, not continuous playback or provenance proof. Current user approved exact3PinterestV3 shots after native720 disclosure and requested enhancement/final. No new scene selection or frame fabrication. Pin/creator/country/licence/device unknown."
+}

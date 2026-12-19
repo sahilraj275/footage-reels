@@ -1,0 +1,229 @@
+{
+  "candidate_id": "md5:2e1d6c614cde9447b08049a865864b0c",
+  "source_id": "md5:2e1d6c614cde9447b08049a865864b0c",
+  "shot_id": "S03",
+  "shot_fingerprint": "4afc0191b74ea8aaf240c7965b83be02a570f98f7420235037b4a8a08eb78332",
+  "candidate": {
+    "candidate_id": "md5:2e1d6c614cde9447b08049a865864b0c",
+    "source_id": "md5:2e1d6c614cde9447b08049a865864b0c",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\picks\\library_03.mp4",
+    "md5": "2e1d6c614cde9447b08049a865864b0c",
+    "width": 720,
+    "height": 1280,
+    "duration": 28.9,
+    "tags": "Pinterest; crescent; clouds; sunset",
+    "description": "Crescent above clouds and a fading sunset",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Crescent above clouds and a fading sunset",
+    "sha256": "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "clouds",
+      "crescent",
+      "sunset"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 12.667,
+    "visual_score": null
+  },
+  "score": 88,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\picks\\library_03.mp4",
+    "clip_sha256": "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+    "shot_id": "S03",
+    "shot_fingerprint": "4afc0191b74ea8aaf240c7965b83be02a570f98f7420235037b4a8a08eb78332",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 28.866667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 1,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 2.9,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\00_context.jpg",
+        "sha256": "9ed0890e4d5bda9af85115764bf1f1829eb3f1d80686d20b94c57f1ad2ff3730",
+        "time": 1.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\00_crop.jpg",
+        "sha256": "9ed0890e4d5bda9af85115764bf1f1829eb3f1d80686d20b94c57f1ad2ff3730",
+        "time": 1.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\01_context.jpg",
+        "sha256": "8dff8574d35e24b1516bdc139b08c6cca871a784ebd7fbf7331f12957bab1571",
+        "time": 1.7425
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\01_crop.jpg",
+        "sha256": "8dff8574d35e24b1516bdc139b08c6cca871a784ebd7fbf7331f12957bab1571",
+        "time": 1.7425
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\02_context.jpg",
+        "sha256": "24a4af7fdc6c7c2851db1ec5cf86cb0298fdca4351feb3851158f5296c65be02",
+        "time": 2.445
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\02_crop.jpg",
+        "sha256": "24a4af7fdc6c7c2851db1ec5cf86cb0298fdca4351feb3851158f5296c65be02",
+        "time": 2.445
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\03_context.jpg",
+        "sha256": "f334e0f10bd72129d7c34a88a15d64821519b75a6e127ffff4016eb548e25727",
+        "time": 3.1475
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\03_crop.jpg",
+        "sha256": "f334e0f10bd72129d7c34a88a15d64821519b75a6e127ffff4016eb548e25727",
+        "time": 3.1475
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\04_context.jpg",
+        "sha256": "ab5626ebbaab54b4fd040a8a760dea08187a23ff3ebf791743a328f9a28b8f0c",
+        "time": 3.85
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\04_crop.jpg",
+        "sha256": "ab5626ebbaab54b4fd040a8a760dea08187a23ff3ebf791743a328f9a28b8f0c",
+        "time": 3.85
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\motion.jpg",
+      "sha256": "b90ba9ee33fc753a89981bae15a3d4207e326b01a464386de961f3031fb7d242",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S03\\frames.jpg",
+      "sha256": "bf5a63d15f3f539a4bae651aded1cd48bcf1d5f3a8b80c6720bf09a9c4f370c6"
+    },
+    "statistics": {
+      "luminance": 0.1233,
+      "temperature": -0.0289,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0247,
+      "lyric_edge_density": 0.0004,
+      "sampled_motion_difference": 0.0012
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "9a6077a4c5c6efc9d1b439d830b9c06434e25d9e8f5bd2986d8fbf6d35361c37"
+  },
+  "review": {
+    "evidence_id": "9a6077a4c5c6efc9d1b439d830b9c06434e25d9e8f5bd2986d8fbf6d35361c37",
+    "clip_sha256": "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+    "shot_fingerprint": "4afc0191b74ea8aaf240c7965b83be02a570f98f7420235037b4a8a08eb78332",
+    "reviewer": "Codex actual5context+5crop+18orderedmotion per source and29composedphoneframes including revisedfirelayout",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Plausiblecrescent, irregular cloud contours and everyday roof silhouettes remain coherent through fivecontextsamples and18motionframes.",
+      "reference_similarity": "Personal rooftop dusk framed by ordinarytrees/roofs; restrainednatural landscape rather than glossytravel.",
+      "emotional_relevance": "Brief fadingday transition matches the daypassing line.",
+      "composition": "Uppermiddlesky .37 providescleartext area away from lowamberhorizon and crescentupperleft. Fullportraitcrop retained.",
+      "framing_motion": "Subtlecoherent cloud/camera changes in2.9second approvedinterval; no acceleratedmovement observed. Native720 accepted exactsource."
+    },
+    "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\source_authorization.json",
+    "sha256": "71d5d6110e099aa3656d2078d01f747c1973b80694926fe43a563769781102c2",
+    "scope": "Native720resolution; exact4Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "make the final video and sync it"
+  }
+}

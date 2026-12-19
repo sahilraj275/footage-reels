@@ -1,0 +1,12 @@
+{
+  "source": "C:/Users/shahi/Downloads/WhatsApp Audio 2026-12-12 at 18.52.03.mp4",
+  "source_sha256": "5577bbfbedd2cfa9081536310598e017706f1ecab4df48db24169cfc2f9a0c1c",
+  "song_m4a": "song.m4a (AAC stream copy, 48 kHz mono, 47.209938 s)",
+  "song_m4a_sha256": "135f4dace94749bdee17d863bfb7a4b7ab5f336209cda7f4658e446d0a3ac73e",
+  "song_mp3": "song.mp3 (ASR convenience copy only)",
+  "asr": "asr/transcript_hi.json, asr/transcript_ur.json (faster-whisper medium, dual language)",
+  "song": "Tum Mujhe Yun Bhula Na Paoge (Woh bahaarein, woh chaandni raatein); recording singer/version UNVERIFIED",
+  "direct_listening": false,
+  "related_reel": "Same song as delivered #6 WohBaharein (different 30.5 s recording, 2026-12-06); avoid repeating its shot story.",
+  "vocal_line_onsets_s": [0.8, 9.0, 17.1, 23.9, 32.3, 40.1]
+}

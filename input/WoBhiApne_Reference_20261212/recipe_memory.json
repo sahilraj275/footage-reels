@@ -1,0 +1,34 @@
+{
+  "project": "WoBhiApne_Reference_20261212",
+  "status": "DELIVERED_LIBRARY_PRESERVED_SCOPED_CLEANUP_COMPLETE",
+  "user_approval": "it is good and make the final video and sync to the drive",
+  "sources": "Approved displayed Pixabay385002 firepit native1080x1920 and unused Pinterest car-window rain native720x1280. Exact hashes, source intervals1.0/.2, square crops and approvals are saved. Neither source is from immediately previous TujheSochen.",
+  "format": "Central1080square at y420 in1080x1920 black canvas. Full title from framezero, warm procedural film burns, visible fire from3.3s, rain cut8.4s, small white TimesNewRoman serif text in fixed full-phrase boxes with10word reveals and mending-heart. Hold final phrase. Existing house grade, .07push, fixed watermark and direct9Mbps2pass export retained. Only this approved reference edit changes typography/layout/intro/ending.",
+  "audio": "Full original AAC payload and decoded waveform preserved. Extracted song.m4a and canonical song.mp3 compatibility alias are identical M4A bytes. Original container has inflated14.277415s duration; actual complete audio14.162721s/679811decoded48k samples matches original reference PCM byte-for-byte.425video frames match reference video duration14.166667s. No trim, fade or added silence.",
+  "validation": "Reviewed project-local layout_adapter handles explicit square crop; generic adapter rejects it. Source/sequence reviews pass92/88; actual5context+5square crop+18motion per source and23composedphone stills inspected. Strict crop/native scope and other gates,10word onset masks, framezero title, deterministic pass reset and frozen hashes passed.",
+  "quality_contract": "Raw standard whole-frame hook report is retained. Approved black titlecard/blackbars are checked by reference-layout tests; unchanged numeric brightness18/contrast30/colour25/motion3 thresholds are applied to first actual footage panel. No global thresholds or previous-project permissions changed. Encoded technical and actual visual review still required before delivery.",
+  "next_action": "No pending render, copy, library work or cleanup. Preserve this exact video and source/style approvals. Future requested resync uses engine/deliver_wo_bhi_apne.py sync only; do not rerender or repeat cleanup. Cloud upload completion remains unconfirmed.",
+  "credits": "Recording performer/version/composition unverified; no direct-listening claim. Fire creator/license from saved catalog; country unverified. Pinterest rain provenance unknown.",
+  "delivery": {
+    "status": "DELIVERED_LIBRARY_PRESERVED_SCOPED_CLEANUP_COMPLETE",
+    "video_sha256": "c81d5fd61facad377572c3bf0997e420eedd8673c8551c5278bdfe7e3b7ed6c0",
+    "bytes": 16495388,
+    "frames": 425,
+    "audio": {
+      "source_samples_48k": 679811,
+      "output_samples_48k": 679811,
+      "delay_samples": 0,
+      "correlation": 0.9999310999821278,
+      "gain_db": -0.009445151805312935
+    },
+    "files_verified": 5,
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\WoBhiApne_OneLastQawwali",
+    "drive": "H:\\My Drive\\Footage Reels\\WoBhiApne_OneLastQawwali",
+    "cloud_upload_confirmed": false,
+    "library_entries": 295,
+    "old_paths_preserved": 295,
+    "pinterest_clips": 35,
+    "recycled_files": 2,
+    "reference_download_retained": true
+  }
+}

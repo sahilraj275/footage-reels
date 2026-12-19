@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Firepit option",
+    "path": "C:\\footage-reels\\library\\night_road_city\\night_road_city_firepit-embers-night_pixabay385002.mp4",
+    "native": "1080x1920",
+    "platform": "General library / Pixabay",
+    "text": "Wo bhi apne na hue",
+    "time": 1.0,
+    "sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed",
+    "status": "PROPOSED_NOT_APPROVED",
+    "country": "UNVERIFIED",
+    "shot_id": "S01",
+    "pick": "library_01.mp4",
+    "md5": "54e0ff4aae8399f0da2298d521630f91",
+    "in_point": 1.0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.240625,
+      1.0,
+      0.803125
+    ],
+    "native_width": 1080,
+    "reel_start": 0,
+    "reel_end": 8.4,
+    "source_info": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 22.022,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "download_origins": []
+  },
+  {
+    "title": "Unused rain-window option",
+    "path": "C:\\footage-reels\\library\\pinterest\\clips\\rain_on_a_car_window_beside_roadside_trees_10e7c72f48.mp4",
+    "native": "720x1280",
+    "platform": "Pinterest library",
+    "text": "Dil bhi gaya",
+    "time": 1.0,
+    "sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+    "status": "PROPOSED_NOT_APPROVED",
+    "country": "UNVERIFIED",
+    "shot_id": "S02",
+    "pick": "library_02.mp4",
+    "md5": "1d10da686ff79469b0ce5fe694349e1b",
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.240625,
+      1.0,
+      0.803125
+    ],
+    "native_width": 720,
+    "reel_start": 8.4,
+    "reel_end": 14.162721,
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 7.4,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "download_origins": []
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "status": "PASSED",
+  "renderer_sha256": "3433714dff3a704f0b319e87f1d2871a3f507bd1a21d4f7ad10e46900d9714fd",
+  "handwritten_words_checked": 14,
+  "checks": [
+    {
+      "phrase": "toh",
+      "word_onset": 1.32,
+      "first_visible_frame": 40,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kahan hain",
+      "word_onset": 3.14,
+      "first_visible_frame": 95,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kahan hain",
+      "word_onset": 3.48,
+      "first_visible_frame": 105,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hote kahan hain",
+      "word_onset": 6.96,
+      "first_visible_frame": 209,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hote kahan hain",
+      "word_onset": 7.72,
+      "first_visible_frame": 232,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hote kahan hain",
+      "word_onset": 8.08,
+      "first_visible_frame": 243,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "karte bhi hain",
+      "word_onset": 9.32,
+      "first_visible_frame": 280,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "karte bhi hain",
+      "word_onset": 9.8,
+      "first_visible_frame": 294,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "karte bhi hain",
+      "word_onset": 9.96,
+      "first_visible_frame": 299,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ki haalat",
+      "word_onset": 12.5,
+      "first_visible_frame": 375,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ki haalat",
+      "word_onset": 12.62,
+      "first_visible_frame": 379,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "aankh ke",
+      "word_onset": 15.16,
+      "first_visible_frame": 455,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "aankh ke",
+      "word_onset": 15.78,
+      "first_visible_frame": 474,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hain",
+      "word_onset": 16.96,
+      "first_visible_frame": 509,
+      "future_word_zero_before_onset": true
+    }
+  ],
+  "frame_zero_identical_after_loop_and_restart": true,
+  "scope": "Masks/onsets/pass reset; actual audible alignment follows dualASR plus vocal-band analysis and requires encoded visual review."
+}

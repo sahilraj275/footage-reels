@@ -1,0 +1,15 @@
+{
+  "authorization": "Standing scoped cleanup after verified delivery and source preservation; only unused pass files. Reference Download and active sources retained.",
+  "files": [
+    {
+      "path": "C:\\footage-reels\\output\\WoBhiApne_Reference_20261212\\upload_2pass-0.log",
+      "sha256": "5b59ebc81ced8d5c3073921f0760fdbc216641b1673a517d314e6c15078c4058",
+      "archive": null
+    },
+    {
+      "path": "C:\\footage-reels\\output\\WoBhiApne_Reference_20261212\\upload_2pass-0.log.mbtree",
+      "sha256": "e0791c82b97abe4f40c17b1b1d2a01346211fc3ee9809d70dc75b95760675441",
+      "archive": null
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "title": "Night rain beside illuminated green leaves",
+      "source_in": 0,
+      "gamma": 1.0,
+      "brightness": 18.216100091628086,
+      "contrast": 15.166453054803677,
+      "colourfulness": 15.39418377696963
+    },
+    {
+      "title": "Night rain beside illuminated green leaves",
+      "source_in": 0,
+      "gamma": 0.7,
+      "brightness": 21.598521592881948,
+      "contrast": 21.42795452373437,
+      "colourfulness": 17.494359396965994
+    },
+    {
+      "title": "Night rain beside illuminated green leaves",
+      "source_in": 0,
+      "gamma": 0.5,
+      "brightness": 26.791975848765432,
+      "contrast": 28.418057231683147,
+      "colourfulness": 19.690848548616565
+    },
+    {
+      "title": "Night rain beside illuminated green leaves",
+      "source_in": 0,
+      "gamma": 0.35,
+      "brightness": 34.93552641782407,
+      "contrast": 37.0778870372875,
+      "colourfulness": 22.622803800495294
+    },
+    {
+      "title": "Night rain beside illuminated green leaves",
+      "source_in": 0,
+      "gamma": 0.25,
+      "brightness": 44.915488266782404,
+      "contrast": 46.644625713469466,
+      "colourfulness": 26.123728879190708
+    }
+  ],
+  "scope": "First graded native source frame only; no lyrics/motion/final hook pass claimed. Existing per-shot controls and unchanged house grade."
+}

@@ -1,0 +1,15 @@
+{
+  "duration_container": 20.086667,
+  "meaning": "Companionship ends, routines change, lonely evenings and wandering follow; letting go feels like the lines of fate disappearing.",
+  "emotional_progression": "Remembered shared conversations, solitary evenings and loss of touch, then resigned changed destiny.",
+  "story": "A small fire of remembrance, rain outside a shelter, then an empty night sky.",
+  "evidence": [
+    "asr/transcript_hi.json",
+    "asr/transcript_ur.json"
+  ],
+  "recording_credits": "Poet/reciter/version unknown; filename not certification.",
+  "direct_audio_listening": false,
+  "wording_limits": "DualASR broadconsensus; some word forms and audienceinterjection remainuncertain.",
+  "secondary_wording_only": "https://nabeelwriter1.blogspot.com/2021/09/blog-post_82.html",
+  "secondary_source_limit": "Matching anonymous blog wording is not authoritative poet attribution."
+}

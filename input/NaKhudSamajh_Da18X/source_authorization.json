@@ -1,0 +1,28 @@
+{
+  "approved": true,
+  "version": "1.0.0",
+  "user_answer": "Use four Pinterest clips and upscale",
+  "scope": {
+    "S01": {
+      "sha256": "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5",
+      "shot_fingerprint": "26473cf2422b204423ddb6d674547f50c934d1e714d48605036b16244fcb5124",
+      "native_width": 720
+    },
+    "S02": {
+      "sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+      "shot_fingerprint": "b49c76b3cc6f24f0e0a8ef0e9f72dd32c84d8aa8c67253261e96be8b4ff0f198",
+      "native_width": 720
+    },
+    "S03": {
+      "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+      "shot_fingerprint": "61a19a095f19009fcffe3b28b6506e138be88110b884c7cbd41c59790acf2bad",
+      "native_width": 720
+    },
+    "S04": {
+      "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+      "shot_fingerprint": "a5da25a8223044f7d94e052f835e41db0fad624279d641a55d3ec651425890a8",
+      "native_width": 720
+    }
+  },
+  "provenance": "Pinterest library explicitly requested. Pin URL, creator, country, licence and capture device remain UNVERIFIED. No India claim."
+}

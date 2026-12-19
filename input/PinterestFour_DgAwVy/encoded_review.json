@@ -1,0 +1,33 @@
+{
+  "status": "PASSED",
+  "reviewer": "Codex actualvisioninspection",
+  "date": "2026-12-13",
+  "video_sha256": "40223bc9260f328ff840f36cc6f71863b31beaede1895868df6cf3c02c108084",
+  "encoded_phone_samples": 48,
+  "motion_samples": 24,
+  "opening_samples": 7,
+  "covers": 2,
+  "observations": [
+    "FramezeroYA ADEIN readable atphone size overwarmrain; naturalrainmovement present andencodedhookpasses unchangedthresholds.",
+    "Actualencodedwordreveals before/afterASR-derivedonsets inspected alongsidepassed11masktests; no future handwrittenwordleak observed. Directlisteningunavailable, no audibleversionclaim.",
+    "Fourapprovedsources/order/speed1 retained; genuinebenchupwarddrift, subtledusk motion, flickeringfire/waterreflection matchsourceevidence. No unintendedblackcut/freeze seen in inspected samples.",
+    "Naturalbrief lightningflash fromoriginalrain retained near3.3s, brieflyreducingwhite-scriptcontrast; recoveryseenimmediately. No syntheticlight/addedshake.",
+    "Closingtext liesbelowbrightmoonreflection; openingwordreturnsduringlast.20s, fixedwatermarkretained.",
+    "Twoactualencodedcovers inspected andreadable; no wrongsource/addedtitlecard. Native720softness remains undercurrentexactsourceapproval."
+  ],
+  "files": {
+    "output\\PinterestFour_DgAwVy\\qa_upload\\encoded_phone_sheet_1.jpg": "b2119d15ba27c992d64d2609d5b95c31d9aa18355afa06c285ddd1236845f618",
+    "output\\PinterestFour_DgAwVy\\qa_upload\\encoded_phone_sheet_2.jpg": "1b1f58c1cd5584cc7beeba14e4aaa79aac822542691e354ca9671a5409fd8559",
+    "output\\PinterestFour_DgAwVy\\qa_upload\\encoded_phone_sheet_3.jpg": "7250fa1289937c982ea248f438cedd3a9faf60b9dc99d3540375e586e42b3252",
+    "output\\PinterestFour_DgAwVy\\qa_upload\\encoded_phone_sheet_4.jpg": "aabd62bc09791bacd4b19b7cdf65178dec01ce36282b6ba7d6ba269a064196ed",
+    "output\\PinterestFour_DgAwVy\\qa_upload\\encoded_phone_sheet_5.jpg": "1ef0c8e22e6c65b3e7c4dcab381636c2fa561524d5b94d349628ff78e696e3a1",
+    "output\\PinterestFour_DgAwVy\\qa_upload\\encoded_phone_sheet_6.jpg": "7efe93b74e484e7c39e55ae92cfe7e598dfbc76b994e2d197ec83bce4f16753f",
+    "output\\PinterestFour_DgAwVy\\qa_upload\\encoded_phone_sheet_7.jpg": "c05395a8f99ffb09a4c284889f0f3853ae34a1465d80122a25fbb9d021a4c889",
+    "output\\PinterestFour_DgAwVy\\qa_upload\\encoded_phone_sheet_8.jpg": "13326e31c108d3f6f0a4a63ee8478c970754f91e0f6686923d518411c215a9cb",
+    "output\\PinterestFour_DgAwVy\\qa_upload\\encoded_motion_sheet.jpg": "78ecb8326484bea3a48b36d425cde20620a72e2a3cd0750b73e39fcd11ff6f8f",
+    "output\\PinterestFour_DgAwVy\\qa_upload\\PinterestFour_DgAwVy_UPLOAD_hook.jpg": "2c4c2c700cd1b84a0ac19482246a136f409130d3f3665867f529ac045dbe1337",
+    "output\\PinterestFour_DgAwVy\\Yaadein_cover1_rain.jpg": "96a52f38268e19a2135e249c3fdae6f30aff2388e2c327ceca8799faa79083da",
+    "output\\PinterestFour_DgAwVy\\Yaadein_cover2_moonlight.jpg": "b45814020f3b78c6f09ce19b8c49e66a49ea03ab9a9c003655d3475185f5b61b"
+  },
+  "limits": "Actualsampledencodedvision, not uninterruptedplayback; sourceprovenance/country/licence/reciter remainunknown."
+}

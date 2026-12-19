@@ -1,0 +1,9 @@
+{
+  "status": "DELIVERED_AND_COMPLETE",
+  "video_sha256": "da528d09d32aef82914b133f7b6eb1fda57a77ca12d3ea3478496a60adc611b5",
+  "files_sha256_verified": 5,
+  "prior_two_versions_preserved": true,
+  "recycled_pass_files": 2,
+  "library_untouched": true,
+  "cloud_upload_confirmed": false
+}

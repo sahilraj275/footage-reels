@@ -1,0 +1,57 @@
+{
+  "status": "VERIFIED",
+  "user_request": "build the final video and sync it",
+  "source_order": [
+    "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+    "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+    "71f76aab4c6396c33ee843f9552b81e40b66c7f2484ee582c994a9b8d4a3422e",
+    "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90"
+  ],
+  "cuts": [
+    8.95,
+    14.7,
+    18.9
+  ],
+  "source_in": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "speed": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "local_library_max": 4,
+  "shared_library_max": 3,
+  "source_authorization_sha256": "75946eff75a189fdeb04bb8b8d6d0aeec4c22279c2bc97fc925521e627cdf159",
+  "renderer_sha256": "42a4be78336fa0f2ebc5dcf1697dec18d8313d475f99ba417c05f47c2888b8b8",
+  "baseline_sha256": "c79556f8a4ab250245817151011531930695cc70e389f79d152d4deb0b0cf7b5",
+  "previous_three_shot_preparation_preserved": true,
+  "actual_revised_opening_phone_frames": 14,
+  "source_context_frames": 20,
+  "source_crop_frames": 20,
+  "source_motion_frames": 72,
+  "composed_phone_frames": 36,
+  "opening": {
+    "renderer_sha256": "42a4be78336fa0f2ebc5dcf1697dec18d8313d475f99ba417c05f47c2888b8b8",
+    "values": {
+      "brightness": 56.110976434702934,
+      "contrast": 34.48016033766852,
+      "colourfulness": 29.05787182069714,
+      "first_second_motion_percent": 5.929301697530864
+    },
+    "checks": {
+      "brightness": true,
+      "contrast": true,
+      "colourfulness": true,
+      "motion": true
+    },
+    "status": "PASS",
+    "limitation": "Actualcomposedunencodedframes, finalencodedhookstillrequired; no thresholds changed."
+  },
+  "word_tests": 15,
+  "selection_sha256": "91778d36a465e2a57ab8c31e884722304fa789f693826c7214357fa8c884a3cf"
+}

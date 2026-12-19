@@ -1,0 +1,235 @@
+{
+  "candidate_id": "md5:8266c17221c42e598285ae8be279b144",
+  "source_id": "md5:8266c17221c42e598285ae8be279b144",
+  "shot_id": "S02",
+  "shot_fingerprint": "e2a49ba9a4e1cb22e042ba7eb3390dcc9e3fb9f6b270f98dddb01bc208b4c765",
+  "candidate": {
+    "candidate_id": "md5:8266c17221c42e598285ae8be279b144",
+    "source_id": "md5:8266c17221c42e598285ae8be279b144",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_02.mp4",
+    "md5": "8266c17221c42e598285ae8be279b144",
+    "width": 720,
+    "height": 1280,
+    "duration": 13.6,
+    "tags": "Pinterest; birds; palms; clouds; wires; overcast; nature",
+    "description": "Birds and palms in an overcast sky",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Birds and palms in an overcast sky",
+    "sha256": "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED",
+    "approved_library": true,
+    "quality_score": null,
+    "prior_quality_score": 88,
+    "visual_verification_status": "unverified_for_current_shot",
+    "acceptance_reason": null,
+    "published_use_count": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "clouds"
+    ],
+    "personal_context": [
+      "wires"
+    ],
+    "retrieval_priority": 6.667,
+    "visual_score": null
+  },
+  "score": 88,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_02.mp4",
+    "clip_sha256": "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9",
+    "shot_id": "S02",
+    "shot_fingerprint": "e2a49ba9a4e1cb22e042ba7eb3390dcc9e3fb9f6b270f98dddb01bc208b4c765",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 13.6,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 6,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\00_context.jpg",
+        "sha256": "14783918a1ebd3a0d03f5a3e9a9458614593f725d526c22c48a2f40d10223e86",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\00_crop.jpg",
+        "sha256": "14783918a1ebd3a0d03f5a3e9a9458614593f725d526c22c48a2f40d10223e86",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\01_context.jpg",
+        "sha256": "747961a3765138b93b0a5d8824635e7a46c140bae1f9f888c17d5e40c7b8b106",
+        "time": 1.7175
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\01_crop.jpg",
+        "sha256": "747961a3765138b93b0a5d8824635e7a46c140bae1f9f888c17d5e40c7b8b106",
+        "time": 1.7175
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\02_context.jpg",
+        "sha256": "539727d15ffac0a6fca49ef2426436eb2981a1103f4dfbf32ed756d2654be42e",
+        "time": 3.195
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\02_crop.jpg",
+        "sha256": "539727d15ffac0a6fca49ef2426436eb2981a1103f4dfbf32ed756d2654be42e",
+        "time": 3.195
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\03_context.jpg",
+        "sha256": "0e9697ef93856fe1a776d69c39de420eb738b065157a95bd987f234c6770b820",
+        "time": 4.6725
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\03_crop.jpg",
+        "sha256": "0e9697ef93856fe1a776d69c39de420eb738b065157a95bd987f234c6770b820",
+        "time": 4.6725
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\04_context.jpg",
+        "sha256": "fffe189ed0e76f35eb72ae4ce80f0ba0918c2fcc859c1611e7001f60395cfe27",
+        "time": 6.15
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\04_crop.jpg",
+        "sha256": "fffe189ed0e76f35eb72ae4ce80f0ba0918c2fcc859c1611e7001f60395cfe27",
+        "time": 6.15
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\motion.jpg",
+      "sha256": "4ed86450d0a5de1a2993e4d349cd4754f98ed15c68d82c8e2fa3a8c8814f8bee",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S02\\frames.jpg",
+      "sha256": "d9ddd34e9b33dc89713462e33c4a18dc2a8aee5a018bcb249c155fad2e647d9d"
+    },
+    "statistics": {
+      "luminance": 0.4531,
+      "temperature": 0.0249,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1831,
+      "lyric_edge_density": 0.0512,
+      "sampled_motion_difference": 0.0112
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "2a5856081931271c8807513e93b2bcd0949b50726981720999932604b6f03751"
+  },
+  "review": {
+    "evidence_id": "2a5856081931271c8807513e93b2bcd0949b50726981720999932604b6f03751",
+    "clip_sha256": "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9",
+    "shot_fingerprint": "e2a49ba9a4e1cb22e042ba7eb3390dcc9e3fb9f6b270f98dddb01bc208b4c765",
+    "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Palms, wires, roof corner, overcast clouds and moving birds retain coherent shapes across samples.",
+      "reference_similarity": "Ordinary roof-side upward viewpoint with foreground palms and utility wires.",
+      "emotional_relevance": "Wind and cold grey light support recollection in Maine tujhe yaad kiya.",
+      "composition": "Upper sky provides lyric room above palm silhouettes; native full portrait crop preserved.",
+      "framing_motion": "Birds and foliage move gently; no time compression apparent in ordered samples;720detail."
+    },
+    "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\source_authorization.json",
+    "sha256": "1964e78b99594ae2e9563fe0933b88012693c9aaa97c85bac2ab4cee9cf7bb6e",
+    "scope": "Native720resolution; exact8librarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Use6–8suitable libraryshots and makefinal; inherited localPinterest upscale workflow."
+  }
+}

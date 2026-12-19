@@ -1,0 +1,47 @@
+{
+  "approved": true,
+  "version": "1.0.0",
+  "user_answer": "Use6–8suitable libraryshots and makefinal; inherited localPinterest upscale workflow.",
+  "scope": {
+    "S01": {
+      "sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+      "shot_fingerprint": "291b51efdb72b13b90e05a38ee15bd00a73ab1c10156c08d8963430a200b816b",
+      "native_width": 720
+    },
+    "S02": {
+      "sha256": "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9",
+      "shot_fingerprint": "e2a49ba9a4e1cb22e042ba7eb3390dcc9e3fb9f6b270f98dddb01bc208b4c765",
+      "native_width": 720
+    },
+    "S03": {
+      "sha256": "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222",
+      "shot_fingerprint": "8766bafe3b7519b2c93865929aa6f59dcfb987a158796d72ca39f3e6bd44f50a",
+      "native_width": 720
+    },
+    "S04": {
+      "sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+      "shot_fingerprint": "3615f1d45a954d014641c434956310dcb43a89eaf00f7ebbe69631be8f22a391",
+      "native_width": 720
+    },
+    "S05": {
+      "sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+      "shot_fingerprint": "d175c80aaeacf2c5cd14fe16c4cb0a70898680ee27b471fc052ad25796aa9ead",
+      "native_width": 720
+    },
+    "S06": {
+      "sha256": "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871",
+      "shot_fingerprint": "955c49dc680a65a8e5f3dd864b7aeec240e12265d1060fb1576f66e6b85ba3b4",
+      "native_width": 720
+    },
+    "S07": {
+      "sha256": "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8",
+      "shot_fingerprint": "bf2c2517eace6e7f427b3e2c774f2045a1c82a5c973d9e1512ae3fea17974e14",
+      "native_width": 720
+    },
+    "S08": {
+      "sha256": "6600fabb61ed0bf52eb05853a60a93d617aefaf8450c034541358a81f0f8838d",
+      "shot_fingerprint": "57067f8afdbfa025523977ae1b9deb264ac41edab6c3adaaa04c89df047c1fb0",
+      "native_width": 720
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "evidence_id": "83569292d64c290779a6b0a32ed3610c7a40e2598eb3e4cbb68c2580cd6eef0d",
+  "clip_sha256": "34f28becbd1b037e60cebdad6c45b90ccf1c08ad21577a5f838326a69194b3d5",
+  "shot_fingerprint": "9ab1c890a53668e759b036cb761d459091faf801f0438c7b9e143df8f8e94a18",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and29composedphoneframes including revisedfirelayout",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Independent rain streaks, stable basket/flowers/wires and practical lamps; a brief blue lightning flash appears in middleburst. No impossible object changes in inspectedframes. Provenance unknown.",
+    "reference_similarity": "Personal upward view with everyday wires and warm lamps; imperfect natural night exposure matches the intimate benchmark.",
+    "emotional_relevance": "Rain and warm nocturnal light support returning memories without literal illustrations.",
+    "composition": "Fullportrait preserves basket atleft, rain and rightdarkspace. Caps/rightcluster at.56 remains readable; whitehandwriting briefly crosses the naturalflash but recovers immediately, no addedlighting.",
+    "framing_motion": "Continuously changing rain, mildcoherent handhelddrift and briefnaturallightning. Native720softness disclosed and approved; no syntheticshake or timecompression."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

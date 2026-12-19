@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "shots": [
+    [
+      0,
+      "library_01.mp4",
+      0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      4.9,
+      "library_02.mp4",
+      1.0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      14.04,
+      "library_03.mp4",
+      0,
+      1.0,
+      0.5,
+      1.0
+    ]
+  ],
+  "grade": "Existingmoody_cinema",
+  "typography": "EstablishedArchivoBlack78/Allison72",
+  "lyric_positions": "Darkspace at.45/.44/.34; fixedwatermark unchanged",
+  "export": "Sole1080x1920/30fps9Mbpsdirect2passUPLOAD",
+  "protected": "Existingpush.07/pop.12/loop.36,.20/watermark/fullaudio"
+}

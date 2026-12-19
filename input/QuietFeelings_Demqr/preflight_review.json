@@ -1,0 +1,16 @@
+{
+  "status": "PASSED",
+  "source_reviews": 3,
+  "context_frames": 15,
+  "crop_frames": 15,
+  "motion_samples": 54,
+  "phone_frames": 48,
+  "word_masks": 11,
+  "scores": [
+    89,
+    88,
+    88
+  ],
+  "sequence_status": "ready_for_user_clip_approval",
+  "scope": "Actualsampledvision; no directlistening claim or unmeasuredhookpass."
+}

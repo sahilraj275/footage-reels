@@ -1,0 +1,231 @@
+{
+  "candidate_id": "md5:f9ce5296bac7c08a27ce71b07b147252",
+  "source_id": "md5:f9ce5296bac7c08a27ce71b07b147252",
+  "shot_id": "S04",
+  "shot_fingerprint": "d7a3242dc6bf7772ff815baf985b904282f02720fd48432fde3a5549885cce61",
+  "candidate": {
+    "candidate_id": "md5:f9ce5296bac7c08a27ce71b07b147252",
+    "source_id": "md5:f9ce5296bac7c08a27ce71b07b147252",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_04.mp4",
+    "md5": "f9ce5296bac7c08a27ce71b07b147252",
+    "width": 720,
+    "height": 1280,
+    "duration": 21.6,
+    "tags": "Pinterest; road; trees; night",
+    "description": "Empty curved road beneath trees at night",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Empty curved road beneath trees at night",
+    "sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "curved",
+      "empty",
+      "night",
+      "road",
+      "trees"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 20.667,
+    "visual_score": null
+  },
+  "score": 87,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_04.mp4",
+    "clip_sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+    "shot_id": "S04",
+    "shot_fingerprint": "d7a3242dc6bf7772ff815baf985b904282f02720fd48432fde3a5549885cce61",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 21.566667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 5.830658,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\00_context.jpg",
+        "sha256": "ad2d06bc891d80bd504040554c29a4d58035601bba63aedc58cd1e0a09c43950",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\00_crop.jpg",
+        "sha256": "ad2d06bc891d80bd504040554c29a4d58035601bba63aedc58cd1e0a09c43950",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\01_context.jpg",
+        "sha256": "48cbac736c8184cdb7d00dffdd15227ce1571078a52ca3d58920f9d71df07324",
+        "time": 1.475164
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\01_crop.jpg",
+        "sha256": "48cbac736c8184cdb7d00dffdd15227ce1571078a52ca3d58920f9d71df07324",
+        "time": 1.475164
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\02_context.jpg",
+        "sha256": "847fe229529556abdf74d932c0e7c28c973bd74ed1dd97a7333ff47df0fd2f42",
+        "time": 2.910329
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\02_crop.jpg",
+        "sha256": "847fe229529556abdf74d932c0e7c28c973bd74ed1dd97a7333ff47df0fd2f42",
+        "time": 2.910329
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\03_context.jpg",
+        "sha256": "109f6a28ea09dc37de0bc8cfa000b84be3dc1b1e21a936b3ddf77f37994f1971",
+        "time": 4.345493
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\03_crop.jpg",
+        "sha256": "109f6a28ea09dc37de0bc8cfa000b84be3dc1b1e21a936b3ddf77f37994f1971",
+        "time": 4.345493
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\04_context.jpg",
+        "sha256": "db62de2411cf76c4307a804372af2fcc3acbeb43cd57d5c6bdbee9aa37727edf",
+        "time": 5.780658
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\04_crop.jpg",
+        "sha256": "db62de2411cf76c4307a804372af2fcc3acbeb43cd57d5c6bdbee9aa37727edf",
+        "time": 5.780658
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\motion.jpg",
+      "sha256": "48b67b934222f8e5a26a4a9e507b464d2fddb061e5bbadc3d5fdd466a7c0256e",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S04\\frames.jpg",
+      "sha256": "e6b72b5c571edec335cbe4f9a71ffaa30465a860e2f0dffc21ad5adbffb5a61d"
+    },
+    "statistics": {
+      "luminance": 0.057,
+      "temperature": 0.0516,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.034,
+      "lyric_edge_density": 0.0881,
+      "sampled_motion_difference": 0.0155
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "209b70a543d8152da23507f392ac6532cf32f3e1c6cd0357e3919d3fd2752667"
+  },
+  "review": {
+    "evidence_id": "209b70a543d8152da23507f392ac6532cf32f3e1c6cd0357e3919d3fd2752667",
+    "clip_sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+    "shot_fingerprint": "d7a3242dc6bf7772ff815baf985b904282f02720fd48432fde3a5549885cce61",
+    "reviewer": "Codex actual5context+5crop+18orderedmotion per source and36composedphoneframes for four-shot revision",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 31,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Stable curb, pavement, clipped hedges and tree trunks during gentle camera drift; occasional offscreen light produces a short diagonal blue lens flare at the right edge, with otherwise coherent objects and lighting.",
+      "reference_similarity": "Ordinary quiet road at ground height, practical warm light and deep night sky.",
+      "emotional_relevance": "An empty route supports the final conditional Mere hote to batata and holds through the musical ending.",
+      "composition": "Text at.27 uses empty black sky, separated from road lights and the transient right-edge flare. Full portrait and fixed watermark retained.",
+      "framing_motion": "Genuine minor handheld movement and transient offscreen-light flare; no unexplained geometric motion in actual ordered samples. Native720 approved."
+    },
+    "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+  },
+  "scores": {
+    "authenticity": 31,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\source_authorization.json",
+    "sha256": "75946eff75a189fdeb04bb8b8d6d0aeec4c22279c2bc97fc925521e627cdf159",
+    "scope": "Native720resolution; exact4Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "build the final video and sync it"
+  }
+}

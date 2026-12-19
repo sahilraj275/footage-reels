@@ -1,0 +1,36 @@
+{
+    "method":  "SendToRecycleBin",
+    "files":  [
+                  {
+                      "archive":  "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_31337b1ed3587c3bdc0530fe6f194a2b_42623bf595.mp4",
+                      "path":  "C:\\Users\\shahi\\Downloads\\93cc2b0dafb3e65ce68323e26bcea7bd_720w.mp4",
+                      "sha256":  "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  "C:\\footage-reels\\library\\approved\\rooftops\\md5_e83eb7af4a5412588717ddc6f7ef7b28_66cee14200.mp4",
+                      "path":  "C:\\Users\\shahi\\Downloads\\69cda812c98af3b08d51c042582fdcfa_720w.mp4",
+                      "sha256":  "66cee142001baba3ab3ed1477f44d395f2a278a62cfe91b423fd1f4577aa632d",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\song.mp3",
+                      "path":  "C:\\Users\\shahi\\Downloads\\kitni-ajeeb-hai-na-ye-duniya-nnnnnnnnnnnnnnnnnne-DaKy0SmuJoc.mp3",
+                      "sha256":  "b4441c30aa19cc3b9d788a22da73168840d2327c6faf1456a57b9bc4ab65e9ec",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  null,
+                      "path":  "C:\\footage-reels\\output\\KitniAjeeb_DaKy0\\upload_2pass-0.log",
+                      "sha256":  "72fb9379cd964c912b0eb285429ad7a0146a9583dc5621b31ba24dfecadbcfc3",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  null,
+                      "path":  "C:\\footage-reels\\output\\KitniAjeeb_DaKy0\\upload_2pass-0.log.mbtree",
+                      "sha256":  "a1e814a473e27c760cfc60fd81d074b527f4330aae2bece6c8b995ec4abdc40e",
+                      "status":  "RECYCLED"
+                  }
+              ],
+    "bin_emptied":  false
+}

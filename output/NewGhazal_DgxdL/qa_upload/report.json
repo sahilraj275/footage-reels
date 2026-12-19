@@ -1,0 +1,56 @@
+{
+  "video": "C:\\footage-reels\\output\\NewGhazal_DgxdL\\NewGhazal_DgxdL_UPLOAD.mp4",
+  "sha256": "c56a35a6b840e29d4692fce51ce4654fff531ee4b5d833063dee7ade212edbdb",
+  "bytes": 42687171,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "no_black_cut_or_loop_samples": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 1766642,
+    "output_samples_48k": 1766642,
+    "delay_samples": 0,
+    "correlation": 0.9999673566093976,
+    "gain_db": -0.008957560274184024
+  },
+  "frame_count": 1105,
+  "first_frame_mean_rgb_difference": 1.9436140046296295,
+  "ending_background_mean_rgb_difference": 2.8742663139329805,
+  "loop_note": "Intentional courtyard-to-gold-cloud-birds hard cut; opening words return during final.20s, full source audio uninterrupted.",
+  "hook_exit_code": 0,
+  "hook_output": "NewGhazal_DgxdL_UPLOAD\n  frame0: brightness 118, contrast 39, colourfulness 36\n  motion: first 1 s 6.7%  |  first 3 s 4.4%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\NewGhazal_DgxdL\\qa_upload\\NewGhazal_DgxdL_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_review": {
+    "date": "2026-12-11",
+    "reviewer": "Codex",
+    "evidence": [
+      "encoded_phone_sheet_1.jpg",
+      "encoded_phone_sheet_2.jpg",
+      "encoded_phone_sheet_3.jpg",
+      "encoded_phone_sheet_4.jpg",
+      "encoded_phone_sheet_5.jpg",
+      "encoded_motion_sheet.jpg"
+    ],
+    "observations": [
+      "Inspected all 25 encoded phone samples including opening, both sides of every cut, closing and loop-return frame.",
+      "Dark caps on bright opening/palm sky and warm-grey caps on dark scenes remain readable; white script clear with no lamp collision. Closing lyrics sit below canopy in clear sky.",
+      "Ordered 48 temporal samples show birds, palms, water/fire, lights and camera movement with consistent crops and no sampled corruption or black frames.",
+      "Watermark stays in its reserved position. Loop returns opening words over courtyard before intentional hard cut to opening birds."
+    ],
+    "limitations": "Review uses encoded stills and ordered temporal samples; it is not a claim of continuous real-time playback."
+  }
+}

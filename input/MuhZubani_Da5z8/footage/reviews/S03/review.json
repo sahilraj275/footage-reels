@@ -1,0 +1,51 @@
+{
+  "evidence_id": "1aa51c91f24415fbaf19496720413983b3d6bcf87850b3bdeb485e3147604851",
+  "clip_sha256": "71f76aab4c6396c33ee843f9552b81e40b66c7f2484ee582c994a9b8d4a3422e",
+  "shot_fingerprint": "56214c6136cce57bde331973ef238a48160d5166e43e58bbb99da95b960e3b61",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and36composedphoneframes for four-shot revision",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 15,
+    "composition": 12,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Bench, waterline, far shore, wet path and lamp remain coherent through camera drift. Hanging branches have irregular natural contours and stable illumination; no impossible object changes observed.",
+    "reference_similarity": "A quiet ground-height waterside park with one warm practical lamp and unpolished handheld framing.",
+    "emotional_relevance": "An empty place for two supports the repeated unreachable-embrace line and prepares the final regret.",
+    "composition": "Text at.49 uses dark water below the bright lamp and hanging branches, above the bench/grass/wetpath; fixed watermark reserved. Phone composition inspected.",
+    "framing_motion": "Gentle real camera drift through the4.2second interval, retaining the bench and distant shore. Native720 approved; no added movement."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

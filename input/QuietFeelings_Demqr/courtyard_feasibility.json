@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "title": "Warm lights over flowering vines and a bicycle",
+      "source_in": 0,
+      "gamma": 1.0,
+      "brightness": 32.20895787037037,
+      "contrast": 19.071055764227857,
+      "colourfulness": 26.280542780545954
+    },
+    {
+      "title": "Warm lights over flowering vines and a bicycle",
+      "source_in": 0,
+      "gamma": 0.8,
+      "brightness": 42.46147853009259,
+      "contrast": 24.090348451764505,
+      "colourfulness": 28.402314619317174
+    },
+    {
+      "title": "Warm lights over flowering vines and a bicycle",
+      "source_in": 0,
+      "gamma": 0.65,
+      "brightness": 54.71863722752701,
+      "contrast": 28.65706209526836,
+      "colourfulness": 30.226438435618036
+    }
+  ],
+  "scope": "First graded native source frame only; no lyrics/motion/final hook pass claimed. Existing per-shot controls and unchanged house grade."
+}

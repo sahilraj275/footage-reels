@@ -1,0 +1,593 @@
+{
+  "groups": [
+    [
+      0,
+      2.18,
+      [
+        {
+          "kind": "en",
+          "text": "MUH",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 0,
+          "end": 0.6
+        },
+        {
+          "kind": "en",
+          "text": "ZUBANI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 0.6,
+          "end": 1.26
+        },
+        {
+          "kind": "en",
+          "text": "NA",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 1.26,
+          "end": 1.42
+        },
+        {
+          "kind": "en",
+          "text": "JATATA",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 1.42,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Muh zabani",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 1.42,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ke",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 2.04,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ke",
+              "on": 2.04
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      2.18,
+      4.48,
+      [
+        {
+          "kind": "en",
+          "text": "MOHABBAT",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 2.18,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "ke",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 2.18,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "kya hai",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 2.72,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "kya",
+              "on": 2.72
+            },
+            {
+              "text": "hai",
+              "on": 3.06
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      4.48,
+      7.14,
+      [
+        {
+          "kind": "en",
+          "text": "MAIN",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 4.48,
+          "end": 4.94
+        },
+        {
+          "kind": "en",
+          "text": "TUJHE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 4.94,
+          "end": 5.84
+        },
+        {
+          "kind": "en",
+          "text": "KAR",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 5.84,
+          "end": 6.2
+        },
+        {
+          "kind": "en",
+          "text": "KE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 6.2,
+          "end": 6.38
+        },
+        {
+          "kind": "en",
+          "text": "DIKHATA",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 6.38,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Main tujhe",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 6.38,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ke",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 7.02,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ke",
+              "on": 7.02
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      7.14,
+      8.95,
+      [
+        {
+          "kind": "en",
+          "text": "MOHABBAT",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 7.14,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "ke",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 7.14,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "kya hai",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 7.82,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "kya",
+              "on": 7.82
+            },
+            {
+              "text": "hai",
+              "on": 8.08
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      8.95,
+      11.62,
+      [
+        {
+          "kind": "en",
+          "text": "KAISE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 8.95,
+          "end": 9.44
+        },
+        {
+          "kind": "en",
+          "text": "SEENE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 9.44,
+          "end": 9.9
+        },
+        {
+          "kind": "en",
+          "text": "SE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 9.9,
+          "end": 10.02
+        },
+        {
+          "kind": "en",
+          "text": "LAGAUN",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 10.02,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Kaise seene se",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 10.02,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ke",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 11.4,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ke",
+              "on": 11.4
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      11.62,
+      14.7,
+      [
+        {
+          "kind": "en",
+          "text": "KISI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 11.62,
+          "end": 12.08
+        },
+        {
+          "kind": "en",
+          "text": "AUR",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 12.08,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "kisi",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 12.08,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ke ho",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 12.36,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ke",
+              "on": 12.36
+            },
+            {
+              "text": "ho",
+              "on": 12.5
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      14.7,
+      16.94,
+      [
+        {
+          "kind": "en",
+          "text": "KAISE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 14.7,
+          "end": 15.5
+        },
+        {
+          "kind": "en",
+          "text": "SEENE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 15.5,
+          "end": 16.04
+        },
+        {
+          "kind": "en",
+          "text": "SE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 16.04,
+          "end": 16.18
+        },
+        {
+          "kind": "en",
+          "text": "LAGAUN",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 16.18,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Kaise seene se",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 16.18,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ke",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 16.76,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ke",
+              "on": 16.76
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      16.94,
+      18.9,
+      [
+        {
+          "kind": "en",
+          "text": "KISI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 16.94,
+          "end": 17.42
+        },
+        {
+          "kind": "en",
+          "text": "AUR",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 17.42,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "kisi",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 17.42,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ke ho",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 17.72,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ke",
+              "on": 17.72
+            },
+            {
+              "text": "ho",
+              "on": 17.88
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      18.9,
+      20.74,
+      [
+        {
+          "kind": "en",
+          "text": "MERE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 18.9,
+          "end": 19.44
+        },
+        {
+          "kind": "en",
+          "text": "HOTE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 19.44,
+          "end": 19.86
+        },
+        {
+          "kind": "en",
+          "text": "TO",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 19.86,
+          "end": 19.98
+        },
+        {
+          "kind": "en",
+          "text": "BATATA",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 19.98,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Mere hote to",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 19.98,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ke",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 20.64,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ke",
+              "on": 20.64
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      20.74,
+      24.730658,
+      [
+        {
+          "kind": "en",
+          "text": "MOHABBAT",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 20.74,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "ke",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 20.74,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "kya hai",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 21.34,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "kya",
+              "on": 21.34
+            },
+            {
+              "text": "hai",
+              "on": 21.58
+            }
+          ]
+        }
+      ]
+    ]
+  ],
+  "evidence": [
+    "asr/transcript_hi.json",
+    "asr/transcript_ur.json",
+    "vocal_levels.txt"
+  ],
+  "limits": "ASR timing, combined na-jatata onset split is estimated; no direct listening claim. First word visibleframe0; entire audio retained.",
+  "timing_notes": "Phrase cut8.95 lies by the8.95-9.0 vocal-band rise; repeatedline14.70 precedes the14.9 rise. Finalcut18.90 preserves shown selection while vocal-band rise starts near18.70. ASR languages differ up to.32s on breath/word boundaries; no direct-listening or sample-perfect audible-onset claim."
+}

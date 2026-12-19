@@ -1,0 +1,20 @@
+{
+  "project": "PinterestFour_DgAwVy",
+  "title": "Yaadein Pagal Kar Deti Hain",
+  "user_authorization": "make the final video and sync it",
+  "current_stage": "COMPLETE_DELIVERED_FOLDER_VERIFIED",
+  "renderer": "engine/render_yaadein_pagal.py",
+  "qa": "engine/qa_yaadein_pagal.py",
+  "launcher": "input/PinterestFour_DgAwVy/launch_final.py",
+  "delivery": "input/PinterestFour_DgAwVy/deliver_after_review.py",
+  "delivery_folder": "YaadeinPagal_LonelyNights",
+  "selection": "shot_selection.json",
+  "source_approval": "source_authorization.json",
+  "preflight": "preflight_review.json",
+  "export": "One direct1080x1920/30fps/9Mbps2passUPLOAD; no CRFmaster or FINAL copy",
+  "protected_style": "EstablishedArchivoBlack78/Allison72, moody_cinema, push.07, pop.12, loop.36/.20, fixedwatermark",
+  "next": "No pendingwork. Future requestedresync uses existingdeliverysync only; no rerender/reselection/repeatedcleanup.",
+  "cloud_upload_confirmed": false,
+  "video": "C:\\footage-reels\\output\\PinterestFour_DgAwVy\\PinterestFour_DgAwVy_UPLOAD.mp4",
+  "video_sha256": "40223bc9260f328ff840f36cc6f71863b31beaede1895868df6cf3c02c108084"
+}

@@ -1,0 +1,37 @@
+{
+  "project": "MainUskoAansuon_DaWta0",
+  "audio": "input\\MainUskoAansuon_DaWta0\\song.mp3",
+  "audio_sha256": "75566e43b96bd08293d74df5ed2f9290cf90858526ccc9ef0fa30c6b7ccde585",
+  "audio_container_duration": 11.263,
+  "source_sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+  "source_md5": "56bdfe2898f0a8b9ef875ea924c112a2",
+  "source_download": "C:\\Users\\shahi\\Downloads\\819a7c1eb8ccb735b5b04b4e8dfa5aed.mp4",
+  "source_archive": "C:\\footage-reels\\library\\pinterest\\clips\\rain_falling_beside_a_warmly_lit_tree_at_night_67acccec47.mp4",
+  "source_native_size": "720x1280",
+  "source_video_duration": 10.01123595505618,
+  "user_instruction": "Use the new Pinterest video for the11sec audio and put it in Pinterest library for projects.",
+  "pending": null,
+  "review": "Actual13sampled frames show night rain and right-edge lit leaves; no obvious text/logo in samples. Production review pending.",
+  "motion_review": {
+    "samples": 18,
+    "bursts_seconds": [
+      0,
+      4.2,
+      8.7
+    ],
+    "observations": "Rain streaks change across all three bursts; right-edge leaves remain coherent with slight movement, mostly stable framing. Open dark left/centre space. No obvious embedded text/logo or scene transition in sampled frames. Sparse samples do not establish provenance.",
+    "status": "Source samples inspected; composition, eligibility scoring, full sequence and encoded QA pending."
+  },
+  "shot_count": 1,
+  "shot_count_authorization": "User: we need only one shots for this too",
+  "source_download_recycled": true,
+  "source_download_recycle_receipt": "reports\\pinterest_intake_20261212_new\\cleanup_receipt.json",
+  "active_source": "C:\\footage-reels\\library\\pinterest\\clips\\rain_falling_beside_a_warmly_lit_tree_at_night_67acccec47.mp4",
+  "previous_editorial_source": {
+    "source_sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+    "source_archive": "C:\\footage-reels\\library\\pinterest\\clips\\user_selected_pinterest_819a7c1e_pending_scene_review_84d3e248f2.mp4",
+    "source_native_size": "720x1280",
+    "source_video_duration": 9.533333
+  },
+  "status": "DELIVERED"
+}

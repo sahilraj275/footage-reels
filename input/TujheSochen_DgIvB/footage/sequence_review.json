@@ -1,0 +1,23 @@
+{
+  "sequence_id": "ab0af969778f74f96f35ef255af214c05191cba1b1851bfa30f0f4475224efc3",
+  "reviewer": "Codex actual3source context/crop/motion and29composed-phone still review",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "User-approved Pinterest sequence: lakeside fire, night birds, orange garden moon. Quiet unpolished night views for shayari.",
+    "colour_temperature": "Cool lifted blue hour with warm fire moves into dark night and warm orange moon. House moody_cinema unchanged.",
+    "emotional_progression": "Sleepless remembrance, movement of thoughts, then the heart and tears in a quiet garden.",
+    "scene_connections": "Exact approvedV3 cuts0/8.8/13.65 retained; full20.876145s audio and natural pauses held. No literal travel continuity claimed.",
+    "quality": "Native720x1280 disclosed before current enhancement/final approval. Mild spatial denoise/detail and per-shot exposure; no invented resolution detail or synthetic motion. Actual scores91/86/88.",
+    "repetition": "Three unique archive bytes; none used in immediately precedingKitni. Replacements have no prior recorded collection deliveries. Rejected repeated balcony/gardenlight sources preserved only as previous previews.",
+    "lyric_framing": "ExistingArchivoBlack78/Allison72 with background-responsive darkcaps on first sky and warm-grey on black night. Full29composed stills inspected with14script-word mask/onset checks and pass-reset. Moon/fire/birds separated from text."
+  },
+  "warning_resolutions": {}
+}

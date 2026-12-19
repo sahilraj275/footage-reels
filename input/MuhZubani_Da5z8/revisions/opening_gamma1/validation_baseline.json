@@ -1,0 +1,9 @@
+{
+  "version": "1.0.1",
+  "renderer_sha256": "639c1d9ebaa4b160077177a8ccd72963c4f8df4b6b86be34d42388fae3954196",
+  "typography_sha256": "d209c68d28c200c3383b6b80105dfc73922fdb2ddeb2ac5ef8433a73d1e9eee9",
+  "composition_sha256": "ddc3d8fec58bcf1ebd23c0df1bd22f2fb54bf970c4f9f0e3ed23faf9f9442b2b",
+  "source_authorization_sha256": "75946eff75a189fdeb04bb8b8d6d0aeec4c22279c2bc97fc925521e627cdf159",
+  "configuration_snapshot_id": "b2dc7193b267e8b150340db2af652a3d1ed091d3d1dcf159ac31ae9a449496e3",
+  "layout_revision": "Four-shot migration preserves sources, in0/speed1; text darkspace at.37/.29/.49/.27. Existingstyle unchanged."
+}

@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Jab Chali Sard Hawa — Humko Kiske Gham Ne Maara",
+  "duration": 36.805034,
+  "analysis": {
+    "meaning": "Cold wind recalls someone; the hurt is how late a heart was broken, leading into a question about grief.",
+    "lyrical_context": "Dual offline Hindi/Urdu ASR timing, corrected against Josh Malihabadi prelude and Masroor Anwar ghazal lyrics. Downloaded performer/version unverified.",
+    "emotional_progression": "Moving birds and gold sky lead through wind and rain into quiet warm lights and night memories.",
+    "musical_intensity": "Complete36.805034second recording retained; sparse poetic delivery and instrumental pause25.5–31.08s, followed by ghazal opening.",
+    "nostalgia": "Ordinary roofs, palms, lamps and courtyard suggest a remembered evening.",
+    "romantic_melancholic_atmosphere": "Calm heartbreak and remembered companionship.",
+    "story": "Weather triggers a memory that settles into quiet night grief."
+  },
+  "previous_reel": "MulaqaatHoNaHo_DfMNd",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 3,
+      "lyrics": "Jab chali sard hawa",
+      "emotional_intent": "Remembered companionship and quiet grief",
+      "scene": "Birds over gold clouds and a hillside",
+      "lighting": "Natural sky or practical warm lights according to inspected source",
+      "palette": "Natural muted sky, amber practical lights and dark silhouettes",
+      "perspective": "Personal ground, roof or courtyard viewpoint; capture device unknown",
+      "movement": "Genuine gentle source movement; no synthesized shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.6
+      ],
+      "search_queries": [
+        "clouds above palm trees",
+        "warm street lamps night",
+        "moon above rooftops"
+      ],
+      "source_preference": "library",
+      "required_duration": 3,
+      "fingerprint": "291b51efdb72b13b90e05a38ee15bd00a73ab1c10156c08d8963430a200b816b"
+    },
+    {
+      "id": "S02",
+      "start": 3,
+      "end": 9,
+      "lyrics": "Maine tujhe yaad kiya",
+      "emotional_intent": "Remembered companionship and quiet grief",
+      "scene": "Birds and palms in an overcast sky",
+      "lighting": "Natural sky or practical warm lights according to inspected source",
+      "palette": "Natural muted sky, amber practical lights and dark silhouettes",
+      "perspective": "Personal ground, roof or courtyard viewpoint; capture device unknown",
+      "movement": "Genuine gentle source movement; no synthesized shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.6
+      ],
+      "search_queries": [
+        "clouds above palm trees",
+        "warm street lamps night",
+        "moon above rooftops"
+      ],
+      "source_preference": "library",
+      "required_duration": 6,
+      "fingerprint": "e2a49ba9a4e1cb22e042ba7eb3390dcc9e3fb9f6b270f98dddb01bc208b4c765"
+    },
+    {
+      "id": "S03",
+      "start": 9,
+      "end": 14,
+      "lyrics": "Iska rona nahin",
+      "emotional_intent": "Remembered companionship and quiet grief",
+      "scene": "Rainy street under dark storm clouds",
+      "lighting": "Natural sky or practical warm lights according to inspected source",
+      "palette": "Natural muted sky, amber practical lights and dark silhouettes",
+      "perspective": "Personal ground, roof or courtyard viewpoint; capture device unknown",
+      "movement": "Genuine gentle source movement; no synthesized shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.6
+      ],
+      "search_queries": [
+        "clouds above palm trees",
+        "warm street lamps night",
+        "moon above rooftops"
+      ],
+      "source_preference": "library",
+      "required_duration": 5,
+      "fingerprint": "8766bafe3b7519b2c93865929aa6f59dcfb987a158796d72ca39f3e6bd44f50a"
+    },
+    {
+      "id": "S04",
+      "start": 14,
+      "end": 19,
+      "lyrics": "Kyun tumne kiya dil barbaad",
+      "emotional_intent": "Remembered companionship and quiet grief",
+      "scene": "Bonfire beside a lake at blue hour",
+      "lighting": "Natural sky or practical warm lights according to inspected source",
+      "palette": "Natural muted sky, amber practical lights and dark silhouettes",
+      "perspective": "Personal ground, roof or courtyard viewpoint; capture device unknown",
+      "movement": "Genuine gentle source movement; no synthesized shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.6
+      ],
+      "search_queries": [
+        "clouds above palm trees",
+        "warm street lamps night",
+        "moon above rooftops"
+      ],
+      "source_preference": "library",
+      "required_duration": 5,
+      "fingerprint": "3615f1d45a954d014641c434956310dcb43a89eaf00f7ebbe69631be8f22a391"
+    },
+    {
+      "id": "S05",
+      "start": 19,
+      "end": 23.26,
+      "lyrics": "Iska gham hai ke bahut der mein",
+      "emotional_intent": "Remembered companionship and quiet grief",
+      "scene": "Warm street lamps and string lights at night",
+      "lighting": "Natural sky or practical warm lights according to inspected source",
+      "palette": "Natural muted sky, amber practical lights and dark silhouettes",
+      "perspective": "Personal ground, roof or courtyard viewpoint; capture device unknown",
+      "movement": "Genuine gentle source movement; no synthesized shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.6
+      ],
+      "search_queries": [
+        "clouds above palm trees",
+        "warm street lamps night",
+        "moon above rooftops"
+      ],
+      "source_preference": "library",
+      "required_duration": 4.26,
+      "fingerprint": "d175c80aaeacf2c5cd14fe16c4cb0a70898680ee27b471fc052ad25796aa9ead"
+    },
+    {
+      "id": "S06",
+      "start": 23.26,
+      "end": 28,
+      "lyrics": "Barbaad kiya",
+      "emotional_intent": "Remembered companionship and quiet grief",
+      "scene": "Crescent above palms and an amber horizon",
+      "lighting": "Natural sky or practical warm lights according to inspected source",
+      "palette": "Natural muted sky, amber practical lights and dark silhouettes",
+      "perspective": "Personal ground, roof or courtyard viewpoint; capture device unknown",
+      "movement": "Genuine gentle source movement; no synthesized shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.6
+      ],
+      "search_queries": [
+        "clouds above palm trees",
+        "warm street lamps night",
+        "moon above rooftops"
+      ],
+      "source_preference": "library",
+      "required_duration": 4.74,
+      "fingerprint": "955c49dc680a65a8e5f3dd864b7aeec240e12265d1060fb1576f66e6b85ba3b4"
+    },
+    {
+      "id": "S07",
+      "start": 28,
+      "end": 31.08,
+      "lyrics": "Instrumental; previous phrase held",
+      "emotional_intent": "Remembered companionship and quiet grief",
+      "scene": "Moon above rooftops and street lights",
+      "lighting": "Natural sky or practical warm lights according to inspected source",
+      "palette": "Natural muted sky, amber practical lights and dark silhouettes",
+      "perspective": "Personal ground, roof or courtyard viewpoint; capture device unknown",
+      "movement": "Genuine gentle source movement; no synthesized shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.6
+      ],
+      "search_queries": [
+        "clouds above palm trees",
+        "warm street lamps night",
+        "moon above rooftops"
+      ],
+      "source_preference": "library",
+      "required_duration": 3.08,
+      "fingerprint": "bf2c2517eace6e7f427b3e2c774f2045a1c82a5c973d9e1512ae3fea17974e14"
+    },
+    {
+      "id": "S08",
+      "start": 31.08,
+      "end": 36.805034,
+      "lyrics": "Humko kiske gham ne maara",
+      "emotional_intent": "Remembered companionship and quiet grief",
+      "scene": "Moon and birds above a cafe courtyard",
+      "lighting": "Natural sky or practical warm lights according to inspected source",
+      "palette": "Natural muted sky, amber practical lights and dark silhouettes",
+      "perspective": "Personal ground, roof or courtyard viewpoint; capture device unknown",
+      "movement": "Genuine gentle source movement; no synthesized shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.6
+      ],
+      "search_queries": [
+        "clouds above palm trees",
+        "warm street lamps night",
+        "moon above rooftops"
+      ],
+      "source_preference": "library",
+      "required_duration": 5.725034,
+      "fingerprint": "57067f8afdbfa025523977ae1b9deb264ac41edab6c3adaaa04c89df047c1fb0"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

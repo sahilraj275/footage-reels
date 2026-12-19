@@ -1,0 +1,120 @@
+{
+  "status": "COMPLETE",
+  "date": "2026-12-14",
+  "video": "C:\\footage-reels\\output\\QuietFeelings_Demqr\\QuietFeelings_Demqr_UPLOAD.mp4",
+  "video_sha256": "62a59c910f8e8d5ee584156854c7084a2056e5bc4f27b794567d91e54a6a20de",
+  "bytes": 17538927,
+  "frames": 458,
+  "technical_checks": 15,
+  "audio": {
+    "source_samples_48k": 732332,
+    "output_samples_48k": 732332,
+    "delay_samples": 0,
+    "correlation": 0.9999962373452976,
+    "gain_db": -0.004923162349364699
+  },
+  "manual_review": "encodedphone/cuts+18motion+7hook+2covers actualvisionPASS",
+  "hook_output": "QuietFeelings_Demqr_UPLOAD\n  frame0: brightness 67, contrast 31, colourfulness 43\n  motion: first 1 s 7.1%  |  first 3 s 8.9%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\QuietFeelings_Demqr\\qa_upload\\QuietFeelings_Demqr_UPLOAD_hook.jpg\n",
+  "delivery": {
+    "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+    "date": "2026-12-14",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\SunaHai_RomanticNights",
+    "drive": "H:\\My Drive\\Footage Reels\\SunaHai_RomanticNights",
+    "files": [
+      {
+        "file": "SunaHai_RomanticNights_UPLOAD.mp4",
+        "bytes": 17538927,
+        "sha256": "62a59c910f8e8d5ee584156854c7084a2056e5bc4f27b794567d91e54a6a20de"
+      },
+      {
+        "file": "SunaHai_cover1_flowers.jpg",
+        "bytes": 310501,
+        "sha256": "8ca1afaf7bb53817ae5a511fe90f061947b246318ae54ad44925e63259442109"
+      },
+      {
+        "file": "SunaHai_cover2_rain.jpg",
+        "bytes": 137585,
+        "sha256": "68b4a1ed425cd05708d57bfc77c8800e71c447f3f6bd6251c9f7d877ae6adb12"
+      },
+      {
+        "file": "Captions/Instagram_Reels.txt",
+        "bytes": 909,
+        "sha256": "5470e6eb2ef3022c45a3a340356d3cb43abc1668fddd7953b16fed9a9b7868db"
+      },
+      {
+        "file": "Captions/YouTube_Shorts.txt",
+        "bytes": 950,
+        "sha256": "e5379cf73ab837165261d2233202b19c20d7f58b7dcc47ce5bb47f88880eacc4"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "cloud_upload_confirmed": false,
+    "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+    "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+  },
+  "verified_delivery_paths": [
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\SunaHai_RomanticNights\\SunaHai_RomanticNights_UPLOAD.mp4",
+    "H:\\My Drive\\Footage Reels\\SunaHai_RomanticNights\\SunaHai_RomanticNights_UPLOAD.mp4",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\SunaHai_RomanticNights\\SunaHai_cover1_flowers.jpg",
+    "H:\\My Drive\\Footage Reels\\SunaHai_RomanticNights\\SunaHai_cover1_flowers.jpg",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\SunaHai_RomanticNights\\SunaHai_cover2_rain.jpg",
+    "H:\\My Drive\\Footage Reels\\SunaHai_RomanticNights\\SunaHai_cover2_rain.jpg",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\SunaHai_RomanticNights\\Captions\\Instagram_Reels.txt",
+    "H:\\My Drive\\Footage Reels\\SunaHai_RomanticNights\\Captions\\Instagram_Reels.txt",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\SunaHai_RomanticNights\\Captions\\YouTube_Shorts.txt",
+    "H:\\My Drive\\Footage Reels\\SunaHai_RomanticNights\\Captions\\YouTube_Shorts.txt"
+  ],
+  "library": {
+    "old_catalog_paths_sizes_mtimes_md5_preserved": 332,
+    "catalog_entries": 332,
+    "selected_sources_md5_sha256_verified": [
+      {
+        "shot_id": "S01",
+        "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_39d48cf17f1267b737e94808a44a4f88_a29988efcb.mp4",
+        "sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+        "md5": "39d48cf17f1267b737e94808a44a4f88"
+      },
+      {
+        "shot_id": "S02",
+        "library_path": "C:\\footage-reels\\library\\approved\\everyday_moments\\md5_7d0a0f92823366726f97e257542d65c3_9650d7fa05.mp4",
+        "sha256": "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5",
+        "md5": "7d0a0f92823366726f97e257542d65c3"
+      },
+      {
+        "shot_id": "S03",
+        "library_path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_951355ed55e5fd25851a9b79cfce08c4_84d3e248f2.mp4",
+        "sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+        "md5": "951355ed55e5fd25851a9b79cfce08c4"
+      }
+    ],
+    "delivery_files_verified": 5
+  },
+  "pinterest_collection_count": 72,
+  "cleanup": {
+    "method": "SendToRecycleBin",
+    "files": [
+      {
+        "archive": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\song.mp3",
+        "path": "C:\\Users\\shahi\\Downloads\\some-feelings-grow-so-quietly-that-you-only-real-DemqrZFIe8X.mp3",
+        "sha256": "ac6f0636f5e65aa7b73d0b61895547e50be30879029689cb1409890ef6d3ae54",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\QuietFeelings_Demqr\\upload_2pass-0.log",
+        "sha256": "1e03c891fe7ac260eebecf2454f91a1b489ecfe02bd992e3d86a199cc27c2962",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\QuietFeelings_Demqr\\upload_2pass-0.log.mbtree",
+        "sha256": "c49163067d47e1755520b53bc2df79c5e86b47432ae1a14d5866881661cd87cd",
+        "status": "RECYCLED"
+      }
+    ],
+    "bin_emptied": false
+  },
+  "cloud_upload_confirmed": false,
+  "shared_validation": "passed:0errors",
+  "next": "No pendingrender/sync/library/cleanup. Future requestedresync copies completedpackage unchanged."
+}

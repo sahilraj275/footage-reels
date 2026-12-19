@@ -1,0 +1,372 @@
+{
+  "evidence": [
+    "asr/transcript_hi.json",
+    "asr/transcript_ur.json",
+    "vocal_levels.txt"
+  ],
+  "limits": "Draft ASR word onsets refined with vocal-band levels; no direct-listening claim. Published poem resolves lexical ASR errors. No added words after final spoken hain; closing held through original tail.",
+  "groups": [
+    [
+      0,
+      1.52,
+      [
+        {
+          "kind": "en",
+          "text": "TUJHE",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 0,
+          "end": 0.68
+        },
+        {
+          "kind": "en",
+          "text": "SOCHEN",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 0.68,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Tujhe",
+          "cx": 0.29,
+          "cy": 0.277,
+          "size": 72,
+          "on": 0.68,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "toh",
+          "cx": 0.75,
+          "cy": 0.324,
+          "size": 72,
+          "on": 1.32,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "toh",
+              "on": 1.32
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      1.52,
+      4.8,
+      [
+        {
+          "kind": "en",
+          "text": "PHIR",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 1.52,
+          "end": 2.42
+        },
+        {
+          "kind": "en",
+          "text": "SOTE",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 2.42,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Phir",
+          "cx": 0.29,
+          "cy": 0.277,
+          "size": 72,
+          "on": 2.42,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "kahan hain",
+          "cx": 0.75,
+          "cy": 0.324,
+          "size": 72,
+          "on": 3.14,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "kahan",
+              "on": 3.14
+            },
+            {
+              "text": "hain",
+              "on": 3.48
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      4.8,
+      8.8,
+      [
+        {
+          "kind": "en",
+          "text": "HUM",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 4.8,
+          "end": 5.2
+        },
+        {
+          "kind": "en",
+          "text": "ITNE",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 5.2,
+          "end": 5.72
+        },
+        {
+          "kind": "en",
+          "text": "BE-ADAB",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 5.72,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Hum itne",
+          "cx": 0.29,
+          "cy": 0.277,
+          "size": 72,
+          "on": 5.72,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "hote kahan hain",
+          "cx": 0.75,
+          "cy": 0.324,
+          "size": 72,
+          "on": 6.96,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "hote",
+              "on": 6.96
+            },
+            {
+              "text": "kahan",
+              "on": 7.72
+            },
+            {
+              "text": "hain",
+              "on": 8.08
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      8.8,
+      11.84,
+      [
+        {
+          "kind": "en",
+          "text": "BAYAAN",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 8.8,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "karte bhi hain",
+          "cx": 0.75,
+          "cy": 0.324,
+          "size": 72,
+          "on": 9.32,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "karte",
+              "on": 9.32
+            },
+            {
+              "text": "bhi",
+              "on": 9.8
+            },
+            {
+              "text": "hain",
+              "on": 9.96
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      11.84,
+      13.65,
+      [
+        {
+          "kind": "en",
+          "text": "TOH",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 11.84,
+          "end": 12.16
+        },
+        {
+          "kind": "en",
+          "text": "DIL",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 12.16,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Toh",
+          "cx": 0.29,
+          "cy": 0.277,
+          "size": 72,
+          "on": 12.16,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ki haalat",
+          "cx": 0.75,
+          "cy": 0.324,
+          "size": 72,
+          "on": 12.5,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ki",
+              "on": 12.5
+            },
+            {
+              "text": "haalat",
+              "on": 12.62
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      13.65,
+      15.98,
+      [
+        {
+          "kind": "en",
+          "text": "YEH",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 13.65,
+          "end": 14.06
+        },
+        {
+          "kind": "en",
+          "text": "AANSU",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 14.06,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Yeh",
+          "cx": 0.29,
+          "cy": 0.277,
+          "size": 72,
+          "on": 14.06,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "aankh ke",
+          "cx": 0.75,
+          "cy": 0.324,
+          "size": 72,
+          "on": 15.16,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "aankh",
+              "on": 15.16
+            },
+            {
+              "text": "ke",
+              "on": 15.78
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      15.98,
+      20.876145,
+      [
+        {
+          "kind": "en",
+          "text": "HOTE",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 15.98,
+          "end": 16.48
+        },
+        {
+          "kind": "en",
+          "text": "KAHAN",
+          "cx": 0.5,
+          "cy": 0.3,
+          "size": 78,
+          "on": 16.48,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Hote",
+          "cx": 0.29,
+          "cy": 0.277,
+          "size": 72,
+          "on": 16.48,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "hain",
+          "cx": 0.75,
+          "cy": 0.324,
+          "size": 72,
+          "on": 16.96,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "hain",
+              "on": 16.96
+            }
+          ]
+        }
+      ]
+    ]
+  ],
+  "refinement": "First-second clause Hum starts4.8s at vocal-band rise (ASR4.56/4.94). Other spoken onsets retained. Shotcuts unchanged."
+}

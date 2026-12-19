@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_02.mp4",
+  "clip_sha256": "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211",
+  "shot_id": "S02",
+  "shot_fingerprint": "55651a9ecc1d89c892418bfff961b5f24e4dc2bd10e6ad436975f46491a64488",
+  "source_info": {
+    "width": 720,
+    "height": 1280,
+    "duration": 13.766667,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.1,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 4.93,
+  "native_crop_width": 720.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\00_context.jpg",
+      "sha256": "b656b27f00a1f7ca3a1eb6440c32d8ae687204e34895b5cc602a6025c6446319",
+      "time": 0.14
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\00_crop.jpg",
+      "sha256": "b656b27f00a1f7ca3a1eb6440c32d8ae687204e34895b5cc602a6025c6446319",
+      "time": 0.14
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\01_context.jpg",
+      "sha256": "bc1217ebceb3f963fb206dd9906a800ea0a3d4bd9c55465bf795000e9942bfe9",
+      "time": 1.35
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\01_crop.jpg",
+      "sha256": "bc1217ebceb3f963fb206dd9906a800ea0a3d4bd9c55465bf795000e9942bfe9",
+      "time": 1.35
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\02_context.jpg",
+      "sha256": "ff8c913080b12d563e78e7252bc98d63829a1a830202350d0d8e6dee6d5c5d63",
+      "time": 2.56
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\02_crop.jpg",
+      "sha256": "ff8c913080b12d563e78e7252bc98d63829a1a830202350d0d8e6dee6d5c5d63",
+      "time": 2.56
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\03_context.jpg",
+      "sha256": "4436599b2ccfab1eed4c151e36fb1d92f9c07e4cf151d09794b5ffddbcd39b1e",
+      "time": 3.77
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\03_crop.jpg",
+      "sha256": "4436599b2ccfab1eed4c151e36fb1d92f9c07e4cf151d09794b5ffddbcd39b1e",
+      "time": 3.77
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\04_context.jpg",
+      "sha256": "92a59b479abb6ac1666e0e50d3f1904ac9ec47054b25caf3184a1a67bd0a7ae6",
+      "time": 4.98
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\04_crop.jpg",
+      "sha256": "92a59b479abb6ac1666e0e50d3f1904ac9ec47054b25caf3184a1a67bd0a7ae6",
+      "time": 4.98
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\motion.jpg",
+    "sha256": "96638f4c781db838dbcb2aa8c43921469a377d27e43c4e4c12b3b49a6d78ace5",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\frames.jpg",
+    "sha256": "ac0b68e30bbf82cd99a40697b7e50eea40e14b64817d9de610310152c1510292"
+  },
+  "statistics": {
+    "luminance": 0.3332,
+    "temperature": -0.2396,
+    "clipped_white_fraction": 0.0007,
+    "lyric_region_contrast": 0.0466,
+    "lyric_edge_density": 0.0168,
+    "sampled_motion_difference": 0.0029
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "6aa07b4a141e6a86789c6a5c92ee090afe019a77cdea63bf8d549c939d310cbc"
+}

@@ -1,0 +1,51 @@
+{
+  "evidence_id": "b2b101d098ee4464945167419c90cfafd1827b3c70ccca93c4998a9a936fb60e",
+  "clip_sha256": "aef8647ae146b8b76ae5fc6210e54856a76303194c71cdddaf7bda01c6ff8e76",
+  "shot_fingerprint": "e32e183a54381f11c10bb9ae39013dd6f1eba6fcd967e109c3a15e17419ded13",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and29composedphoneframes including revisedfirelayout",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Fireflickers independently while farshore and moon remain stable; reflection moves withwater. No implausiblegeometry in inspectedcontext/motion.",
+    "reference_similarity": "Ground-level shoreview with a smallpracticalfire, imperfectnight exposure and everyday distantbuildings.",
+    "emotional_relevance": "Warmembers against a broadnight scene supportloneliness and lingeringmemory through audioend.",
+    "composition": "Fullportrait keepsmoon/reflection upperright and firelowerleft. Revisedtext at.56 occupiesdarkwaterbelowreflection, abovefire/watermark. No text overbrightreflection in revisedphoneframes.",
+    "framing_motion": "Changingembers and waterreflection with coherentminor handheldmotion throughoutselected5.15415s. Native720 accepted exactsource."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

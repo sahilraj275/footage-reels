@@ -1,0 +1,17 @@
+{
+  "output": "C:\\footage-reels\\output\\BhulaNaPaoge_20261212\\BhulaNaPaoge_WithMusic_v2_UPLOAD.mp4",
+  "sha256": "c5bf7bfff2b6079f342c2ad97c30deaed5eba8d38f338f9d8e9fb7c1d793fd54",
+  "source_video_sha256": "bc2d2d65655cc2ffd953bafcf9bb5253f84b0b48f9ba172c74256a0385b695d5",
+  "video": "stream copy, unchanged",
+  "karaoke_sha256": "2d38f3f45ba6d6d28d5c01d748df0f473f92617438733b574dcf1216d36611c8",
+  "karaoke_start_seconds": 61.0,
+  "karaoke_end_seconds": 108.2,
+  "pitch": "original",
+  "tempo": "original",
+  "bed_gain_db": -10.56,
+  "bed_below_vocal_db": 15.0,
+  "master_gain_db": -1.92,
+  "mix_peak": 0.8913,
+  "eq": "highpass 90 Hz, lowpass 7 kHz",
+  "fades": "in 0.5 s, out 1.8 s"
+}

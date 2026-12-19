@@ -1,0 +1,231 @@
+{
+  "candidate_id": "md5:fb5033ebc6a87e6e63c32cab5855e737",
+  "source_id": "md5:fb5033ebc6a87e6e63c32cab5855e737",
+  "shot_id": "S02",
+  "shot_fingerprint": "880f4314582a74de78ea484ac01e5488588bce9ec7fe575335d57e7f9d99030b",
+  "candidate": {
+    "candidate_id": "md5:fb5033ebc6a87e6e63c32cab5855e737",
+    "source_id": "md5:fb5033ebc6a87e6e63c32cab5855e737",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\picks\\library_02.mp4",
+    "md5": "fb5033ebc6a87e6e63c32cab5855e737",
+    "width": 720,
+    "height": 1280,
+    "duration": 8.6,
+    "tags": "Pinterest; birds; balcony; night; warm railing; dark water; personal viewpoint",
+    "description": "Night birds above a warm-lit balcony",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Night birds above a warm-lit balcony",
+    "sha256": "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "balcony",
+      "birds",
+      "night"
+    ],
+    "personal_context": [
+      "balcony"
+    ],
+    "retrieval_priority": 14.667,
+    "visual_score": null
+  },
+  "score": 86,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\picks\\library_02.mp4",
+    "clip_sha256": "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7",
+    "shot_id": "S02",
+    "shot_fingerprint": "880f4314582a74de78ea484ac01e5488588bce9ec7fe575335d57e7f9d99030b",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 8.6,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 1.0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 4.85,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\00_context.jpg",
+        "sha256": "f079445926794fa28a96fdd64b08a9e09e30f0856ca2b4e04780bc84503009f1",
+        "time": 1.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\00_crop.jpg",
+        "sha256": "f079445926794fa28a96fdd64b08a9e09e30f0856ca2b4e04780bc84503009f1",
+        "time": 1.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\01_context.jpg",
+        "sha256": "2cfa8f0915f1f5c6a9f698056c85e0798752ca43cb1fa5b0be70e895c6fb152c",
+        "time": 2.23
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\01_crop.jpg",
+        "sha256": "2cfa8f0915f1f5c6a9f698056c85e0798752ca43cb1fa5b0be70e895c6fb152c",
+        "time": 2.23
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\02_context.jpg",
+        "sha256": "e95c8e58149189c08289aa40ff1b51b520179681dbff7ac85ac6c85297d942e1",
+        "time": 3.42
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\02_crop.jpg",
+        "sha256": "e95c8e58149189c08289aa40ff1b51b520179681dbff7ac85ac6c85297d942e1",
+        "time": 3.42
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\03_context.jpg",
+        "sha256": "806250362186ef45cf61eab9716e35c1238bd9a4e3559f823492033b0de1c53e",
+        "time": 4.61
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\03_crop.jpg",
+        "sha256": "806250362186ef45cf61eab9716e35c1238bd9a4e3559f823492033b0de1c53e",
+        "time": 4.61
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\04_context.jpg",
+        "sha256": "ab6f1af73bd94bc4f700fa2f7d022e3fb9d63668c0ae7885f0c0f4b45dee016f",
+        "time": 5.8
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\04_crop.jpg",
+        "sha256": "ab6f1af73bd94bc4f700fa2f7d022e3fb9d63668c0ae7885f0c0f4b45dee016f",
+        "time": 5.8
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\motion.jpg",
+      "sha256": "e8e3c47bc8a799abb0f3a0d6c74e1364cf27518a1d0cacfc81c33f600b33db21",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\footage\\reviews\\S02\\frames.jpg",
+      "sha256": "80a8456de6365c4faae2a7dc9f9c704bdc7eeb3b610c2866e290de0e69b1e442"
+    },
+    "statistics": {
+      "luminance": 0.0175,
+      "temperature": 0.0031,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0,
+      "lyric_edge_density": 0.0,
+      "sampled_motion_difference": 0.0097
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "f5e13e943ee736bc6c026cd4e70bc3870ec45e082fe23ba411ce3d38f4635bfe"
+  },
+  "review": {
+    "evidence_id": "f5e13e943ee736bc6c026cd4e70bc3870ec45e082fe23ba411ce3d38f4635bfe",
+    "clip_sha256": "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7",
+    "shot_fingerprint": "880f4314582a74de78ea484ac01e5488588bce9ec7fe575335d57e7f9d99030b",
+    "reviewer": "Codex actual5context+5crop+18ordered-motion samples per shot and29composed-phone stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 29,
+      "reference_similarity": 22,
+      "emotional_relevance": 13,
+      "composition": 14,
+      "framing_motion": 8
+    },
+    "observations": {
+      "authenticity": "Flock wing positions and relative sizes change coherently; warm balcony railing persists at the lower-left while the camera remains stable.",
+      "reference_similarity": "Personal night view with practical warm foreground lighting and naturally dark water/sky; recording device/country unknown.",
+      "emotional_relevance": "Moving birds in night accompany the turn from sleeplessness to describing the heart.",
+      "composition": "Large clear upper dark area supports light caps and fine white handwriting; inspected phone samples keep text above the flock and watermark readable.",
+      "framing_motion": "Three bursts show independent wingbeats and flowing flock movement, no observed synthetic transitions. Large black area is an intentional night composition, not a missing shot."
+    },
+    "notes": "Sparse actual-frame attestation, not continuous playback or provenance proof. Current user approved exact3PinterestV3 shots after native720 disclosure and requested enhancement/final. No new scene selection or frame fabrication. Pin/creator/country/licence/device unknown."
+  },
+  "scores": {
+    "authenticity": 29,
+    "reference_similarity": 22,
+    "emotional_relevance": 13,
+    "composition": 14,
+    "framing_motion": 8
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\source_authorization.json",
+    "sha256": "464b55df924917f96bd53f5bb16accc03b33e66ddf6cf40efa0b226a8053e686",
+    "scope": "Native720resolution; exact3Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "ok good enhance them and make the final video"
+  }
+}

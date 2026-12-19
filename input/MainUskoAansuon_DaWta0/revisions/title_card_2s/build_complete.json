@@ -1,0 +1,10 @@
+{
+  "status": "QA_PASSED",
+  "video": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_card_2s\\MainUskoAansuon_RainMemories_CARD_UPLOAD.mp4",
+  "sha256": "da528d09d32aef82914b133f7b6eb1fda57a77ca12d3ea3478496a60adc611b5",
+  "frames": 398,
+  "card_frames": 60,
+  "base_frames": 338,
+  "audio_offset_seconds": 2,
+  "audio_fix": "AAC reencoded from fulloriginal with exact2ssilence; video packets unchanged from checked2pass build"
+}

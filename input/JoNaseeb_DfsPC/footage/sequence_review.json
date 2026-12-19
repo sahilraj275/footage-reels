@@ -1,0 +1,23 @@
+{
+  "sequence_id": "65550243f2c5929b323c92a2c4093cf5bad5b2d7acd23f48ca22fd3adf5cd7b3",
+  "reviewer": "Codex actualsource and revisedcomposedphone sequenceinspection",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Three quiet personally observed dark/night scenes sustain the loss of companionship and resigned changed fate.",
+    "colour_temperature": "Warmfire, cooler rain with originalblueflash, then warm-lit greenleaf silhouettes; unchanged moody_cinema unifies the night scenes. Naturalflash visiblyinspected and retained.",
+    "emotional_progression": "Fire remembrances, solitaryrain and loss of touch, then quietsky for changedfate.",
+    "scene_connections": "Exactthree approvedsources in0/1/0, speed1, cuts4.90/14.04 at spokenphrase/breath context. Full audio retained.",
+    "quality": "Source scores89/89/88; actual15context+15crop+54motion and45composedphoneframes inspected, plusnativeedges at start/middle/end. Exact720authorization only; no watermark/hook exception.",
+    "repetition": "Three distinct sources, no recorded priorcollectiondeliveries and no immediatelypreviousMuhZubanisource reuse; sharedlibrarycap3 retained.",
+    "lyric_framing": "EstablishedArchivoBlack78/Allison72 atdarkbands. FirstframeHUI visible;11handwrittenwordmask/onset/passresetchecksPASS, loopopeningwordreturn andfixedpagewatermark retained. Originalrainlightingflash keeps textreadable in inspectedphoneframes."
+  },
+  "warning_resolutions": {}
+}

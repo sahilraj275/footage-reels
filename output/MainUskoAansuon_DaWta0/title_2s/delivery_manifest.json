@@ -1,0 +1,36 @@
+{
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MainUskoAansuon_RainMemories",
+  "drive": "H:\\My Drive\\Footage Reels\\MainUskoAansuon_RainMemories",
+  "files": [
+    {
+      "file": "MainUskoAansuon_RainMemories_TITLE_UPLOAD.mp4",
+      "bytes": 13073361,
+      "sha256": "73cf764a90c4c2547c29d181ff8358d41879ff0bfd063b740d6ccba6ec7a7b9e"
+    },
+    {
+      "file": "MainUsko_TITLE_cover1_rain.jpg",
+      "bytes": 285386,
+      "sha256": "1f0c251d2a538cb03ef6ca28f6ad4926aae062d1d43167e9424d55ac99d85f49"
+    },
+    {
+      "file": "MainUsko_TITLE_cover2_lamplight.jpg",
+      "bytes": 219822,
+      "sha256": "f926d5ff8ac023cb6aaaffab7ca32205c6b5de047df6771a24e175695cd42e8b"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1113,
+      "sha256": "50f1c7dfda4bf9f687a9795cfd75c7a983d29459a85028552a199302f4a190e1"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1149,
+      "sha256": "725c398b8362a75ca09488f96f54da65fade900a3344d86847f4f234894a0793"
+    }
+  ],
+  "original_package_preserved": true,
+  "cloud_upload_confirmed": false,
+  "revision": "Titletextonly0-2s; sameexistingreelfolder",
+  "original_video_sha256": "073a93e4dfd2db7eb4ee8a18af519725d78f084193f62576d233dcb56733bf25"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "date": "2026-12-16",
+  "version": "music bed (user-supplied karaoke)",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\BhulaNaPaoge_MoonlitMemories_WithMusic",
+  "drive": "H:\\My Drive\\Footage Reels\\BhulaNaPaoge_MoonlitMemories_WithMusic",
+  "files": [
+    {
+      "file": "BhulaNaPaoge_MoonlitMemories_WithMusic_UPLOAD.mp4",
+      "bytes": 54781354,
+      "sha256": "548237cc9cd3cd79bf0120ff840879e5defa24a6e86489a8704d8306e2e58263"
+    },
+    {
+      "file": "BhulaNaPaoge_cover1_moonlit_blossoms.jpg",
+      "bytes": 265446,
+      "sha256": "6c2329682b3784f93332a90d2d6ee88ba751080537286fbc54f83c15b096397a"
+    },
+    {
+      "file": "BhulaNaPaoge_cover2_birds_moon.jpg",
+      "bytes": 150078,
+      "sha256": "efcef3e4489757fd304fd358adaf8616647ed37435f8d775b4254cf95b215360"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1709,
+      "sha256": "88460f58276e9db48fc1b18e99755c3cc74565628ea2f6f716a6a4adb5f437d3"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1260,
+      "sha256": "e94148d4fa9b984a6a452179312fa34e273498e116588a7f86fe8f3838a5b2e5"
+    }
+  ],
+  "robocopy_exit_code": 1,
+  "first_version_preserved": {
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\BhulaNaPaoge_MoonlitMemories",
+    "drive": "H:\\My Drive\\Footage Reels\\BhulaNaPaoge_MoonlitMemories",
+    "files_verified": 10
+  },
+  "cloud_upload_confirmed": false,
+  "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed."
+}

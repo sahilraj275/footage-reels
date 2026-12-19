@@ -1,0 +1,51 @@
+{
+  "evidence_id": "3d06f04f0e303d53a6ab076489870d0ac72bc7fc71220659ba099eed279a1ccc",
+  "clip_sha256": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+  "shot_fingerprint": "c3993131573cd6d1e35adc717d9c671bdaa25f80843af2bbfce5f6f88efcfb93",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and45composedphoneframes plus nativeintervaledgeaudits",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Roof, column, irregular tree branches and practical light remain coherent while rain streaks vary independently. Original blue lighting flashes appear within source interval; no geometry discontinuity observed.",
+    "reference_similarity": "Ordinary sheltered balcony/roof viewpoint, practical light and imperfect low-light exposure match the personal benchmark.",
+    "emotional_relevance": "Rain seen from shelter supports lonely evenings and the line about a hand slipping away.",
+    "composition": "Text band at.44 lies in clear sky away from roof and lower trees. Text remains readable during original blue flash around reel7.2-8.4s in actualphone samples. Native top/bottom interval audits found no embedded source mark.",
+    "framing_motion": "Continuous genuine rain and gentle camera drift through selectedsource1-10.14s. Initial.3sflash excluded; lateroriginalflash retained without added lighting. Exact720approved."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. User Yes build with these three shots explicitly approves shown exactthree720sources/upscale. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

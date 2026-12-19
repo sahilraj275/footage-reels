@@ -1,0 +1,8 @@
+{
+  "status": "DELIVERY_BLOCKED",
+  "video_sha256": "4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733",
+  "source_sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+  "reason": "Small fixed white calligraphic creator mark visible near lower center of closing source in full-size cover; missed in smaller preview. Source requires replacement, never watermark cropping. Other technical/audio/hook checks pass.",
+  "first_three_sources_preserved": true,
+  "no_desktop_or_drive_delivery": true
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\picks\\library_02.mp4",
+  "clip_sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+  "shot_id": "S02",
+  "shot_fingerprint": "a6c2b199f208b4acc917bedcd3f91d5b72b442c3dd417421f88ea8dbb9c17906",
+  "source_info": {
+    "width": 720,
+    "height": 1280,
+    "duration": 7.4,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0.2,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.240625,
+    1.0,
+    0.803125
+  ],
+  "required_duration": 5.762721,
+  "native_crop_width": 720.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\00_context.jpg",
+      "sha256": "cf2ffe234b54ef87d709846c2116e0e304804381cdf6eef840a41ac76da314fa",
+      "time": 0.24
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\00_crop.jpg",
+      "sha256": "0b8a71e070bb65cc758015563e2d74d5c340aa1deabbd3f37a9bfca0b3bf22b1",
+      "time": 0.24
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\01_context.jpg",
+      "sha256": "27628adb83553be61bfe95ebd55e560170545234a674c4d8ec53fbe3a3023517",
+      "time": 1.65818
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\01_crop.jpg",
+      "sha256": "8b214727c5113e8e2e73b83fe8792411629deed6b83a98f788438a151832b408",
+      "time": 1.65818
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\02_context.jpg",
+      "sha256": "29d420eddce5242041a04accd93983855fd4aaa67452cb5c4652d4bd3e1284bf",
+      "time": 3.076361
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\02_crop.jpg",
+      "sha256": "02ba6eb179e2291bbb0196ba1655b30d8beda6a5ac148afaef257ebd354b2709",
+      "time": 3.076361
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\03_context.jpg",
+      "sha256": "3ef71b863aa6231f71ad36435a6150fa0ecfe25b343d8ca1ded1033c1dd311d3",
+      "time": 4.494541
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\03_crop.jpg",
+      "sha256": "00b654c96d8e97c4d8e45442230536d9c933a18a13763b8933fd60e371424cbe",
+      "time": 4.494541
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\04_context.jpg",
+      "sha256": "a5b490f726dd1f1c49aa9cee0a0b4c53a286c3e8703a7a2b65054d345483ad33",
+      "time": 5.912721
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\04_crop.jpg",
+      "sha256": "639c42c770fb21d1a33c96841fc4cc5ea643865ec1d6591eadcc71b5a9554a67",
+      "time": 5.912721
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\motion.jpg",
+    "sha256": "9c7d7a3082233f764270c4df6791d2f9d51fbba838be272084226e31d33def40",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\footage\\reviews\\S02\\frames.jpg",
+    "sha256": "1be9aefca543f7265ac6ce7627cfbfac52dc1003c9556c94f8d4459dce4dc0f5"
+  },
+  "statistics": {
+    "luminance": 0.0662,
+    "temperature": 0.0024,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.048,
+    "lyric_edge_density": 0.1297,
+    "sampled_motion_difference": 0.0154
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "layout": {
+    "panel_aspect": "1:1",
+    "canvas_aspect": "9:16",
+    "composition_sha256": "eca0922f8669de4f8dc20919acda6ec6bd8fbae5140e4eb3a213f1796d9186c7"
+  },
+  "evidence_id": "e7a5979b14c58906983ebea6785f58d1dd0af0c125bbaf6c225c33b41c0ac3f8"
+}

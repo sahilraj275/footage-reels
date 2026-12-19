@@ -1,0 +1,253 @@
+{
+  "groups": [
+    [
+      0,
+      6.2,
+      [
+        {
+          "kind": "en",
+          "text": "YAADEIN",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 0,
+          "end": 2.26
+        },
+        {
+          "kind": "en",
+          "text": "PAGAL",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 2.26,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Yaadein",
+          "cx": 0.2,
+          "cy": 0.477,
+          "size": 72,
+          "on": 2.26,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "kar deti hain",
+          "cx": 0.63,
+          "cy": 0.524,
+          "size": 72,
+          "on": 3.22,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "kar",
+              "on": 3.22
+            },
+            {
+              "text": "deti",
+              "on": 3.44
+            },
+            {
+              "text": "hain",
+              "on": 3.88
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      6.2,
+      10.5,
+      [
+        {
+          "kind": "en",
+          "text": "BAATEIN",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 6.2,
+          "end": 7.72
+        },
+        {
+          "kind": "en",
+          "text": "PAGAL",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 7.72,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Baatein",
+          "cx": 0.2,
+          "cy": 0.477,
+          "size": 72,
+          "on": 7.72,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "kar deti hain",
+          "cx": 0.63,
+          "cy": 0.524,
+          "size": 72,
+          "on": 8.62,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "kar",
+              "on": 8.62
+            },
+            {
+              "text": "deti",
+              "on": 8.8
+            },
+            {
+              "text": "hain",
+              "on": 9.4
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      10.5,
+      13.4,
+      [
+        {
+          "kind": "en",
+          "text": "DIN",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 10.5,
+          "end": 10.8
+        },
+        {
+          "kind": "en",
+          "text": "TO",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 10.8,
+          "end": 11.16
+        },
+        {
+          "kind": "en",
+          "text": "KHAIR",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 11.16,
+          "end": 11.72
+        },
+        {
+          "kind": "en",
+          "text": "GUZAR",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 11.72,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Din to khair",
+          "cx": 0.2,
+          "cy": 0.477,
+          "size": 72,
+          "on": 11.72,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "jata hai",
+          "cx": 0.63,
+          "cy": 0.524,
+          "size": 72,
+          "on": 12.52,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "jata",
+              "on": 12.52
+            },
+            {
+              "text": "hai",
+              "on": 12.96
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      13.4,
+      18.55415,
+      [
+        {
+          "kind": "en",
+          "text": "RAATEIN",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 13.4,
+          "end": 14.38
+        },
+        {
+          "kind": "en",
+          "text": "PAGAL",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 14.38,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Raatein",
+          "cx": 0.2,
+          "cy": 0.477,
+          "size": 72,
+          "on": 14.38,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "kar deti hain",
+          "cx": 0.63,
+          "cy": 0.524,
+          "size": 72,
+          "on": 14.86,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "kar",
+              "on": 14.86
+            },
+            {
+              "text": "deti",
+              "on": 14.98
+            },
+            {
+              "text": "hain",
+              "on": 15.36
+            }
+          ]
+        }
+      ]
+    ]
+  ],
+  "evidence": [
+    "asr/transcript_hi.json",
+    "asr/transcript_ur.json",
+    "vocal_levels.txt",
+    "https://www.rekhta.org/ghazals/yaaden-paagal-kar-detii-hain-noon-meem-danish-ghazals"
+  ],
+  "limits": "Word onsets from dualASR; approximate phrase cuts preserved from approved preview. First word intentionally visibleframe0 per house opening contract. No direct listening claim."
+}

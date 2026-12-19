@@ -1,0 +1,15 @@
+{
+  "files": {
+    "song.mp3": "09412a5cdfb4e97dac9fcb9e6e89e01e19b04b037f6cdec54b6ac365331762c5",
+    "lyrics_layout.json": "c4af5e31652d6dfaebb0904245648f9df35ef437b6362593f81d640e3c2ecb4f",
+    "typography_override.json": "d2a62fee1e276f0f8324725a1035639fbedde182d40a2784b8eec1b08272ba05",
+    "composition.json": "79385ee845779ff78f16b06632d9f93abccb32eaea491c1e8945cb7f2b19ed4b",
+    "picks\\library_01.mp4": "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96",
+    "picks\\library_02.mp4": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+    "picks\\library_03.mp4": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+    "fonts\\Allison-Regular.ttf": "990750bc970472808cef2fceaed3424c922e781aee99e57907a68a9932d3a066",
+    "fonts\\ArchivoBlack-Regular.ttf": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "fonts\\times.ttf": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804"
+  },
+  "stage": "User final/source/upscale approval recorded; actual source/composedphone/sequence/hook review pending"
+}

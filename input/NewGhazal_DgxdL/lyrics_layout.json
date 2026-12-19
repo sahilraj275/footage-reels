@@ -1,0 +1,272 @@
+[
+  [
+    0,
+    3,
+    [
+      {
+        "kind": "en",
+        "text": "HAWA",
+        "cx": 0.5,
+        "cy": 0.38,
+        "size": 78,
+        "on": 0,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Jab chali sard",
+        "cx": 0.3,
+        "cy": 0.357,
+        "size": 72,
+        "on": 0,
+        "end": null
+      }
+    ]
+  ],
+  [
+    3,
+    9,
+    [
+      {
+        "kind": "en",
+        "text": "YAAD",
+        "cx": 0.5,
+        "cy": 0.38,
+        "size": 78,
+        "on": 3,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Maine tujhe",
+        "cx": 0.3,
+        "cy": 0.357,
+        "size": 72,
+        "on": 3,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "kiya",
+        "cx": 0.73,
+        "cy": 0.404,
+        "size": 72,
+        "on": 3,
+        "end": null
+      }
+    ]
+  ],
+  [
+    9,
+    12.96,
+    [
+      {
+        "kind": "en",
+        "text": "RONA",
+        "cx": 0.5,
+        "cy": 0.38,
+        "size": 78,
+        "on": 9,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Iska",
+        "cx": 0.3,
+        "cy": 0.357,
+        "size": 72,
+        "on": 9,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "nahin",
+        "cx": 0.73,
+        "cy": 0.404,
+        "size": 72,
+        "on": 9,
+        "end": null
+      }
+    ]
+  ],
+  [
+    12.96,
+    15.88,
+    [
+      {
+        "kind": "en",
+        "text": "KYUN",
+        "cx": 0.5,
+        "cy": 0.38,
+        "size": 78,
+        "on": 12.96,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "tumne",
+        "cx": 0.3,
+        "cy": 0.357,
+        "size": 72,
+        "on": 12.96,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "kiya",
+        "cx": 0.73,
+        "cy": 0.404,
+        "size": 72,
+        "on": 12.96,
+        "end": null
+      }
+    ]
+  ],
+  [
+    15.88,
+    18.86,
+    [
+      {
+        "kind": "en",
+        "text": "BARBAAD",
+        "cx": 0.5,
+        "cy": 0.38,
+        "size": 78,
+        "on": 15.88,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "dil",
+        "cx": 0.3,
+        "cy": 0.357,
+        "size": 72,
+        "on": 15.88,
+        "end": null
+      }
+    ]
+  ],
+  [
+    18.86,
+    21.14,
+    [
+      {
+        "kind": "en",
+        "text": "GHAM",
+        "cx": 0.5,
+        "cy": 0.38,
+        "size": 78,
+        "on": 18.86,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Iska",
+        "cx": 0.3,
+        "cy": 0.357,
+        "size": 72,
+        "on": 18.86,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "hai ke",
+        "cx": 0.73,
+        "cy": 0.404,
+        "size": 72,
+        "on": 18.86,
+        "end": null
+      }
+    ]
+  ],
+  [
+    21.14,
+    23.26,
+    [
+      {
+        "kind": "en",
+        "text": "DER",
+        "cx": 0.5,
+        "cy": 0.38,
+        "size": 78,
+        "on": 21.14,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "bahut",
+        "cx": 0.3,
+        "cy": 0.357,
+        "size": 72,
+        "on": 21.14,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "mein",
+        "cx": 0.73,
+        "cy": 0.404,
+        "size": 72,
+        "on": 21.14,
+        "end": null
+      }
+    ]
+  ],
+  [
+    23.26,
+    31.08,
+    [
+      {
+        "kind": "en",
+        "text": "BARBAAD",
+        "cx": 0.5,
+        "cy": 0.38,
+        "size": 78,
+        "on": 23.26,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "kiya",
+        "cx": 0.73,
+        "cy": 0.404,
+        "size": 72,
+        "on": 23.26,
+        "end": null
+      }
+    ]
+  ],
+  [
+    31.08,
+    36.805034,
+    [
+      {
+        "kind": "en",
+        "text": "GHAM",
+        "cx": 0.5,
+        "cy": 0.38,
+        "size": 78,
+        "on": 31.08,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Humko kiske",
+        "cx": 0.3,
+        "cy": 0.357,
+        "size": 72,
+        "on": 31.08,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "ne maara",
+        "cx": 0.73,
+        "cy": 0.404,
+        "size": 72,
+        "on": 31.08,
+        "end": null
+      }
+    ]
+  ]
+]

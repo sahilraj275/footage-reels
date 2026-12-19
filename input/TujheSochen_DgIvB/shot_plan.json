@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Tujhe Sochen",
+  "duration": 20.876145,
+  "analysis": {
+    "meaning": "Thinking of the beloved keeps the speaker awake; tears describe the heart rather than the eyes.",
+    "lyrical_context": "Prompt-free Hindi and Urdu ASR, phrase cross-check https://blog.jkmsmkj.fyi/2024/07/. Poetic wording supports sochen, itne be-adab and aansu aankh ke; poet/reciter/version not established. No direct-listening claim.",
+    "emotional_progression": "Open blue-hour lakeside fire, movement of birds in night, a solitary orange moon above a garden wall.",
+    "musical_intensity": "Full20.876145second spoken-poetry recording including pauses/tail retained unchanged.",
+    "nostalgia": "Personal unpolished night views and practical warmth accompany restrained longing.",
+    "romantic_melancholic_atmosphere": "Intimate sleeplessness and unspoken emotion.",
+    "story": "An evening stays awake with a remembered person."
+  },
+  "previous_reel": "KitniAjeeb_DaKy0",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 8.8,
+      "lyrics": "Tujhe sochen toh phir sote kahan hain / Hum itne be-adab hote kahan hain",
+      "emotional_intent": "Quiet sleepless longing",
+      "scene": "Bonfire beside a lake at blue hour",
+      "lighting": "Natural blue hour and practical warm light in night",
+      "palette": "Cool dusk followed by black sky and warm orange light",
+      "perspective": "Human-height waterside, balcony and garden-wall viewpoints; country and device unverified",
+      "movement": "Actual moving flames, birds and gentle camera drift; no synthetic movement",
+      "lyric_region": [
+        0.08,
+        0.14,
+        0.92,
+        0.43
+      ],
+      "search_queries": [
+        "lakeside fire dusk",
+        "birds night balcony",
+        "moon garden wall"
+      ],
+      "source_preference": "library",
+      "required_duration": 8.8,
+      "fingerprint": "87a1489b13657d8b863b9743b6d4848ee9990e53e31788c09b6ce17b1d967e37"
+    },
+    {
+      "id": "S02",
+      "start": 8.8,
+      "end": 13.65,
+      "lyrics": "Bayaan karte bhi hain toh dil ki haalat",
+      "emotional_intent": "Quiet sleepless longing",
+      "scene": "Night birds above a warm-lit balcony",
+      "lighting": "Natural blue hour and practical warm light in night",
+      "palette": "Cool dusk followed by black sky and warm orange light",
+      "perspective": "Human-height waterside, balcony and garden-wall viewpoints; country and device unverified",
+      "movement": "Actual moving flames, birds and gentle camera drift; no synthetic movement",
+      "lyric_region": [
+        0.08,
+        0.14,
+        0.92,
+        0.43
+      ],
+      "search_queries": [
+        "lakeside fire dusk",
+        "birds night balcony",
+        "moon garden wall"
+      ],
+      "source_preference": "library",
+      "required_duration": 4.85,
+      "fingerprint": "880f4314582a74de78ea484ac01e5488588bce9ec7fe575335d57e7f9d99030b"
+    },
+    {
+      "id": "S03",
+      "start": 13.65,
+      "end": 20.876145,
+      "lyrics": "Yeh aansu aankh ke hote kahan hain",
+      "emotional_intent": "Quiet sleepless longing",
+      "scene": "Orange moon above a garden wall",
+      "lighting": "Natural blue hour and practical warm light in night",
+      "palette": "Cool dusk followed by black sky and warm orange light",
+      "perspective": "Human-height waterside, balcony and garden-wall viewpoints; country and device unverified",
+      "movement": "Actual moving flames, birds and gentle camera drift; no synthetic movement",
+      "lyric_region": [
+        0.08,
+        0.14,
+        0.92,
+        0.43
+      ],
+      "search_queries": [
+        "lakeside fire dusk",
+        "birds night balcony",
+        "moon garden wall"
+      ],
+      "source_preference": "library",
+      "required_duration": 7.226145,
+      "fingerprint": "b098c4556caa522b3c686e9982d1423a0da6fafc528a50010a7b35f0a6b584ac"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

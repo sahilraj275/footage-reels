@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\picks\\library_01.mp4",
+  "clip_sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+  "shot_id": "S03",
+  "shot_fingerprint": "52756c787e1019fe522427c4ae6286e80845e85d9d00d185620fdcc5516e0a38",
+  "source_info": {
+    "width": 720,
+    "height": 1280,
+    "duration": 9.533333,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0,
+  "speed": 1,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 7.316916,
+  "native_crop_width": 720.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\00_context.jpg",
+      "sha256": "179489876009d90b9ec9bade4437b20ba82e9a8b2bf3ada18cbce6241c18acc4",
+      "time": 0.04
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\00_crop.jpg",
+      "sha256": "179489876009d90b9ec9bade4437b20ba82e9a8b2bf3ada18cbce6241c18acc4",
+      "time": 0.04
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\01_context.jpg",
+      "sha256": "76e7be31ebe56e4209dd1e5d9fddd2471ea0ebe357de7179bf9176d4197472fd",
+      "time": 1.846729
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\01_crop.jpg",
+      "sha256": "76e7be31ebe56e4209dd1e5d9fddd2471ea0ebe357de7179bf9176d4197472fd",
+      "time": 1.846729
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\02_context.jpg",
+      "sha256": "9e161bd48d9b053509a6feb73e477717a96f171e1b42b53750fb5c145cf5b659",
+      "time": 3.653458
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\02_crop.jpg",
+      "sha256": "9e161bd48d9b053509a6feb73e477717a96f171e1b42b53750fb5c145cf5b659",
+      "time": 3.653458
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\03_context.jpg",
+      "sha256": "15577dba47c47d460531ed6d24920c1c476230d4b619be48d2c5d80f80b742da",
+      "time": 5.460187
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\03_crop.jpg",
+      "sha256": "15577dba47c47d460531ed6d24920c1c476230d4b619be48d2c5d80f80b742da",
+      "time": 5.460187
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\04_context.jpg",
+      "sha256": "f7d41c65006b1d138eeae14c7f5d996787c05c5e469f71750ed72b7f1ee443ba",
+      "time": 7.266916
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\04_crop.jpg",
+      "sha256": "f7d41c65006b1d138eeae14c7f5d996787c05c5e469f71750ed72b7f1ee443ba",
+      "time": 7.266916
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\motion.jpg",
+    "sha256": "32b39c691c4fceee3ca0211e1cfd0720675ec0eca59796c8da1c1a2038272c93",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\frames.jpg",
+    "sha256": "37a9c80578a17c2c67f712226d8a29bb5514d0175862eda8b6fd617368f75ac6"
+  },
+  "statistics": {
+    "luminance": 0.0245,
+    "temperature": 0.0079,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.1012,
+    "lyric_edge_density": 0.1681,
+    "sampled_motion_difference": 0.012
+  },
+  "warnings": [
+    "Busy proposed lyric region; inspect readability"
+  ],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "cf330f537be86bbc52dd811883c14146e489467a856b58ab69d2309418cc8436"
+}

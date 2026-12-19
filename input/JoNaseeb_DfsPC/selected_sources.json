@@ -1,0 +1,129 @@
+[
+  {
+    "sha256": "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96",
+    "md5": "3aa6072587156ebe1e80c84ce2a540da",
+    "title": "Small bonfire overlooking distant city lights",
+    "file": "clips/small_bonfire_overlooking_distant_city_lights_82a9dccfdd.mp4",
+    "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\small_bonfire_overlooking_distant_city_lights_82a9dccfdd.mp4",
+    "source_id": "md5:3aa6072587156ebe1e80c84ce2a540da",
+    "native_size": "720x1280",
+    "duration": 20.966667,
+    "orientation": "portrait",
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "bonfire",
+      "city lights",
+      "night"
+    ],
+    "download_origins": [
+      "C:\\Users\\shahi\\Downloads\\d4afa39d5af5db504f7c939eaa61ce54_720w.mp4"
+    ],
+    "selection_cautions": [
+      "Archive only: one actual context frame inspected for descriptive naming; full motion and production review pending.",
+      "Native dimensions recorded; no upscale or source quality exception granted.",
+      "Pin URL, creator, country, licence and capture device unverified.",
+      "Byte uniqueness does not establish a new scene; compare existing shots before production use."
+    ],
+    "review_status": "ARCHIVED_UNREVIEWED",
+    "approved_in": [],
+    "usage_history": [],
+    "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted.",
+    "shot_id": "S01",
+    "pick": "library_01.mp4",
+    "in_point": 0,
+    "speed": 1.0,
+    "reel_start": 0,
+    "reel_end": 4.9
+  },
+  {
+    "sha256": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+    "md5": "a0ede37719851deb22fe755fa163ac0b",
+    "title": "Night rain seen beneath a balcony roof",
+    "file": "clips/night_rain_seen_beneath_a_balcony_roof_da620cac0b.mp4",
+    "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\night_rain_seen_beneath_a_balcony_roof_da620cac0b.mp4",
+    "source_id": "md5:a0ede37719851deb22fe755fa163ac0b",
+    "native_size": "720x1280",
+    "duration": 13.333333,
+    "orientation": "portrait",
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "rain",
+      "balcony",
+      "trees",
+      "night"
+    ],
+    "download_origins": [
+      "C:\\Users\\shahi\\Downloads\\a64f834b8f2f51c4334c6f4b88563c3f_720w.mp4"
+    ],
+    "selection_cautions": [
+      "Archive only: one actual context frame inspected for descriptive naming; full motion and production review pending.",
+      "Native dimensions recorded; no upscale or source quality exception granted.",
+      "Pin URL, creator, country, licence and capture device unverified.",
+      "Byte uniqueness does not establish a new scene; compare existing shots before production use."
+    ],
+    "review_status": "ARCHIVED_UNREVIEWED",
+    "approved_in": [],
+    "usage_history": [],
+    "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted.",
+    "shot_id": "S02",
+    "pick": "library_02.mp4",
+    "in_point": 1.0,
+    "speed": 1.0,
+    "reel_start": 4.9,
+    "reel_end": 14.04
+  },
+  {
+    "sha256": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+    "md5": "e76ba1d8ad8807beac09125a4cadc3a6",
+    "title": "Dark night sky framed by palms and green leaves",
+    "file": "clips/dark_night_sky_framed_by_palms_and_green_leaves_6cd93e57bf.mp4",
+    "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\dark_night_sky_framed_by_palms_and_green_leaves_6cd93e57bf.mp4",
+    "source_id": "md5:e76ba1d8ad8807beac09125a4cadc3a6",
+    "native_size": "720x1280",
+    "duration": 10.2,
+    "orientation": "portrait",
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "palms",
+      "leaves",
+      "night sky"
+    ],
+    "download_origins": [
+      "C:\\Users\\shahi\\Downloads\\96d090d77ee6a8fe9af906864784e906_720w.mp4"
+    ],
+    "selection_cautions": [
+      "Archive only: one actual context frame inspected for descriptive naming; full motion and production review pending.",
+      "Native dimensions recorded; no upscale or source quality exception granted.",
+      "Pin URL, creator, country, licence and capture device unverified.",
+      "Byte uniqueness does not establish a new scene; compare existing shots before production use."
+    ],
+    "review_status": "ARCHIVED_UNREVIEWED",
+    "approved_in": [],
+    "usage_history": [],
+    "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted.",
+    "shot_id": "S03",
+    "pick": "library_03.mp4",
+    "in_point": 0,
+    "speed": 1.0,
+    "reel_start": 14.04,
+    "reel_end": 20.086667
+  }
+]

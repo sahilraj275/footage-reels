@@ -1,0 +1,37 @@
+{
+  "sequence_id": "ce723ad920c2f0bc6b0b109f498568c60cc450f8215139f826c1733fbe4420ec",
+  "status": "ready_for_user_clip_approval",
+  "errors": [],
+  "warnings": [],
+  "selected": [
+    {
+      "shot_id": "S01",
+      "candidate_id": "md5:56bdfe2898f0a8b9ef875ea924c112a2",
+      "score": 89
+    }
+  ],
+  "editorial_review_template": {
+    "sequence_id": "ce723ad920c2f0bc6b0b109f498568c60cc450f8215139f826c1733fbe4420ec",
+    "reviewer": "",
+    "checks": {
+      "atmosphere": null,
+      "colour_temperature": null,
+      "emotional_progression": null,
+      "scene_connections": null,
+      "quality": null,
+      "repetition": null,
+      "lyric_framing": null
+    },
+    "notes": {
+      "atmosphere": "",
+      "colour_temperature": "",
+      "emotional_progression": "",
+      "scene_connections": "",
+      "quality": "",
+      "repetition": "",
+      "lyric_framing": ""
+    },
+    "warning_resolutions": {}
+  },
+  "note": "Selection report only. Does not modify picks, render, deliver, or imply user approval."
+}

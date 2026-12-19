@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "path": "C:\\footage-reels\\output\\PinterestFour_DgAwVy\\PinterestFour_DgAwVy_UPLOAD.mp4",
+      "bytes": 21264564,
+      "sha256": "40223bc9260f328ff840f36cc6f71863b31beaede1895868df6cf3c02c108084"
+    },
+    {
+      "path": "C:\\footage-reels\\output\\PinterestFour_DgAwVy\\Yaadein_cover1_rain.jpg",
+      "bytes": 294457,
+      "sha256": "96a52f38268e19a2135e249c3fdae6f30aff2388e2c327ceca8799faa79083da"
+    },
+    {
+      "path": "C:\\footage-reels\\output\\PinterestFour_DgAwVy\\Yaadein_cover2_moonlight.jpg",
+      "bytes": 121306,
+      "sha256": "b45814020f3b78c6f09ce19b8c49e66a49ea03ab9a9c003655d3475185f5b61b"
+    },
+    {
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\Captions\\Instagram_Reels.txt",
+      "bytes": 1144,
+      "sha256": "ebbcd17bf714abf30872418379a3e4554dd14e7c1d94a5502e6705708646a525"
+    },
+    {
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\Captions\\YouTube_Shorts.txt",
+      "bytes": 1203,
+      "sha256": "5c57ba3f4a444f0cb02759f09281dd6d58d8e2a9d427a5395d86fc6b9202452c"
+    }
+  ],
+  "status": "LOCAL_READY_FOR_ACTUAL_ENCODED_AND_COVER_REVIEW",
+  "cloud_upload_confirmed": false
+}

@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "authorization": "make the final video",
+  "shot_count": 1,
+  "speed": 0.885,
+  "source_in": 0.0,
+  "gamma": 1.0,
+  "saturation": 1.0,
+  "grade": "Existingmoody_cinema",
+  "typography": "ExistingArchivoBlack78/Allison72",
+  "layout": "Clear left-middle sky; lamp/righttree and lowerwires avoided",
+  "audio": "Fullunmodifiedsuppliedrecording",
+  "export": "Only1080x1920/30fps9Mbpsdirect2passUPLOAD",
+  "protected": "Existingpush.07/pop.12/loop.36,.20/watermark unchanged"
+}

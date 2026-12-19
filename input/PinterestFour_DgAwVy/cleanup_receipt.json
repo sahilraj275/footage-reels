@@ -1,0 +1,24 @@
+{
+    "method":  "SendToRecycleBin",
+    "files":  [
+                  {
+                      "archive":  "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\song.mp3",
+                      "path":  "C:\\Users\\shahi\\Downloads\\islamabad-rainy-nightthese-word-islamabadbeauty--DgAwVyORc6r.mp3",
+                      "sha256":  "f98e059f624daab69f7ce8651807aaed0adaad3cc89a048aee35200c979ae2aa",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  null,
+                      "path":  "C:\\footage-reels\\output\\PinterestFour_DgAwVy\\upload_2pass-0.log",
+                      "sha256":  "4acab652e18a14690f66796bedf1c29fa3a8f7620d2ea7c0358ef38f9a96efb7",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "archive":  null,
+                      "path":  "C:\\footage-reels\\output\\PinterestFour_DgAwVy\\upload_2pass-0.log.mbtree",
+                      "sha256":  "173a52c88368a03a6309ca65c2c09c34fa4c73c0fcc36296b44616601c37803e",
+                      "status":  "RECYCLED"
+                  }
+              ],
+    "bin_emptied":  false
+}

@@ -1,0 +1,53 @@
+{
+  "evidence_id": "209b70a543d8152da23507f392ac6532cf32f3e1c6cd0357e3919d3fd2752667",
+  "clip_sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+  "shot_fingerprint": "d7a3242dc6bf7772ff815baf985b904282f02720fd48432fde3a5549885cce61",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and36composedphoneframes for four-shot revision",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [
+    "embedded creator watermark"
+  ],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": false,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 31,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Stable curb, pavement, clipped hedges and tree trunks during gentle camera drift; occasional offscreen light produces a short diagonal blue lens flare at the right edge, with otherwise coherent objects and lighting.",
+    "reference_similarity": "Ordinary quiet road at ground height, practical warm light and deep night sky.",
+    "emotional_relevance": "An empty route supports the final conditional Mere hote to batata and holds through the musical ending.",
+    "composition": "Text at.27 uses empty black sky, separated from road lights and the transient right-edge flare. Full portrait and fixed watermark retained. Full-size encoded cover later revealed a fixed white calligraphic creator mark near lower center. This fails the no-watermark gate; initial smaller-sheet approval was incorrect.",
+    "framing_motion": "Genuine minor handheld movement and transient offscreen-light flare; no unexplained geometric motion in actual ordered samples. Native720 approved."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception. REVOKED pending explicit user choice of clean replacement or exact visible-mark exception."
+}

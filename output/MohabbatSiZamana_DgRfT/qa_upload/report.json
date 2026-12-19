@@ -1,0 +1,39 @@
+{
+  "video": "C:\\footage-reels\\output\\MohabbatSiZamana_DgRfT\\MohabbatSiZamana_UPLOAD.mp4",
+  "sha256": "dbf43533c35ce2aacf5105dcee341a35da03a661b317c9312097f21a8d415895",
+  "bytes": 20800777,
+  "kbps": 9383.809,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "frames_532": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "bitrate_near_9M": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "no_black_main_samples": true,
+    "faststart": true,
+    "reveal_frame_92_as_approved": true,
+    "approved_hook": true,
+    "verify_signature_pass": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 850476,
+    "output_samples_48k": 851200,
+    "delay_samples": 0,
+    "correlation": 0.9999723713977903,
+    "gain_db": -0.008207492994529513
+  },
+  "frame_count": 532,
+  "hook_exit_code": 1,
+  "hook_output": "MohabbatSiZamana_UPLOAD\n  frame0: brightness 6, contrast 0, colourfulness 0\n  motion: first 1 s 24.1%  |  first 3 s 22.2%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is black (8 dark frames) -> black cover/thumbnail + instant skips\n  FAIL: frame 0 is flat (contrast 0 < 30): reads as an empty screen\n  FAIL: frame 0 is dull (colourfulness 0 < 25)\n  sheet: C:\\footage-reels\\output\\MohabbatSiZamana_DgRfT\\qa_upload\\MohabbatSiZamana_UPLOAD_hook.jpg\n",
+  "hook_note": "Opening 0-3.067 s is the approved black Intezaar title card; generic first-3s footage gate is informational for signature reels.",
+  "manual_status": "PASSED: 26 encoded phone frames + 36-frame motion sheet reviewed (title/burn, hard cut at 92, red word onsets, thin Urdu legible on all 5 shots, cuts on line breaks, loop). hook_check black-frame-0 is the approved title card.",
+  "color_tag_fix": "BT.709 primaries/transfer added by h264_metadata stream copy; decoded video MD5 e6d78b90… and audio MD5 1ccbcd15… identical to untagged render."
+}

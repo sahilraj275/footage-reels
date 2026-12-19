@@ -1,0 +1,239 @@
+{
+  "candidate_id": "md5:a2dae3538211004f448a4af71b52e02d",
+  "source_id": "md5:a2dae3538211004f448a4af71b52e02d",
+  "shot_id": "S05",
+  "shot_fingerprint": "d175c80aaeacf2c5cd14fe16c4cb0a70898680ee27b471fc052ad25796aa9ead",
+  "candidate": {
+    "candidate_id": "md5:a2dae3538211004f448a4af71b52e02d",
+    "source_id": "md5:a2dae3538211004f448a4af71b52e02d",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_05.mp4",
+    "md5": "a2dae3538211004f448a4af71b52e02d",
+    "width": 720,
+    "height": 1280,
+    "duration": 10.0,
+    "tags": "Pinterest; street lamps; string lights; night; bunting; trees; warm light",
+    "description": "Warm street lamps and string lights at night",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Warm street lamps and string lights at night",
+    "sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED",
+    "approved_library": true,
+    "quality_score": null,
+    "prior_quality_score": 88,
+    "visual_verification_status": "unverified_for_current_shot",
+    "acceptance_reason": null,
+    "published_use_count": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "lamps",
+      "night",
+      "street",
+      "trees",
+      "warm"
+    ],
+    "personal_context": [
+      "street"
+    ],
+    "retrieval_priority": 22.667,
+    "visual_score": null
+  },
+  "score": 88,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_05.mp4",
+    "clip_sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+    "shot_id": "S05",
+    "shot_fingerprint": "d175c80aaeacf2c5cd14fe16c4cb0a70898680ee27b471fc052ad25796aa9ead",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 10.033333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 4.26,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\00_context.jpg",
+        "sha256": "e0b18c3b139fe73de1ca983b6527ee7b0f1c8ef10c7e7600e8214d89e3bc394f",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\00_crop.jpg",
+        "sha256": "e0b18c3b139fe73de1ca983b6527ee7b0f1c8ef10c7e7600e8214d89e3bc394f",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\01_context.jpg",
+        "sha256": "ec00252b8d7b1c0c0120973d48286b3687f1a250eaef1ead86b22990a1c44990",
+        "time": 1.2825
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\01_crop.jpg",
+        "sha256": "ec00252b8d7b1c0c0120973d48286b3687f1a250eaef1ead86b22990a1c44990",
+        "time": 1.2825
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\02_context.jpg",
+        "sha256": "cca852ce490df8a9e64c17aa1a782a0a3203c551dbf0e1b8917411481b3ad80e",
+        "time": 2.325
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\02_crop.jpg",
+        "sha256": "cca852ce490df8a9e64c17aa1a782a0a3203c551dbf0e1b8917411481b3ad80e",
+        "time": 2.325
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\03_context.jpg",
+        "sha256": "c76596390a8d4f5c1a0bb48a24a27ce3e9cc414d9834d38eae1c34f35f1ee52c",
+        "time": 3.3675
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\03_crop.jpg",
+        "sha256": "c76596390a8d4f5c1a0bb48a24a27ce3e9cc414d9834d38eae1c34f35f1ee52c",
+        "time": 3.3675
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\04_context.jpg",
+        "sha256": "779a6a3de2dbcb7ba16396e0d0c5fcb31c93ae8e7824f7075a1ce5c20ece162b",
+        "time": 4.41
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\04_crop.jpg",
+        "sha256": "779a6a3de2dbcb7ba16396e0d0c5fcb31c93ae8e7824f7075a1ce5c20ece162b",
+        "time": 4.41
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\motion.jpg",
+      "sha256": "c112d24f6e72ec5855ee66265cd77c3fbc39db05fe7809e128358a48bea08dc7",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S05\\frames.jpg",
+      "sha256": "52272734e1f2ab67d13994ad395501fc1cc3c7c5e22cad36ff48915b749a76ce"
+    },
+    "statistics": {
+      "luminance": 0.0466,
+      "temperature": 0.0053,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0598,
+      "lyric_edge_density": 0.0226,
+      "sampled_motion_difference": 0.015
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "0fd41c6b8afee64994c147bdc982ea3f207ea006349b7d6e4cea2445b8d4e66e"
+  },
+  "review": {
+    "evidence_id": "0fd41c6b8afee64994c147bdc982ea3f207ea006349b7d6e4cea2445b8d4e66e",
+    "clip_sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+    "shot_fingerprint": "d175c80aaeacf2c5cd14fe16c4cb0a70898680ee27b471fc052ad25796aa9ead",
+    "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Real lamp bulbs, hanging string and flags maintain geometry while viewpoint shifts gently.",
+      "reference_similarity": "Upward personal street/courtyard angle rather than a polished travel panorama.",
+      "emotional_relevance": "Warm lamps suggest remembered companionship beneath Iska gham and bahut der.",
+      "composition": "Dark upper-middle gap keeps type away from largest practical lights.",
+      "framing_motion": "Mild handheld shift visible in ordered samples; low light and720reduce fine detail."
+    },
+    "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\source_authorization.json",
+    "sha256": "1964e78b99594ae2e9563fe0933b88012693c9aaa97c85bac2ab4cee9cf7bb6e",
+    "scope": "Native720resolution; exact8librarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Use6–8suitable libraryshots and makefinal; inherited localPinterest upscale workflow."
+  }
+}

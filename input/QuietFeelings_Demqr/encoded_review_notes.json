@@ -1,0 +1,17 @@
+{
+  "status": "PASSED",
+  "reviewer": "Codex actual encoded vision inspection",
+  "date": "2026-12-14",
+  "video_sha256": "62a59c910f8e8d5ee584156854c7084a2056e5bc4f27b794567d91e54a6a20de",
+  "encoded_phone_samples": 46,
+  "motion_samples": 18,
+  "opening_samples": 7,
+  "covers": 2,
+  "observations": [
+    "Actually inspected all8encodedphone sheets/46sampledframes,18orderedmotionsamples,7hookframes and bothfullsizecovers. Correct three-sourceorder palehouseflowers/vines+bicycle/darkrain and cutsfirstnewframes120/239, in0/speed1.",
+    "House/foliage/coherentnatural movement andsourceexposure changes remain plausible. Openingflowergamma.5 appearsclean/readable; rejectedrainlift is not used. Originaldarkrain retainsnatural streakmovement. No addedshake/timecompression.",
+    "Roman caps and maskedhandwrittencontext follow dualASR/vocalband timing; all11mask/onset/resetchecksPASS. Sampledtext andbothcuts clear; closingSUNA returnsatupperright forloop. No unintendedblack orfreezeobserved in inspectedframes.",
+    "No embeddedcreator mark observed in inspected selectednative/encodedevidence/covers; unselectedmarkedwetroad excluded. Fixedpagewatermark remainsprescribed, apparentcontrastvariesoverleaves.",
+    "Bothcovers match encoded approved sources and style. PoetAhmadFaraz verifiedseparately; recordingidentity/music/version andfootagecountry/creator/licence/deviceunknown. No uninterruptedplayback or directaudio-listeningclaim."
+  ]
+}

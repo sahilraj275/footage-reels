@@ -1,0 +1,4 @@
+ACTIVE RESTORED: title_2s version WITHOUT separate card. User: remove it previos was good without the card and sync it after removal. Previous title-over-moving-rain version restored, audio begins immediately;338frames/11.2667s. No2sblackcard/silence.
+Currentvideo: output/MainUskoAansuon_DaWta0/title_2s/MainUskoAansuon_DaWta0_TITLE_UPLOAD.mp4
+SHA25673cf764a90c4c2547c29d181ff8358d41879ff0bfd063b740d6ccba6ec7a7b9e
+Exact5filepackage re-synced/10Desktop+HDriveSHA256checks PASS; originalv1also preserved.6uniquelynamed cardvideo/cover deliveryfiles recycled as requested, verified localcardarchive retained. Cloudcompletionunconfirmed. Receipt revisions/title_2s/restored_without_card_sync.json. PriorQA technical/manual/hookPASS retained, no encode/sourcechange. No pendingwork; future sync existingtitle_2spackage only, never automaticallyrestore rejectedblackcard.

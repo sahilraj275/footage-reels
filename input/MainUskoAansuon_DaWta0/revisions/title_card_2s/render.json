@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE_DELIVERED",
+  "renderer": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\revisions\\title_card_2s\\build_revision.py",
+  "renderer_sha256": "92764482b5193ca26bffc5f0e51ee3624c6d4d60e3a02e84146789f292d07bd4",
+  "authorization": "authorization.json",
+  "composition": "composition.json",
+  "base_video_sha256": "073a93e4dfd2db7eb4ee8a18af519725d78f084193f62576d233dcb56733bf25",
+  "original_source_binding": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\render.json",
+  "original_source_binding_scope": "Preserved original source and composition; oldtitle-overlay export binding retained as history",
+  "output": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_card_2s\\MainUskoAansuon_RainMemories_CARD_UPLOAD.mp4",
+  "sha256": "da528d09d32aef82914b133f7b6eb1fda57a77ca12d3ea3478496a60adc611b5",
+  "qa": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_card_2s\\qa_upload\\report.json",
+  "delivery": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_card_2s\\delivery_manifest.json",
+  "validation": "validation_baseline.json"
+}

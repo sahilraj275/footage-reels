@@ -1,0 +1,33 @@
+{
+  "status": "DESKTOP_PACKAGE_SHA256_VERIFIED",
+  "video_sha256": "62a59c910f8e8d5ee584156854c7084a2056e5bc4f27b794567d91e54a6a20de",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\SunaHai_RomanticNights",
+  "files": [
+    {
+      "file": "SunaHai_RomanticNights_UPLOAD.mp4",
+      "bytes": 17538927,
+      "sha256": "62a59c910f8e8d5ee584156854c7084a2056e5bc4f27b794567d91e54a6a20de"
+    },
+    {
+      "file": "SunaHai_cover1_flowers.jpg",
+      "bytes": 310501,
+      "sha256": "8ca1afaf7bb53817ae5a511fe90f061947b246318ae54ad44925e63259442109"
+    },
+    {
+      "file": "SunaHai_cover2_rain.jpg",
+      "bytes": 137585,
+      "sha256": "68b4a1ed425cd05708d57bfc77c8800e71c447f3f6bd6251c9f7d877ae6adb12"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 909,
+      "sha256": "5470e6eb2ef3022c45a3a340356d3cb43abc1668fddd7953b16fed9a9b7868db"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 950,
+      "sha256": "e5379cf73ab837165261d2233202b19c20d7f58b7dcc47ce5bb47f88880eacc4"
+    }
+  ],
+  "authorization": "User requested final; standing automatic Drive delivery2026-12-08; upload-only2026-12-11"
+}

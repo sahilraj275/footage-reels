@@ -1,0 +1,23 @@
+{
+  "sequence_id": "ce723ad920c2f0bc6b0b109f498568c60cc450f8215139f826c1733fbe4420ec",
+  "reviewer": "Codex actualsource and revisedphone-sequence review",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "One quiet blue-night rainview withwarmpractical light supports tearful recitation.",
+    "colour_temperature": "Single source warmleaves andcoolsky held under protectedmoody_cinema throughout.",
+    "emotional_progression": "One uninterrupted view lets speech and rain carry confession, secondline and heldtail.",
+    "scene_connections": "One shot coversfull11.263s; no scene cuts or paddedfreeze.0.885source speed.",
+    "quality": "Exactnative720upscale approved after disclosure; reviewed5context/5crops/18motion plus19revisedphoneframes. Score89; allothergates active.",
+    "repetition": "One uniquenewarchive. No use in immediatelyprecedingWoBhiApne. No forced additionalshots.",
+    "lyric_framing": "ArchivoBlack78/Allison72 in clear lower-leftsky above watermark, away frombrighttree/lamp. No darkband. Spoken-word masks/loopreset verified. Fullaudio retained."
+  },
+  "warning_resolutions": {}
+}

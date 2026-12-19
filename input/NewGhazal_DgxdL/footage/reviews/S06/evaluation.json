@@ -1,0 +1,233 @@
+{
+  "candidate_id": "md5:80f675d95c323c5dde8b43643d1a1a02",
+  "source_id": "md5:80f675d95c323c5dde8b43643d1a1a02",
+  "shot_id": "S06",
+  "shot_fingerprint": "955c49dc680a65a8e5f3dd864b7aeec240e12265d1060fb1576f66e6b85ba3b4",
+  "candidate": {
+    "candidate_id": "md5:80f675d95c323c5dde8b43643d1a1a02",
+    "source_id": "md5:80f675d95c323c5dde8b43643d1a1a02",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_06.mp4",
+    "md5": "80f675d95c323c5dde8b43643d1a1a02",
+    "width": 720,
+    "height": 1280,
+    "duration": 7.0,
+    "tags": "Pinterest; crescent; palms; dusk; amber horizon; night; romantic",
+    "description": "Crescent above palms and an amber horizon",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Crescent above palms and an amber horizon",
+    "sha256": "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED",
+    "approved_library": true,
+    "quality_score": null,
+    "prior_quality_score": 88,
+    "visual_verification_status": "unverified_for_current_shot",
+    "acceptance_reason": null,
+    "published_use_count": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "night"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 4.667,
+    "visual_score": null
+  },
+  "score": 88,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_06.mp4",
+    "clip_sha256": "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871",
+    "shot_id": "S06",
+    "shot_fingerprint": "955c49dc680a65a8e5f3dd864b7aeec240e12265d1060fb1576f66e6b85ba3b4",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 7.033333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 4.74,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\00_context.jpg",
+        "sha256": "16443aa0349f45043d3cb8d0ceae841a819727b516522799a7d5ac322a70f1d0",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\00_crop.jpg",
+        "sha256": "16443aa0349f45043d3cb8d0ceae841a819727b516522799a7d5ac322a70f1d0",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\01_context.jpg",
+        "sha256": "f6aa533ae2a314a382a137d391cec11a4a758b98957d8eb0afa04f4ddf8bd201",
+        "time": 1.4025
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\01_crop.jpg",
+        "sha256": "f6aa533ae2a314a382a137d391cec11a4a758b98957d8eb0afa04f4ddf8bd201",
+        "time": 1.4025
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\02_context.jpg",
+        "sha256": "a9ca0617d39eb59ce7125c0d2dd61c3bb4895f624845d11d13a2f614df793d37",
+        "time": 2.565
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\02_crop.jpg",
+        "sha256": "a9ca0617d39eb59ce7125c0d2dd61c3bb4895f624845d11d13a2f614df793d37",
+        "time": 2.565
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\03_context.jpg",
+        "sha256": "19234c6076bf54d22e249cc5da67665905fbd4af6a5fb304039c9fc6f0f1f2ad",
+        "time": 3.7275
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\03_crop.jpg",
+        "sha256": "19234c6076bf54d22e249cc5da67665905fbd4af6a5fb304039c9fc6f0f1f2ad",
+        "time": 3.7275
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\04_context.jpg",
+        "sha256": "126459dd5c6b189d9d8a40d73f7d1e34286acb8f6b81f44f4cff9739cafdeac9",
+        "time": 4.89
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\04_crop.jpg",
+        "sha256": "126459dd5c6b189d9d8a40d73f7d1e34286acb8f6b81f44f4cff9739cafdeac9",
+        "time": 4.89
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\motion.jpg",
+      "sha256": "b6fe4a8b7872d6bd9002f0b3fdce2f9dc9490237116bedf18a5525b50730dc98",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S06\\frames.jpg",
+      "sha256": "38273725a8545ae709bdede817a0f5edfc108e1537cedbf659190d36bf5f5812"
+    },
+    "statistics": {
+      "luminance": 0.0815,
+      "temperature": 0.0012,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.027,
+      "lyric_edge_density": 0.001,
+      "sampled_motion_difference": 0.0126
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "a177970c521b8ce8d7c6c943a63804860631d7fde0c8516bdc7a6c033ba65513"
+  },
+  "review": {
+    "evidence_id": "a177970c521b8ce8d7c6c943a63804860631d7fde0c8516bdc7a6c033ba65513",
+    "clip_sha256": "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871",
+    "shot_fingerprint": "955c49dc680a65a8e5f3dd864b7aeec240e12265d1060fb1576f66e6b85ba3b4",
+    "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Small crescent above palm fronds and amber horizon; real scene scale and coherent fronds across samples. Provenance remains unknown.",
+      "reference_similarity": "Close everyday upward palm-and-sky framing with natural dusk exposure.",
+      "emotional_relevance": "Dusk settles the final barbaad kiya phrase into quiet reflection.",
+      "composition": "Large dark sky band above the small crescent leaves clear lyric room.",
+      "framing_motion": "Calm source motion in18ordered samples;720detail, tiny light streak near crescent retained as source imperfection."
+    },
+    "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\source_authorization.json",
+    "sha256": "1964e78b99594ae2e9563fe0933b88012693c9aaa97c85bac2ab4cee9cf7bb6e",
+    "scope": "Native720resolution; exact8librarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Use6–8suitable libraryshots and makefinal; inherited localPinterest upscale workflow."
+  }
+}

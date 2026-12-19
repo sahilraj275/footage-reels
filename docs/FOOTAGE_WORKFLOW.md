@@ -376,3 +376,15 @@ agent-independent next actions and blockers in IMPLEMENTATION_STATUS and the son
 files, with no API keys, signed tokens or private-memory dependency.
 
 Duration validation implementation correction (2026-12-07): explicit reviewed source options are checked as source_in + output_duration * speed against actual native duration, both in metadata materialization and ranking. Default searches still require full duration at speed1. Existing native evidence validation remains unchanged; no looping, source truncation, resolution or visual threshold exception is introduced. Regression tests cover slower valid coverage, source offsets, faster overrun and invalid options.
+# Scoped library-only reel — 2026-12-11
+
+For `input/NewGhazal_DgxdL` only, the user explicitly requested “6-8 shots from
+the library … and make a final video.” Its frozen project policy version
+`2026-12-11.ghazal-library8.1` therefore allocates eight library slots, with a
+preferred minimum of six. `source_mix_override.json` records the original shared
+snapshot, changed keys and authorization. Global source mixing remains maximum
+three. The existing snapshot, allocation and sequence validators enforce this
+local version; provider priority, visual acceptance threshold and scoring stay
+unchanged. The exact eight native 720p portrait sources have a project-local byte/shot
+bound upscale authorization; provenance/country remain unverified. Revised opening
+evidence and the superseded interval/binding are retained under `footage/revisions`.

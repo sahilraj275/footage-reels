@@ -1,0 +1,97 @@
+{
+  "user_answer": "Use the reference’s audio",
+  "source": "C:\\footage-reels\\references\\qawwali_square_20261212\\reference.mp4",
+  "source_sha256": "1eccbe72b8cec7ede1b2f9ff024b38ce47e8518ce17bd2de852a8ff68beb075d",
+  "staged": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\song.m4a",
+  "sha256": "8e5ca8e289acf41dcb45dc6482ef7d807ca2046a823018420b2b760c1cc398aa",
+  "method": "AAC stream copy, no re-encode, trim or fade",
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "HE-AAC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.5",
+        "sample_fmt": "fltp",
+        "sample_rate": "44100",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 5058,
+        "id": "0x1",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/44100",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 624576,
+        "duration": "14.162721",
+        "bit_rate": "51791",
+        "nb_frames": "308",
+        "extradata_size": 4,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\song.m4a",
+      "nb_streams": 1,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "14.162721",
+      "size": "94468",
+      "bit_rate": "53361",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "M4A ",
+        "minor_version": "512",
+        "compatible_brands": "M4A isomiso2",
+        "encoder": "Lavf63.1.102"
+      }
+    }
+  },
+  "aac_payload_sha256": "SHA256=2d2173f94529a63a88e5e590e2557ab1872e36c1e856c52bc6725fb9419ea725",
+  "aac_payload_identical_to_reference": true,
+  "canonical_pipeline_alias": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\song.mp3",
+  "alias_sha256": "8e5ca8e289acf41dcb45dc6482ef7d807ca2046a823018420b2b760c1cc398aa",
+  "container_note": "song.mp3 is a byte-identical compatibility alias of the preserved AAC/M4A; actual format is not claimed MP3.",
+  "duration_clarification": {
+    "reference_container_duration": 14.277415,
+    "actual_audio_duration": 14.162721,
+    "source_pcm_samples_48k": 679811,
+    "staged_pcm_samples_48k": 679811,
+    "pcm_sha256": "408fc8878eddcbde6c62bdcea36772a868816edf31621bdde28f0b06df60f469",
+    "sample_for_sample_identical": true,
+    "interpretation": "Original container audio duration is inflated relative to actual308AAC packets. Stream-copy remux reports actual14.162721s; all679811decoded48k samples match original byteforbyte. No trim, fade, silence padding or audio modification. Source reference video425frames also14.166667s; final425frames matches it."
+  }
+}

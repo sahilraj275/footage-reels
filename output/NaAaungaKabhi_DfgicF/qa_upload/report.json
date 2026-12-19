@@ -1,0 +1,38 @@
+{
+  "video": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\NaAaungaKabhi_UPLOAD.mp4",
+  "sha256": "7880a000a295849add6fe109b523937a264adf2a570e77da10eb9da3b37fcdea",
+  "bytes": 31689954,
+  "kbps": 9286.433,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "frames_819": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "bitrate_near_9M": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "no_black_main_samples": true,
+    "faststart": true,
+    "reveal_frame_79_as_approved": true,
+    "approved_hook": true,
+    "verify_signature_pass": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 1309673,
+    "output_samples_48k": 1310400,
+    "delay_samples": 0,
+    "correlation": 0.9997980969956232,
+    "gain_db": -0.021842010411178035
+  },
+  "frame_count": 819,
+  "hook_exit_code": 1,
+  "hook_output": "NaAaungaKabhi_UPLOAD\n  frame0: brightness 6, contrast 0, colourfulness 0\n  motion: first 1 s 26.8%  |  first 3 s 23.4%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is black (7 dark frames) -> black cover/thumbnail + instant skips\n  FAIL: frame 0 is flat (contrast 0 < 30): reads as an empty screen\n  FAIL: frame 0 is dull (colourfulness 0 < 25)\n  sheet: C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\qa_upload\\NaAaungaKabhi_UPLOAD_hook.jpg\n",
+  "hook_note": "Opening 0-2.633 s is the approved black Intezaar title card; generic first-3s footage gate (frame 0 black) is informational for signature reels.",
+  "manual_status": "PASSED 2026-12-19: encoded phone sheets, motion sheet and every cut frame inspected. Title to f78, clean reveal f79 with Tu/na/mila; first word on each cut frame (f203, f391, f628, f728) and at the 9.55 s reset (f287); staircase white->yellow as approved; boat leaves frame in S3; no flashes, black frames or early text in main; watermark fixed."
+}

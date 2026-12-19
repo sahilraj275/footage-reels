@@ -1,0 +1,156 @@
+{
+  "version": "1.0.0",
+  "project": "WoBhiApne_Reference_20261212",
+  "user_approval": "it is good and make the final video and sync to the drive",
+  "reference_sha256": "1eccbe72b8cec7ede1b2f9ff024b38ce47e8518ce17bd2de852a8ff68beb075d",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "panel": {
+    "left": 0,
+    "top": 420,
+    "width": 1080,
+    "height": 1080
+  },
+  "intro_end": 3.3,
+  "fire_rain_cut": 8.4,
+  "full_audio_duration": 14.162721,
+  "sources": [
+    {
+      "sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed",
+      "native": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 22.022,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "in_point": 1.0,
+      "crop": [
+        0.0,
+        0.240625,
+        1.0,
+        0.803125
+      ]
+    },
+    {
+      "sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+      "native": {
+        "width": 720,
+        "height": 1280,
+        "duration": 7.4,
+        "codec": "h264",
+        "stream_index": 0
+      },
+      "in_point": 0.2,
+      "crop": [
+        0.0,
+        0.240625,
+        1.0,
+        0.803125
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "start": 3.3,
+      "end": 8.4,
+      "text": "Wo bhi apne na hue",
+      "words": [
+        {
+          "text": "Wo",
+          "on": 3.4
+        },
+        {
+          "text": "bhi",
+          "on": 3.95
+        },
+        {
+          "text": "apne",
+          "on": 4.35
+        },
+        {
+          "text": "na",
+          "on": 4.9
+        },
+        {
+          "text": "hue",
+          "on": 5.1
+        }
+      ]
+    },
+    {
+      "start": 8.4,
+      "end": 10.8,
+      "text": "Dil bhi gaya",
+      "words": [
+        {
+          "text": "Dil",
+          "on": 8.55
+        },
+        {
+          "text": "bhi",
+          "on": 8.95
+        },
+        {
+          "text": "gaya",
+          "on": 9.4
+        }
+      ]
+    },
+    {
+      "start": 10.8,
+      "end": 14.162721,
+      "text": "Haathon se",
+      "words": [
+        {
+          "text": "Haathon",
+          "on": 10.95
+        },
+        {
+          "text": "se",
+          "on": 11.15
+        }
+      ]
+    }
+  ],
+  "typography": {
+    "font": "fonts/times.ttf",
+    "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+    "body_size": 40,
+    "title_size": 36,
+    "body_center": [
+      540,
+      969
+    ],
+    "heart_center": [
+      540,
+      922.5
+    ],
+    "reveal": "Fixed full-phrase box; words fade in over.12s after observed reference visual onsets. No future words early; no recentering.",
+    "ending": "Hold Haathon se through full audio, matching reference; no inherited lyric-return loop."
+  },
+  "intro": {
+    "title": "One last qawwali before bed",
+    "first_frame": "Full title visible from framezero; avoid reference initialblankframe while retaining approvedblackintro.",
+    "flashes": [
+      [
+        0.32,
+        0.92
+      ],
+      [
+        2.43,
+        2.98
+      ]
+    ],
+    "style": "Restrained procedural warm film-burn passes, within central square only; no reference pixels used."
+  },
+  "protected": {
+    "grade": "moody_cinema unchanged, applied to footage panel only",
+    "watermark": "Existingfixed@scenebysahil unchanged",
+    "push": 0.07,
+    "export": "Sole1080x1920/30fps/direct9Mbps2passUPLOAD",
+    "audio": "FullAAC/M4A bytes retained in song.m4a; byte-identical song.mp3 alias satisfies existingpipeline filename contract, no re-encoding."
+  }
+}

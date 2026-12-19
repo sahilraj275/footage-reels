@@ -1,0 +1,51 @@
+{
+  "evidence_id": "bf9d2cc3f4da739c0ea51c7d9996193673da02e15bcb98011f7f93bd32898044",
+  "clip_sha256": "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222",
+  "shot_fingerprint": "8766bafe3b7519b2c93865929aa6f59dcfb987a158796d72ca39f3e6bd44f50a",
+  "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Cars pass on a wet road beneath storm clouds; headlight reflections track vehicles naturally. Distant premises signs remain environmental context.",
+    "reference_similarity": "Ground-side street view with ordinary traffic and imperfect low-light exposure.",
+    "emotional_relevance": "Rain and brooding sky suit the hurt of Iska rona nahin.",
+    "composition": "Lyrics lie in broad dark sky, clear of shop lights, cars and signs.",
+    "framing_motion": "Continuous plausible traffic and foliage movement in3bursts; source detail limited720."
+  },
+  "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+}

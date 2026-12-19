@@ -1,0 +1,80 @@
+{
+  "status": "AWAITING_USER_SHOT_FEEDBACK",
+  "authorization": "User rejected first3stockshots and explicitly requested only Pinterest library shots with new preview. Preview scope only.",
+  "previous_preview": "Rejected; retained in parent directory",
+  "audio": {
+    "path": "C:\\Users\\shahi\\Downloads\\DgIvBUWz6xk.mp3",
+    "sha256": "2399967f04e897cfc39941d4b11edca69f924d107b625baa44695071c30250bb",
+    "duration": 20.876145
+  },
+  "shots": [
+    {
+      "sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+      "md5": "00d10a397907404fb90e6ba8796f27f0",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\bonfire_beside_a_lake_at_blue_hour_499a7d6886.mp4",
+      "title": "Bonfire beside a lake at blue hour",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_in": 0.3,
+      "speed": 1.0,
+      "reel_start": 0.0,
+      "reel_end": 8.8,
+      "pin_url": null,
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "status": "PROPOSED_PREVIEW_ONLY"
+    },
+    {
+      "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+      "md5": "7a2595c8f532a327edcf41aafd34e35e",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\moon_beside_glass_balcony_b6f3569224.mp4",
+      "title": "Moon beside glass balcony",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_in": 1.0,
+      "speed": 1.0,
+      "reel_start": 8.8,
+      "reel_end": 13.65,
+      "pin_url": null,
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "status": "PROPOSED_PREVIEW_ONLY"
+    },
+    {
+      "sha256": "d288fc59ac35c27181993e196110abb16c47b308541b2cd089705d639744718d",
+      "md5": "432ca6247389d8be2ad614df6de4df81",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\warm_garden_lights_and_flowers_d288fc59ac.mp4",
+      "title": "Warm garden lights and flowers",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_in": 1.0,
+      "speed": 1.0,
+      "reel_start": 13.65,
+      "reel_end": 20.876145,
+      "pin_url": null,
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "status": "PROPOSED_PREVIEW_ONLY"
+    }
+  ],
+  "source_mix": "3 library shots, within global maximum3",
+  "previous_reel": "KitniAjeeb_DaKy0; none of its4 sources reused",
+  "opening_review": {
+    "compared": [
+      "Bonfire beside a lake at blue hour",
+      "Moon beside glass balcony",
+      "Warm garden lights and flowers",
+      "Night birds above a warm-lit balcony"
+    ],
+    "selected": "Bonfire beside a lake at blue hour",
+    "source_interval": [
+      0.3,
+      9.1
+    ],
+    "reason": "Actual3context samples and5firstsecond samples of4sources inspected. Bonfire has visible changing flames, lake ripples, distant mountains and wide uncluttered blue-hour sky. Moon/balcony offers personal framing and a restrained follow-up. Garden lights close in a warm private setting. Night birds have strong movement but an overwhelmingly black frame, so not selected."
+  },
+  "limits": "Sampled actual-frame review, not production approval or provenance proof. All selected native720x1280; production upscale authorization not inferred. User Pinterest-only choice applies to this reel. Country/creator/licence remain unknown. Video is a540x960/15fps ungraded source-motion proxy with full audio; no final lyric overlay, grade or animation decision. No final render/delivery/cleanup."
+}

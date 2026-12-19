@@ -1,0 +1,46 @@
+[
+  {
+    "sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+    "md5": "56bdfe2898f0a8b9ef875ea924c112a2",
+    "title": "Rain falling beside a warmly lit tree at night",
+    "file": "clips/rain_falling_beside_a_warmly_lit_tree_at_night_67acccec47.mp4",
+    "archived_path": "C:\\footage-reels\\library\\pinterest\\clips\\rain_falling_beside_a_warmly_lit_tree_at_night_67acccec47.mp4",
+    "source_id": "md5:56bdfe2898f0a8b9ef875ea924c112a2",
+    "native_size": "720x1280",
+    "duration": 10.011236,
+    "orientation": "portrait",
+    "source_platform": "Pinterest",
+    "platform_evidence": "User-confirmed Pinterest download",
+    "pin_url": null,
+    "creator": "UNVERIFIED",
+    "country": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "capture_device": "UNVERIFIED",
+    "tags": [
+      "rain",
+      "tree",
+      "warm light",
+      "night",
+      "wires"
+    ],
+    "download_origins": [
+      "C:\\Users\\shahi\\Downloads\\f514a96560dec4599f86f5d2febb54c5_720w.mp4"
+    ],
+    "selection_cautions": [
+      "Archive only: three actual context samples inspected for descriptive tags; full production review pending.",
+      "Native resolution below usual1080source requirement; no production upscale authorization granted.",
+      "Pin URL, original creator, country, licence and capture device unverified.",
+      "Check possible alternate scene encodings against existing footage before selecting; byte uniqueness does not prove scene uniqueness."
+    ],
+    "review_status": "ARCHIVED_UNREVIEWED",
+    "approved_in": [],
+    "usage_history": [],
+    "reuse_status": "Archive candidate only. Full motion/authenticity, resolution, crop, lyric and sequence review required before use. No quality exception granted.",
+    "shot_id": "S01",
+    "pick": "library_01.mp4",
+    "in_point": 0.0,
+    "speed": 0.885,
+    "reel_start": 0.0,
+    "reel_end": 11.263084
+  }
+]

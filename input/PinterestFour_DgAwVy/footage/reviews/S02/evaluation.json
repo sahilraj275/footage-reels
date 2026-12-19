@@ -1,0 +1,235 @@
+{
+  "candidate_id": "md5:f4bd9c378ff8ee0be93e1e840facc12b",
+  "source_id": "md5:f4bd9c378ff8ee0be93e1e840facc12b",
+  "shot_id": "S02",
+  "shot_fingerprint": "f1efb2b0ad1d612e0be89296c75250fd2732e283e8b2bdb827fac45fbe873017",
+  "candidate": {
+    "candidate_id": "md5:f4bd9c378ff8ee0be93e1e840facc12b",
+    "source_id": "md5:f4bd9c378ff8ee0be93e1e840facc12b",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\picks\\library_02.mp4",
+    "md5": "f4bd9c378ff8ee0be93e1e840facc12b",
+    "width": 720,
+    "height": 1280,
+    "duration": 12.6,
+    "tags": "Pinterest; bench; street lamp; tree; night",
+    "description": "Empty bench beneath a warm street lamp",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Empty bench beneath a warm street lamp",
+    "sha256": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "bench",
+      "empty",
+      "lamp",
+      "night",
+      "street",
+      "tree"
+    ],
+    "personal_context": [
+      "lamp",
+      "street"
+    ],
+    "retrieval_priority": 28.667,
+    "visual_score": null
+  },
+  "score": 87,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\picks\\library_02.mp4",
+    "clip_sha256": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+    "shot_id": "S02",
+    "shot_fingerprint": "f1efb2b0ad1d612e0be89296c75250fd2732e283e8b2bdb827fac45fbe873017",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 12.566667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 4.3,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\00_context.jpg",
+        "sha256": "13563277eae205a92cf8351dc855aa127ca71b02202ae945d5892d4eeb1c0683",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\00_crop.jpg",
+        "sha256": "13563277eae205a92cf8351dc855aa127ca71b02202ae945d5892d4eeb1c0683",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\01_context.jpg",
+        "sha256": "45a5aa52f8a22da6b13d4f827f47a7c3f9a51e990da91e956d297c5e206eb48a",
+        "time": 1.0925
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\01_crop.jpg",
+        "sha256": "45a5aa52f8a22da6b13d4f827f47a7c3f9a51e990da91e956d297c5e206eb48a",
+        "time": 1.0925
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\02_context.jpg",
+        "sha256": "aa1290991010344b3baa25d44c8682f0e944fd88d87df44cc4a796330a86437a",
+        "time": 2.145
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\02_crop.jpg",
+        "sha256": "aa1290991010344b3baa25d44c8682f0e944fd88d87df44cc4a796330a86437a",
+        "time": 2.145
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\03_context.jpg",
+        "sha256": "910d26131a88e9322cb40b2cfd60eb242d9c4cb4042d1db8b11741037cd52b2b",
+        "time": 3.1975
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\03_crop.jpg",
+        "sha256": "910d26131a88e9322cb40b2cfd60eb242d9c4cb4042d1db8b11741037cd52b2b",
+        "time": 3.1975
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\04_context.jpg",
+        "sha256": "1ce8eafd73a211d6ba1c394f3e9a1031796f875af559349c9b5e864f403538c4",
+        "time": 4.25
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\04_crop.jpg",
+        "sha256": "1ce8eafd73a211d6ba1c394f3e9a1031796f875af559349c9b5e864f403538c4",
+        "time": 4.25
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\motion.jpg",
+      "sha256": "8d806b7ea2c2f82bf24ce0cc25b8bdbcb754547f166c52331b7a554604404b96",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\frames.jpg",
+      "sha256": "a2fbcb26c2e51869676063c85cbce9d8f00e774d5a3cc832dbaae2c5502f8f0f"
+    },
+    "statistics": {
+      "luminance": 0.0622,
+      "temperature": 0.0363,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0892,
+      "lyric_edge_density": 0.0904,
+      "sampled_motion_difference": 0.0454
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "e115e55acd8164a3a5928fe331aaa01e56dd8e217947ffed3efb7572bd9095e1"
+  },
+  "review": {
+    "evidence_id": "e115e55acd8164a3a5928fe331aaa01e56dd8e217947ffed3efb7572bd9095e1",
+    "clip_sha256": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+    "shot_fingerprint": "f1efb2b0ad1d612e0be89296c75250fd2732e283e8b2bdb827fac45fbe873017",
+    "reviewer": "Codex actual5context+5crop+18orderedmotion per source and29composedphoneframes including revisedfirelayout",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 12,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Bench, curb, car, lamps and branches retain coherent geometry during upward camera movement; natural shadows and depth, no synthesis signs in sampledinterval.",
+      "reference_similarity": "Ordinary empty lamplit park seen at humanheight; unpolished handheld view with a tree filling moreframe over time.",
+      "emotional_relevance": "An empty sharedplace evokes conversations now absent.",
+      "composition": "Fullportrait preserves initial bench and lamps; tree entersmiddle/right during approvedupwarddrift. Center.43text readable over darkleaf/sky gaps, finewhite script stays distinct in inspectedphoneframes.",
+      "framing_motion": "Genuine smooth upward camera drift shows changing bench/tree framing, no abruptcut or artificialshake. Native720 accepted exactsource."
+    },
+    "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 12,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\source_authorization.json",
+    "sha256": "71d5d6110e099aa3656d2078d01f747c1973b80694926fe43a563769781102c2",
+    "scope": "Native720resolution; exact4Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "make the final video and sync it"
+  }
+}

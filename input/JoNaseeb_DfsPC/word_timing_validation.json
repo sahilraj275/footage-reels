@@ -1,0 +1,75 @@
+{
+  "status": "PASSED",
+  "renderer_sha256": "a7ba9d53874d5a5c58117f2565454342d8641a01f0be01948356d4f22ce531c8",
+  "handwritten_words_checked": 11,
+  "checks": [
+    {
+      "phrase": "gaye",
+      "word_onset": 3.36,
+      "first_visible_frame": 101,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ko baith kar",
+      "word_onset": 6.1,
+      "first_visible_frame": 183,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ko baith kar",
+      "word_onset": 6.28,
+      "first_visible_frame": 189,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ko baith kar",
+      "word_onset": 6.66,
+      "first_visible_frame": 200,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ko tahal gaye",
+      "word_onset": 7.78,
+      "first_visible_frame": 234,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ko tahal gaye",
+      "word_onset": 7.92,
+      "first_visible_frame": 238,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ko tahal gaye",
+      "word_onset": 8.32,
+      "first_visible_frame": 250,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "gaya",
+      "word_onset": 11.06,
+      "first_visible_frame": 332,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "gayi",
+      "word_onset": 12.82,
+      "first_visible_frame": 385,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "gaya",
+      "word_onset": 15.66,
+      "first_visible_frame": 470,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "gaye",
+      "word_onset": 17.52,
+      "first_visible_frame": 526,
+      "future_word_zero_before_onset": true
+    }
+  ],
+  "frame_zero_identical_after_loop_and_restart": true,
+  "scope": "Masks/onsets/pass reset; actual audible alignment follows dualASR plus vocal-band analysis and requires encoded visual review."
+}

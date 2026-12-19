@@ -1,0 +1,94 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/Scenebysahil_ReferenceWatermark/PhirSe_RainToNight/PhirSe_RainToNight_UPLOAD.mp4",
+  "review_hd": true,
+  "signature": {
+    "reel_id": "PhirSeJaaneWala",
+    "source": "input/PhirSeJaaneWala/pitch.txt",
+    "passage": "Phir se aansu aankh mein aaye / Woh mujhe phir se tadpaane wala hai / Lagta hai phir se woh jaane wala hai",
+    "reply": "Phir se aansu aankh mein aaye / Woh mujhe phir se tadpaane wala hai",
+    "meaning": "He casually says he is leaving tomorrow. The song answers with tears, because he always leaves and it hurts every time.",
+    "candidates": [
+      {
+        "style": "conversation",
+        "text": "Usne kaha, main kal ja raha hoon. 💔",
+        "accent": "kal",
+        "score": 96,
+        "breakdown": {
+          "lyrics": 34,
+          "relatability": 24,
+          "curiosity": 19,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "lyric_reply",
+        "text": "Aaj phir aankhein nam kyun hain? 🥀",
+        "accent": "nam",
+        "score": 93,
+        "breakdown": {
+          "lyrics": 33,
+          "relatability": 23,
+          "curiosity": 17,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Har baar laut kar, phir chala jaata hai. 💔",
+        "accent": "laut",
+        "score": 88,
+        "breakdown": {
+          "lyrics": 30,
+          "relatability": 24,
+          "curiosity": 16,
+          "language": 9,
+          "readability": 9
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Kisi ka baar baar jaana saha hai? 🥀",
+        "accent": "jaana",
+        "score": 85,
+        "breakdown": {
+          "lyrics": 28,
+          "relatability": 23,
+          "curiosity": 16,
+          "language": 9,
+          "readability": 9
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Uske liye jo har baar chhod jaata hai. 🥀",
+        "accent": "chhod",
+        "score": 83,
+        "breakdown": {
+          "lyrics": 29,
+          "relatability": 23,
+          "curiosity": 14,
+          "language": 9,
+          "readability": 8
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "review": "adaptive_v1",
+    "drive_folder": "PhirSe_RainToNight",
+    "status": "delivered_2026-12-16",
+    "approval": {
+      "date": "2026-12-16",
+      "user_text": "go ahead with the kal ja raha hoon hook and sync it and replace it",
+      "hook": "Usne kaha, main kal ja raha hoon. 💔",
+      "reveal_frame": 85
+    },
+    "final": "output/PhirSeJaaneWala/adaptive_v1/PhirSe_RainToNight_UPLOAD.mp4",
+    "backup": "output/PhirSeJaaneWala/adaptive_v1/previous_drive/PhirSe_RainToNight_UPLOAD_noIntro.mp4",
+    "sha256_final": "6cdc87bf6bd24177…",
+    "sync": "reports/adaptive_upgrade_20261215/drive_sync_phirse.json"
+  }
+}

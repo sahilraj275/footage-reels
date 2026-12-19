@@ -1,0 +1,51 @@
+{
+  "evidence_id": "6aa07b4a141e6a86789c6a5c92ee090afe019a77cdea63bf8d549c939d310cbc",
+  "clip_sha256": "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211",
+  "shot_fingerprint": "55651a9ecc1d89c892418bfff961b5f24e4dc2bd10e6ad436975f46491a64488",
+  "reviewer": "Codex actual5context+5crop+18ordered motion and composed word-onset phone review",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Street-light bulbs, real tree crowns and passing bird silhouettes keep plausible shapes and geometry across samples.",
+    "reference_similarity": "Personal upward street/garden view, practical warm lamps against a blue cloudy sky.",
+    "emotional_relevance": "Warm lights suggest affection while the second clause introduces doubt.",
+    "composition": "Dark caps on brighter blue sky corrected earlier pale-grey low-contrast test; typography stays above tallest lamp.",
+    "framing_motion": "Still phone-style framing with birds and mild foliage movement, no fake shake or sampled time compression;720detail."
+  },
+  "notes": "Actual sparse-frame review, not continuous playback or provenance proof. Current user explicitly authorizes four Pinterest clips/upscale. Pin/creator/country/licence/device remain unknown. No previous-reel source reuse; rejected uncertain window-moon source preserved separately."
+}

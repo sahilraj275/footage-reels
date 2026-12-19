@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "approved": true,
+  "user_answer": "make the final video and sync it",
+  "context": "Explicit final request follows shown exactfour sources and native720x1280disclosure; authorizes these exactsources upscaled to established1080delivery. Fullaudio, sourcein0/0/1/0, speed1 retained. Fourlibraryshots explicitly requested. No globalexception.",
+  "scope": {
+    "S01": {
+      "sha256": "34f28becbd1b037e60cebdad6c45b90ccf1c08ad21577a5f838326a69194b3d5",
+      "shot_fingerprint": "9ab1c890a53668e759b036cb761d459091faf801f0438c7b9e143df8f8e94a18",
+      "native_width": 720
+    },
+    "S02": {
+      "sha256": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+      "shot_fingerprint": "f1efb2b0ad1d612e0be89296c75250fd2732e283e8b2bdb827fac45fbe873017",
+      "native_width": 720
+    },
+    "S03": {
+      "sha256": "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+      "shot_fingerprint": "4afc0191b74ea8aaf240c7965b83be02a570f98f7420235037b4a8a08eb78332",
+      "native_width": 720
+    },
+    "S04": {
+      "sha256": "aef8647ae146b8b76ae5fc6210e54856a76303194c71cdddaf7bda01c6ff8e76",
+      "shot_fingerprint": "e32e183a54381f11c10bb9ae39013dd6f1eba6fcd967e109c3a15e17419ded13",
+      "native_width": 720
+    }
+  },
+  "provenance": "User-selectedPinterest; country/creator/licence unknown."
+}

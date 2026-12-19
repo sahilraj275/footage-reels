@@ -1,0 +1,11 @@
+{
+  "launcher_pid": 20896,
+  "renderer_pid": 21648,
+  "started_local": "2026-12-11 15:55:29 Asia/Calcutta",
+  "status": "RUNNING",
+  "launcher": "input/NewGhazal_DgxdL/launch_build.py",
+  "stdout": "input/NewGhazal_DgxdL/build_stdout.log",
+  "stderr": "input/NewGhazal_DgxdL/build_stderr.log",
+  "priority": "BelowNormal",
+  "note": "One heavy render; do not relaunch while these processes are active. Sole UPLOAD written only by pass2; launcher runs encoded technical/audio/hook QA afterward."
+}

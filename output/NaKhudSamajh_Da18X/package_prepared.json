@@ -1,0 +1,33 @@
+{
+  "status": "DESKTOP_PACKAGE_SHA256_VERIFIED",
+  "video_sha256": "e1b2bc676abd5dfd6804656332acb0bb62c7ca27ccf962e1082de4b591efcb01",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\NaKhudSamajhSake_Unsaid",
+  "files": [
+    {
+      "file": "NaKhudSamajhSake_Unsaid_UPLOAD.mp4",
+      "bytes": 18460163,
+      "sha256": "e1b2bc676abd5dfd6804656332acb0bb62c7ca27ccf962e1082de4b591efcb01"
+    },
+    {
+      "file": "NaKhudSamajh_cover1_sunset.jpg",
+      "bytes": 186472,
+      "sha256": "9e81f96382701e5b3e8cb142095d6df80ab3fd33829fd6a3c3feb8454a513b4d"
+    },
+    {
+      "file": "NaKhudSamajh_cover2_lanterns.jpg",
+      "bytes": 283623,
+      "sha256": "32ba63ddb53669baec13952638d952603eb726ee5856d3628de3617a21e864f6"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1014,
+      "sha256": "2cc2b23019505ca558a3903046040f41ae44910f54d32539d46f9be16e26c14f"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 945,
+      "sha256": "50c51fa0d8ec4e1f344ef1397932f7da86c4164a3c8a8b2c21c7aedf6ce021c3"
+    }
+  ],
+  "authorization": "User requested final; standing automatic Drive delivery2026-12-08; upload-only2026-12-11"
+}

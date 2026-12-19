@@ -1,0 +1,23 @@
+{
+  "sequence_id": "9f559565af311a868c5eee6658cfa6e41750ca8470dca65f1f57fe409d1d7ccd",
+  "reviewer": "Codex actualsource and revisedcomposedphone sequenceinspection",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Four quiet personally observed warm-lit night scenes sustain unspoken devotion and regret.",
+    "colour_temperature": "Rain and flowering branches, then a warmer waterside lamp and empty road; unchanged house grade. Different exposure reflects real locations; actual sequence phone samples inspected.",
+    "emotional_progression": "Devotion in rain, a warm place out of reach, an empty bench on repeatedline, then final regret and musical tail.",
+    "scene_connections": "Four exact user-selected sources, in0/speed1, hardcuts8.95/14.70/18.90 on spoken phrase context.",
+    "quality": "Source scores89/88/88/87; all source context/crop/motion and composedphone samples actually inspected. Exact720upscale authorization only, unchanged numeric thresholds. User explicitly approved keeping the disclosed small S04 creator mark in the exact finished video by replying sync it; original failed gate remains recorded, shared no-watermark rule unchanged.",
+    "repetition": "Four distinct sources, no recorded prior collection deliveries and no immediatepreviousreel reuse. User explicitly added fourth Pinterest shot; local snapshotmax4, sharedmax3 unchanged.",
+    "lyric_framing": "Established ArchivoBlack78/Allison72 at per-shot darkspace. FramezeroMUH, contextwords reveal ononsets, fixed watermark and closingloop retained.36 composedphoneframes inspected."
+  },
+  "warning_resolutions": {}
+}

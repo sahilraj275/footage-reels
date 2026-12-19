@@ -1,0 +1,29 @@
+{
+  "status": "MD5_SHA256_VERIFIED",
+  "files": [
+    {
+      "shot_id": "S01",
+      "library_path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_8c6d234d3471bddb133eb30c5b3120e8_97e6791b03.mp4",
+      "sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+      "md5": "8c6d234d3471bddb133eb30c5b3120e8"
+    },
+    {
+      "shot_id": "S02",
+      "library_path": "C:\\footage-reels\\library\\approved\\warm_lights\\md5_2ea5f0513a8efcc2c34deacedd55d1c1_f4db50f231.mp4",
+      "sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+      "md5": "2ea5f0513a8efcc2c34deacedd55d1c1"
+    },
+    {
+      "shot_id": "S03",
+      "library_path": "C:\\footage-reels\\library\\approved\\warm_lights\\md5_6641b8cb7855d87bbb15914f5b9c885e_71f76aab4c.mp4",
+      "sha256": "71f76aab4c6396c33ee843f9552b81e40b66c7f2484ee582c994a9b8d4a3422e",
+      "md5": "6641b8cb7855d87bbb15914f5b9c885e"
+    },
+    {
+      "shot_id": "S04",
+      "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_f9ce5296bac7c08a27ce71b07b147252_dceb82c8be.mp4",
+      "sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+      "md5": "f9ce5296bac7c08a27ce71b07b147252"
+    }
+  ]
+}

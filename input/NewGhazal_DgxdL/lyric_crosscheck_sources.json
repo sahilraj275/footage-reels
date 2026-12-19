@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-11",
+  "timing": "Dual offline medium Hindi/Urdu ASR; hawa and gham transcription errors corrected against published text. No independent performance-identification claim.",
+  "recording_performer": "UNVERIFIED",
+  "recording_version": "UNVERIFIED",
+  "sources": [
+    {"url": "https://rekhta.org/ghazals/soz-e-gam-de-ke-mujhe-us-ne-ye-irshaad-kiyaa-josh-malihabadi-ghazals", "supports": "Josh Malihabadi attribution and poetic prelude wording"},
+    {"url": "https://rekhta.org/couplets/is-kaa-ronaa-nahiin-kyuun-tum-ne-kiyaa-dil-barbaad-josh-malihabadi-couplets", "supports": "Iska rona nahin and iska gham hai couplet"},
+    {"url": "https://www.youtube.com/watch?v=eGhwRHmFHfA", "supports": "Bazm e Khas cover description credits Humko Kiske Gham Ne Mara to Masroor Anwar and associates original with Ghulam Ali; does not identify supplied recording"}
+  ]
+}

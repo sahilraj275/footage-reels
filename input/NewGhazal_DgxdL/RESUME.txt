@@ -1,0 +1,31 @@
+CURRENT COMPLETION 2026-12-11: Final delivered and re-sync verified. All5 Desktop/Drive-folder files SHA256 match. Cloud upload completion unconfirmed. All286 old catalog entries preserved; all8 selected archives MD5/SHA256 verified. Exactly11 redundant Downloads/pass files recycled, no permanent deletion. delivery_complete.json, library_preservation_final.json, cleanup_receipt.json and resync_receipt.json are authoritative. No pending render/sync/cleanup; preserve exact delivered upload. Earlier build instructions below are historical resume details only.
+
+ACTIVE PROJECT: NewGhazal_DgxdL
+Audio: song.mp3, complete36.805034s; poet prelude then Humko Kiske Gham Ne Maara.
+Recording performer/version unverified.
+
+User explicitly requested6–8suitable LIBRARY shots and a final. Frozen8shot all-library
+allocation is authorized only here, local policy2026-12-11.ghazal-library8.1. Global
+maximum3unchanged. Native720portrait sources have exact-byte local upscale scope.
+All8actual source context/crop/motion reviews score88 and sequence review passes.
+Selected sources/intervals are final in selected_sources.json and footage/render.json.
+Opening source in-point2.8s replaces initial1.2s to pass composed contrast; old evidence
+is retained under footage/revisions/opening_contrast. Final encoded hook QA mandatory.
+
+Background job: inspect background_job.json, build_stdout.log and build_stderr.log.
+Do not launch another heavy render while current process is active. Never reset intake.
+The guarded resume entry point is python input/NewGhazal_DgxdL/launch_build.py.
+It checks the exact renderer/style/source hashes, approved sequence and full audio.
+If sole UPLOAD already exists it runs encoded QA without rendering again.
+Project-local authorized_review.py retains original1080rejects while validating only
+the8pinned sources at their native720resolution. Generic fetch/resume does not install
+this native-resolution adapter. No searches or source reselection are needed.
+
+After build: output/NewGhazal_DgxdL/qa_upload/report.json must pass technical/audio/hook
+checks. Actually view all encoded_phone_sheet files plus encoded_motion_sheet; only then
+record manual_status PASSED with evidence notes. Use deliver_after_review.py to package
+and sync one UPLOAD+2covers+2Captions to Desktop/Drive JabChaliSardHawa_HumkoGham.
+It records actual library use, preserves nested archive paths and verifies/recycles only
+the8matching Downloads, currentaudio and2pass logs. Unselected Downloads remain.
+No UI/cloud completion verification or social publishing. Drive-folder copy is not proof
+of completed cloud upload. Update shared status/history and push metadata only after QA.

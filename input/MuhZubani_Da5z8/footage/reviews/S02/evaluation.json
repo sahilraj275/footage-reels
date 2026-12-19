@@ -1,0 +1,235 @@
+{
+  "candidate_id": "md5:2ea5f0513a8efcc2c34deacedd55d1c1",
+  "source_id": "md5:2ea5f0513a8efcc2c34deacedd55d1c1",
+  "shot_id": "S02",
+  "shot_fingerprint": "f5f9d4fe15524e580ce1d6653f96b6773347af7a33c3da6dc05dc158df067be0",
+  "candidate": {
+    "candidate_id": "md5:2ea5f0513a8efcc2c34deacedd55d1c1",
+    "source_id": "md5:2ea5f0513a8efcc2c34deacedd55d1c1",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_02.mp4",
+    "md5": "2ea5f0513a8efcc2c34deacedd55d1c1",
+    "width": 720,
+    "height": 1280,
+    "duration": 13.0,
+    "tags": "Pinterest; warm lamp; flowers; archway; night",
+    "description": "Warm lamp behind pink flowers above an archway",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Warm lamp behind pink flowers above an archway",
+    "sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "archway",
+      "flowers",
+      "lamp",
+      "night",
+      "warm"
+    ],
+    "personal_context": [
+      "lamp"
+    ],
+    "retrieval_priority": 22.667,
+    "visual_score": null
+  },
+  "score": 88,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_02.mp4",
+    "clip_sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+    "shot_id": "S02",
+    "shot_fingerprint": "f5f9d4fe15524e580ce1d6653f96b6773347af7a33c3da6dc05dc158df067be0",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 13.0,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 5.75,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\00_context.jpg",
+        "sha256": "7089f96278bc428b0c972cb724e81acef7b2ca7dc5642a44a996ee9eabe3f9d4",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\00_crop.jpg",
+        "sha256": "7089f96278bc428b0c972cb724e81acef7b2ca7dc5642a44a996ee9eabe3f9d4",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\01_context.jpg",
+        "sha256": "55df5dd1f82ffbf5e06b475a6e62df49f1bbbc1074109e15e22f5c1d3d88675b",
+        "time": 1.455
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\01_crop.jpg",
+        "sha256": "55df5dd1f82ffbf5e06b475a6e62df49f1bbbc1074109e15e22f5c1d3d88675b",
+        "time": 1.455
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\02_context.jpg",
+        "sha256": "1644cfe5c516471e40ee13ceed80fa847a4e830a9208f9afa56198ba7311e8d1",
+        "time": 2.87
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\02_crop.jpg",
+        "sha256": "1644cfe5c516471e40ee13ceed80fa847a4e830a9208f9afa56198ba7311e8d1",
+        "time": 2.87
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\03_context.jpg",
+        "sha256": "1437c39ab1bba486a97426164b967a00577a21dfc3eec58f9a16de57f35df8e8",
+        "time": 4.285
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\03_crop.jpg",
+        "sha256": "1437c39ab1bba486a97426164b967a00577a21dfc3eec58f9a16de57f35df8e8",
+        "time": 4.285
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\04_context.jpg",
+        "sha256": "4fdef53b66f0ce6d52d5cab033bbdf21b8a654943effe6b10b0172138d26821e",
+        "time": 5.7
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\04_crop.jpg",
+        "sha256": "4fdef53b66f0ce6d52d5cab033bbdf21b8a654943effe6b10b0172138d26821e",
+        "time": 5.7
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\motion.jpg",
+      "sha256": "47a7f4b7c8d8d6467f858bcf2085e196bc7ca9a852af439d0b199a584458ce03",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S02\\frames.jpg",
+      "sha256": "80bfc9813eeb2d152e170d75579d833ac59d5b87b02489b61bdbf89bdd8f35d3"
+    },
+    "statistics": {
+      "luminance": 0.1036,
+      "temperature": 0.0403,
+      "clipped_white_fraction": 0.0002,
+      "lyric_region_contrast": 0.0691,
+      "lyric_edge_density": 0.2215,
+      "sampled_motion_difference": 0.0107
+    },
+    "warnings": [
+      "Busy proposed lyric region; inspect readability"
+    ],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "9b413414a7f06108c11ca669c19bae442cae1e3188419aa6f651c5adda9842fd"
+  },
+  "review": {
+    "evidence_id": "9b413414a7f06108c11ca669c19bae442cae1e3188419aa6f651c5adda9842fd",
+    "clip_sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+    "shot_fingerprint": "f5f9d4fe15524e580ce1d6653f96b6773347af7a33c3da6dc05dc158df067be0",
+    "reviewer": "Codex actual5context+5crop+18orderedmotion per source and36composedphoneframes for four-shot revision",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Stable arch, balustrade, lamp and flower clusters retain coherent depth and geometry across context and motion samples; practical-light falloff, no synthesis signs observed.",
+      "reference_similarity": "Personal upward view toward an ordinary warmly lit archway and flowering branches rather than polished tourism.",
+      "emotional_relevance": "A warm place viewed from outside supports the unreachable intimacy in kisi aur ke ho.",
+      "composition": "Text in upper dark foliage at.29 remains clear of the bright central lamp and flower cluster in composed phone samples; full portrait and fixed watermark retained.",
+      "framing_motion": "Gentle coherent framing drift and branch movement throughout the5.75second interval; no time compression or artificialshake. Native720 approved."
+    },
+    "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\source_authorization.json",
+    "sha256": "75946eff75a189fdeb04bb8b8d6d0aeec4c22279c2bc97fc925521e627cdf159",
+    "scope": "Native720resolution; exact4Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "build the final video and sync it"
+  }
+}

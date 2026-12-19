@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "profile": "REAL_WORLD_CINEMATIC",
+  "purpose": "reel",
+  "title": "Jo Naseeb The Woh Badal Gaye",
+  "duration": 20.086667,
+  "analysis": {
+    "meaning": "After shared conversations end, routines change; solitary evenings and loss of touch feel like a change of fate.",
+    "lyrical_context": "Dual prompt-free Hindi/Urdu ASR broadly agrees on four recited couplets. Some plural forms/audienceinterjection uncertain; credits unknown, direct listening unavailable.",
+    "emotional_progression": "Remembered companionship, solitary evenings and loss of touch, then resigned changed destiny.",
+    "musical_intensity": "User-supplied spoken recitation; preserve entire20.086667recording including interjection/breaths/music ending. Timing follows ASR plus vocalband evidence; no direct listening claim.",
+    "nostalgia": "Small fire, sheltered night rain and ordinary tree silhouettes evoke a private evening.",
+    "romantic_melancholic_atmosphere": "Restrained grief and solitude.",
+    "story": "A small fire of remembrance, rain outside a shelter, then an empty night sky."
+  },
+  "previous_reel": "MuhZubani_Da5z8",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 4.9,
+      "lyrics": "Hui khatm jab se woh sohbaten, mere mashghale bhi badal gaye",
+      "emotional_intent": "Strongest immediate genuine motion: warm flickering fire with ordinary distant city lights; loss of shared conversations.",
+      "scene": "Small bonfire on open ground with distant city lights",
+      "lighting": "Warm fire on ground against distant city lights",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Genuine flickering flames and minor camera drift",
+      "lyric_region": [
+        0.15,
+        0.38,
+        0.9,
+        0.52
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "small bonfire city night",
+        "fire ground distant lights",
+        "bonfire embers night"
+      ],
+      "required_duration": 4.9,
+      "fingerprint": "4c526c630878a31319514f478abc1cf659dbede1a4afd74ce6d27f9e50a1c4e0"
+    },
+    {
+      "id": "S02",
+      "start": 4.9,
+      "end": 14.04,
+      "lyrics": "Kabhi roye shaam ko baith kar, kabhi maikade ko tahal gaye / Tera haath haath se chhut gaya to lakeeren haath ki mit gayi",
+      "emotional_intent": "Personal sheltered viewpoint for lonely evenings and a hand slipping away. Source-in1 excludes the initial lightning flash near.3s.",
+      "scene": "Night rain seen beneath a balcony roof beside trees and a practical light",
+      "lighting": "One practical light catches rain beneath a roof",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Continuous falling rain and subtle handheld drift; sourcein1 excludes initial.3s flash",
+      "lyric_region": [
+        0.12,
+        0.35,
+        0.85,
+        0.49
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "rain balcony roof trees",
+        "rain practical lamp night",
+        "night rain beneath roof"
+      ],
+      "required_duration": 9.14,
+      "fingerprint": "c3993131573cd6d1e35adc717d9c671bdaa25f80843af2bbfce5f6f88efcfb93"
+    },
+    {
+      "id": "S03",
+      "start": 14.04,
+      "end": 20.086667,
+      "lyrics": "Jo likha hua tha woh mit gaya, jo naseeb the woh badal gaye",
+      "emotional_intent": "A still dark sky and gentle real leaf/camera movement let the final changed-fate lines settle in clear lyric space.",
+      "scene": "Dark night sky framed by palms and green trees",
+      "lighting": "Nearby practical light on trees against black night sky",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Gentle natural leaf/camera movement",
+      "lyric_region": [
+        0.15,
+        0.25,
+        0.9,
+        0.39
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "dark sky palms trees",
+        "night sky green trees",
+        "palm branches night sky"
+      ],
+      "required_duration": 6.046667,
+      "fingerprint": "da3dda1306e9d141ac2f20724dcb4c28ccb1c98993121ee7004d7feef385aa01"
+    }
+  ],
+  "status": "editorial plan; source clips require actual visual and sequence approval"
+}

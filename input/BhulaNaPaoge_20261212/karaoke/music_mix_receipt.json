@@ -1,0 +1,64 @@
+{
+  "output": "C:\\footage-reels\\output\\BhulaNaPaoge_20261212\\BhulaNaPaoge_WithMusic_UPLOAD.mp4",
+  "sha256": "548237cc9cd3cd79bf0120ff840879e5defa24a6e86489a8704d8306e2e58263",
+  "source_video": "C:\\footage-reels\\output\\BhulaNaPaoge_20261212\\BhulaNaPaoge_UPLOAD.mp4",
+  "source_video_sha256": "bc2d2d65655cc2ffd953bafcf9bb5253f84b0b48f9ba172c74256a0385b695d5",
+  "video": "stream copy, unchanged",
+  "karaoke": "C:\\footage-reels\\input\\BhulaNaPaoge_20261212\\karaoke\\karaoke_source.mp3",
+  "karaoke_sha256": "2d38f3f45ba6d6d28d5c01d748df0f473f92617438733b574dcf1216d36611c8",
+  "pitch_cents": -485,
+  "slot_seconds": 9.03,
+  "verse_start": 62.018,
+  "segments": [
+    {
+      "line": 1,
+      "karaoke_start": 61.137,
+      "karaoke_dur": 9.911,
+      "tempo": 1.1012,
+      "target_start": 0.0
+    },
+    {
+      "line": 2,
+      "karaoke_start": 71.048,
+      "karaoke_dur": 9.03,
+      "tempo": 1.1148,
+      "target_start": 9.0
+    },
+    {
+      "line": 3,
+      "karaoke_start": 80.078,
+      "karaoke_dur": 9.03,
+      "tempo": 1.3279,
+      "target_start": 17.1
+    },
+    {
+      "line": 4,
+      "karaoke_start": 89.108,
+      "karaoke_dur": 9.03,
+      "tempo": 1.075,
+      "target_start": 23.9
+    },
+    {
+      "line": 5,
+      "karaoke_start": 98.138,
+      "karaoke_dur": 9.03,
+      "tempo": 1.1577,
+      "target_start": 32.3
+    },
+    {
+      "line": 6,
+      "karaoke_start": 107.168,
+      "karaoke_dur": 8.22,
+      "tempo": 1.1577,
+      "target_start": 40.1
+    }
+  ],
+  "bed_gain_db": -8.279999732971191,
+  "bed_below_vocal_db": 15.0,
+  "vocal_processing": "none (shape/balance unchanged)",
+  "master_gain_db": -2.36,
+  "raw_sum_peak": 1.1691,
+  "mix_peak": 0.8913,
+  "eq": "highpass 90 Hz, lowpass 7 kHz",
+  "fades": "in 1.0 s, out 1.8 s"
+}

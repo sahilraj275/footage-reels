@@ -1,0 +1,52 @@
+{
+  "video": "C:\\footage-reels\\output\\TujheSochen_DgIvB\\TujheSochen_DgIvB_UPLOAD.mp4",
+  "sha256": "6d0592ef4f964db8edfd17cd79f307527f884bb877bb6907f91f94e88236f1ed",
+  "bytes": 23968875,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "no_black_cut_or_loop_samples": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 1002055,
+    "output_samples_48k": 1002055,
+    "delay_samples": 0,
+    "correlation": 0.9999817072766487,
+    "gain_db": -0.0053410696822759115
+  },
+  "frame_count": 627,
+  "first_frame_mean_rgb_difference": 1.8179526748971193,
+  "ending_background_mean_rgb_difference": 2.750014109347443,
+  "loop_note": "Intentional orange-moon-to-lakeside-fire hard cut; opening words return during final.20s, full source audio uninterrupted.",
+  "hook_exit_code": 1,
+  "hook_output": "TujheSochen_DgIvB_UPLOAD\n  frame0: brightness 82, contrast 31, colourfulness 35\n  motion: first 1 s 1.1%  |  first 3 s 1.2%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: almost nothing moves in the first second (1.1% of pixels/frame)\n  sheet: C:\\footage-reels\\output\\TujheSochen_DgIvB\\qa_upload\\TujheSochen_DgIvB_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_review": {
+    "scope": "Actually inspected5encodedphone sheets28frames,24orderedtemporal samples,14before/afterword-onsetframes,7hook samples and2encodedcovers. Sparse-frame review, not continuous playback or authenticated provenance.",
+    "readability": "Darkcaps/whiteAllison remain readable in open firstsky; warm-grey caps/whiteScript separated from moving flock and orange moon in later night scenes.14wordboundary samples show no future word visible early; normal.12spop retained.",
+    "motion": "Changing fire/sparks, naturally varying flock wingbeats and gentle garden camera drift. No sampled frozen filler, dropped black scene or artificial transition.",
+    "cuts_loop": "Actual8.75/8.85 and13.60/13.70 encoded cut samples retain full composition/text. Final20.55/20.73/20.867 show closing phrase fading and incomingTUJHE over moon scene; actual seam samples checked, sourceaudio uninterrupted.",
+    "enhancement": "Mildsourcecleanup/Lanczos/detail and user-authorized exposure lift preserve3approvedscene identities. Native720 softness/noise honestly retained; no inventeddetail or motion.",
+    "covers": "Encodedbonfireframe0 and moon17.1 covers inspected, matching actualvideo and legible text.",
+    "remaining": "Onlyfirstsecondmotion1.1percent<3target. Contrast31/colour35/brightness82 pass. Do not treat current source approval as acceptance of this undisclosed numerical failure; currentvideo useracceptance required before delivery. No globalthreshold change."
+  },
+  "delivery_authorization": {
+    "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\hook_delivery_authorization.json",
+    "sha256": "1c8f3ecdca4540ef947c9baf35820c22d9ec30126b025fae98b00a9524a8f6e9",
+    "user_answer": "sync",
+    "scope": "Currentvideo firstsecondmotion1.1<3 only; rawhook failure retained"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "ACCEPTED_KEEP_EXACT_VIDEO_AND_SYNC",
+  "video_sha256": "6d0592ef4f964db8edfd17cd79f307527f884bb877bb6907f91f94e88236f1ed",
+  "video": "C:/footage-reels/output/TujheSochen_DgIvB/TujheSochen_DgIvB_UPLOAD.mp4",
+  "warning": "Onlyfirstsecondmotion1.1percent below3percent projecttarget; brightness82/contrast31/colour35 pass.",
+  "choices": [
+    "Keep this calm opening and sync",
+    "Revise the opening"
+  ],
+  "reason": "Project delivery gate requires exact-byte current-video acceptance before a failed hook may be delivered. No blanket threshold change or source-approval inference.",
+  "no_approval_yet": false,
+  "next_action_if_keep": "Record exact current user response in hook_delivery_authorization.json with approvedtrue/currentvideo_sha256/exacthook_output from qa_upload/report.json, then existingdeliver_after_review.py hidden; verifyDesktop/Drive5files/librarypreservation/scopedrecycle.",
+  "next_action_if_revise": "Preservecompletedupload/frozenapproved3sources; await requestedopeningaspect and revise only authorizedscope.",
+  "user_answer": "sync"
+}

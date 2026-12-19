@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "renderer_sha256": "e78a486f823be40fdce218d814f65b86b2a78d76438d7df58e4b59f7e1b536bc",
+  "config_sha256": "4be1c36bf554b8793d2edc07f1ddb73afbf9537c382d22f7d3f41579bd833512",
+  "source_authorization_sha256": "464b55df924917f96bd53f5bb16accc03b33e66ddf6cf40efa0b226a8053e686",
+  "synchronization_override_sha256": "899488c80fb92b182b5430f0216080fb94430dc9dc42baa2f5f618ed6709cc4b",
+  "enhancement_sha256": "dc17ae00094f8e6b69725b5b5fc58eaf23c191c891a3d26a0b02908954a1a2cf",
+  "configuration_snapshot_id": "d065ffef30786ced00abc75e940753021b9c90621e3541a3b6856227cdd510dd"
+}

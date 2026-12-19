@@ -1,0 +1,53 @@
+{
+  "status": "PREVIOUS_VERSION_RESTORED_AND_SYNC_VERIFIED",
+  "date": "2026-12-12",
+  "user_request": "remove it previos was good without the card and sync it after removal",
+  "active_video": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_2s\\MainUskoAansuon_DaWta0_TITLE_UPLOAD.mp4",
+  "sha256": "73cf764a90c4c2547c29d181ff8358d41879ff0bfd063b740d6ccba6ec7a7b9e",
+  "choice": "Previous title-over-moving-rain version; no separate card or2s silence; audio starts immediately.",
+  "files": [
+    {
+      "path": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MainUskoAansuon_RainMemories\\MainUskoAansuon_RainMemories_TITLE_UPLOAD.mp4",
+      "sha256": "73cf764a90c4c2547c29d181ff8358d41879ff0bfd063b740d6ccba6ec7a7b9e"
+    },
+    {
+      "path": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MainUskoAansuon_RainMemories\\MainUsko_TITLE_cover1_rain.jpg",
+      "sha256": "1f0c251d2a538cb03ef6ca28f6ad4926aae062d1d43167e9424d55ac99d85f49"
+    },
+    {
+      "path": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MainUskoAansuon_RainMemories\\MainUsko_TITLE_cover2_lamplight.jpg",
+      "sha256": "f926d5ff8ac023cb6aaaffab7ca32205c6b5de047df6771a24e175695cd42e8b"
+    },
+    {
+      "path": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MainUskoAansuon_RainMemories\\Captions\\Instagram_Reels.txt",
+      "sha256": "50f1c7dfda4bf9f687a9795cfd75c7a983d29459a85028552a199302f4a190e1"
+    },
+    {
+      "path": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MainUskoAansuon_RainMemories\\Captions\\YouTube_Shorts.txt",
+      "sha256": "725c398b8362a75ca09488f96f54da65fade900a3344d86847f4f234894a0793"
+    },
+    {
+      "path": "H:\\My Drive\\Footage Reels\\MainUskoAansuon_RainMemories\\MainUskoAansuon_RainMemories_TITLE_UPLOAD.mp4",
+      "sha256": "73cf764a90c4c2547c29d181ff8358d41879ff0bfd063b740d6ccba6ec7a7b9e"
+    },
+    {
+      "path": "H:\\My Drive\\Footage Reels\\MainUskoAansuon_RainMemories\\MainUsko_TITLE_cover1_rain.jpg",
+      "sha256": "1f0c251d2a538cb03ef6ca28f6ad4926aae062d1d43167e9424d55ac99d85f49"
+    },
+    {
+      "path": "H:\\My Drive\\Footage Reels\\MainUskoAansuon_RainMemories\\MainUsko_TITLE_cover2_lamplight.jpg",
+      "sha256": "f926d5ff8ac023cb6aaaffab7ca32205c6b5de047df6771a24e175695cd42e8b"
+    },
+    {
+      "path": "H:\\My Drive\\Footage Reels\\MainUskoAansuon_RainMemories\\Captions\\Instagram_Reels.txt",
+      "sha256": "50f1c7dfda4bf9f687a9795cfd75c7a983d29459a85028552a199302f4a190e1"
+    },
+    {
+      "path": "H:\\My Drive\\Footage Reels\\MainUskoAansuon_RainMemories\\Captions\\YouTube_Shorts.txt",
+      "sha256": "725c398b8362a75ca09488f96f54da65fade900a3344d86847f4f234894a0793"
+    }
+  ],
+  "recycled_card_delivery_files": 6,
+  "card_local_archive_preserved": true,
+  "cloud_upload_confirmed": false
+}

@@ -1,0 +1,139 @@
+{
+  "status": "COMPLETE",
+  "date": "2026-12-13",
+  "video": "C:\\footage-reels\\output\\MuhZubani_Da5z8\\MuhZubani_Da5z8_UPLOAD.mp4",
+  "video_sha256": "4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733",
+  "bytes": 28516789,
+  "frames": 742,
+  "technical_checks": 15,
+  "audio": {
+    "source_samples_48k": 1187072,
+    "output_samples_48k": 1187072,
+    "delay_samples": 0,
+    "correlation": 0.9999735445138521,
+    "gain_db": -0.00567472545822474
+  },
+  "manual_review": "42encodedphone+24motion+7hook+2covers actualvision; visible closing-source mark explicitly accepted by user sync it",
+  "visible_creator_mark_exception": {
+    "version": "1.0.0",
+    "approved": true,
+    "user_answer": "sync it",
+    "context": "Direct reply to explicit choice between clean replacement and syncing current rendered video with its disclosed tiny creator mark visible. User selects current video; no new footage or render.",
+    "source_sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+    "video": "C:\\footage-reels\\output\\MuhZubani_Da5z8\\MuhZubani_Da5z8_UPLOAD.mp4",
+    "video_sha256": "4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733",
+    "renderer_sha256": "42a4be78336fa0f2ebc5dcf1697dec18d8313d475f99ba417c05f47c2888b8b8",
+    "composition_sha256": "c077f5d830ffcc1f202e948932ae7a621868247d6434e9a91c156eb529c60503",
+    "scope": "Only visible lower-center calligraphic creator mark in current S04 and exact existing video. No removal/cropping, future source acceptance or shared gate change.",
+    "original_failed_manual_qa": "revisions/closing_source_mark/before_sync_approval_report.json"
+  },
+  "hook_output": "MuhZubani_Da5z8_UPLOAD\n  frame0: brightness 54, contrast 35, colourfulness 29\n  motion: first 1 s 5.4%  |  first 3 s 6.3%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\MuhZubani_Da5z8\\qa_upload\\MuhZubani_Da5z8_UPLOAD_hook.jpg\n",
+  "delivery": {
+    "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+    "date": "2026-12-13",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MuhZubani_MohabbatKyaHai",
+    "drive": "H:\\My Drive\\Footage Reels\\MuhZubani_MohabbatKyaHai",
+    "files": [
+      {
+        "file": "MuhZubani_MohabbatKyaHai_UPLOAD.mp4",
+        "bytes": 28516789,
+        "sha256": "4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733"
+      },
+      {
+        "file": "MuhZubani_cover1_rain.jpg",
+        "bytes": 320411,
+        "sha256": "51c5368aefbbc438d7790cda7d1ef02ec1c8e093c9f5e266942efcca45a24af4"
+      },
+      {
+        "file": "MuhZubani_cover2_nightroad.jpg",
+        "bytes": 162401,
+        "sha256": "d89197ae7d661b3286b8c08235749e8cf8f98f38a659f4e623da8d91ddc2678e"
+      },
+      {
+        "file": "Captions/Instagram_Reels.txt",
+        "bytes": 1222,
+        "sha256": "6c50503948972019bcee5a9a23df594fb821f1a5360d9e564210a3d34b0065ec"
+      },
+      {
+        "file": "Captions/YouTube_Shorts.txt",
+        "bytes": 1262,
+        "sha256": "e2000483e528adb6b9f8c17d4cc4f883e5ce85346cfadb86f7240cca7ce23cf2"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "cloud_upload_confirmed": false,
+    "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+    "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+  },
+  "verified_delivery_paths": [
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MuhZubani_MohabbatKyaHai\\MuhZubani_MohabbatKyaHai_UPLOAD.mp4",
+    "H:\\My Drive\\Footage Reels\\MuhZubani_MohabbatKyaHai\\MuhZubani_MohabbatKyaHai_UPLOAD.mp4",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MuhZubani_MohabbatKyaHai\\MuhZubani_cover1_rain.jpg",
+    "H:\\My Drive\\Footage Reels\\MuhZubani_MohabbatKyaHai\\MuhZubani_cover1_rain.jpg",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MuhZubani_MohabbatKyaHai\\MuhZubani_cover2_nightroad.jpg",
+    "H:\\My Drive\\Footage Reels\\MuhZubani_MohabbatKyaHai\\MuhZubani_cover2_nightroad.jpg",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MuhZubani_MohabbatKyaHai\\Captions\\Instagram_Reels.txt",
+    "H:\\My Drive\\Footage Reels\\MuhZubani_MohabbatKyaHai\\Captions\\Instagram_Reels.txt",
+    "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MuhZubani_MohabbatKyaHai\\Captions\\YouTube_Shorts.txt",
+    "H:\\My Drive\\Footage Reels\\MuhZubani_MohabbatKyaHai\\Captions\\YouTube_Shorts.txt"
+  ],
+  "library": {
+    "old_catalog_paths_sizes_mtimes_md5_preserved": 332,
+    "catalog_entries": 332,
+    "selected_sources_md5_sha256_verified": [
+      {
+        "shot_id": "S01",
+        "library_path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_8c6d234d3471bddb133eb30c5b3120e8_97e6791b03.mp4",
+        "sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+        "md5": "8c6d234d3471bddb133eb30c5b3120e8"
+      },
+      {
+        "shot_id": "S02",
+        "library_path": "C:\\footage-reels\\library\\approved\\warm_lights\\md5_2ea5f0513a8efcc2c34deacedd55d1c1_f4db50f231.mp4",
+        "sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+        "md5": "2ea5f0513a8efcc2c34deacedd55d1c1"
+      },
+      {
+        "shot_id": "S03",
+        "library_path": "C:\\footage-reels\\library\\approved\\warm_lights\\md5_6641b8cb7855d87bbb15914f5b9c885e_71f76aab4c.mp4",
+        "sha256": "71f76aab4c6396c33ee843f9552b81e40b66c7f2484ee582c994a9b8d4a3422e",
+        "md5": "6641b8cb7855d87bbb15914f5b9c885e"
+      },
+      {
+        "shot_id": "S04",
+        "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_f9ce5296bac7c08a27ce71b07b147252_dceb82c8be.mp4",
+        "sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+        "md5": "f9ce5296bac7c08a27ce71b07b147252"
+      }
+    ],
+    "delivery_files_verified": 5
+  },
+  "pinterest_collection_count": 72,
+  "cleanup": {
+    "method": "SendToRecycleBin",
+    "files": [
+      {
+        "archive": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\song.mp3",
+        "path": "C:\\Users\\shahi\\Downloads\\at-faisal-clicks-muh-zubani-na-jetata-ki-muhabba-Da5z8xwBjqO.mp3",
+        "sha256": "275a2ea1d940ed707660f1bd45185f3c9b86f6b363f5195ff0df773d34dd8799",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\MuhZubani_Da5z8\\upload_2pass-0.log",
+        "sha256": "f62662216ddaeb979ab97019fc1a9d0474a3c507be132c08185c1e2de586c14c",
+        "status": "RECYCLED"
+      },
+      {
+        "archive": null,
+        "path": "C:\\footage-reels\\output\\MuhZubani_Da5z8\\upload_2pass-0.log.mbtree",
+        "sha256": "263fdf4466d60b74588f5d20d60da2133030f76f67e977ad8eab59555c2668e0",
+        "status": "RECYCLED"
+      }
+    ],
+    "bin_emptied": false
+  },
+  "cloud_upload_confirmed": false,
+  "shared_validation": "passed:0errors",
+  "next": "No pendingrender/sync/library/cleanup. Future requestedresync copies completedpackage unchanged."
+}

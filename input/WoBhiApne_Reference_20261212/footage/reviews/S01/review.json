@@ -1,0 +1,51 @@
+{
+  "evidence_id": "8a7f378419b8426c4174b79a40ca0524da0e180157166fa8daa87956f33fbe39",
+  "clip_sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed",
+  "shot_fingerprint": "5f7a5c206a5fa3491c0b416aff1fa22f79c9d30b2848b3119c829417fd1ddd84",
+  "reviewer": "Codex actual5context+5squarecrop+18orderedmotion per source and23composedphone samples",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Flames stretch, split and settle coherently while logs/coals keep their positions across5context and18orderedmotion samples.",
+    "reference_similarity": "User specifically selected close-fire composition matching this reference; natural black backdrop, glowing coals and drifting sparks without glossy travel or synthetic scene signs.",
+    "emotional_relevance": "Warm living fire suits the qawwali-labelled longing and first visible phrase.",
+    "composition": "Actual square-crop and23phone-composition samples keep flames/logs visible, centred white serif words and mending-heart readable with a soft shadow; outer bars remain black.",
+    "framing_motion": "Squarecrop preserves native1080width. Natural flame/spark motion; existing gentle push. First3.3s are the explicitly requested title/film-burn graphic, not missing footage; source timeline continues behind it."
+  },
+  "notes": "Actual sparse-frame inspection, not continuous playback/provenance authentication. Current user approves shown general-library fire1080 and Pinterest rain720 plus this reference-specific square/serif/intro format. Country unknown; no India claim. No immediatelypreviousTujheSochen source reuse."
+}

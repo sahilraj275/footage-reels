@@ -1,0 +1,44 @@
+{
+  "version": "1.0.1",
+  "user_answer": "make the final video and sync it",
+  "shots": [
+    [
+      0,
+      "library_01.mp4",
+      0,
+      1.0,
+      0.5,
+      0.5
+    ],
+    [
+      6.2,
+      "library_02.mp4",
+      0,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      10.5,
+      "library_03.mp4",
+      1,
+      1.0,
+      0.5,
+      1.0
+    ],
+    [
+      13.4,
+      "library_04.mp4",
+      0,
+      1.0,
+      0.5,
+      1.0
+    ]
+  ],
+  "grade": "Existingmoody_cinema",
+  "typography": "EstablishedArchivoBlack78/Allison72; no titlecard added",
+  "lyric_positions": "Per-shot dark space; fixedwatermark reserved",
+  "export": "Sole1080x1920/30fps9Mbpsdirect2passUPLOAD",
+  "protected": "Existingpush.07/pop.12/loop.36,.20/watermark/fullaudio unchanged",
+  "exposure_adjustment": "Opening uses existing per-shotgamma.5 to lift native dark rain before unchangedmoody_cinema. Remaininggamma1. Sources/intervals/speed/style preserved. Prior gamma1 opening still contrast17.89/colour20.90 failed preflight; no sharedthreshold change. Actualrevised8phoneframes inspected."
+}

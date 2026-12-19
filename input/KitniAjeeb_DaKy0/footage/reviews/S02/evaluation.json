@@ -1,0 +1,231 @@
+{
+  "candidate_id": "md5:31337b1ed3587c3bdc0530fe6f194a2b",
+  "source_id": "md5:31337b1ed3587c3bdc0530fe6f194a2b",
+  "shot_id": "S02",
+  "shot_fingerprint": "55651a9ecc1d89c892418bfff961b5f24e4dc2bd10e6ad436975f46491a64488",
+  "candidate": {
+    "candidate_id": "md5:31337b1ed3587c3bdc0530fe6f194a2b",
+    "source_id": "md5:31337b1ed3587c3bdc0530fe6f194a2b",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_02.mp4",
+    "md5": "31337b1ed3587c3bdc0530fe6f194a2b",
+    "width": 720,
+    "height": 1280,
+    "duration": 13.8,
+    "tags": "Pinterest; street lamps; birds; trees; blue hour; warm light; personal viewpoint",
+    "description": "Warm street lamps and evening birds",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Warm street lamps and evening birds",
+    "sha256": "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "birds",
+      "personal",
+      "warm"
+    ],
+    "personal_context": [
+      "street"
+    ],
+    "retrieval_priority": 14.667,
+    "visual_score": null
+  },
+  "score": 92,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_02.mp4",
+    "clip_sha256": "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211",
+    "shot_id": "S02",
+    "shot_fingerprint": "55651a9ecc1d89c892418bfff961b5f24e4dc2bd10e6ad436975f46491a64488",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 13.766667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.1,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 4.93,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\00_context.jpg",
+        "sha256": "b656b27f00a1f7ca3a1eb6440c32d8ae687204e34895b5cc602a6025c6446319",
+        "time": 0.14
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\00_crop.jpg",
+        "sha256": "b656b27f00a1f7ca3a1eb6440c32d8ae687204e34895b5cc602a6025c6446319",
+        "time": 0.14
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\01_context.jpg",
+        "sha256": "bc1217ebceb3f963fb206dd9906a800ea0a3d4bd9c55465bf795000e9942bfe9",
+        "time": 1.35
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\01_crop.jpg",
+        "sha256": "bc1217ebceb3f963fb206dd9906a800ea0a3d4bd9c55465bf795000e9942bfe9",
+        "time": 1.35
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\02_context.jpg",
+        "sha256": "ff8c913080b12d563e78e7252bc98d63829a1a830202350d0d8e6dee6d5c5d63",
+        "time": 2.56
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\02_crop.jpg",
+        "sha256": "ff8c913080b12d563e78e7252bc98d63829a1a830202350d0d8e6dee6d5c5d63",
+        "time": 2.56
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\03_context.jpg",
+        "sha256": "4436599b2ccfab1eed4c151e36fb1d92f9c07e4cf151d09794b5ffddbcd39b1e",
+        "time": 3.77
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\03_crop.jpg",
+        "sha256": "4436599b2ccfab1eed4c151e36fb1d92f9c07e4cf151d09794b5ffddbcd39b1e",
+        "time": 3.77
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\04_context.jpg",
+        "sha256": "92a59b479abb6ac1666e0e50d3f1904ac9ec47054b25caf3184a1a67bd0a7ae6",
+        "time": 4.98
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\04_crop.jpg",
+        "sha256": "92a59b479abb6ac1666e0e50d3f1904ac9ec47054b25caf3184a1a67bd0a7ae6",
+        "time": 4.98
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\motion.jpg",
+      "sha256": "96638f4c781db838dbcb2aa8c43921469a377d27e43c4e4c12b3b49a6d78ace5",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S02\\frames.jpg",
+      "sha256": "ac0b68e30bbf82cd99a40697b7e50eea40e14b64817d9de610310152c1510292"
+    },
+    "statistics": {
+      "luminance": 0.3332,
+      "temperature": -0.2396,
+      "clipped_white_fraction": 0.0007,
+      "lyric_region_contrast": 0.0466,
+      "lyric_edge_density": 0.0168,
+      "sampled_motion_difference": 0.0029
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "6aa07b4a141e6a86789c6a5c92ee090afe019a77cdea63bf8d549c939d310cbc"
+  },
+  "review": {
+    "evidence_id": "6aa07b4a141e6a86789c6a5c92ee090afe019a77cdea63bf8d549c939d310cbc",
+    "clip_sha256": "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211",
+    "shot_fingerprint": "55651a9ecc1d89c892418bfff961b5f24e4dc2bd10e6ad436975f46491a64488",
+    "reviewer": "Codex actual5context+5crop+18ordered motion and composed word-onset phone review",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 33,
+      "reference_similarity": 24,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 7
+    },
+    "observations": {
+      "authenticity": "Street-light bulbs, real tree crowns and passing bird silhouettes keep plausible shapes and geometry across samples.",
+      "reference_similarity": "Personal upward street/garden view, practical warm lamps against a blue cloudy sky.",
+      "emotional_relevance": "Warm lights suggest affection while the second clause introduces doubt.",
+      "composition": "Dark caps on brighter blue sky corrected earlier pale-grey low-contrast test; typography stays above tallest lamp.",
+      "framing_motion": "Still phone-style framing with birds and mild foliage movement, no fake shake or sampled time compression;720detail."
+    },
+    "notes": "Actual sparse-frame review, not continuous playback or provenance proof. Current user explicitly authorizes four Pinterest clips/upscale. Pin/creator/country/licence/device remain unknown. No previous-reel source reuse; rejected uncertain window-moon source preserved separately."
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\source_authorization.json",
+    "sha256": "bcf005ca6fa982bae743fe0d326756ebf16bdfe74d1644e691c9f3e6b10ecfaf",
+    "scope": "Native720resolution; exact4Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Use four Pinterest clips and upscale"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "evidence_id": "a5fd05d1b8d8e394cf0d4f6aeb3554658c6d06e3e215da02e50387d1c2b261dd",
+  "clip_sha256": "6600fabb61ed0bf52eb05853a60a93d617aefaf8450c034541358a81f0f8838d",
+  "shot_fingerprint": "57067f8afdbfa025523977ae1b9deb264ac41edab6c3adaaa04c89df047c1fb0",
+  "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Courtyard roof, tree canopy, distant birds and small moon remain coherent; natural camera reframe reveals practical lights.",
+    "reference_similarity": "Personal courtyard upward viewpoint, leaves and building frame a patch of sky.",
+    "emotional_relevance": "Quiet remembered courtyard supports Humko kiske gham ne maara.",
+    "composition": "Moved closing phrase into open mid-sky at43percent height; avoids canopy and preserves moon/watermark.",
+    "framing_motion": "Selected5.5–11.225s avoids strongest early exposure swing; gentle reframe remains,720detail."
+  },
+  "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+}

@@ -1,0 +1,228 @@
+{
+  "candidate_id": "md5:39d48cf17f1267b737e94808a44a4f88",
+  "source_id": "md5:39d48cf17f1267b737e94808a44a4f88",
+  "shot_id": "S01",
+  "shot_fingerprint": "f0ee13648ef4859c81178358103caf799d79a84879591a010adb7760f3e01a3f",
+  "candidate": {
+    "candidate_id": "md5:39d48cf17f1267b737e94808a44a4f88",
+    "source_id": "md5:39d48cf17f1267b737e94808a44a4f88",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\picks\\library_03.mp4",
+    "md5": "39d48cf17f1267b737e94808a44a4f88",
+    "width": 720,
+    "height": 1280,
+    "duration": 10.9,
+    "tags": "Pinterest; flowers; house; night",
+    "description": "Pale flowers beside a house against the night sky",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Pale flowers beside a house against the night sky",
+    "sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "night",
+      "sky"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 8.667,
+    "visual_score": null
+  },
+  "score": 89,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\picks\\library_03.mp4",
+    "clip_sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+    "shot_id": "S01",
+    "shot_fingerprint": "f0ee13648ef4859c81178358103caf799d79a84879591a010adb7760f3e01a3f",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 10.933008,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0,
+    "speed": 1,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 3.98,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\00_context.jpg",
+        "sha256": "16e4bcb6c7fb715a2648b9fa7793fe0114b1d8c97081db5ada1ed5d00062c4e6",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\00_crop.jpg",
+        "sha256": "16e4bcb6c7fb715a2648b9fa7793fe0114b1d8c97081db5ada1ed5d00062c4e6",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\01_context.jpg",
+        "sha256": "fa7f0abe737e73507f00df13b4aa7cb41fded13c9606a3507d61a1cdf08aebd3",
+        "time": 1.0125
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\01_crop.jpg",
+        "sha256": "fa7f0abe737e73507f00df13b4aa7cb41fded13c9606a3507d61a1cdf08aebd3",
+        "time": 1.0125
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\02_context.jpg",
+        "sha256": "5fd1b50d762599daaace873eed122c743d40833ca0c03aface7dde5a5d5e65f8",
+        "time": 1.985
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\02_crop.jpg",
+        "sha256": "5fd1b50d762599daaace873eed122c743d40833ca0c03aface7dde5a5d5e65f8",
+        "time": 1.985
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\03_context.jpg",
+        "sha256": "d3751194fe6012904b94b80f926aa56c768926460579b8ef562f372412f5518c",
+        "time": 2.9575
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\03_crop.jpg",
+        "sha256": "d3751194fe6012904b94b80f926aa56c768926460579b8ef562f372412f5518c",
+        "time": 2.9575
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\04_context.jpg",
+        "sha256": "1763365abbffa1131bf0c393181feaa64f32cad6f3308479ce7ffbb6d12fb9d8",
+        "time": 3.93
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\04_crop.jpg",
+        "sha256": "1763365abbffa1131bf0c393181feaa64f32cad6f3308479ce7ffbb6d12fb9d8",
+        "time": 3.93
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\motion.jpg",
+      "sha256": "dbaebda773959f7467069311fc62665197f0ad02ff35500aa97d7e44b200c19e",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S01\\frames.jpg",
+      "sha256": "17d96d7f368cc91eefe62f6ea88161aa49b12717d149c12dbd3c942da17d3af6"
+    },
+    "statistics": {
+      "luminance": 0.0886,
+      "temperature": -0.0009,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0451,
+      "lyric_edge_density": 0.0192,
+      "sampled_motion_difference": 0.021
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "90a690b8ea380247f5bc0e8e5bb4a9f32bf9b73078693c95a6c3a43b3145fe0d"
+  },
+  "review": {
+    "evidence_id": "90a690b8ea380247f5bc0e8e5bb4a9f32bf9b73078693c95a6c3a43b3145fe0d",
+    "clip_sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+    "shot_fingerprint": "f0ee13648ef4859c81178358103caf799d79a84879591a010adb7760f3e01a3f",
+    "reviewer": "Codex actual5context+5crop+18orderedmotion per source and48composedphoneframes plus nativeintervaledgeaudits",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 7
+    },
+    "observations": {
+      "authenticity": "Irregular pale flowers, tree leaves and house roof remain coherent through gentle camera breathing and wind; no synthetic changes in sampledinterval.",
+      "reference_similarity": "Ordinary upward house/courtyard view with practical-lit foliage and broad night sky.",
+      "emotional_relevance": "Pale flowers and quiet open sky support admiration and hopeful conversation in closing lines.",
+      "composition": "Fullportrait preserves pale flowers and house context. Upperrightsky lyricband.20 clears the foliage. Existinggamma.5 exposurefit preserves natural night colours without the severe block artifacts seen in rejected rainlift. Nativeintervaledges inspectedclean; openingactual31composedframesPASS.",
+      "framing_motion": "Immediate genuine coherent camera/leaf motion across ordered samples. Selected source0-3.98s, speed1. Exact720approved; strongest eligible clean opener of approvedsources."
+    },
+    "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. User Yes build with these three shots explicitly approves shown exactthree720sources/upscale. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\source_authorization.json",
+    "sha256": "6ba862b98aa0aa073f3ae6e2dca0ec545de929b2091241a1304c6c71ab1bbf2e",
+    "scope": "Native720resolution; exact3Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Yes, build with these three shots"
+  }
+}

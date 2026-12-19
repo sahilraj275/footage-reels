@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "configuration_snapshot_id": "d065ffef30786ced00abc75e940753021b9c90621e3541a3b6856227cdd510dd",
+  "configuration_version": "2026-12-10.3",
+  "plan_fingerprint": "a4021b110678d432251f94a5296d53ff5419d3ea49b007c41c903bf174e7c113",
+  "renderer": "C:\\footage-reels\\engine\\render_wo_bhi_apne.py",
+  "renderer_sha256": "c6f86fa959f1899ef80a4b4963826587c36db608caa1409ee15fec83be174a6c",
+  "audio_sha256": "8e5ca8e289acf41dcb45dc6482ef7d807ca2046a823018420b2b760c1cc398aa",
+  "audio_duration_seconds": 14.162721,
+  "frame_count": 425,
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "count_rule": "ceil(audio_duration_seconds * fps)"
+  },
+  "random_seed": 7,
+  "parameters": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "look": "moody_cinema",
+    "seeds": [
+      7
+    ],
+    "flags": {
+      "-v": [
+        "error",
+        "error",
+        "error",
+        "error"
+      ],
+      "-threads": [
+        "2",
+        "2"
+      ],
+      "-filter_threads": [
+        "1",
+        "1"
+      ],
+      "-map": [
+        "0:v:0",
+        "0:v:0",
+        "1:a:0"
+      ],
+      "-an": [
+        "-sn",
+        "-pass"
+      ],
+      "-sn": [
+        "-dn"
+      ],
+      "-dn": [
+        "-vf"
+      ],
+      "-f": [
+        "rawvideo",
+        "rawvideo",
+        "null"
+      ],
+      "-pix_fmt": [
+        "rgb24",
+        "rgb24",
+        "yuv420p"
+      ],
+      "-show_entries": [
+        "format=duration",
+        "stream=width,height"
+      ],
+      "-of": [
+        "csv=p=0",
+        "csv=p=0"
+      ],
+      "-y": [
+        "-threads"
+      ],
+      "-i": [
+        "-"
+      ],
+      "-": [
+        "-i"
+      ],
+      "-vf": [
+        "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+      ],
+      "-c:v": [
+        "libx264"
+      ],
+      "-preset": [
+        "slow"
+      ],
+      "-tune": [
+        "film"
+      ],
+      "-profile:v": [
+        "high"
+      ],
+      "-level": [
+        "4.2"
+      ],
+      "-color_range": [
+        "tv"
+      ],
+      "-colorspace": [
+        "bt709"
+      ],
+      "-color_primaries": [
+        "bt709"
+      ],
+      "-color_trc": [
+        "bt709"
+      ],
+      "-bsf:v": [
+        "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0"
+      ],
+      "-b:v": [
+        "9M"
+      ],
+      "-maxrate": [
+        "12M"
+      ],
+      "-bufsize": [
+        "18M"
+      ],
+      "-g": [
+        "60"
+      ],
+      "-threads:v": [
+        "2"
+      ],
+      "-pass": [
+        "1",
+        "2"
+      ],
+      "-c:a": [
+        "aac"
+      ],
+      "-b:a": [
+        "256k"
+      ],
+      "-ar": [
+        "48000"
+      ],
+      "-movflags": [
+        "+faststart"
+      ],
+      "-select_streams": [
+        "v:0"
+      ]
+    },
+    "saved_effects": {
+      "PUSH": 0.07,
+      "SAT": {},
+      "LOOP_OUT": 0.0,
+      "LOOP_IN": 0.0
+    }
+  },
+  "runtime": {
+    "python": "3.10.7",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "Pillow": "11.1.0",
+      "opencv-python": null,
+      "opencv-python-headless": "5.0.0.93",
+      "faster-whisper": "1.2.1"
+    },
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "fonts": {
+      "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+      "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+    },
+    "text_browser": {
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+      "installed_version_directories": [
+        "158.0.4370.61"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 8.4,
+      "candidate_id": "pixabay:385002",
+      "source_id": "pixabay:385002",
+      "source_path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\picks\\library_01.mp4",
+      "source_sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed",
+      "in_point": 1.0,
+      "source_end": 9.4,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.240625,
+        1.0,
+        0.803125
+      ],
+      "evidence_id": "8a7f378419b8426c4174b79a40ca0524da0e180157166fa8daa87956f33fbe39",
+      "score": 92
+    },
+    {
+      "id": "S02",
+      "start": 8.4,
+      "end": 14.162721,
+      "candidate_id": "md5:1d10da686ff79469b0ce5fe694349e1b",
+      "source_id": "md5:1d10da686ff79469b0ce5fe694349e1b",
+      "source_path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\picks\\library_02.mp4",
+      "source_sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+      "in_point": 0.2,
+      "source_end": 5.962721,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.240625,
+        1.0,
+        0.803125
+      ],
+      "evidence_id": "e7a5979b14c58906983ebea6785f58d1dd0af0c125bbaf6c225c33b41c0ac3f8",
+      "score": 88
+    }
+  ],
+  "reference_layout": {
+    "composition": {
+      "version": "1.0.0",
+      "project": "WoBhiApne_Reference_20261212",
+      "user_approval": "it is good and make the final video and sync to the drive",
+      "reference_sha256": "1eccbe72b8cec7ede1b2f9ff024b38ce47e8518ce17bd2de852a8ff68beb075d",
+      "canvas": [
+        1080,
+        1920
+      ],
+      "panel": {
+        "left": 0,
+        "top": 420,
+        "width": 1080,
+        "height": 1080
+      },
+      "intro_end": 3.3,
+      "fire_rain_cut": 8.4,
+      "full_audio_duration": 14.162721,
+      "sources": [
+        {
+          "sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed",
+          "native": {
+            "width": 1080,
+            "height": 1920,
+            "duration": 22.022,
+            "codec": "h264",
+            "stream_index": 0
+          },
+          "in_point": 1.0,
+          "crop": [
+            0.0,
+            0.240625,
+            1.0,
+            0.803125
+          ]
+        },
+        {
+          "sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+          "native": {
+            "width": 720,
+            "height": 1280,
+            "duration": 7.4,
+            "codec": "h264",
+            "stream_index": 0
+          },
+          "in_point": 0.2,
+          "crop": [
+            0.0,
+            0.240625,
+            1.0,
+            0.803125
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "start": 3.3,
+          "end": 8.4,
+          "text": "Wo bhi apne na hue",
+          "words": [
+            {
+              "text": "Wo",
+              "on": 3.4
+            },
+            {
+              "text": "bhi",
+              "on": 3.95
+            },
+            {
+              "text": "apne",
+              "on": 4.35
+            },
+            {
+              "text": "na",
+              "on": 4.9
+            },
+            {
+              "text": "hue",
+              "on": 5.1
+            }
+          ]
+        },
+        {
+          "start": 8.4,
+          "end": 10.8,
+          "text": "Dil bhi gaya",
+          "words": [
+            {
+              "text": "Dil",
+              "on": 8.55
+            },
+            {
+              "text": "bhi",
+              "on": 8.95
+            },
+            {
+              "text": "gaya",
+              "on": 9.4
+            }
+          ]
+        },
+        {
+          "start": 10.8,
+          "end": 14.162721,
+          "text": "Haathon se",
+          "words": [
+            {
+              "text": "Haathon",
+              "on": 10.95
+            },
+            {
+              "text": "se",
+              "on": 11.15
+            }
+          ]
+        }
+      ],
+      "typography": {
+        "font": "fonts/times.ttf",
+        "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+        "body_size": 40,
+        "title_size": 36,
+        "body_center": [
+          540,
+          969
+        ],
+        "heart_center": [
+          540,
+          922.5
+        ],
+        "reveal": "Fixed full-phrase box; words fade in over.12s after observed reference visual onsets. No future words early; no recentering.",
+        "ending": "Hold Haathon se through full audio, matching reference; no inherited lyric-return loop."
+      },
+      "intro": {
+        "title": "One last qawwali before bed",
+        "first_frame": "Full title visible from framezero; avoid reference initialblankframe while retaining approvedblackintro.",
+        "flashes": [
+          [
+            0.32,
+            0.92
+          ],
+          [
+            2.43,
+            2.98
+          ]
+        ],
+        "style": "Restrained procedural warm film-burn passes, within central square only; no reference pixels used."
+      },
+      "protected": {
+        "grade": "moody_cinema unchanged, applied to footage panel only",
+        "watermark": "Existingfixed@scenebysahil unchanged",
+        "push": 0.07,
+        "export": "Sole1080x1920/30fps/direct9Mbps2passUPLOAD",
+        "audio": "FullAAC/M4A bytes retained in song.m4a; byte-identical song.mp3 alias satisfies existingpipeline filename contract, no re-encoding."
+      }
+    },
+    "composition_sha256": "eca0922f8669de4f8dc20919acda6ec6bd8fbae5140e4eb3a213f1796d9186c7",
+    "adapter_sha256": "4a721d03dc22ef7229d5f937093944fb6bc82c8b917412754f6f581fe3125e16",
+    "authorization_sha256": "92f3fa2e091cfae9be4661507234111f36d7a53925b6125ad4dfdd0aa02f4b35"
+  },
+  "render_inputs_id": "a2155e8769cd7caaea15dd372978c5268c219cca007f9c10a6e57d5cbee8eadc"
+}

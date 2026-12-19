@@ -1,0 +1,37 @@
+{
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "date": "2026-12-13",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MuhZubani_MohabbatKyaHai",
+  "drive": "H:\\My Drive\\Footage Reels\\MuhZubani_MohabbatKyaHai",
+  "files": [
+    {
+      "file": "MuhZubani_MohabbatKyaHai_UPLOAD.mp4",
+      "bytes": 28516789,
+      "sha256": "4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733"
+    },
+    {
+      "file": "MuhZubani_cover1_rain.jpg",
+      "bytes": 320411,
+      "sha256": "51c5368aefbbc438d7790cda7d1ef02ec1c8e093c9f5e266942efcca45a24af4"
+    },
+    {
+      "file": "MuhZubani_cover2_nightroad.jpg",
+      "bytes": 162401,
+      "sha256": "d89197ae7d661b3286b8c08235749e8cf8f98f38a659f4e623da8d91ddc2678e"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1222,
+      "sha256": "6c50503948972019bcee5a9a23df594fb821f1a5360d9e564210a3d34b0065ec"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1262,
+      "sha256": "e2000483e528adb6b9f8c17d4cc4f883e5ce85346cfadb86f7240cca7ce23cf2"
+    }
+  ],
+  "robocopy_exit_code": 1,
+  "cloud_upload_confirmed": false,
+  "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+  "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+}

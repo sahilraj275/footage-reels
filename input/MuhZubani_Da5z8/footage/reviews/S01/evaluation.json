@@ -1,0 +1,233 @@
+{
+  "candidate_id": "md5:8c6d234d3471bddb133eb30c5b3120e8",
+  "source_id": "md5:8c6d234d3471bddb133eb30c5b3120e8",
+  "shot_id": "S01",
+  "shot_fingerprint": "20ebf56b88e361720fdc5492f708dd5a4c424bc5cd70c00db6e9b70fb40db5d1",
+  "candidate": {
+    "candidate_id": "md5:8c6d234d3471bddb133eb30c5b3120e8",
+    "source_id": "md5:8c6d234d3471bddb133eb30c5b3120e8",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_01.mp4",
+    "md5": "8c6d234d3471bddb133eb30c5b3120e8",
+    "width": 720,
+    "height": 1280,
+    "duration": 18.9,
+    "tags": "Pinterest; rain; street; flowers; trees; night",
+    "description": "Rainy street beneath green and pink flowering trees",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Rainy street beneath green and pink flowering trees",
+    "sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "flowers",
+      "night",
+      "rain",
+      "street",
+      "trees"
+    ],
+    "personal_context": [
+      "street"
+    ],
+    "retrieval_priority": 22.667,
+    "visual_score": null
+  },
+  "score": 89,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_01.mp4",
+    "clip_sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+    "shot_id": "S01",
+    "shot_fingerprint": "20ebf56b88e361720fdc5492f708dd5a4c424bc5cd70c00db6e9b70fb40db5d1",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 18.866667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 8.95,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\00_context.jpg",
+        "sha256": "26d87f25c958c8214de6b93092059cc165834484267e9cec3cea5bef01108199",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\00_crop.jpg",
+        "sha256": "26d87f25c958c8214de6b93092059cc165834484267e9cec3cea5bef01108199",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\01_context.jpg",
+        "sha256": "1fbf8f30d3fa4a14e1a0022f7f9247235fed08deb527814e103f485f86b57511",
+        "time": 2.255
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\01_crop.jpg",
+        "sha256": "1fbf8f30d3fa4a14e1a0022f7f9247235fed08deb527814e103f485f86b57511",
+        "time": 2.255
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\02_context.jpg",
+        "sha256": "d9f5f2e67739e96feeea1b49488ab377715ca298a489492a5dc8ca494aed3759",
+        "time": 4.47
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\02_crop.jpg",
+        "sha256": "d9f5f2e67739e96feeea1b49488ab377715ca298a489492a5dc8ca494aed3759",
+        "time": 4.47
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\03_context.jpg",
+        "sha256": "e511d7ec14f6e61311bf95483a46862932afc2f7c7905ab6dcee21ddba01ea46",
+        "time": 6.685
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\03_crop.jpg",
+        "sha256": "e511d7ec14f6e61311bf95483a46862932afc2f7c7905ab6dcee21ddba01ea46",
+        "time": 6.685
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\04_context.jpg",
+        "sha256": "6d588de1bc67f5703a6e91e1e1a570491dc8457915c60f3b43621a9ef74dec43",
+        "time": 8.9
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\04_crop.jpg",
+        "sha256": "6d588de1bc67f5703a6e91e1e1a570491dc8457915c60f3b43621a9ef74dec43",
+        "time": 8.9
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\motion.jpg",
+      "sha256": "96daa0764535171096f107c39d23b75f4689569852fda4b8f940ee8c6880f4de",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\footage\\reviews\\S01\\frames.jpg",
+      "sha256": "0f8b380bd54ce610d7b1f97a3ed8a6dd19e9730a4d84649849002bc40a67de0f"
+    },
+    "statistics": {
+      "luminance": 0.1769,
+      "temperature": 0.0853,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0786,
+      "lyric_edge_density": 0.0541,
+      "sampled_motion_difference": 0.0329
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "ba932166542a2e10324efd0cdda3632f925c524157a479f610dd3d305dde06e8"
+  },
+  "review": {
+    "evidence_id": "ba932166542a2e10324efd0cdda3632f925c524157a479f610dd3d305dde06e8",
+    "clip_sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+    "shot_fingerprint": "20ebf56b88e361720fdc5492f708dd5a4c424bc5cd70c00db6e9b70fb40db5d1",
+    "reviewer": "Codex actual5context+5crop+18orderedmotion per source and36composedphoneframes for four-shot revision",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 7
+    },
+    "observations": {
+      "authenticity": "Rain streaks change independently around stable branches, flowers and pavement; cars move continuously with plausible headlight and wet-road reflections. No object discontinuity in sampled interval; provenance unknown.",
+      "reference_similarity": "Everyday street seen by a person standing beneath leafy flowering trees, imperfect real low-light exposure and practical lamp.",
+      "emotional_relevance": "Rain and warm light frame the opening promise of devotion with restrained longing.",
+      "composition": "Full portrait retains flowering canopy, road and open dark sky. Text at.37 occupies the sky away from the upper-left lamp and lower vehicle reflections; fixed watermark retained.",
+      "framing_motion": "Changing rain and genuine camera drift, with moving cars later in the interval. Native720softness explicitly approved; no added shake or speed change."
+    },
+    "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\source_authorization.json",
+    "sha256": "75946eff75a189fdeb04bb8b8d6d0aeec4c22279c2bc97fc925521e627cdf159",
+    "scope": "Native720resolution; exact4Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "build the final video and sync it"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "status": "PASSED",
+  "renderer_sha256": "42a4be78336fa0f2ebc5dcf1697dec18d8313d475f99ba417c05f47c2888b8b8",
+  "handwritten_words_checked": 15,
+  "checks": [
+    {
+      "phrase": "ke",
+      "word_onset": 2.04,
+      "first_visible_frame": 62,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kya hai",
+      "word_onset": 2.72,
+      "first_visible_frame": 82,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kya hai",
+      "word_onset": 3.06,
+      "first_visible_frame": 92,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke",
+      "word_onset": 7.02,
+      "first_visible_frame": 211,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kya hai",
+      "word_onset": 7.82,
+      "first_visible_frame": 235,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kya hai",
+      "word_onset": 8.08,
+      "first_visible_frame": 243,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke",
+      "word_onset": 11.4,
+      "first_visible_frame": 342,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke ho",
+      "word_onset": 12.36,
+      "first_visible_frame": 371,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke ho",
+      "word_onset": 12.5,
+      "first_visible_frame": 375,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke",
+      "word_onset": 16.76,
+      "first_visible_frame": 503,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke ho",
+      "word_onset": 17.72,
+      "first_visible_frame": 532,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke ho",
+      "word_onset": 17.88,
+      "first_visible_frame": 537,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "ke",
+      "word_onset": 20.64,
+      "first_visible_frame": 620,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kya hai",
+      "word_onset": 21.34,
+      "first_visible_frame": 641,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kya hai",
+      "word_onset": 21.58,
+      "first_visible_frame": 648,
+      "future_word_zero_before_onset": true
+    }
+  ],
+  "frame_zero_identical_after_loop_and_restart": true,
+  "scope": "Masks/onsets/pass reset; actual audible alignment follows dualASR plus vocal-band analysis and requires encoded visual review."
+}

@@ -1,0 +1,238 @@
+{
+  "candidate_id": "md5:f1c825cc85e4bd3a2c18b00539212f5d",
+  "source_id": "md5:f1c825cc85e4bd3a2c18b00539212f5d",
+  "shot_id": "S07",
+  "shot_fingerprint": "bf2c2517eace6e7f427b3e2c774f2045a1c82a5c973d9e1512ae3fea17974e14",
+  "candidate": {
+    "candidate_id": "md5:f1c825cc85e4bd3a2c18b00539212f5d",
+    "source_id": "md5:f1c825cc85e4bd3a2c18b00539212f5d",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_07.mp4",
+    "md5": "f1c825cc85e4bd3a2c18b00539212f5d",
+    "width": 720,
+    "height": 1280,
+    "duration": 8.4,
+    "tags": "Pinterest; moon; birds; rooftops; street lights; clouds; dusk; phone feel",
+    "description": "Moon above rooftops and street lights",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Moon above rooftops and street lights",
+    "sha256": "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED",
+    "approved_library": true,
+    "quality_score": null,
+    "prior_quality_score": 88,
+    "visual_verification_status": "unverified_for_current_shot",
+    "acceptance_reason": null,
+    "published_use_count": 0
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "clouds",
+      "moon",
+      "rooftops",
+      "street"
+    ],
+    "personal_context": [
+      "street"
+    ],
+    "retrieval_priority": 18.667,
+    "visual_score": null
+  },
+  "score": 88,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_07.mp4",
+    "clip_sha256": "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8",
+    "shot_id": "S07",
+    "shot_fingerprint": "bf2c2517eace6e7f427b3e2c774f2045a1c82a5c973d9e1512ae3fea17974e14",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 8.366667,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.2,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 3.08,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\00_context.jpg",
+        "sha256": "b46f66b2ccb92a0474c067ccc82053196823a39e6917ff14316c34806cd3cc26",
+        "time": 0.24
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\00_crop.jpg",
+        "sha256": "b46f66b2ccb92a0474c067ccc82053196823a39e6917ff14316c34806cd3cc26",
+        "time": 0.24
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\01_context.jpg",
+        "sha256": "300b724cd6022993ad26acecc72e82534a2e2ebe6268653124569e170d6ec8f2",
+        "time": 0.9875
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\01_crop.jpg",
+        "sha256": "300b724cd6022993ad26acecc72e82534a2e2ebe6268653124569e170d6ec8f2",
+        "time": 0.9875
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\02_context.jpg",
+        "sha256": "45feb28d0a914cc5bb896cd63c801d477b0fc6e2419583c5a67542a33608cc52",
+        "time": 1.735
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\02_crop.jpg",
+        "sha256": "45feb28d0a914cc5bb896cd63c801d477b0fc6e2419583c5a67542a33608cc52",
+        "time": 1.735
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\03_context.jpg",
+        "sha256": "18810b5a8110af1fce2dd7f5355ac2076033100f782d98191f59c09d45518e91",
+        "time": 2.4825
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\03_crop.jpg",
+        "sha256": "18810b5a8110af1fce2dd7f5355ac2076033100f782d98191f59c09d45518e91",
+        "time": 2.4825
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\04_context.jpg",
+        "sha256": "b06a94d5158b924e7f1f7dfe2d997691ffce6cda1ea0d32779237c6c4564cc8e",
+        "time": 3.23
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\04_crop.jpg",
+        "sha256": "b06a94d5158b924e7f1f7dfe2d997691ffce6cda1ea0d32779237c6c4564cc8e",
+        "time": 3.23
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\motion.jpg",
+      "sha256": "9fc2048dbbebe9b33ee0ed03a0969fac801d6acc234092ec78d8a3034f319f27",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\footage\\reviews\\S07\\frames.jpg",
+      "sha256": "ad60ca6c8d3e27f9925dfee9062977eb555799f22947b9eaa27b2ee5880c079f"
+    },
+    "statistics": {
+      "luminance": 0.2868,
+      "temperature": -0.1514,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0523,
+      "lyric_edge_density": 0.0078,
+      "sampled_motion_difference": 0.011
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "ba8902f3dd027f599c9fe2797131d2ec9806636ab9c7b556b9cba5bddd44239c"
+  },
+  "review": {
+    "evidence_id": "ba8902f3dd027f599c9fe2797131d2ec9806636ab9c7b556b9cba5bddd44239c",
+    "clip_sha256": "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8",
+    "shot_fingerprint": "bf2c2517eace6e7f427b3e2c774f2045a1c82a5c973d9e1512ae3fea17974e14",
+    "reviewer": "Codex vision review of all5context+5crop frames,18ordered motion samples and composed phone stills",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 6
+    },
+    "observations": {
+      "authenticity": "Flock traverses roofline and warm streetlamp; clouds, rooftop and moon keep consistent geometry.",
+      "reference_similarity": "Ordinary roof and public street light provide grounded everyday context.",
+      "emotional_relevance": "Brief instrumental breath returns to birds and moon, connecting opening to ending.",
+      "composition": "Upper-middle sky carries held lyric clear of moon and streetlamp in checked phone preview.",
+      "framing_motion": "Gently shifting viewpoint and flock movement; native720limits detail."
+    },
+    "notes": "Actual sparse-frame visual review, not full playback or proof of origin. Pin, creator, country, licence and capture device remain UNVERIFIED. Explicit user library selection;720project-local upscale scope only."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\source_authorization.json",
+    "sha256": "1964e78b99594ae2e9563fe0933b88012693c9aaa97c85bac2ab4cee9cf7bb6e",
+    "scope": "Native720resolution; exact8librarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Use6–8suitable libraryshots and makefinal; inherited localPinterest upscale workflow."
+  }
+}

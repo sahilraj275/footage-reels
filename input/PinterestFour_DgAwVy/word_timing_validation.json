@@ -1,0 +1,75 @@
+{
+  "status": "PASSED",
+  "renderer_sha256": "d6804c266db28ce08c6cd3742baff5c6c263d400fbad1f64ae9d799a6b7d748f",
+  "handwritten_words_checked": 11,
+  "checks": [
+    {
+      "phrase": "kar deti hain",
+      "word_onset": 3.22,
+      "first_visible_frame": 97,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar deti hain",
+      "word_onset": 3.44,
+      "first_visible_frame": 104,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar deti hain",
+      "word_onset": 3.88,
+      "first_visible_frame": 117,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar deti hain",
+      "word_onset": 8.62,
+      "first_visible_frame": 259,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar deti hain",
+      "word_onset": 8.8,
+      "first_visible_frame": 264,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar deti hain",
+      "word_onset": 9.4,
+      "first_visible_frame": 282,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "jata hai",
+      "word_onset": 12.52,
+      "first_visible_frame": 376,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "jata hai",
+      "word_onset": 12.96,
+      "first_visible_frame": 389,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar deti hain",
+      "word_onset": 14.86,
+      "first_visible_frame": 446,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar deti hain",
+      "word_onset": 14.98,
+      "first_visible_frame": 450,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar deti hain",
+      "word_onset": 15.36,
+      "first_visible_frame": 461,
+      "future_word_zero_before_onset": true
+    }
+  ],
+  "frame_zero_identical_after_loop_and_restart": true,
+  "scope": "Masks/onsets/pass reset; actual audible alignment follows dualASR plus vocal-band analysis and requires encoded visual review."
+}

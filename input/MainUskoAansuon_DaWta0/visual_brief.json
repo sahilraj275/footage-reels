@@ -1,0 +1,40 @@
+{
+  "title": "Main Usko Aansuon Se",
+  "duration": 11.263084,
+  "previous_reel": "WoBhiApne_Reference_20261212",
+  "analysis": {
+    "meaning": "The speaker writes a person in tears so nobody can read them after him.",
+    "lyrical_context": "Dual Hindi/Urdu ASR cross-checked against Rekhta Waseem Barelvi couplet, Mera Kiya p165. Recording reciter/version unknown; no direct-listening claim.",
+    "emotional_progression": "One uninterrupted rain view supports a private confession and its lingering ending.",
+    "musical_intensity": "Short spoken-poetry recording with pauses; all original audio retained.",
+    "nostalgia": "Everyday tree, overhead wires and warm practical light in night rain.",
+    "romantic_melancholic_atmosphere": "Restrained grief and remembrance.",
+    "story": "A memory dissolves quietly into rain."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 11.263084,
+      "lyrics": "Main usko aansuon se likh raha hoon / Ke mere baad koi padh na paaye",
+      "emotional_intent": "Intimate tearful remembrance",
+      "scene": "Rain falling beside a warmly lit tree at night",
+      "lighting": "Single warm practical light against blue night sky",
+      "palette": "Deep blue sky and warm green leaves",
+      "perspective": "Ordinary human-height upward street or balcony view, wires below; country/device unknown",
+      "movement": "Rain visibly changes fromframe0; gentle leaf movement and minor handheld drift",
+      "lyric_region": [
+        0.07,
+        0.48,
+        0.82,
+        0.61
+      ],
+      "search_queries": [
+        "rain warm tree night",
+        "rain street lamp wires",
+        "night rain balcony"
+      ],
+      "source_preference": "library"
+    }
+  ]
+}

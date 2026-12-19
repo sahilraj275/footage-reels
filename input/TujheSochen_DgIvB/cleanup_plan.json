@@ -1,0 +1,21 @@
+{
+  "authorization": "Standing2026-12-10scoped cleanup after final delivery and archive verification",
+  "method": "RecycleBin only; unmatched/unselected Downloads retained",
+  "files": [
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\DgIvBUWz6xk.mp3",
+      "sha256": "2399967f04e897cfc39941d4b11edca69f924d107b625baa44695071c30250bb",
+      "archive": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\song.mp3"
+    },
+    {
+      "path": "C:\\footage-reels\\output\\TujheSochen_DgIvB\\upload_2pass-0.log",
+      "sha256": "4f9d19c186b2646dbaf7cbd8fdc8977ac23be78485d76c864882e26d36220ad4",
+      "archive": null
+    },
+    {
+      "path": "C:\\footage-reels\\output\\TujheSochen_DgIvB\\upload_2pass-0.log.mbtree",
+      "sha256": "a46f9e09fe8ddc6529f5b282594291c500ad84f93abe994d61b0360abd5ad4c0",
+      "archive": null
+    }
+  ]
+}

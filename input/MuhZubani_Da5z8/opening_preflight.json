@@ -1,0 +1,17 @@
+{
+  "renderer_sha256": "42a4be78336fa0f2ebc5dcf1697dec18d8313d475f99ba417c05f47c2888b8b8",
+  "values": {
+    "brightness": 56.110976434702934,
+    "contrast": 34.48016033766852,
+    "colourfulness": 29.05787182069714,
+    "first_second_motion_percent": 5.929301697530864
+  },
+  "checks": {
+    "brightness": true,
+    "contrast": true,
+    "colourfulness": true,
+    "motion": true
+  },
+  "status": "PASS",
+  "limitation": "Actualcomposedunencodedframes, finalencodedhookstillrequired; no thresholds changed."
+}

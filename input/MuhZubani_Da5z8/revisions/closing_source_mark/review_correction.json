@@ -1,0 +1,8 @@
+{
+  "source_sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+  "failed_check": "no_embedded_text_logos",
+  "status": "REJECTED_PENDING_USER_CHOICE",
+  "original_review_preserved": "original_source_review.json",
+  "video_source_bytes_preserved": true,
+  "no_delivery": true
+}

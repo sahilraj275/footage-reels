@@ -1,0 +1,236 @@
+{
+  "candidate_id": "md5:141948ce92966e6bb3116544634ad0ff",
+  "source_id": "md5:141948ce92966e6bb3116544634ad0ff",
+  "shot_id": "S01",
+  "shot_fingerprint": "f4c1118e0a25e7d66ccded3a4730031ec20b5a5ef95dff719d41aae0373fe8dc",
+  "candidate": {
+    "candidate_id": "md5:141948ce92966e6bb3116544634ad0ff",
+    "source_id": "md5:141948ce92966e6bb3116544634ad0ff",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_01.mp4",
+    "md5": "141948ce92966e6bb3116544634ad0ff",
+    "width": 720,
+    "height": 1280,
+    "duration": 6.0,
+    "tags": "Pinterest; birds; clouds; sunset; hills; open sky; peaceful",
+    "description": "Birds over gold clouds and a hillside",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [
+      "NewGhazal_DgxdL"
+    ],
+    "catalog_status": "candidate",
+    "legacy_search": "Birds over gold clouds and a hillside",
+    "sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED",
+    "approved_library": true,
+    "quality_score": null,
+    "prior_quality_score": 88,
+    "visual_verification_status": "unverified_for_current_shot",
+    "acceptance_reason": null,
+    "published_use_count": 1
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "birds",
+      "sunset"
+    ],
+    "personal_context": [],
+    "retrieval_priority": 5.667,
+    "visual_score": null
+  },
+  "score": 90,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_01.mp4",
+    "clip_sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+    "shot_id": "S01",
+    "shot_fingerprint": "f4c1118e0a25e7d66ccded3a4730031ec20b5a5ef95dff719d41aae0373fe8dc",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 6.033333,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 2.8,
+    "speed": 1.0,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 2.85,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\00_context.jpg",
+        "sha256": "cdd5d5688920a232a7a9a656823bf77bf7683d3c7dca7bbee5b3c0646a61d96b",
+        "time": 2.84
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\00_crop.jpg",
+        "sha256": "cdd5d5688920a232a7a9a656823bf77bf7683d3c7dca7bbee5b3c0646a61d96b",
+        "time": 2.84
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\01_context.jpg",
+        "sha256": "ac62b42ae61dd13df3b7c51adcdfcf930df5aa5ba66d33f1fb096fa9fd777257",
+        "time": 3.53
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\01_crop.jpg",
+        "sha256": "ac62b42ae61dd13df3b7c51adcdfcf930df5aa5ba66d33f1fb096fa9fd777257",
+        "time": 3.53
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\02_context.jpg",
+        "sha256": "cf05841d9aabe8cef5eb1d760cee8330ac96c3b8f84aa47da01beda4328121bc",
+        "time": 4.22
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\02_crop.jpg",
+        "sha256": "cf05841d9aabe8cef5eb1d760cee8330ac96c3b8f84aa47da01beda4328121bc",
+        "time": 4.22
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\03_context.jpg",
+        "sha256": "6c21a8268501ffe38ab4e5f8452911f397bcca172cc1654312ed4e6c0295946e",
+        "time": 4.91
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\03_crop.jpg",
+        "sha256": "6c21a8268501ffe38ab4e5f8452911f397bcca172cc1654312ed4e6c0295946e",
+        "time": 4.91
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\04_context.jpg",
+        "sha256": "668c3c28e65ba45578697615d875d695accf48daa20dcf9a6fdef07a7d955596",
+        "time": 5.6
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\04_crop.jpg",
+        "sha256": "668c3c28e65ba45578697615d875d695accf48daa20dcf9a6fdef07a7d955596",
+        "time": 5.6
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\motion.jpg",
+      "sha256": "b9ca5494743380c022511b0012843db2fd238c682ab52e1c9e72dbf582e52bc5",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\footage\\reviews\\S01\\frames.jpg",
+      "sha256": "b5da26c5ac79bc2fdd167f581dea36705b61274ed39b14a79071adf77bcfdd8a"
+    },
+    "statistics": {
+      "luminance": 0.4627,
+      "temperature": 0.0025,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.0424,
+      "lyric_edge_density": 0.034,
+      "sampled_motion_difference": 0.0159
+    },
+    "warnings": [],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "765e8f9c99c60c2965ffb3e2a9a8f1c23dff350cdcd34a9926d84b06b47a350d"
+  },
+  "review": {
+    "evidence_id": "765e8f9c99c60c2965ffb3e2a9a8f1c23dff350cdcd34a9926d84b06b47a350d",
+    "clip_sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+    "shot_fingerprint": "f4c1118e0a25e7d66ccded3a4730031ec20b5a5ef95dff719d41aae0373fe8dc",
+    "reviewer": "Codex actual5context+5crop+18ordered motion and composed word-onset phone review",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 14,
+      "framing_motion": 7
+    },
+    "observations": {
+      "authenticity": "Flock wing positions change coherently, textured cloud edges and hill silhouettes move with a natural downward camera tilt.",
+      "reference_similarity": "Everyday upward sky view gradually includes a hillside, with restrained framing imperfections.",
+      "emotional_relevance": "Moving flock against fading gold light opens the contrast between rejection and affection.",
+      "composition": "Dark caps and white context words sit in open blue sky above flock and bright lower cloud edge; exact onset phone stills inspected.",
+      "framing_motion": "Natural camera tilt and wingbeats across three bursts; native720 detail and previous nonconsecutive use recorded."
+    },
+    "notes": "Actual sparse-frame review, not continuous playback or provenance proof. Current user explicitly authorizes four Pinterest clips/upscale. Pin/creator/country/licence/device remain unknown. No previous-reel source reuse; rejected uncertain window-moon source preserved separately."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\source_authorization.json",
+    "sha256": "bcf005ca6fa982bae743fe0d326756ebf16bdfe74d1644e691c9f3e6b10ecfaf",
+    "scope": "Native720resolution; exact4Pinterestlibrarysourcesandfrozen shots; no other quality gate changed",
+    "user_answer": "Use four Pinterest clips and upscale"
+  }
+}

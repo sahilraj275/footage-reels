@@ -1,0 +1,29 @@
+{
+  "status": "ALL_FOUR_MD5_SHA256_VERIFIED",
+  "files": [
+    {
+      "shot_id": "S01",
+      "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_141948ce92966e6bb3116544634ad0ff_516a31a633.mp4",
+      "sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+      "md5": "141948ce92966e6bb3116544634ad0ff"
+    },
+    {
+      "shot_id": "S02",
+      "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_31337b1ed3587c3bdc0530fe6f194a2b_42623bf595.mp4",
+      "sha256": "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211",
+      "md5": "31337b1ed3587c3bdc0530fe6f194a2b"
+    },
+    {
+      "shot_id": "S03",
+      "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_a2dae3538211004f448a4af71b52e02d_4e6c8e0d72.mp4",
+      "sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+      "md5": "a2dae3538211004f448a4af71b52e02d"
+    },
+    {
+      "shot_id": "S04",
+      "library_path": "C:\\footage-reels\\library\\approved\\rooftops\\md5_e83eb7af4a5412588717ddc6f7ef7b28_66cee14200.mp4",
+      "sha256": "66cee142001baba3ab3ed1477f44d395f2a278a62cfe91b423fd1f4577aa632d",
+      "md5": "e83eb7af4a5412588717ddc6f7ef7b28"
+    }
+  ]
+}

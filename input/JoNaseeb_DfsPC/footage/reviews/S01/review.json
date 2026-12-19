@@ -1,0 +1,51 @@
+{
+  "evidence_id": "1e2898f758c7e6dfe1e164ba6f08cbaf23dba8a797f6f026b34aa92124632936",
+  "clip_sha256": "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96",
+  "shot_fingerprint": "4c526c630878a31319514f478abc1cf659dbede1a4afd74ce6d27f9e50a1c4e0",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and45composedphoneframes plus nativeintervaledgeaudits",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Flames and occasional embers change around stable wood and ground; distant city lights remain coherent through camera breathing. Natural hot cores are small within a real outdoor setting; no artificial object changes observed.",
+    "reference_similarity": "Personal ground-level view of a small fire with an ordinary distant city, rather than an isolated studio fire product.",
+    "emotional_relevance": "Flickering warmth under an empty night evokes the shared conversations and routines that have ended.",
+    "composition": "Full portrait preserves ground, wood and city context. Main lyric band at.45 remains in dark space above the flames and below city lights. Native fullframe/top/bottom audits at interval start/middle/end found no embedded source mark. Fixed page watermark stays prescribed.",
+    "framing_motion": "Immediate independent flame/ember movement and subtle genuine camera breathing; no added shake or timecompression. Exactnative720upscale approved. Actualcomposed31frame opening passes unchanged thresholds."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. User Yes build with these three shots explicitly approves shown exactthree720sources/upscale. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

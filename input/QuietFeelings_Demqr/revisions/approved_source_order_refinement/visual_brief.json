@@ -1,0 +1,88 @@
+{
+  "title": "Suna Hai Log Use",
+  "duration": 15.256916,
+  "previous_reel": "JoNaseeb_DfsPC",
+  "analysis": {
+    "meaning": "Romantic curiosity and admiration for the beloved, visiting their city and hoping to speak.",
+    "lyrical_context": "Dual Hindi/Urdu ASR supports four spoken lines; published wording and poet Ahmad Faraz crosschecked Rekhta. Recording identity unknown; no direct listening claim.",
+    "emotional_progression": "Admiration, imagined visit, then flowers and hopeful conversation.",
+    "musical_intensity": "Spoken recitation over quiet accompaniment; all source audio retained. Timing from dual ASR plus vocal evidence, not direct listening.",
+    "nostalgia": "Private rain observation and an inhabited courtyard at night.",
+    "romantic_melancholic_atmosphere": "Tender romantic longing, gently hopeful.",
+    "story": "Rain, a softly lit courtyard, then flowers against night sky."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 3.98,
+      "lyrics": "Suna hai log use aankh bhar ke dekhte hain",
+      "emotional_intent": "Immediate genuine rain movement against dark lyric space; strongest motion opening among eight candidates",
+      "scene": "Illuminated night rain beside green leaves",
+      "lighting": "A practical light catches falling rain and green leaves",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Continuous natural rain and subtle drift",
+      "lyric_region": [
+        0.12,
+        0.35,
+        0.85,
+        0.49
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "small bonfire city night",
+        "fire ground distant lights",
+        "bonfire embers night"
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 3.98,
+      "end": 7.94,
+      "lyrics": "So us ke shehar mein kuch din thehar ke dekhte hain",
+      "emotional_intent": "An inhabited, softly glowing courtyard for visiting the beloved city; retain bicycle and vines in full portrait view",
+      "scene": "Warm flowering vines and a bicycle in an everyday courtyard",
+      "lighting": "Warm string lights over flowering vines beside a bicycle",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Gentle camera breathing with natural exposure variation",
+      "lyric_region": [
+        0.1,
+        0.22,
+        0.85,
+        0.38
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "rain balcony roof trees",
+        "rain practical lamp night",
+        "night rain beneath roof"
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 7.94,
+      "end": 15.256916,
+      "lyrics": "Suna hai bole to baaton se phool jhadte hain / Ye baat hai to chalo baat kar ke dekhte hain",
+      "emotional_intent": "Open blue night sky and gently moving pale flowers for the final spoken couplet; restrained hopeful finish",
+      "scene": "Pale flowers beside a house against the dark night sky",
+      "lighting": "Soft practical light on pale flowers beside house",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Gentle independent leaves and camera breathing",
+      "lyric_region": [
+        0.15,
+        0.3,
+        0.9,
+        0.44
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "dark sky palms trees",
+        "night sky green trees",
+        "palm branches night sky"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "date": "2026-12-17",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\MohabbatSiZamana_DeewanaDil",
+  "files": [
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1986,
+      "sha256": "555537902d3278ba58bb232700cea7ced972ee479dda0de6a128b69796a13aa5"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1595,
+      "sha256": "fd13f1a9c5578cbf54c6c0621b0d1c8d46de7ca47ebf82cf0a603bded9951dcc"
+    },
+    {
+      "file": "MohabbatSiZamana_cover1_ghat_deewana.jpg",
+      "bytes": 249020,
+      "sha256": "7567d7b96a4108ccedc350d94e51e829576a7eb29f5dca6f163b32a2baaeb8ec"
+    },
+    {
+      "file": "MohabbatSiZamana_cover2_flock_bahana.jpg",
+      "bytes": 189388,
+      "sha256": "068bc3edf47c1dc90da38a67aa7c7617936e618ac75227ae24df4e9b33dd5818"
+    },
+    {
+      "file": "MohabbatSiZamana_DeewanaDil_UPLOAD.mp4",
+      "bytes": 20800777,
+      "sha256": "dbf43533c35ce2aacf5105dcee341a35da03a661b317c9312097f21a8d415895"
+    }
+  ],
+  "cloud_upload_confirmed": false,
+  "drive": "H:\\My Drive\\Footage Reels\\MohabbatSiZamana_DeewanaDil",
+  "robocopy_exit_code": 1,
+  "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed."
+}

@@ -1,0 +1,12 @@
+{
+  "version": "1.0.2",
+  "renderer_sha256": "a7ba9d53874d5a5c58117f2565454342d8641a01f0be01948356d4f22ce531c8",
+  "typography_sha256": "d2a62fee1e276f0f8324725a1035639fbedde182d40a2784b8eec1b08272ba05",
+  "composition_sha256": "79385ee845779ff78f16b06632d9f93abccb32eaea491c1e8945cb7f2b19ed4b",
+  "source_authorization_sha256": "93b578e8e5e912fdc10802c4ea4a9e6f306a106832d2b8c09846aa964094ddb5",
+  "configuration_snapshot_id": "d065ffef30786ced00abc75e940753021b9c90621e3541a3b6856227cdd510dd",
+  "layout_revision": "Approved3source composition at.45/.44/.34, allgamma1, sourcein0/1/0, speed1; protectedstyle unchanged.",
+  "opening_preflight_sha256": "796f4fd56c71bedd3caa29621cd5021e00193635be0a7e8f76d445cf5ef7899c",
+  "word_timing_validation_sha256": "45431a46cf71d05b6c6d284c1e08d9360affbf08803184a8bd922a854ab22e43",
+  "native_interval_audit_sha256": "4ac9c1cab98e0b400e11c4cf485ccc1729803c86c6f162b0dfdd737f0511f22d"
+}

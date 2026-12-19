@@ -1,0 +1,515 @@
+{
+  "groups": [
+    [
+      0,
+      0.58,
+      [
+        {
+          "kind": "en",
+          "text": "SUNA",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 0,
+          "end": 0.44
+        },
+        {
+          "kind": "en",
+          "text": "HAI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 0.44,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Suna",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 0.44,
+          "end": null,
+          "context_already_spoken": true
+        }
+      ]
+    ],
+    [
+      0.58,
+      1.42,
+      [
+        {
+          "kind": "en",
+          "text": "LOG",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 0.58,
+          "end": 0.96
+        },
+        {
+          "kind": "en",
+          "text": "USE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 0.96,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Suna hai log",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 0.96,
+          "end": null,
+          "context_already_spoken": true
+        }
+      ]
+    ],
+    [
+      1.42,
+      3.98,
+      [
+        {
+          "kind": "en",
+          "text": "AANKH",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 1.42,
+          "end": 1.96
+        },
+        {
+          "kind": "en",
+          "text": "BHAR",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 1.96,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Aankh",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 1.96,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ke dekhte hain",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 2.36,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ke",
+              "on": 2.36
+            },
+            {
+              "text": "dekhte",
+              "on": 2.56
+            },
+            {
+              "text": "hain",
+              "on": 3.34
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      3.98,
+      5.18,
+      [
+        {
+          "kind": "en",
+          "text": "SO",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 3.98,
+          "end": 4.34
+        },
+        {
+          "kind": "en",
+          "text": "US",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 4.34,
+          "end": 4.42
+        },
+        {
+          "kind": "en",
+          "text": "KE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 4.42,
+          "end": 4.52
+        },
+        {
+          "kind": "en",
+          "text": "SHEHAR",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 4.52,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "So us ke",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 4.52,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "mein",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 5.04,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "mein",
+              "on": 5.04
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      5.18,
+      7.94,
+      [
+        {
+          "kind": "en",
+          "text": "KUCH",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 5.18,
+          "end": 5.5
+        },
+        {
+          "kind": "en",
+          "text": "DIN",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 5.5,
+          "end": 5.76
+        },
+        {
+          "kind": "en",
+          "text": "THEHAR",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 5.76,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Kuch din",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 5.76,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ke dekhte hain",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 6.28,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ke",
+              "on": 6.28
+            },
+            {
+              "text": "dekhte",
+              "on": 6.46
+            },
+            {
+              "text": "hain",
+              "on": 7.02
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      7.94,
+      9.14,
+      [
+        {
+          "kind": "en",
+          "text": "SUNA",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 7.94,
+          "end": 8.4
+        },
+        {
+          "kind": "en",
+          "text": "HAI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 8.4,
+          "end": 8.54
+        },
+        {
+          "kind": "en",
+          "text": "BOLE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 8.54,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Suna hai",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 8.54,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "to",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 9.0,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "to",
+              "on": 9.0
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      9.14,
+      11.64,
+      [
+        {
+          "kind": "en",
+          "text": "BAATON",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 9.14,
+          "end": 9.74
+        },
+        {
+          "kind": "en",
+          "text": "SE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 9.74,
+          "end": 9.88
+        },
+        {
+          "kind": "en",
+          "text": "PHOOL",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 9.88,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Baaton se",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 9.88,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "jhadte hain",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 10.3,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "jhadte",
+              "on": 10.3
+            },
+            {
+              "text": "hain",
+              "on": 10.96
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      11.64,
+      13.1,
+      [
+        {
+          "kind": "en",
+          "text": "YE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 11.64,
+          "end": 11.88
+        },
+        {
+          "kind": "en",
+          "text": "BAAT",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 11.88,
+          "end": 12.28
+        },
+        {
+          "kind": "en",
+          "text": "HAI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 12.28,
+          "end": 12.48
+        },
+        {
+          "kind": "en",
+          "text": "TO",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 12.48,
+          "end": 12.64
+        },
+        {
+          "kind": "en",
+          "text": "CHALO",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 12.64,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Ye baat hai to",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 12.64,
+          "end": null,
+          "context_already_spoken": true
+        }
+      ]
+    ],
+    [
+      13.1,
+      15.256916,
+      [
+        {
+          "kind": "en",
+          "text": "BAAT",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 13.1,
+          "end": 13.56
+        },
+        {
+          "kind": "en",
+          "text": "KAR",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 13.56,
+          "end": 13.86
+        },
+        {
+          "kind": "en",
+          "text": "KE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 13.86,
+          "end": 14.08
+        },
+        {
+          "kind": "en",
+          "text": "DEKHTE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 14.08,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Baat kar ke",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 14.08,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "hain",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 14.76,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "hain",
+              "on": 14.76
+            }
+          ]
+        }
+      ]
+    ]
+  ],
+  "evidence": [
+    "asr/transcript_hi.json",
+    "asr/transcript_ur.json"
+  ],
+  "limits": "DualASR timing, some plural forms and audienceinterjection uncertain; no direct listening claim. First word visibleframe0; entire audio retained."
+}

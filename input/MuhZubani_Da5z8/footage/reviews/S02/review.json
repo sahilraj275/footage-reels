@@ -1,0 +1,51 @@
+{
+  "evidence_id": "9b413414a7f06108c11ca669c19bae442cae1e3188419aa6f651c5adda9842fd",
+  "clip_sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+  "shot_fingerprint": "f5f9d4fe15524e580ce1d6653f96b6773347af7a33c3da6dc05dc158df067be0",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and36composedphoneframes for four-shot revision",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Stable arch, balustrade, lamp and flower clusters retain coherent depth and geometry across context and motion samples; practical-light falloff, no synthesis signs observed.",
+    "reference_similarity": "Personal upward view toward an ordinary warmly lit archway and flowering branches rather than polished tourism.",
+    "emotional_relevance": "A warm place viewed from outside supports the unreachable intimacy in kisi aur ke ho.",
+    "composition": "Text in upper dark foliage at.29 remains clear of the bright central lamp and flower cluster in composed phone samples; full portrait and fixed watermark retained.",
+    "framing_motion": "Gentle coherent framing drift and branch movement throughout the5.75second interval; no time compression or artificialshake. Native720 approved."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

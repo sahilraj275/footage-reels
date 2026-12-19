@@ -1,0 +1,51 @@
+{
+  "evidence_id": "1b8f1a45fab9c1bd7055d33016a30d6352f8840e24e2565e9eac9621471d9c74",
+  "clip_sha256": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+  "shot_fingerprint": "da3dda1306e9d141ac2f20724dcb4c28ccb1c98993121ee7004d7feef385aa01",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and45composedphoneframes plus nativeintervaledgeaudits",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Irregular palm fronds and leafy branches retain coherent shape and depth through gentle wind and camera drift; practical illumination falls off into a real darksky gap. No synthetic signs in sampledinterval.",
+    "reference_similarity": "Personal upward night view framed by ordinary trees and palms, understated and unpolished.",
+    "emotional_relevance": "Quiet empty sky lets the final changed-fate lines settle after the rain.",
+    "composition": "Lyric band at.34 occupies broad black sky away from palm fronds and lowerleaves. Fullnative context/top/bottom interval audits found no embedded source mark. Closingframe0word return remains readable.",
+    "framing_motion": "Gentle independent leaf changes and small coherent camera movement throughout6.046667sinterval; no fake shake or timecompression. Exact720approved."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. User Yes build with these three shots explicitly approves shown exactthree720sources/upscale. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

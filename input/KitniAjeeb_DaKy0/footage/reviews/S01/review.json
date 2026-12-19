@@ -1,0 +1,51 @@
+{
+  "evidence_id": "765e8f9c99c60c2965ffb3e2a9a8f1c23dff350cdcd34a9926d84b06b47a350d",
+  "clip_sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+  "shot_fingerprint": "f4c1118e0a25e7d66ccded3a4730031ec20b5a5ef95dff719d41aae0373fe8dc",
+  "reviewer": "Codex actual5context+5crop+18ordered motion and composed word-onset phone review",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Flock wing positions change coherently, textured cloud edges and hill silhouettes move with a natural downward camera tilt.",
+    "reference_similarity": "Everyday upward sky view gradually includes a hillside, with restrained framing imperfections.",
+    "emotional_relevance": "Moving flock against fading gold light opens the contrast between rejection and affection.",
+    "composition": "Dark caps and white context words sit in open blue sky above flock and bright lower cloud edge; exact onset phone stills inspected.",
+    "framing_motion": "Natural camera tilt and wingbeats across three bursts; native720 detail and previous nonconsecutive use recorded."
+  },
+  "notes": "Actual sparse-frame review, not continuous playback or provenance proof. Current user explicitly authorizes four Pinterest clips/upscale. Pin/creator/country/licence/device remain unknown. No previous-reel source reuse; rejected uncertain window-moon source preserved separately."
+}

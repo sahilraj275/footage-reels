@@ -1,0 +1,56 @@
+{
+  "project": "MainUskoAansuon_DaWta0",
+  "status": "PREVIOUS_NO_CARD_VERSION_RESTORED_DELIVERED",
+  "source": {
+    "status": "EDITORIALLY_SELECTED_PRODUCTION_REVIEW_PENDING",
+    "shot_count": 1,
+    "title": "Rain falling beside a warmly lit tree at night",
+    "source": "C:\\footage-reels\\library\\pinterest\\clips\\rain_falling_beside_a_warmly_lit_tree_at_night_67acccec47.mp4",
+    "sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+    "md5": "56bdfe2898f0a8b9ef875ea924c112a2",
+    "native_dimensions": [
+      720,
+      1280
+    ],
+    "orientation": "native portrait9:16",
+    "source_duration": 10.01123595505618,
+    "source_in": 0,
+    "source_end": 10.01123595505618,
+    "audio_duration": 11.263,
+    "proposed_speed": 0.8888605127458208,
+    "timing_authorization": "Pending; no upscale or speed authorization inferred.",
+    "user_instruction": "Select the shot that matches this; previously requested one continuous shot.",
+    "reason": "Rain and a single warm light fit the tearful, intimate verse. Visible rain atframe0 provides immediate natural movement; blue sky and warm leaves offer stronger exposure and colour than original nearly black rainclip. Open left sky allows lyric placement away from tree/lamp/wires.",
+    "comparison": [
+      {
+        "sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+        "decision": "Superseded editorial selection",
+        "reason": "Natural rain but almost-black frame provides less visible environmental detail than newer warmtree rain."
+      },
+      {
+        "sha256": "6862fdc149104f7c8a602914a06919c5b91c1a55f96ad3100b8ef7fc3e8ff13c",
+        "decision": "Alternative",
+        "reason": "Quiet dusk and sufficient duration, but mostly leaf silhouettes with weaker immediate motion; rainfall fits tears more closely."
+      }
+    ],
+    "inspection": {
+      "openings": "Actual sixframes each at0/.2/.4/.6/.8/1seconds for3candidates.",
+      "overview": "VideoUnderstanding actual10frames at0through9seconds of selected source; prior3context samples also inspected.",
+      "limits": "Sampled inspection; full production quality/crop/composed-phone/sequence gates remain pending. Recording not directly heard; audio mood inferred from filename and dualASR, exact final wording uncertain."
+    },
+    "country": "UNVERIFIED",
+    "creator": "UNVERIFIED",
+    "licence": "UNVERIFIED"
+  },
+  "authorization": "input\\MainUskoAansuon_DaWta0\\source_authorization.json",
+  "renderer": "engine/render_main_usko_title.py",
+  "render_binding": "input/MainUskoAansuon_DaWta0/footage/render.json",
+  "source_review": "input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\review.json",
+  "sequence": "input\\MainUskoAansuon_DaWta0\\footage\\reports\\sequence.json",
+  "next": "No pending work. User removed blackcard and restored previous title-over-rain version; audio begins immediately. Sync existing title_2s package only. Carddelivery assets recycled, localcardarchive preserved. No rerender/reselection/repeatedcleanup.",
+  "protected": "Fullaudio,existingstyle,uploadonly;one continuousshot",
+  "delivery_manifest": "output/MainUskoAansuon_DaWta0/title_2s/delivery_manifest.json",
+  "video_sha256": "73cf764a90c4c2547c29d181ff8358d41879ff0bfd063b740d6ccba6ec7a7b9e",
+  "completion_receipt": "input/MainUskoAansuon_DaWta0/revisions/title_2s/restored_without_card_sync.json",
+  "active_revision": "revisions/title_2s"
+}

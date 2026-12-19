@@ -1,0 +1,28 @@
+{
+  "version": "1.1.0",
+  "approved": true,
+  "user_answer": "build the final video and sync it",
+  "scope": {
+    "S01": {
+      "sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+      "shot_fingerprint": "20ebf56b88e361720fdc5492f708dd5a4c424bc5cd70c00db6e9b70fb40db5d1",
+      "native_width": 720
+    },
+    "S02": {
+      "sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+      "shot_fingerprint": "f5f9d4fe15524e580ce1d6653f96b6773347af7a33c3da6dc05dc158df067be0",
+      "native_width": 720
+    },
+    "S03": {
+      "sha256": "71f76aab4c6396c33ee843f9552b81e40b66c7f2484ee582c994a9b8d4a3422e",
+      "shot_fingerprint": "56214c6136cce57bde331973ef238a48160d5166e43e58bbb99da95b960e3b61",
+      "native_width": 720
+    },
+    "S04": {
+      "sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+      "shot_fingerprint": "d7a3242dc6bf7772ff815baf985b904282f02720fd48432fde3a5549885cce61",
+      "native_width": 720
+    }
+  },
+  "context": "Explicit final+sync request follows shown four exactsources and native720upscale disclosure. Only these four sources and this project authorized; fullaudio/sourcein0/speed1 preserved. Country/creator/licence unknown."
+}

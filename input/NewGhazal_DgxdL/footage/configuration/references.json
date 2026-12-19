@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "version": "1.0.1",
+  "primary": "real_world_cinematic",
+  "references": [
+    {
+      "id": "real_world_cinematic",
+      "path": "references/real_world_cinematic/reference.mp4",
+      "sha256": "c38e4641b9faeeb52e9fc59153544203ea8240c0d98a78feb25c93389f7f65ae",
+      "legacy_aliases": [
+        "input/VisualReference/reference.mp4"
+      ],
+      "approved_scope": "Primary approved aesthetic benchmark; embedded text, handle and 720p are not source attributes.",
+      "source": "User-provided reference",
+      "production_source": false,
+      "supporting_assets": [
+        {
+          "path": "references/real_world_cinematic/overview.jpg",
+          "sha256": "89c35792c613b6dd49230cf55217743d2ba7df1f272f8c3868a4dc86937e7378",
+          "role": "approved_reference_contact_sheet"
+        }
+      ]
+    },
+    {
+      "id": "aashiq_dil_looking_up",
+      "path": "references/aashiq_dil/reference.mp4",
+      "sha256": "37599ea69a7b1f4968ed475da2b5b416d042f5e617b5772ee3bc2d99043f71f0",
+      "legacy_aliases": [
+        "input/AashiqDil/reference.mp4"
+      ],
+      "approved_scope": "Song-specific approved shot-type/cut reference; do not apply its exact cuts to other songs.",
+      "source": "User-provided reference",
+      "production_source": false
+    },
+    {
+      "id": "relaxed_sunset_phone_20261210",
+      "path": "references/relaxed_phone_20261210/reference.mp4",
+      "sha256": "e5f99e0717f77d99af30ca4e29aa562a8547550fcab9b3190a10cb68563b79c3",
+      "approved_scope": "Supplementary user-approved relaxed shot-type reference: warm sunset clouds, small birds, calm water and everyday silhouettes; no typography, grade, timing or source-media approval.",
+      "source": "User-provided newest Downloads reference, reviewed 2026-12-10",
+      "production_source": false,
+      "supporting_assets": [
+        {
+          "path": "references/relaxed_phone_20261210/overview.jpg",
+          "sha256": "c5f1e279b2011d0c1fcb43b7220c265ee646931f4c05998f21452ae58e0d945f",
+          "role": "sampled_reference_overview"
+        },
+        {
+          "path": "references/relaxed_phone_20261210/motion.jpg",
+          "sha256": "d7b2780376321522149ba18a829e108dbdcb5da64b37ae95e130b093057ddff6",
+          "role": "ordered_motion_samples"
+        },
+        {
+          "path": "references/relaxed_phone_20261210/review.json",
+          "sha256": "beceb7ba87364249c8490fb60cda7b5a008c06f8c008466f52ae7579e19dd58c",
+          "role": "inspection_scope_and_limits"
+        }
+      ]
+    }
+  ],
+  "interpretation": "docs/VISUAL_STYLE.md",
+  "calibration": "reports/footage_intelligence/reference_calibration.json"
+}

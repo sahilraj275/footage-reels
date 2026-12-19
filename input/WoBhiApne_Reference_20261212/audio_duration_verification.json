@@ -1,0 +1,9 @@
+{
+  "reference_container_duration": 14.277415,
+  "actual_audio_duration": 14.162721,
+  "source_pcm_samples_48k": 679811,
+  "staged_pcm_samples_48k": 679811,
+  "pcm_sha256": "408fc8878eddcbde6c62bdcea36772a868816edf31621bdde28f0b06df60f469",
+  "sample_for_sample_identical": true,
+  "interpretation": "Original container audio duration is inflated relative to actual308AAC packets. Stream-copy remux reports actual14.162721s; all679811decoded48k samples match original byteforbyte. No trim, fade, silence padding or audio modification. Source reference video425frames also14.166667s; final425frames matches it."
+}

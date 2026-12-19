@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "unencoded_opening": {
+    "renderer_sha256": "d6804c266db28ce08c6cd3742baff5c6c263d400fbad1f64ae9d799a6b7d748f",
+    "values": {
+      "brightness": 51.384280338541664,
+      "contrast": 31.505027714297658,
+      "colourfulness": 25.911671985517984,
+      "first_second_motion_percent": 5.30980742026749
+    },
+    "checks": {
+      "brightness": true,
+      "contrast": true,
+      "colourfulness": true,
+      "motion": true
+    },
+    "status": "PASS",
+    "limitation": "Actualcomposedunencodedframes, finalencodedhookstillrequired; no thresholds changed."
+  },
+  "user_context": "Routine final-composition exposure fit after approved ungradedsourcepreview; existing per-shotcontrol/housegrade retained and adjustment disclosed duringwork.",
+  "interrupted_pass": "Only nullsinkpass1 interrupted; no finalvideo existed. Incompletepassstats/log/renderer retained under revisions/dim_preflight.",
+  "source_intervals_unchanged": true,
+  "shared_thresholds_unchanged": true
+}

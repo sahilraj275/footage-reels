@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "configuration_snapshot_id": "b85fe1c548cc1f6c97a45b059f7450a29b87cb694e04ec37bb1e46031ff739a4",
+  "configuration_version": "2026-12-11.pinterest-four.1",
+  "plan_fingerprint": "eddc043180dd62db145e6aa5952bd457e590911085d89e64b07c15878cc44172",
+  "renderer": "C:\\footage-reels\\engine\\render_na_khud_four.py",
+  "renderer_sha256": "0cdd94ba8f6ddc606dd02749996c98329c1d55d361965231b0171c702f8670a8",
+  "audio_sha256": "d3449e31faf14a7cc83f6bcf555eaa9a0f3160007155fa76abc32778cad81845",
+  "audio_duration_seconds": 16.139274,
+  "frame_count": 485,
+  "frame": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "count_rule": "ceil(audio_duration_seconds * fps)"
+  },
+  "random_seed": 7,
+  "parameters": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "look": "moody_cinema",
+    "seeds": [
+      7
+    ],
+    "flags": {
+      "-v": [
+        "error",
+        "error",
+        "error",
+        "error"
+      ],
+      "-threads": [
+        "2",
+        "2"
+      ],
+      "-filter_threads": [
+        "1",
+        "1"
+      ],
+      "-map": [
+        "0:v:0",
+        "0:v:0",
+        "1:a:0"
+      ],
+      "-an": [
+        "-sn",
+        "-pass"
+      ],
+      "-sn": [
+        "-dn"
+      ],
+      "-dn": [
+        "-vf"
+      ],
+      "-f": [
+        "rawvideo",
+        "rawvideo",
+        "null"
+      ],
+      "-pix_fmt": [
+        "rgb24",
+        "rgb24",
+        "yuv420p"
+      ],
+      "-show_entries": [
+        "format=duration",
+        "stream=width,height"
+      ],
+      "-of": [
+        "csv=p=0",
+        "csv=p=0"
+      ],
+      "-y": [
+        "-threads"
+      ],
+      "-i": [
+        "-"
+      ],
+      "-": [
+        "-i"
+      ],
+      "-vf": [
+        "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"
+      ],
+      "-c:v": [
+        "libx264"
+      ],
+      "-preset": [
+        "slow"
+      ],
+      "-tune": [
+        "film"
+      ],
+      "-profile:v": [
+        "high"
+      ],
+      "-level": [
+        "4.2"
+      ],
+      "-color_range": [
+        "tv"
+      ],
+      "-colorspace": [
+        "bt709"
+      ],
+      "-color_primaries": [
+        "bt709"
+      ],
+      "-color_trc": [
+        "bt709"
+      ],
+      "-bsf:v": [
+        "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0"
+      ],
+      "-b:v": [
+        "9M"
+      ],
+      "-maxrate": [
+        "12M"
+      ],
+      "-bufsize": [
+        "18M"
+      ],
+      "-g": [
+        "60"
+      ],
+      "-threads:v": [
+        "2"
+      ],
+      "-pass": [
+        "1",
+        "2"
+      ],
+      "-c:a": [
+        "aac"
+      ],
+      "-b:a": [
+        "256k"
+      ],
+      "-ar": [
+        "48000"
+      ],
+      "-movflags": [
+        "+faststart"
+      ],
+      "-select_streams": [
+        "v:0"
+      ]
+    },
+    "saved_effects": {
+      "PUSH": 0.07,
+      "SAT": {},
+      "LOOP_OUT": 0.36,
+      "LOOP_IN": 0.2
+    }
+  },
+  "runtime": {
+    "python": "3.10.7",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.2.6",
+      "Pillow": "11.1.0",
+      "opencv-python": null,
+      "opencv-python-headless": "5.0.0.93",
+      "faster-whisper": "1.2.1"
+    },
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "fonts": {
+      "input/fonts/BebasNeue-Regular.ttf": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "input/fonts/NotoNastaliqUrdu.ttf": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+      "C:\\Windows\\Fonts\\segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+    },
+    "text_browser": {
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "binary_sha256": "a650903e4105d1524e5e71aa19a38879699a803e9393bb60be5a5238c5ed85bd",
+      "installed_version_directories": [
+        "158.0.4370.61"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 3.4,
+      "candidate_id": "md5:193d6b1dbb5986beba1c34a82ba3d4aa",
+      "source_id": "md5:193d6b1dbb5986beba1c34a82ba3d4aa",
+      "source_path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\picks\\library_01.mp4",
+      "source_sha256": "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5",
+      "in_point": 0.1,
+      "source_end": 3.5,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "2d6098d9e4c9e5dbb49aa633a71cfb5ffb035799737f286155bf7a0d98d471d5",
+      "score": 92
+    },
+    {
+      "id": "S02",
+      "start": 3.4,
+      "end": 7.8,
+      "candidate_id": "md5:1524d0d690d1c7619e1fee971b32bd9a",
+      "source_id": "md5:1524d0d690d1c7619e1fee971b32bd9a",
+      "source_path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\picks\\library_02.mp4",
+      "source_sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+      "in_point": 0.1,
+      "source_end": 4.5,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "af70bb9d054dacca17e62fd9a3fe0349abd0ee5f8c48a01e549cc3bf26444dd3",
+      "score": 90
+    },
+    {
+      "id": "S03",
+      "start": 7.8,
+      "end": 13.1,
+      "candidate_id": "user_supplied:b6f35692242c091f8276",
+      "source_id": "user_supplied:b6f35692242c091f8276",
+      "source_path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\picks\\library_03.mp4",
+      "source_sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+      "in_point": 0.1,
+      "source_end": 5.3999999999999995,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "5bad769567827747fa28be1d2f250f1303bb3be8b36b2049e3c4282c2b6f7a26",
+      "score": 89
+    },
+    {
+      "id": "S04",
+      "start": 13.1,
+      "end": 16.139274,
+      "candidate_id": "user_supplied:84fcf4ba0c8a2703b8be",
+      "source_id": "user_supplied:84fcf4ba0c8a2703b8be",
+      "source_path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\picks\\library_04.mp4",
+      "source_sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+      "in_point": 0.1,
+      "source_end": 3.139274,
+      "speed": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "evidence_id": "41ee883f3a78cfaaaa14979e51e664d7247e2b153d95cce50929e772c65061b6",
+      "score": 91
+    }
+  ],
+  "render_inputs_id": "9d7a85855775420e4a3055e4e93e74e5decd0f79aa9802dc6e2fa5710f960157"
+}

@@ -1,0 +1,6 @@
+KitniAjeeb_DaKy0_UPLOAD
+  frame0: brightness 118, contrast 39, colourfulness 36
+  motion: first 1 s 6.8%  |  first 3 s 5.4%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  numbers OK
+  sheet: C:\footage-reels\output\KitniAjeeb_DaKy0\qa_upload\KitniAjeeb_DaKy0_UPLOAD_hook.jpg

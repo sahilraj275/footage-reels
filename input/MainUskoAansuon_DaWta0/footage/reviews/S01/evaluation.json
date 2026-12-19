@@ -1,0 +1,235 @@
+{
+  "candidate_id": "md5:56bdfe2898f0a8b9ef875ea924c112a2",
+  "source_id": "md5:56bdfe2898f0a8b9ef875ea924c112a2",
+  "shot_id": "S01",
+  "shot_fingerprint": "2e6330e093f22b75229afc557ef12d8de00111d68157b12849c2c5846daf58d1",
+  "candidate": {
+    "candidate_id": "md5:56bdfe2898f0a8b9ef875ea924c112a2",
+    "source_id": "md5:56bdfe2898f0a8b9ef875ea924c112a2",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\picks\\library_01.mp4",
+    "md5": "56bdfe2898f0a8b9ef875ea924c112a2",
+    "width": 720,
+    "height": 1280,
+    "duration": 10.0,
+    "tags": "Pinterest; rain; tree; warm light; night; wires",
+    "description": "Rain falling beside a warmly lit tree at night",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Rain falling beside a warmly lit tree at night",
+    "sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "metadata": {
+    "status": "eligible_unverified",
+    "reasons": [],
+    "warnings": [
+      "authenticity_unknown; visual_review_required"
+    ],
+    "crop_width": 720.0,
+    "query_matches": [
+      "night",
+      "rain",
+      "tree",
+      "warm",
+      "wires"
+    ],
+    "personal_context": [
+      "wires"
+    ],
+    "retrieval_priority": 22.667,
+    "visual_score": null
+  },
+  "score": 89,
+  "status": "eligible_for_selection",
+  "reasons": [
+    "visually_reviewed_above_threshold"
+  ],
+  "profile_fingerprint": "c599ea2fa5733f6fca8f59085712088f258359b405e67118a0c4c8dd78614c72",
+  "threshold": 80,
+  "evidence": {
+    "schema_version": 1,
+    "clip_path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\picks\\library_01.mp4",
+    "clip_sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+    "shot_id": "S01",
+    "shot_fingerprint": "2e6330e093f22b75229afc557ef12d8de00111d68157b12849c2c5846daf58d1",
+    "source_info": {
+      "width": 720,
+      "height": 1280,
+      "duration": 10.011236,
+      "codec": "h264",
+      "stream_index": 0
+    },
+    "in_point": 0.0,
+    "speed": 0.885,
+    "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "required_duration": 11.263084,
+    "native_crop_width": 720.0,
+    "frames": [
+      {
+        "id": "00_context",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\00_context.jpg",
+        "sha256": "d86699ee5a5bccc807420b3ca75a608cd873dcb256a3ef81bb754493a3f6c745",
+        "time": 0.04
+      },
+      {
+        "id": "00_crop",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\00_crop.jpg",
+        "sha256": "d86699ee5a5bccc807420b3ca75a608cd873dcb256a3ef81bb754493a3f6c745",
+        "time": 0.04
+      },
+      {
+        "id": "01_context",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\01_context.jpg",
+        "sha256": "74896ab9823a5d9d3f794194fef0eb2b681cca944465480737e0edd86d39d63b",
+        "time": 2.509457
+      },
+      {
+        "id": "01_crop",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\01_crop.jpg",
+        "sha256": "74896ab9823a5d9d3f794194fef0eb2b681cca944465480737e0edd86d39d63b",
+        "time": 2.509457
+      },
+      {
+        "id": "02_context",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\02_context.jpg",
+        "sha256": "c57af30398000ef55212ffa0f33958bf8a6eece71cf9ef48fa59786fe551726f",
+        "time": 4.978915
+      },
+      {
+        "id": "02_crop",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\02_crop.jpg",
+        "sha256": "c57af30398000ef55212ffa0f33958bf8a6eece71cf9ef48fa59786fe551726f",
+        "time": 4.978915
+      },
+      {
+        "id": "03_context",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\03_context.jpg",
+        "sha256": "a105e1bc0180c4454c64ea07bd5dae3c4c607480a09e8f3b19d2c462d5a442e5",
+        "time": 7.448372
+      },
+      {
+        "id": "03_crop",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\03_crop.jpg",
+        "sha256": "a105e1bc0180c4454c64ea07bd5dae3c4c607480a09e8f3b19d2c462d5a442e5",
+        "time": 7.448372
+      },
+      {
+        "id": "04_context",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\04_context.jpg",
+        "sha256": "91df39ac53b5ebffc2a30a75b252d8b94f7d801c073217e394ffff8070dda1fe",
+        "time": 9.917829
+      },
+      {
+        "id": "04_crop",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\04_crop.jpg",
+        "sha256": "91df39ac53b5ebffc2a30a75b252d8b94f7d801c073217e394ffff8070dda1fe",
+        "time": 9.917829
+      }
+    ],
+    "motion_sheet": {
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\motion.jpg",
+      "sha256": "382dd765a02f23db267b44a2fa679a494bec898d02d74abf425dd647e6d0d358",
+      "sampling": "3 bursts x 6 ordered frames; not full video playback"
+    },
+    "frame_sheet": {
+      "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\footage\\reviews\\S01\\frames.jpg",
+      "sha256": "8bff3b01807211735038cbfec256dfb3c2dfa5e632ffe7ab877951c7a4c6caa2"
+    },
+    "statistics": {
+      "luminance": 0.1737,
+      "temperature": -0.0432,
+      "clipped_white_fraction": 0.0,
+      "lyric_region_contrast": 0.1468,
+      "lyric_edge_density": 0.1516,
+      "sampled_motion_difference": 0.0187
+    },
+    "warnings": [
+      "Busy proposed lyric region; inspect readability"
+    ],
+    "status": "unverified",
+    "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+    "evidence_id": "4ca80f193b145dae0c02fda464b77c4a261b271abe29da5cac9762cca6bafa44"
+  },
+  "review": {
+    "evidence_id": "4ca80f193b145dae0c02fda464b77c4a261b271abe29da5cac9762cca6bafa44",
+    "clip_sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+    "shot_fingerprint": "2e6330e093f22b75229afc557ef12d8de00111d68157b12849c2c5846daf58d1",
+    "reviewer": "Codex actual5context+5crop+18orderedmotion and revised19phone-still inspection",
+    "method": "vision_agent_frames",
+    "inspected_frames": [
+      "00_context",
+      "00_crop",
+      "01_context",
+      "01_crop",
+      "02_context",
+      "02_crop",
+      "03_context",
+      "03_crop",
+      "04_context",
+      "04_crop"
+    ],
+    "motion_inspected": true,
+    "confidence": "medium",
+    "authenticity": "real_world",
+    "violations": [],
+    "checks": {
+      "natural_lighting": true,
+      "plausible_objects_scale": true,
+      "no_synthetic_signs": true,
+      "no_space_fantasy": true,
+      "no_drone_timelapse": true,
+      "no_polished_commercial_look": true,
+      "no_embedded_text_logos": true,
+      "gentle_motion": true,
+      "scene_emotion_relevant": true,
+      "crop_preserves_subject": true,
+      "lyric_space_usable": true
+    },
+    "scores": {
+      "authenticity": 32,
+      "reference_similarity": 23,
+      "emotional_relevance": 14,
+      "composition": 13,
+      "framing_motion": 7
+    },
+    "observations": {
+      "authenticity": "Rain streaks change independently across threebursts; treebranch geometry/wires remain coherent and practicalwarm lamp peeks through moving leaves. Sparseframes do not establish provenance.",
+      "reference_similarity": "Ordinary upward street/balcony-feel view with wires, leaves and one practicalwarm light rather than polished tourism. Grounded personal framing matches benchmark mood.",
+      "emotional_relevance": "Rain and restrained night warmth fit the private tearful couplet, holding one quietview across the voice and tail.",
+      "composition": "Full9:16crop preserves tree/rightlamp and lowerwires. Revised lower-left textcluster stays over openblue sky, separated from lamp and fixedwatermark in inspectedphoneframes.",
+      "framing_motion": "Visible rain atframezero, gently moving leaves and slight coherent camera drift. Native720softness disclosed/approved for this exactsource,0.885speed fitted tofullaudio. No syntheticshake or timecompression."
+    },
+    "notes": "Current user make the final video follows exactsource/native720/10.01s/about89percent disclosure. Onecontinuousshot. No globalthreshold changes. Country/creator/pin/licence/device remainunknown. Allsource/context/motion and phone observations are sampledvision inspection, not uninterruptedplayback or directaudiolistening."
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "original_shared_evaluation": {
+    "status": "rejected",
+    "reasons": [
+      "insufficient_native_9:16_resolution"
+    ]
+  },
+  "authorized_exception": {
+    "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\source_authorization.json",
+    "sha256": "f95f9f75dce75de88f421f4092965f2db91365121204408ba6f5692e4dbb02c6",
+    "scope": "Native720resolution; exact1Pinterestlibrarysourceandfrozen shots; no other quality gate changed",
+    "user_answer": "make the final video"
+  }
+}

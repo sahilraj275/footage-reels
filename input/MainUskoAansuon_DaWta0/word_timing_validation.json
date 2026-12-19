@@ -1,0 +1,39 @@
+{
+  "status": "PASSED",
+  "renderer_sha256": "269c796a75f05342f4c85bdeacb84841f9eb94ddaa4ca6f97f146f7fd34dd0ce",
+  "handwritten_words_checked": 5,
+  "checks": [
+    {
+      "phrase": "se",
+      "word_onset": 3.38,
+      "first_visible_frame": 102,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "raha hoon",
+      "word_onset": 4.22,
+      "first_visible_frame": 127,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "raha hoon",
+      "word_onset": 4.58,
+      "first_visible_frame": 138,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "na paaye",
+      "word_onset": 8.42,
+      "first_visible_frame": 253,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "na paaye",
+      "word_onset": 8.6,
+      "first_visible_frame": 258,
+      "future_word_zero_before_onset": true
+    }
+  ],
+  "frame_zero_identical_after_loop_and_restart": true,
+  "scope": "Masks/onsets/pass reset; actual audible alignment follows dualASR plus vocal-band analysis and requires encoded visual review."
+}

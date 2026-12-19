@@ -1,0 +1,51 @@
+{
+  "evidence_id": "2d6098d9e4c9e5dbb49aa633a71cfb5ffb035799737f286155bf7a0d98d471d5",
+  "clip_sha256": "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5",
+  "shot_fingerprint": "26473cf2422b204423ddb6d674547f50c934d1e714d48605036b16244fcb5124",
+  "reviewer": "Codex actual5context+5crop+18ordered motion and composed phone review",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 24,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Flock wing positions change coherently above cloud edge; distant water and horizon keep plausible geometry.",
+    "reference_similarity": "Imperfect tilted personal waterside sky view with moving birds and layered evening clouds.",
+    "emotional_relevance": "Departing flock and fading warm sunset support inability to hold or forget someone.",
+    "composition": "Open upper sky carries dark caps and white script clear of birds and bright cloud edge in inspected phone frames.",
+    "framing_motion": "Gentle camera tilt and natural wingbeats across all three sampled bursts; native720 detail loses points."
+  },
+  "notes": "Sparse actual-frame inspection, not continuous playback or provenance proof. Pinterest explicitly requested; exact current user approval to upscale720. Creator/country/licence/capture device unknown."
+}

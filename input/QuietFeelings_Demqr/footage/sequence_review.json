@@ -1,0 +1,23 @@
+{
+  "sequence_id": "5b9e15b8c167a4927c9aedd7861537616b121ce4297ffc1f94d199c19dc40dcd",
+  "reviewer": "Codex actualsource and revisedcomposedphone sequenceinspection",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Three personally observed night scenes support tender admiration and romantic curiosity, rather than assumed heartbreak.",
+    "colour_temperature": "Soft pale flowers, warm courtyard lights and dark natural rain unified by unchanged housegrade. Only existing opening gamma.5 exposure fit; no shared settings/gates changed.",
+    "emotional_progression": "Absorbed attention, a place to linger in the beloved city, then flowers and an invitation to talk.",
+    "scene_connections": "Exactthree approvedsources order palehouseflowers/vines+bicycle/rain, sourcein0/0/0 speed1 cuts3.98/7.94 at vocalband rises/ASR phrases. Fullaudio retained.",
+    "quality": "Actual15context+15crop+54orderedmotion, selectedintervalnativeedgeaudits and48composedphoneframes. Exact720authorization only; no watermark/hookwaiver. Revisedopening numericpreflight independently required.",
+    "repetition": "Three distinct no-recorded-delivery Pinterest sources; none from immediatelypreviousJoNaseeb; sharedcap3 retained.",
+    "lyric_framing": "EstablishedArchivoBlack78/Allison72. Opening upperrightsky band.20 clears flowers; finalrainband.44 withloopwordreturnat.20. Elevenwordmask/onset/passresettests pass; dualASR/vocallevel evidence supports phrasing without directlisteningclaim."
+  },
+  "warning_resolutions": {}
+}

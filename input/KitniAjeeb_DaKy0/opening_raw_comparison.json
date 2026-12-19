@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Warm street lamps and evening birds",
+    "source_in": 0.1,
+    "brightness": 85.37,
+    "contrast": 48.77,
+    "colour": 51.26,
+    "raw_first_second_motion": 0.28
+  },
+  {
+    "title": "Warm street lamps and evening birds",
+    "source_in": 0.5,
+    "brightness": 85.52,
+    "contrast": 48.74,
+    "colour": 51.24,
+    "raw_first_second_motion": 0.35
+  },
+  {
+    "title": "Warm street lamps and evening birds",
+    "source_in": 1.0,
+    "brightness": 85.58,
+    "contrast": 48.71,
+    "colour": 51.23,
+    "raw_first_second_motion": 0.35
+  },
+  {
+    "title": "Warm street lamps and evening birds",
+    "source_in": 2.0,
+    "brightness": 85.58,
+    "contrast": 48.63,
+    "colour": 51.24,
+    "raw_first_second_motion": 0.24
+  },
+  {
+    "title": "Warm street lamps and evening birds",
+    "source_in": 6.0,
+    "brightness": 85.33,
+    "contrast": 48.3,
+    "colour": 50.87,
+    "raw_first_second_motion": 0.08
+  },
+  {
+    "title": "Warm street lamps and evening birds",
+    "source_in": 7.5,
+    "brightness": 85.38,
+    "contrast": 48.25,
+    "colour": 50.88,
+    "raw_first_second_motion": 0.23
+  },
+  {
+    "title": "Crescent over rooftop wires and plants",
+    "source_in": 0.1,
+    "brightness": 74.04,
+    "contrast": 33.9,
+    "colour": 38.53,
+    "raw_first_second_motion": 0.11
+  },
+  {
+    "title": "Orange moon above a garden wall",
+    "source_in": 0.1,
+    "brightness": 14.89,
+    "contrast": 12.1,
+    "colour": 12.35,
+    "raw_first_second_motion": 0.71
+  },
+  {
+    "title": "Crescent through a window and branches",
+    "source_in": 0.1,
+    "brightness": 26.12,
+    "contrast": 21.64,
+    "colour": 5.5,
+    "raw_first_second_motion": 5.18
+  }
+]

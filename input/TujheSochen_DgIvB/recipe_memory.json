@@ -1,0 +1,42 @@
+{
+  "project": "TujheSochen_DgIvB",
+  "status": "DELIVERED_LIBRARY_PRESERVED_SCOPED_CLEANUP_COMPLETE",
+  "user_request": "ok good enhance them and make the final video",
+  "audio": "Full20.876145s DownloadsDgIvBUWz6xk.mp3 staged/hash verified; source/output timing unmodified.",
+  "shots": "ApprovedPinterestV3: exactbonfire0.3in/0-8.8; nightbirds1in/8.8-13.65; orangegardenmoon1in/13.65-20.876145. Allspeed1/native720portrait; current final/enhancement approval after disclosure authorizes established1080 export. Source SHA/trims bound in selected_sources/source_authorization/render_inputs.",
+  "enhancement": "User-authorized mildspatial denoise0.8, Lanczos upscale, mild0.20sharpen, sourcegammas0.7/0.9/0.78, firstSAT1.15. Exact originalbytes untouched; no generated motion/detail. Protected moody_cinema unchanged.",
+  "typography": "ExistingArchivoBlack78/Allison72; darkcaps on lifted firstsky and warmgrey on night; clear lyric bands. Existingpop/push.07/loop/watermark.14script reveal mask/onset tests and passresetPASS.29composedphonestills reviewed. FirstHumvocalrise4.8refined.",
+  "source_sequence_review": "Actual5context+5crop+18motion each inspected; scores91/86/88.3sources and sequence approved. No immediately previousKitni source reuse; replacementszero recordedpriorcollectiondeliveries.",
+  "credits": "Poet/reciter/version unknown. Poemwording dualASR + publishedcrosscheck; no directlistening claim. Pinterestpin/creator/country/licence/device unknown. No India claim.",
+  "next_action": "No pending render, delivery, library update or cleanup. Preserve exactvideo/source approvals and warning acceptance. Future requestedresync: engine/deliver_tujhe_sochen.py sync only; no rerender, reselection or repeatedcleanup. Cloudcompletion remains unconfirmed.",
+  "delivery": {
+    "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TujheSochen_SleeplessNights",
+    "drive": "H:\\My Drive\\Footage Reels\\TujheSochen_SleeplessNights",
+    "files": 5,
+    "cloud_upload_confirmed": false,
+    "robocopy_exit_code": 1
+  },
+  "previous_previews": "reports/shayari_audio_advice_20261212 contains rejectedstockV1, rejectedV2shots2and3 and approvedV3. Do not reselect or restore rejected repetitions.",
+  "build_pid": 9500,
+  "video": {
+    "path": "C:\\footage-reels\\output\\TujheSochen_DgIvB\\TujheSochen_DgIvB_UPLOAD.mp4",
+    "sha256": "6d0592ef4f964db8edfd17cd79f307527f884bb877bb6907f91f94e88236f1ed",
+    "bytes": 23968875,
+    "frames": 627,
+    "full_audio_samples": 1002055,
+    "delay_samples": 0,
+    "correlation": 0.9999817072766487
+  },
+  "qa": "All15technical/audio checksPASSED; actual28phone+24temporal+14wordboundary+hook+2covers visuallyinspected/PASS.14wordmask/passreset testsPASS. Hook firstsecondmotion1.1<3 warning retained; user explicitly accepts exactvideo and requests sync. Narrow exact-byte waiver recorded.",
+  "closeout_worker_pid": 15864,
+  "maintenance": {
+    "old_library_paths_preserved": 295,
+    "catalog_entries": 295,
+    "pinterest_clips": 35,
+    "selected_archives_verified": 3,
+    "recycled_files": 3,
+    "permanent_deletion": false,
+    "bin_emptied": false
+  }
+}

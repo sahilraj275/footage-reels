@@ -1,0 +1,135 @@
+{
+  "status": "PASSED",
+  "renderer_sha256": "83c7195c30c44c9b0d43a2d73b229992d62217e411f11070ad5a56096c5ef596",
+  "handwritten_words_checked": 21,
+  "checks": [
+    {
+      "phrase": "hai mujh se",
+      "word_onset": 1.42,
+      "first_visible_frame": 43,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hai mujh se",
+      "word_onset": 1.64,
+      "first_visible_frame": 50,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hai mujh se",
+      "word_onset": 1.86,
+      "first_visible_frame": 56,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar baitha hai",
+      "word_onset": 3.54,
+      "first_visible_frame": 107,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar baitha hai",
+      "word_onset": 3.78,
+      "first_visible_frame": 114,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar baitha hai",
+      "word_onset": 4.2,
+      "first_visible_frame": 126,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "nahin mujh pe",
+      "word_onset": 6.81,
+      "first_visible_frame": 205,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "nahin mujh pe",
+      "word_onset": 7.06,
+      "first_visible_frame": 212,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "nahin mujh pe",
+      "word_onset": 7.42,
+      "first_visible_frame": 223,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar baitha hai",
+      "word_onset": 8.7,
+      "first_visible_frame": 261,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar baitha hai",
+      "word_onset": 8.92,
+      "first_visible_frame": 268,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar baitha hai",
+      "word_onset": 9.38,
+      "first_visible_frame": 282,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hai na yeh duniya",
+      "word_onset": 12.1,
+      "first_visible_frame": 363,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hai na yeh duniya",
+      "word_onset": 12.36,
+      "first_visible_frame": 371,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hai na yeh duniya",
+      "word_onset": 12.54,
+      "first_visible_frame": 377,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "hai na yeh duniya",
+      "word_onset": 12.64,
+      "first_visible_frame": 380,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "nahin chahta",
+      "word_onset": 15.24,
+      "first_visible_frame": 458,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "nahin chahta",
+      "word_onset": 15.49,
+      "first_visible_frame": 465,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar baitha hai",
+      "word_onset": 18.17,
+      "first_visible_frame": 546,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar baitha hai",
+      "word_onset": 18.36,
+      "first_visible_frame": 551,
+      "future_word_zero_before_onset": true
+    },
+    {
+      "phrase": "kar baitha hai",
+      "word_onset": 18.75,
+      "first_visible_frame": 563,
+      "future_word_zero_before_onset": true
+    }
+  ],
+  "frame_zero_identical_after_loop_and_restart": true,
+  "scope": "Masks/onsets/pass reset; actual audible alignment follows dualASR plus vocal-band analysis and requires encoded visual review."
+}

@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "title": "Small bonfire overlooking distant city lights",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\small_bonfire_overlooking_distant_city_lights_82a9dccfdd.mp4",
+      "sha256": "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96",
+      "md5": "3aa6072587156ebe1e80c84ce2a540da",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 20.966667,
+      "start": 0,
+      "end": 4.9,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "Strongest immediate genuine motion: warm flickering fire with ordinary distant city lights; loss of shared conversations.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "APPROVED_FOR_THIS_PROJECT"
+    },
+    {
+      "shot_id": "S02",
+      "title": "Night rain seen beneath a balcony roof",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\night_rain_seen_beneath_a_balcony_roof_da620cac0b.mp4",
+      "sha256": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+      "md5": "a0ede37719851deb22fe755fa163ac0b",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 13.333333,
+      "start": 4.9,
+      "end": 14.04,
+      "source_in": 1.0,
+      "speed": 1,
+      "reason": "Personal sheltered viewpoint for lonely evenings and a hand slipping away. Source-in1 excludes the initial lightning flash near.3s.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "APPROVED_FOR_THIS_PROJECT"
+    },
+    {
+      "shot_id": "S03",
+      "title": "Dark night sky framed by palms and green leaves",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\dark_night_sky_framed_by_palms_and_green_leaves_6cd93e57bf.mp4",
+      "sha256": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+      "md5": "e76ba1d8ad8807beac09125a4cadc3a6",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 10.2,
+      "start": 14.04,
+      "end": 20.086667,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "A still dark sky and gentle real leaf/camera movement let the final changed-fate lines settle in clear lyric space.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "APPROVED_FOR_THIS_PROJECT"
+    }
+  ],
+  "opening_comparison": {
+    "scope": "Actual8candidates x6orderedframes, selected fullnative frames and enlarged bottomdetails inspected. No productionapproval or finalhookpass.",
+    "winner": "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96",
+    "source_interval": [
+      0,
+      4.9
+    ],
+    "reason": "Strongest immediate genuine motion: warm flickering fire with ordinary distant city lights; loss of shared conversations.",
+    "alternatives": "Rainunderroof has dimmer/flatter opening and an initialflash. Othernearblackrain omits much ordinarycontext. Trafficviews are less intimate and busy; palms/flowerstrees are calmer but less immediately moving.",
+    "first_graded_frame": "opening_feasibility.json: firegamma1 brightness24.96/contrast31.73/colour28.46; no text/motion/finalpass claimed."
+  },
+  "resolution_status": "User explicitly approved shown exactthree720sources/upscale: Yes, build with these three shots",
+  "review_cautions": "Actualfullselectedinterval/motion/composedphone checks still required. No mark observed in reviewed full-size selected firstframes and bottomdetails at0/5s; wider intervalreview pending. No earlierwatermark/quiethookexception carriesover.",
+  "production_status": "THREE_SOURCES_AND_SEQUENCE_APPROVED"
+}

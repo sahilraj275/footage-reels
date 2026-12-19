@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "configuration_version": "2026-12-10.3",
+  "configurations": {
+    "project": {
+      "file": "project.json",
+      "version": "2026-12-10.3",
+      "fingerprint": "a3a13abe25881daaf57b6b4435afc27dab50cfc61f55c2fa0a8bf00e12c7d827"
+    },
+    "visual": {
+      "file": "visual.json",
+      "version": "1",
+      "fingerprint": "c327ec3d4cf04d0e9e1ab9c3d181098772555136f288fad4b9d20fb4ce5eb6a6"
+    },
+    "providers": {
+      "file": "providers.json",
+      "version": "1.0.0",
+      "fingerprint": "f7268709930e4db111e1096427c705e544ab1446c72bd06dd8f3cc3c1234c888"
+    },
+    "generation": {
+      "file": "generation.json",
+      "version": "1.0.2",
+      "fingerprint": "2cad32e3d2ca7eb653208803dc2b28d0f0b995a9088dde8c9aba3e4f01ec92c0"
+    },
+    "references": {
+      "file": "references.json",
+      "version": "1.0.1",
+      "fingerprint": "c85542805103fc4dc3784b376f502d1f2688d02cf9a36f694e18ae53950523fd"
+    }
+  },
+  "snapshot_id": "5d8c28c71dc77d47c57d09ea6b242c042b06d793cc69c2e99d23b092d775cdcf"
+}

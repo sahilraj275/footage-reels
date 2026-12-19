@@ -1,0 +1,17 @@
+{
+  "scope": "Selected source intervals: native full frames and top20/bottom35percent details at start/middle/end; actual visual review required",
+  "files": [
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S01_0_full.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S01_1_full.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S01_2_full.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S01_edges.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S02_0_full.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S02_1_full.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S02_2_full.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S02_edges.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S03_0_full.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S03_1_full.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S03_2_full.jpg",
+    "input\\JoNaseeb_DfsPC\\native_interval_audit\\S03_edges.jpg"
+  ]
+}

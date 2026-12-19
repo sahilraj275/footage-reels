@@ -1,0 +1,65 @@
+{
+  "video": "C:\\footage-reels\\output\\NaKhudSamajh_Da18X\\NaKhudSamajh_Da18X_UPLOAD.mp4",
+  "sha256": "e1b2bc676abd5dfd6804656332acb0bb62c7ca27ccf962e1082de4b591efcb01",
+  "bytes": 18460163,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "no_black_cut_or_loop_samples": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 774686,
+    "output_samples_48k": 774686,
+    "delay_samples": 0,
+    "correlation": 0.9999893072893535,
+    "gain_db": -0.003562809622965438
+  },
+  "frame_count": 485,
+  "first_frame_mean_rgb_difference": 1.8625073945473252,
+  "ending_background_mean_rgb_difference": 3.3310714285714287,
+  "loop_note": "Intentional warm-lantern-to-sunset hard cut; opening words return during final.20s, full source audio uninterrupted.",
+  "hook_exit_code": 0,
+  "hook_output": "NaKhudSamajh_Da18X_UPLOAD\n  frame0: brightness 143, contrast 54, colourfulness 30\n  motion: first 1 s 3.2%  |  first 3 s 3.9%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\NaKhudSamajh_Da18X\\qa_upload\\NaKhudSamajh_Da18X_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_review": {
+    "reviewer": "Codex",
+    "date": "2026-12-11",
+    "evidence": [
+      "encoded_phone_sheet_1.jpg",
+      "encoded_phone_sheet_2.jpg",
+      "encoded_phone_sheet_3.jpg",
+      "encoded_motion_sheet.jpg",
+      "NaKhudSamajh_Da18X_UPLOAD_hook.jpg"
+    ],
+    "observations": [
+      "Actually inspected15encoded phone samples including opening, before/after all3cuts, last phrase fade and return of first words.",
+      "24ordered temporal samples show natural flock/roofbird/leaf/camera movement, stable crop and no sampled black/corrupt frame.",
+      "Dark caps and white fine handwriting readable on bright sky/roof; warm-grey caps readable on blue balcony and dark lantern background.",
+      "Closing phrase remains in middle-left gap clear of bulbs/leaf cluster; incoming loop words use same clear region. Fixed watermark stays separate.",
+      "Opening flock is visible atframe0 and moves immediately; encoded contrast54/colour30/motion3.2percent passes all shared hook thresholds."
+    ],
+    "limits": "Sampled stills/temporal review, not continuous real-time playback or provenance proof."
+  },
+  "covers_review": {
+    "status": "PASSED",
+    "reviewer": "Codex",
+    "files": {
+      "NaKhudSamajh_cover1_sunset.jpg": "9e81f96382701e5b3e8cb142095d6df80ab3fd33829fd6a3c3feb8454a513b4d",
+      "NaKhudSamajh_cover2_lanterns.jpg": "32ba63ddb53669baec13952638d952603eb726ee5856d3628de3617a21e864f6"
+    },
+    "observations": "Both actual encoded covers inspected. Opening flock/clear lyric sky and final lantern middle-left phrase retained, legible and no bulb collision."
+  }
+}

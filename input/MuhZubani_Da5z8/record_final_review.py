@@ -1,0 +1,42 @@
+"""Record completed actual source and composed-phone inspection; preserve all gates."""
+from pathlib import Path
+import sys
+P=Path(__file__).resolve().parent;ROOT=P.parents[1];sys.path[:0]=[str(ROOT/'engine'),str(P)]
+from footage.config import read_json,write_json,file_hash,load_profile
+from footage.workflow import FootageWorkflow
+from footage.metadata import library_candidates
+from footage.approved_library import ApprovedFootageLibrary
+from footage.ranking import sequence_check
+from footage.render_handoff import bind_renderer
+import authorized_review
+
+observations=[{'authenticity': 'Rain streaks change independently around stable branches, flowers and pavement; cars move continuously with plausible headlight and wet-road reflections. No object discontinuity in sampled interval; provenance unknown.', 'reference_similarity': 'Everyday street seen by a person standing beneath leafy flowering trees, imperfect real low-light exposure and practical lamp.', 'emotional_relevance': 'Rain and warm light frame the opening promise of devotion with restrained longing.', 'composition': 'Full portrait retains flowering canopy, road and open dark sky. Text at.37 occupies the sky away from the upper-left lamp and lower vehicle reflections; fixed watermark retained.', 'framing_motion': 'Changing rain and genuine camera drift, with moving cars later in the interval. Native720softness explicitly approved; no added shake or speed change.'}, {'authenticity': 'Stable arch, balustrade, lamp and flower clusters retain coherent depth and geometry across context and motion samples; practical-light falloff, no synthesis signs observed.', 'reference_similarity': 'Personal upward view toward an ordinary warmly lit archway and flowering branches rather than polished tourism.', 'emotional_relevance': 'A warm place viewed from outside supports the unreachable intimacy in kisi aur ke ho.', 'composition': 'Text in upper dark foliage at.29 remains clear of the bright central lamp and flower cluster in composed phone samples; full portrait and fixed watermark retained.', 'framing_motion': 'Gentle coherent framing drift and branch movement throughout the5.75second interval; no time compression or artificialshake. Native720 approved.'}, {'authenticity': 'Bench, waterline, far shore, wet path and lamp remain coherent through camera drift. Hanging branches have irregular natural contours and stable illumination; no impossible object changes observed.', 'reference_similarity': 'A quiet ground-height waterside park with one warm practical lamp and unpolished handheld framing.', 'emotional_relevance': 'An empty place for two supports the repeated unreachable-embrace line and prepares the final regret.', 'composition': 'Text at.49 uses dark water below the bright lamp and hanging branches, above the bench/grass/wetpath; fixed watermark reserved. Phone composition inspected.', 'framing_motion': 'Gentle real camera drift through the4.2second interval, retaining the bench and distant shore. Native720 approved; no added movement.'}, {'authenticity': 'Stable curb, pavement, clipped hedges and tree trunks during gentle camera drift; occasional offscreen light produces a short diagonal blue lens flare at the right edge, with otherwise coherent objects and lighting.', 'reference_similarity': 'Ordinary quiet road at ground height, practical warm light and deep night sky.', 'emotional_relevance': 'An empty route supports the final conditional Mere hote to batata and holds through the musical ending.', 'composition': 'Text at.27 uses empty black sky, separated from road lights and the transient right-edge flare. Full portrait and fixed watermark retained.', 'framing_motion': 'Genuine minor handheld movement and transient offscreen-light flare; no unexplained geometric motion in actual ordered samples. Native720 approved.'}]
+
+def main():
+ authorized_review.install();profile=load_profile();plan=read_json(P/'shot_plan.json');sources=read_json(P/'selected_sources.json')
+ wf=FootageWorkflow(P,P/'shot_plan.json',profile);state=wf.load();results=[];archives=[]
+ score_sets=[(32,23,14,13,7),(32,23,14,13,6),(32,23,15,12,6),(31,23,14,13,6)]
+ for shot,source,obs,values in zip(plan['shots'],sources,observations,score_sets):
+  folder=P/'footage/reviews'/shot['id'];ev=read_json(folder/'evidence.json');r=read_json(folder/'review_template.json')
+  r.update(reviewer='Codex actual5context+5crop+18orderedmotion per source and36composedphoneframes for four-shot revision',method='vision_agent_frames',inspected_frames=[f['id'] for f in ev['frames']],motion_inspected=True,confidence='medium',authenticity='real_world',checks={k:True for k in r['checks']},scores=dict(zip(profile['weights'],values)),observations=obs,
+   notes='Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. Currentfinalrequest follows exactfourshotpreview/native720disclosure. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception.')
+  write_json(folder/'review.json',r)
+  candidate=next(c for c in library_candidates() if c['md5']==source['md5'])
+  candidate.update(path=str(P/'picks'/source['pick']),sha256=source['sha256'],source_provider='Pinterest',author='UNVERIFIED',country='UNVERIFIED',licence='UNVERIFIED')
+  result=authorized_review.evaluate(candidate,shot,profile,ev,r,plan['previous_reel']);write_json(folder/'evaluation.json',result)
+  assert result['status']=='eligible_for_selection',result['reasons']
+  state['shots'][shot['id']].update(status='APPROVED',selected=result);results.append(result)
+  entry=ApprovedFootageLibrary().add(result,shot,P.name)
+  assert file_hash(entry['path'])==source['sha256'] and file_hash(entry['path'],'md5')==source['md5']
+  archives.append(dict(shot_id=shot['id'],library_path=entry['path'],sha256=source['sha256'],md5=source['md5']))
+ wf.save(state);write_json(P/'source_library_preservation.json',dict(status='MD5_SHA256_VERIFIED',files=archives))
+ seq=sequence_check(plan,results,profile);r=seq['editorial_review_template']
+ notes={'atmosphere': 'Four quiet personally observed warm-lit night scenes sustain unspoken devotion and regret.', 'colour_temperature': 'Rain and flowering branches, then a warmer waterside lamp and empty road; unchanged house grade. Different exposure reflects real locations; actual sequence phone samples inspected.', 'emotional_progression': 'Devotion in rain, a warm place out of reach, an empty bench on repeatedline, then final regret and musical tail.', 'scene_connections': 'Four exact user-selected sources, in0/speed1, hardcuts8.95/14.70/18.90 on spoken phrase context.', 'quality': 'Source scores89/88/88/87; all source context/crop/motion and composedphone samples actually inspected. Exact720upscale authorization only, unchanged numeric thresholds.', 'repetition': 'Four distinct sources, no recorded prior collection deliveries and no immediatepreviousreel reuse. User explicitly added fourth Pinterest shot; local snapshotmax4, sharedmax3 unchanged.', 'lyric_framing': 'Established ArchivoBlack78/Allison72 at per-shot darkspace. FramezeroMUH, contextwords reveal ononsets, fixed watermark and closingloop retained.36 composedphoneframes inspected.'}
+ r.update(reviewer='Codex actualsource and revisedcomposedphone sequenceinspection',checks={k:True for k in r['checks']},notes=notes)
+ assert not seq['warnings'],seq['warnings']
+ write_json(P/'footage/sequence_review.json',r);seq=sequence_check(plan,results,profile,r);assert not seq['errors'],seq;write_json(P/'footage/reports/sequence.json',seq)
+ renderer=ROOT/'engine/render_muh_zubani.py';bind_renderer(P,plan,renderer)
+ base=read_json(P/'validation_baseline.json');base.update(version='1.0.1',renderer_sha256=file_hash(renderer),layout_revision='Four-shot migration preserves sources, in0/speed1; text darkspace at.37/.29/.49/.27. Existingstyle unchanged.');write_json(P/'validation_baseline.json',base)
+ write_json(P/'preflight_review.json',dict(status='PASSED',source_reviews=4,context_frames=20,crop_frames=20,motion_samples=72,phone_frames=36,word_masks=read_json(P/'word_timing_validation.json')['handwritten_words_checked'],scores=[r['score'] for r in results],sequence_status=seq['status'],scope='Actualsampledvision; no directlistening claim or unmeasuredhookpass.'))
+ print('Four source reviews, archive verification and actualsequence PASS; bound for soleUPLOAD.',flush=True)
+if __name__=='__main__':main()

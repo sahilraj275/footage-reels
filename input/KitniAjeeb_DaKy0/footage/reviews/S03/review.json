@@ -1,0 +1,51 @@
+{
+  "evidence_id": "b9793e74df9e6fb7de3b1e73ced385b82bb486835c04cc92a221c2b7173d5dee",
+  "clip_sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+  "shot_fingerprint": "7f2afb1e1b503432c859854f1cfe3a035a0cc3b07a80e69244d2788af216e802",
+  "reviewer": "Codex actual5context+5crop+18ordered motion and composed word-onset phone review",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 33,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 14,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Practical bulbs, string wires, bunting, poles and leaves retain coherent scale while viewpoint gently shifts.",
+    "reference_similarity": "Upward personal street/courtyard view rather than a polished tourism composition.",
+    "emotional_relevance": "Warm practical lights provide a believable remembered place for trust and reflection.",
+    "composition": "Upper dark sky band above the practical-light string carries warm-grey caps and white individually revealed words clear of largest lamps in inspected composed frames.",
+    "framing_motion": "Real handheld drift and small foliage/flag movement across three bursts; native720 soft detail."
+  },
+  "notes": "Actual sparse-frame review, not continuous playback or provenance proof. Current user explicitly authorizes four Pinterest clips/upscale. Pin/creator/country/licence/device remain unknown. No previous-reel source reuse; rejected uncertain window-moon source preserved separately."
+}

@@ -1,0 +1,51 @@
+{
+  "evidence_id": "49affecacc530b7df5133cd8b929b2ccec3b3f7b4fcc775320ae5dd5e9cd2c9b",
+  "clip_sha256": "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5",
+  "shot_fingerprint": "a61ec5c16f7bbd540418832e4697ac8b4bbfd4282f7205e84f3db211916437d4",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and48composedphoneframes plus nativeintervaledgeaudits",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 6
+  },
+  "observations": {
+    "authenticity": "Bicycle, wall, vines and distant landscape remain coherent through small camera drift and gradual source exposure darkening. No object morphs seen.",
+    "reference_similarity": "Everyday courtyard, bicycle and practical string lights retain personal observed context rather than tourism polish.",
+    "emotional_relevance": "An inhabited glowing courtyard fits visiting the beloved city and lingering there.",
+    "composition": "Full native portrait preserves bicycle, courtyard and flowers. Lyricband.28 lies above the brightest flowers; gradual original dimming retained, no blackout observed. Selected native edge audits clean.",
+    "framing_motion": "Gentle coherent camera breathing and slight foliage changes through source0-3.96; natural exposure change retained. Not an immediately previous-reel source."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. User Yes build with these three shots explicitly approves shown exactthree720sources/upscale. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

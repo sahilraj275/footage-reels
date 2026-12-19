@@ -1,0 +1,80 @@
+{
+  "status": "AWAITING_USER_SHOT_FEEDBACK",
+  "authorization": "User requests replacing only shots2and3 due repeated use. Keep exact lakeside-bonfire opener. Pinterest-only preview scope; no final render.",
+  "previous_preview": "PriorPinterestv2shots2and3 rejected for repeated use; preserved in siblingpinterest_v2. Shot1SHA/sourcein/speed/duration unchanged.",
+  "audio": {
+    "path": "C:\\Users\\shahi\\Downloads\\DgIvBUWz6xk.mp3",
+    "sha256": "2399967f04e897cfc39941d4b11edca69f924d107b625baa44695071c30250bb",
+    "duration": 20.876145
+  },
+  "shots": [
+    {
+      "sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+      "md5": "00d10a397907404fb90e6ba8796f27f0",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\bonfire_beside_a_lake_at_blue_hour_499a7d6886.mp4",
+      "title": "Bonfire beside a lake at blue hour",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_in": 0.3,
+      "speed": 1.0,
+      "reel_start": 0.0,
+      "reel_end": 8.8,
+      "pin_url": null,
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "status": "PROPOSED_PREVIEW_ONLY"
+    },
+    {
+      "sha256": "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7",
+      "md5": "fb5033ebc6a87e6e63c32cab5855e737",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\white_birds_above_a_warmly_lit_balcony_at_night_c8cd97a8ee.mp4",
+      "title": "Night birds above a warm-lit balcony",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_in": 1.0,
+      "speed": 1.0,
+      "reel_start": 8.8,
+      "reel_end": 13.65,
+      "pin_url": null,
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "status": "PROPOSED_PREVIEW_ONLY"
+    },
+    {
+      "sha256": "99014f95c5e4058593dce9e3a20e912e2d96d45a6cabd5c6fba83594a2209af9",
+      "md5": "54f8667f7f04d4a246a0f859ccb44ece",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\orange_moon_above_a_garden_wall_and_roses_99014f95c5.mp4",
+      "title": "Orange moon above a garden wall",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_in": 1.0,
+      "speed": 1.0,
+      "reel_start": 13.65,
+      "reel_end": 20.876145,
+      "pin_url": null,
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "status": "PROPOSED_PREVIEW_ONLY"
+    }
+  ],
+  "source_mix": "3 library shots, within global maximum3",
+  "previous_reel": "KitniAjeeb_DaKy0; none of its4 sources reused",
+  "opening_review": {
+    "compared": [
+      "Bonfire beside a lake at blue hour",
+      "Night birds above a warm-lit balcony",
+      "Orange moon above a garden wall",
+      "Rain on a car window by roadside trees"
+    ],
+    "selected": "Bonfire beside a lake at blue hour",
+    "source_interval": [
+      0.3,
+      9.1
+    ],
+    "reason": "Actual3context samples of4candidates inspected; priorv2firstsecond comparison retained for bonfire/nightbirds only. Bonfire has visible changing flames, lake ripples, distant mountains and wide uncluttered blue-hour sky. Replacements chosen after actual context inspection and collection delivery-history audit. Night birds have visible flock movement over a warm-lit balcony; orange moon is a calm garden-wall closer. Both have zero recorded collection delivery uses. Dark car-window candidate not selected. Preserve original bonfire opener."
+  },
+  "limits": "Sampled actual-frame review, not production approval or provenance proof. All selected native720x1280; production upscale authorization not inferred. User Pinterest-only choice applies to this reel. Country/creator/licence remain unknown. Video is a540x960/15fps ungraded source-motion proxy with full audio; no final lyric overlay, grade or animation decision. Replacement scene exposure is dark and requires actual composed/encoded production review; no quality waiver inferred. No final render/delivery/cleanup."
+}

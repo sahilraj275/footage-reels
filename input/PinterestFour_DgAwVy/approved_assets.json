@@ -1,0 +1,15 @@
+{
+  "files": {
+    "song.mp3": "f98e059f624daab69f7ce8651807aaed0adaad3cc89a048aee35200c979ae2aa",
+    "lyrics_layout.json": "8415566cda1df9349e8fe09f4681c4b5a14de211703eb64235ca3670c7f11190",
+    "typography_override.json": "0efa06c67c892554c329468f7108b20e657cd58dec60e48d8414479dbdb9075e",
+    "composition.json": "4defd53ab9c89ca858bb9572094a449956ff8c39850518af5def21622feaae85",
+    "picks\\library_01.mp4": "34f28becbd1b037e60cebdad6c45b90ccf1c08ad21577a5f838326a69194b3d5",
+    "picks\\library_02.mp4": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+    "picks\\library_03.mp4": "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+    "picks\\library_04.mp4": "aef8647ae146b8b76ae5fc6210e54856a76303194c71cdddaf7bda01c6ff8e76",
+    "fonts\\Allison-Regular.ttf": "990750bc970472808cef2fceaed3424c922e781aee99e57907a68a9932d3a066",
+    "fonts\\ArchivoBlack-Regular.ttf": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "fonts\\times.ttf": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804"
+  }
+}

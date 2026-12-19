@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "added": 8,
+  "collection_total": 44,
+  "recycled": 9,
+  "recycled_bytes": 18250216,
+  "unrelated_downloads_preserved": 1046,
+  "verified_archives": 44,
+  "old_collection_entries_preserved": 36,
+  "old_catalog_rows_preserved": 296,
+  "permanent_deletion": false,
+  "bin_emptied": false
+}

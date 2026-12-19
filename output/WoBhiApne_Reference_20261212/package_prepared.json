@@ -1,0 +1,33 @@
+{
+  "status": "DESKTOP_PACKAGE_SHA256_VERIFIED",
+  "video_sha256": "c81d5fd61facad377572c3bf0997e420eedd8673c8551c5278bdfe7e3b7ed6c0",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\WoBhiApne_OneLastQawwali",
+  "files": [
+    {
+      "file": "WoBhiApne_OneLastQawwali_UPLOAD.mp4",
+      "bytes": 16495388,
+      "sha256": "c81d5fd61facad377572c3bf0997e420eedd8673c8551c5278bdfe7e3b7ed6c0"
+    },
+    {
+      "file": "WoBhiApne_cover1_fire.jpg",
+      "bytes": 91661,
+      "sha256": "9868321d443917f091e705dd7603c4d666f046ddca2c22d0a97485fae4771130"
+    },
+    {
+      "file": "WoBhiApne_cover2_rain.jpg",
+      "bytes": 173037,
+      "sha256": "fe9f4d1037e1e2abe9032728bae87c6db4fc50043ec0aa2f30d5f6f04b987497"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1257,
+      "sha256": "2140db6a42403b9b7f8f2ec5a94f1cc7211486c00b443229ce73064f5a9565e1"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1051,
+      "sha256": "2ad118b0b98c957b043b222e1ee1c6f96eda8f3b31fcd50306f6f375d28392e8"
+    }
+  ],
+  "authorization": "User requested final; standing automatic Drive delivery2026-12-08; upload-only2026-12-11"
+}

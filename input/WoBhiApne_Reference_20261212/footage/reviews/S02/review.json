@@ -1,0 +1,51 @@
+{
+  "evidence_id": "e7a5979b14c58906983ebea6785f58d1dd0af0c125bbaf6c225c33b41c0ac3f8",
+  "clip_sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+  "shot_fingerprint": "a6c2b199f208b4acc917bedcd3f91d5b72b442c3dd417421f88ea8dbb9c17906",
+  "reviewer": "Codex actual5context+5squarecrop+18orderedmotion per source and23composedphone samples",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 31,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Raindrops and streaks, roadside trees, wall and mirror remain coherent while cars/lights move outside across context and motion bursts.",
+    "reference_similarity": "Personal car-window viewpoint, natural overcast exposure and still framing; actual recording device/location unverified.",
+    "emotional_relevance": "Cool rain follows warm fire as the verse moves from lost belonging to losing the heart.",
+    "composition": "User-approved720portrait source is cropped to true720square. Final phone samples show white serif line above dark street/window with fixed full-phrase anchor and no text covering the outerblackbars.",
+    "framing_motion": "Sampled motion difference.0154 confirms changing source pixels; no static replacement or fabricated motion. Native720 softness preserved honestly, Lanczos upscale and sourcegamma.85 keep rain detail readable."
+  },
+  "notes": "Actual sparse-frame inspection, not continuous playback/provenance authentication. Current user approves shown general-library fire1080 and Pinterest rain720 plus this reference-specific square/serif/intro format. Country unknown; no India claim. No immediatelypreviousTujheSochen source reuse."
+}

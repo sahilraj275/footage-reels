@@ -1,0 +1,112 @@
+{
+  "title": "Kitni Ajeeb Hai Na Yeh Duniya",
+  "duration": 19.575828,
+  "previous_reel": "NaKhudSamajh_Da18X",
+  "analysis": {
+    "meaning": "Different people feel hate, love, doubt or trust; one avoids meeting while another waits.",
+    "lyrical_context": "Dual prompt-free Hindi/Urdu ASR with word timestamps; published-text search did not establish a reliable poet/performer. Urdu chahta and baitha resolve Hindi ASR errors.",
+    "emotional_progression": "Moving gold sky leads through blue-hour street lamps into warm night string lights and a quiet rooftop crescent.",
+    "musical_intensity": "Full19.575828second supplied spoken-poetry recording retained, with clause pauses.",
+    "nostalgia": "Ordinary upward sky, street lamps, bunting and rooftop wires suggest remembered places.",
+    "romantic_melancholic_atmosphere": "Reflective longing, conflicting feelings and waiting.",
+    "story": "The same evening holds different feelings for different people."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 2.85,
+      "lyrics": "Kisi ko nafrat hai mujhse",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Birds over gold clouds and a hillside",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.4
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library"
+    },
+    {
+      "id": "S02",
+      "start": 2.85,
+      "end": 7.78,
+      "lyrics": "Koi pyar kar baitha hai; kisi ko yaqeen nahin mujh pe",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Warm street lamps and evening birds",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.4
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library"
+    },
+    {
+      "id": "S03",
+      "start": 7.78,
+      "end": 14.4,
+      "lyrics": "Koi aitbaar kar baitha hai; kitni ajeeb hai na yeh duniya",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Warm street lamps and string lights at night",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.42
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library"
+    },
+    {
+      "id": "S04",
+      "start": 14.4,
+      "end": 19.575828,
+      "lyrics": "Koi milna nahin chahta aur koi intezaar kar baitha hai",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Crescent over rooftop wires and plants",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.4
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "DESKTOP_PACKAGE_SHA256_VERIFIED",
+  "video_sha256": "6d0592ef4f964db8edfd17cd79f307527f884bb877bb6907f91f94e88236f1ed",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\TujheSochen_SleeplessNights",
+  "files": [
+    {
+      "file": "TujheSochen_SleeplessNights_UPLOAD.mp4",
+      "bytes": 23968875,
+      "sha256": "6d0592ef4f964db8edfd17cd79f307527f884bb877bb6907f91f94e88236f1ed"
+    },
+    {
+      "file": "TujheSochen_cover1_bonfire.jpg",
+      "bytes": 224487,
+      "sha256": "54d0035ecac83d52c6b6b738120248c8b5efe3c1c6cadf8fabee5bdf4fcf3f4d"
+    },
+    {
+      "file": "TujheSochen_cover2_moon.jpg",
+      "bytes": 143500,
+      "sha256": "1300d4d4b0480ddcb724b16e0329e885111bb5f245c34b57871576aeb79e166f"
+    },
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 1117,
+      "sha256": "f8ba3756f5624ab1b110f2c911b75264faa29e2e0740bf04a18fddad3b3967de"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1026,
+      "sha256": "cc5d75e12538072b0aa3eee06cda757dad34438a94aa441c1a35bd21c7f3478c"
+    }
+  ],
+  "authorization": "User requested final; standing automatic Drive delivery2026-12-08; upload-only2026-12-11"
+}

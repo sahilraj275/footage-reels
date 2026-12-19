@@ -1,0 +1,19 @@
+{
+    "bin_emptied":  false,
+    "kept":  "song.m4a, final UPLOAD, covers, Captions, logs, review assets, Downloads original",
+    "files":  [
+                  {
+                      "path":  "C:\\footage-reels\\input\\BhulaNaPaoge_20261212\\song.mp3",
+                      "sha256":  "a9f6552a2a1467070fb1f4274583fa120c18ae17e6555b688925a84342ec4361",
+                      "status":  "RECYCLED"
+                  },
+                  {
+                      "path":  "C:\\footage-reels\\output\\BhulaNaPaoge_20261212\\BhulaNaPaoge_UPLOAD_untagged.mp4",
+                      "sha256":  "001e4d3bf3ab30e29a580faad99d366dca3221fc657c2fcfabba54e41c53b61d",
+                      "status":  "RECYCLED"
+                  }
+              ],
+    "method":  "SendToRecycleBin",
+    "date":  "2026-12-16",
+    "user_request":  "yes recycle the leftover files"
+}

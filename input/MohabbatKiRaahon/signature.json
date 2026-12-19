@@ -1,0 +1,93 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/MohabbatKiRaahon/MohabbatKiRaahon_NightFlame_UPLOAD_drive.mp4",
+  "review_hd": true,
+  "signature": {
+    "reel_id": "MohabbatKiRaahon",
+    "source": "input/MohabbatKiRaahon/verified_lyrics.txt",
+    "passage": "Mohabbat ki raahon mein aakar to dekho / Tere liye main jiyun / Tujh pe hi main jaan doon / Dil ki kahun, dil ki sunun / Ishq hai, dillagi nahi hai",
+    "reply": "Mohabbat ki raahon mein aakar to dekho / Tere liye main jiyun / Tujh pe hi main jaan doon",
+    "meaning": "The beloved asks how much he loves her. He answers: come into love and see, I would live for you and give my life for you; this is love, not a game.",
+    "candidates": [
+      {
+        "style": "conversation",
+        "text": "Usne poocha, kitna pyaar karte ho? ❤️",
+        "accent": "kitna",
+        "score": 96,
+        "breakdown": {
+          "lyrics": 35,
+          "relatability": 24,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "conversation",
+        "text": "Usne kaha, ye bas timepass hai. 🙂",
+        "accent": "timepass",
+        "score": 94,
+        "breakdown": {
+          "lyrics": 33,
+          "relatability": 24,
+          "curiosity": 19,
+          "language": 9,
+          "readability": 9
+        }
+      },
+      {
+        "style": "lyric_reply",
+        "text": "Kaise maan loon, ye sach hai? 🥺",
+        "accent": "sach",
+        "score": 91,
+        "breakdown": {
+          "lyrics": 32,
+          "relatability": 22,
+          "curiosity": 17,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Kisi pe jaan dene ka dil kiya? ❤️",
+        "accent": "jaan",
+        "score": 86,
+        "breakdown": {
+          "lyrics": 29,
+          "relatability": 22,
+          "curiosity": 16,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Tumhare liye, jo ab bhi ghabraate ho. 🤍",
+        "accent": "ghabraate",
+        "score": 85,
+        "breakdown": {
+          "lyrics": 30,
+          "relatability": 22,
+          "curiosity": 15,
+          "language": 9,
+          "readability": 9
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "review": "adaptive_v1",
+    "drive_folder": "MohabbatKiRaahon_NightFlame",
+    "status": "delivered_2026-12-16",
+    "approval": {
+      "date": "2026-12-16",
+      "user_text": "go ahead with the kitna pyaar karte ho hook and replace it",
+      "hook": "Usne poocha, kitna pyaar karte ho? ❤️",
+      "reveal_frame": 107
+    },
+    "final": "output/MohabbatKiRaahon/adaptive_v1/MohabbatKiRaahon_NightFlame_UPLOAD.mp4",
+    "backup": "output/MohabbatKiRaahon/adaptive_v1/previous_drive/MohabbatKiRaahon_NightFlame_UPLOAD_noIntro.mp4",
+    "sync": "reports/adaptive_upgrade_20261215/drive_sync_mohabbatkiraahon.json"
+  }
+}

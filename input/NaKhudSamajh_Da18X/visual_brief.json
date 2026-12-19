@@ -1,0 +1,112 @@
+{
+  "title": "Na Khud Samajh Sake",
+  "duration": 16.139274,
+  "previous_reel": "NewGhazal_DgxdL",
+  "analysis": {
+    "meaning": "Unable to have, forget or explain someone and unable to understand what they mean.",
+    "lyrical_context": "Dual prompt-free Hindi/Urdu ASR; performer, poet, composition and recording version remain unverified.",
+    "emotional_progression": "Moving birds and fading sunset give way to a personal moonlit balcony and warm quiet lanterns.",
+    "musical_intensity": "Full16.139274second supplied recording retained; recurring short clauses with breaths between phrases.",
+    "nostalgia": "Everyday roofs, a balcony and canopy lamps suggest ordinary remembered places.",
+    "romantic_melancholic_atmosphere": "Restrained longing and unsaid feeling.",
+    "story": "An evening settles while a feeling remains unspoken."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 3.4,
+      "lyrics": "Na paa sake, na bhula sake",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Birds and crimson sunset over water",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.4
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library"
+    },
+    {
+      "id": "S02",
+      "start": 3.4,
+      "end": 7.8,
+      "lyrics": "Na bata sake, na jata sake",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Birds on a roof beneath hazy hills",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.4
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library"
+    },
+    {
+      "id": "S03",
+      "start": 7.8,
+      "end": 13.1,
+      "lyrics": "Tu kya hai mere liye, na khud samajh sake",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Moon beside glass balcony",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.4
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library"
+    },
+    {
+      "id": "S04",
+      "start": 13.1,
+      "end": 16.139274,
+      "lyrics": "Na tujhe samjha sake",
+      "emotional_intent": "Quiet longing and unspoken feeling",
+      "scene": "Canopy lanterns beside green trees",
+      "lighting": "Natural sunset or practical warm light per actual scene",
+      "palette": "Muted warm evening into blue dusk and amber night",
+      "perspective": "Personal roof, waterside, balcony or canopy view; recording device unknown",
+      "movement": "Genuine source movement; no added shake",
+      "lyric_region": [
+        0.08,
+        0.12,
+        0.92,
+        0.4
+      ],
+      "search_queries": [
+        "personal sunset birds",
+        "balcony moon",
+        "warm canopy lanterns"
+      ],
+      "source_preference": "library"
+    }
+  ]
+}

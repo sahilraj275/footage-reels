@@ -1,0 +1,21 @@
+{
+  "authorization": "Standing2026-12-10scoped cleanup after final delivery and archive verification",
+  "method": "RecycleBin only; unmatched/unselected Downloads retained",
+  "files": [
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\jo-naseeb-tha-woh-badl-gye-n-at-mehtab-siddiquie-DfsPCugo6ZI.mp3",
+      "sha256": "09412a5cdfb4e97dac9fcb9e6e89e01e19b04b037f6cdec54b6ac365331762c5",
+      "archive": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\song.mp3"
+    },
+    {
+      "path": "C:\\footage-reels\\output\\JoNaseeb_DfsPC\\upload_2pass-0.log",
+      "sha256": "b7a1cd49294fecb8c2f28240a1bc2d5b722d21fde8340ec1263b2673784f7454",
+      "archive": null
+    },
+    {
+      "path": "C:\\footage-reels\\output\\JoNaseeb_DfsPC\\upload_2pass-0.log.mbtree",
+      "sha256": "05b3f778febe753f3fa136cda9378d481512968ea411e59766c5ae52f8257f77",
+      "archive": null
+    }
+  ]
+}

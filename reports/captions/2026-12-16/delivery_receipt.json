@@ -1,0 +1,971 @@
+{
+  "date": "2026-12-16",
+  "completed_at_utc": "2026-12-16T12:11:37.277809+00:00",
+  "reels": 30,
+  "drive_mount_available": true,
+  "drive_sync_requested": true,
+  "drive_folders_missing": [],
+  "source_copies_unmapped": [
+    "BhulaNaPaoge_MoonlitMemories_WithMusic",
+    "BhulaNaPaoge_MoonlitMemories_WithMusic_v2"
+  ],
+  "cloud_upload_independently_confirmed": false,
+  "media_changed": false,
+  "catalog_sha256": "af2f99d4642fef7dca1365cf89655e938d62149abf8a39efb16b5c76d437011a",
+  "rows": [
+    {
+      "folder": "BhulaNaPaoge_MoonlitMemories",
+      "title": "Tum Mujhe Yun Bhula Na Paoge Lyrics 🌙 Woh Bahaarein Woh Chaandni Raatein",
+      "validation": {
+        "title_characters": 72,
+        "caption_characters": 449,
+        "description_characters": 686,
+        "studio_tag_characters": 338,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Tum Mujhe Yun Bhula Na Paoge",
+        "ig_keyword_position": 90
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "ca85137e6f5e4816c3a0b30ebea0b3f2fc86e5e03ac243e470fac099a627739c",
+          "source": "ca85137e6f5e4816c3a0b30ebea0b3f2fc86e5e03ac243e470fac099a627739c",
+          "drive": "ca85137e6f5e4816c3a0b30ebea0b3f2fc86e5e03ac243e470fac099a627739c"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "41c2285023ae8b89d1bf0f2db611a32bbcd6fa4adfe8b0977b217c0f76dd420b",
+          "source": "41c2285023ae8b89d1bf0f2db611a32bbcd6fa4adfe8b0977b217c0f76dd420b",
+          "drive": "41c2285023ae8b89d1bf0f2db611a32bbcd6fa4adfe8b0977b217c0f76dd420b"
+        }
+      },
+      "canonical": "input/BhulaNaPaoge_20261212/Captions"
+    },
+    {
+      "folder": "BhulaNaPaoge_MoonlitMemories_WithMusic",
+      "title": "Tum Mujhe Yun Bhula Na Paoge Cover 🌙 Woh Bahaarein Woh Chaandni Raatein | Lyrics",
+      "validation": {
+        "title_characters": 80,
+        "caption_characters": 499,
+        "description_characters": 736,
+        "studio_tag_characters": 338,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Tum Mujhe Yun Bhula Na Paoge",
+        "ig_keyword_position": 90
+      },
+      "written_to": [
+        "desktop",
+        "drive"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "a3ff9babf9fabd9da4827c5888123f4e73d60d1c26812c954dafbe495df5090f",
+          "drive": "a3ff9babf9fabd9da4827c5888123f4e73d60d1c26812c954dafbe495df5090f"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "cfc1094eee255b846ab3c6a135b0c9835b98f89eb2d3813c118daf7593b2a605",
+          "drive": "cfc1094eee255b846ab3c6a135b0c9835b98f89eb2d3813c118daf7593b2a605"
+        }
+      },
+      "canonical": null
+    },
+    {
+      "folder": "BhulaNaPaoge_MoonlitMemories_WithMusic_v2",
+      "title": "Tum Mujhe Yun Bhula Na Paoge Cover 🌙 Woh Bahaarein Woh Chaandni Raatein | Lyrics",
+      "validation": {
+        "title_characters": 80,
+        "caption_characters": 499,
+        "description_characters": 736,
+        "studio_tag_characters": 338,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Tum Mujhe Yun Bhula Na Paoge",
+        "ig_keyword_position": 90
+      },
+      "written_to": [
+        "desktop",
+        "drive"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "7b4f80ee990a2753a3793839d62c63c68186d1d489695b353057fcce15a4f86e",
+          "drive": "7b4f80ee990a2753a3793839d62c63c68186d1d489695b353057fcce15a4f86e"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "f9c766bfb0dca4c0d80e0bfc4dfdd21d3967b3eb822ada892f79aac21d3dad14",
+          "drive": "f9c766bfb0dca4c0d80e0bfc4dfdd21d3967b3eb822ada892f79aac21d3dad14"
+        }
+      },
+      "canonical": null
+    },
+    {
+      "folder": "EkDilEkJaan_IshqBhiTu",
+      "title": "Ek Dil Ek Jaan Lyrics ☀️ Ishq Bhi Tu Mera Pyaar Bhi Tu | Padmaavat Love Status",
+      "validation": {
+        "title_characters": 78,
+        "caption_characters": 389,
+        "description_characters": 583,
+        "studio_tag_characters": 276,
+        "ig_hashtags": 5,
+        "yt_hashtags": 12,
+        "primary_keyword": "Ek Dil Ek Jaan",
+        "ig_keyword_position": 83
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "45796cd03404fbf0008e7ff21f77e1242c4af7a46d7e20a17f60270b8d652f52",
+          "source": "45796cd03404fbf0008e7ff21f77e1242c4af7a46d7e20a17f60270b8d652f52",
+          "drive": "45796cd03404fbf0008e7ff21f77e1242c4af7a46d7e20a17f60270b8d652f52"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "e2753053da234310fe07a20c6d0c499d32cca1341b5bd5846fa96ecde5f98b33",
+          "source": "e2753053da234310fe07a20c6d0c499d32cca1341b5bd5846fa96ecde5f98b33",
+          "drive": "e2753053da234310fe07a20c6d0c499d32cca1341b5bd5846fa96ecde5f98b33"
+        }
+      },
+      "canonical": "input/NewSong_PhoneUnique_DgacO/Captions"
+    },
+    {
+      "folder": "GiveItYourAll_HeavyRain",
+      "title": "Give It Your All, Then Let It Go 🌧️ Letting Go Quote | Healing Reminder",
+      "validation": {
+        "title_characters": 71,
+        "caption_characters": 296,
+        "description_characters": 533,
+        "studio_tag_characters": 285,
+        "ig_hashtags": 5,
+        "yt_hashtags": 12,
+        "primary_keyword": "Give It Your All",
+        "ig_keyword_position": 82
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "723dbd7612dd9bb6f03f1928dbd090ecce403d20009d163c3b051c520c2b2408",
+          "source": "723dbd7612dd9bb6f03f1928dbd090ecce403d20009d163c3b051c520c2b2408",
+          "drive": "723dbd7612dd9bb6f03f1928dbd090ecce403d20009d163c3b051c520c2b2408"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "56f703d4b920ec2105ddedc2cb294d5ae6ab2e20118942ff11bf898587fd0a95",
+          "source": "56f703d4b920ec2105ddedc2cb294d5ae6ab2e20118942ff11bf898587fd0a95",
+          "drive": "56f703d4b920ec2105ddedc2cb294d5ae6ab2e20118942ff11bf898587fd0a95"
+        }
+      },
+      "canonical": "input/RainQuote_OneShot/Captions"
+    },
+    {
+      "folder": "IshqMohabbat_SunsetToNight",
+      "title": "Alvida Alvida Lyrics 💔 Ishq Mohabbat Tumse Hui | Dar-e-Nijaat OST Sad Status",
+      "validation": {
+        "title_characters": 76,
+        "caption_characters": 420,
+        "description_characters": 605,
+        "studio_tag_characters": 329,
+        "ig_hashtags": 5,
+        "yt_hashtags": 12,
+        "primary_keyword": "Alvida Alvida",
+        "ig_keyword_position": 77
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "92c2968296add2b980aba5da23f949a460e2e7bd4901e1a5f4674924c3a061a5",
+          "source": "92c2968296add2b980aba5da23f949a460e2e7bd4901e1a5f4674924c3a061a5",
+          "drive": "92c2968296add2b980aba5da23f949a460e2e7bd4901e1a5f4674924c3a061a5"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "d6d7500e1883bbe15c45bbd3e0b2771c85cb1cc61bae80d4268fc85d8b1843bf",
+          "source": "d6d7500e1883bbe15c45bbd3e0b2771c85cb1cc61bae80d4268fc85d8b1843bf",
+          "drive": "d6d7500e1883bbe15c45bbd3e0b2771c85cb1cc61bae80d4268fc85d8b1843bf"
+        }
+      },
+      "canonical": "input/IshqMohabbat/Captions"
+    },
+    {
+      "folder": "JabChaliSardHawa_HumkoGham",
+      "title": "Jab Chali Sard Hawa Maine Tujhe Yaad Kiya 🍂 Humko Kiske Gham Ne Mara | Ghazal",
+      "validation": {
+        "title_characters": 77,
+        "caption_characters": 363,
+        "description_characters": 584,
+        "studio_tag_characters": 289,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Jab Chali Sard Hawa",
+        "ig_keyword_position": 83
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "65431fe0b38a02328eff5970dcab68611b494e4ef85af6b7550c342b3f46c271",
+          "source": "65431fe0b38a02328eff5970dcab68611b494e4ef85af6b7550c342b3f46c271",
+          "drive": "65431fe0b38a02328eff5970dcab68611b494e4ef85af6b7550c342b3f46c271"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "77bc58ff9f5501750d53be2941ab462535106f659f979cab8fe59ce82fc0def8",
+          "source": "77bc58ff9f5501750d53be2941ab462535106f659f979cab8fe59ce82fc0def8",
+          "drive": "77bc58ff9f5501750d53be2941ab462535106f659f979cab8fe59ce82fc0def8"
+        }
+      },
+      "canonical": "input/NewGhazal_DgxdL/Captions"
+    },
+    {
+      "folder": "JabChaliSardHawa_NightMemories",
+      "title": "Jab Chali Sard Hawa Maine Tujhe Yaad Kiya 🍂 Urdu Poetry | Ghazal Status",
+      "validation": {
+        "title_characters": 71,
+        "caption_characters": 409,
+        "description_characters": 609,
+        "studio_tag_characters": 253,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Jab Chali Sard Hawa",
+        "ig_keyword_position": 86
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "d347cd4fe05374f6957556f9f3451261a339aed464ac1c488f9cee951448ffae",
+          "source": "d347cd4fe05374f6957556f9f3451261a339aed464ac1c488f9cee951448ffae",
+          "drive": "d347cd4fe05374f6957556f9f3451261a339aed464ac1c488f9cee951448ffae"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "298ac0f41f298c2319714dbfd1803c70cec375910afe7ab14f67a7a3cb05ff74",
+          "source": "298ac0f41f298c2319714dbfd1803c70cec375910afe7ab14f67a7a3cb05ff74",
+          "drive": "298ac0f41f298c2319714dbfd1803c70cec375910afe7ab14f67a7a3cb05ff74"
+        }
+      },
+      "canonical": "input/JabChaliSardHawa/Captions"
+    },
+    {
+      "folder": "JoNaseeb_ChangedFate",
+      "title": "Jo Naseeb The Woh Badal Gaye 🥀 Hui Khatm Jab Se | Sad Urdu Shayari Status",
+      "validation": {
+        "title_characters": 73,
+        "caption_characters": 266,
+        "description_characters": 465,
+        "studio_tag_characters": 245,
+        "ig_hashtags": 5,
+        "yt_hashtags": 10,
+        "primary_keyword": "Jo Naseeb The",
+        "ig_keyword_position": 88
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "868bd7f06c7db0e70bdb27aeb73d66ef7b6b428561bdc525f5e85a19d39a4dd7",
+          "source": "868bd7f06c7db0e70bdb27aeb73d66ef7b6b428561bdc525f5e85a19d39a4dd7",
+          "drive": "868bd7f06c7db0e70bdb27aeb73d66ef7b6b428561bdc525f5e85a19d39a4dd7"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "0e996ac022fcd741fa025a9d6a2b57f3c14af637275f508c8f9417f6e7b13618",
+          "source": "0e996ac022fcd741fa025a9d6a2b57f3c14af637275f508c8f9417f6e7b13618",
+          "drive": "0e996ac022fcd741fa025a9d6a2b57f3c14af637275f508c8f9417f6e7b13618"
+        }
+      },
+      "canonical": "input/JoNaseeb_DfsPC/Captions"
+    },
+    {
+      "folder": "KisHaqSe_AGentleGoodbye",
+      "title": "Tumhein Rokun To Kis Haq Se Lyrics 🤍 A Gentle Goodbye | Sad Urdu Status",
+      "validation": {
+        "title_characters": 71,
+        "caption_characters": 285,
+        "description_characters": 483,
+        "studio_tag_characters": 328,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Kis Haq Se",
+        "ig_keyword_position": 21
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "694eceb286c8a19e7658cc0ffacb18d4b3649f95fdb0353a740d30c2ceca7232",
+          "source": "694eceb286c8a19e7658cc0ffacb18d4b3649f95fdb0353a740d30c2ceca7232",
+          "drive": "694eceb286c8a19e7658cc0ffacb18d4b3649f95fdb0353a740d30c2ceca7232"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "efaca01586183ea63161e26d0649cee5b45313c7c47b68c187a9e9a01079998b",
+          "source": "efaca01586183ea63161e26d0649cee5b45313c7c47b68c187a9e9a01079998b",
+          "drive": "efaca01586183ea63161e26d0649cee5b45313c7c47b68c187a9e9a01079998b"
+        }
+      },
+      "canonical": "input/KisHaqSe/Captions"
+    },
+    {
+      "folder": "KitniAjeebHai_DifferentHearts",
+      "title": "Kitni Ajeeb Hai Na Ye Duniya 🖤 Kisi Ko Nafrat Hai Mujhse | Poetry Status",
+      "validation": {
+        "title_characters": 72,
+        "caption_characters": 275,
+        "description_characters": 471,
+        "studio_tag_characters": 239,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Kitni Ajeeb Hai Na Ye Duniya",
+        "ig_keyword_position": 72
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "e33c0b4bb14196d37acfa5010b16351c2c7a3cac9e41069be068daf829ed5a9a",
+          "source": "e33c0b4bb14196d37acfa5010b16351c2c7a3cac9e41069be068daf829ed5a9a",
+          "drive": "e33c0b4bb14196d37acfa5010b16351c2c7a3cac9e41069be068daf829ed5a9a"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "5e9797e2a33a4151f41bff1494e5ab8847fdfe7ed0366452929e8825ee6589d9",
+          "source": "5e9797e2a33a4151f41bff1494e5ab8847fdfe7ed0366452929e8825ee6589d9",
+          "drive": "5e9797e2a33a4151f41bff1494e5ab8847fdfe7ed0366452929e8825ee6589d9"
+        }
+      },
+      "canonical": "input/KitniAjeeb_DaKy0/Captions"
+    },
+    {
+      "folder": "KyaYehMumkinHai_SunsetHope",
+      "title": "Phir Na Aisi Raat Aayegi Lyrics 🌅 Kya Yeh Mumkin Hai | Sunset Lyrics Status",
+      "validation": {
+        "title_characters": 75,
+        "caption_characters": 504,
+        "description_characters": 745,
+        "studio_tag_characters": 310,
+        "ig_hashtags": 5,
+        "yt_hashtags": 12,
+        "primary_keyword": "Phir Na Aisi Raat Aayegi",
+        "ig_keyword_position": 88
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "19b8618044b4298695845758dafcd96fbc92630fdf6bd905ef500ab31db839bb",
+          "source": "19b8618044b4298695845758dafcd96fbc92630fdf6bd905ef500ab31db839bb",
+          "drive": "19b8618044b4298695845758dafcd96fbc92630fdf6bd905ef500ab31db839bb"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "f872c04ccd05b5b326ff82a182b6977e563e1cab7220ba0f284d179739f699c0",
+          "source": "f872c04ccd05b5b326ff82a182b6977e563e1cab7220ba0f284d179739f699c0",
+          "drive": "f872c04ccd05b5b326ff82a182b6977e563e1cab7220ba0f284d179739f699c0"
+        }
+      },
+      "canonical": "input/NewSong_Relaxed_Dgt5o/Captions"
+    },
+    {
+      "folder": "KyaYehMumkinHai_SunsetHope_SmallUrdu",
+      "title": "Phir Na Aisi Raat Aayegi Lyrics 🌅 Kya Yeh Mumkin Hai | Sunset Lyrics Status",
+      "validation": {
+        "title_characters": 75,
+        "caption_characters": 504,
+        "description_characters": 745,
+        "studio_tag_characters": 310,
+        "ig_hashtags": 5,
+        "yt_hashtags": 12,
+        "primary_keyword": "Phir Na Aisi Raat Aayegi",
+        "ig_keyword_position": 88
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "19b8618044b4298695845758dafcd96fbc92630fdf6bd905ef500ab31db839bb",
+          "source": "19b8618044b4298695845758dafcd96fbc92630fdf6bd905ef500ab31db839bb",
+          "drive": "19b8618044b4298695845758dafcd96fbc92630fdf6bd905ef500ab31db839bb"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "f872c04ccd05b5b326ff82a182b6977e563e1cab7220ba0f284d179739f699c0",
+          "source": "f872c04ccd05b5b326ff82a182b6977e563e1cab7220ba0f284d179739f699c0",
+          "drive": "f872c04ccd05b5b326ff82a182b6977e563e1cab7220ba0f284d179739f699c0"
+        }
+      },
+      "canonical": "input/NewSong_Relaxed_Dgt5o/Captions"
+    },
+    {
+      "folder": "MainUskoAansuon_RainMemories",
+      "title": "Main Usko Aansuon Se Likh Raha Hoon 🌧️ Waseem Barelvi Shayari | Rain Status",
+      "validation": {
+        "title_characters": 75,
+        "caption_characters": 310,
+        "description_characters": 546,
+        "studio_tag_characters": 292,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Main Usko Aansuon Se Likh Raha Hoon",
+        "ig_keyword_position": 95
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "3d530161ccf38501f4dc8de5bb7ef3d655665e0a4969f5e96a72bed46d8d1b14",
+          "source": "3d530161ccf38501f4dc8de5bb7ef3d655665e0a4969f5e96a72bed46d8d1b14",
+          "drive": "3d530161ccf38501f4dc8de5bb7ef3d655665e0a4969f5e96a72bed46d8d1b14"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "561b07a857debb8af8850e042b8ad433dce5fb1373977387794720b5a160c092",
+          "source": "561b07a857debb8af8850e042b8ad433dce5fb1373977387794720b5a160c092",
+          "drive": "561b07a857debb8af8850e042b8ad433dce5fb1373977387794720b5a160c092"
+        }
+      },
+      "canonical": "input/MainUskoAansuon_DaWta0/Captions"
+    },
+    {
+      "folder": "MohabbatKiRaahon_NightFlame",
+      "title": "Mohabbat Ki Raahon Mein Aakar To Dekho Lyrics 🪔 Ishq Hai, Dillagi Nahi",
+      "validation": {
+        "title_characters": 70,
+        "caption_characters": 402,
+        "description_characters": 621,
+        "studio_tag_characters": 339,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Mohabbat Ki Raahon Mein",
+        "ig_keyword_position": 82
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "503bcfd0b9148848f11b71ccbd28930a6b7f2bfcd068ae2e57f45798d5c74e29",
+          "source": "503bcfd0b9148848f11b71ccbd28930a6b7f2bfcd068ae2e57f45798d5c74e29",
+          "drive": "503bcfd0b9148848f11b71ccbd28930a6b7f2bfcd068ae2e57f45798d5c74e29"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "2846bc88f3ccc3546623edc6be8c0961007c304840d1e33cd3c3aaf5b20d7b31",
+          "source": "2846bc88f3ccc3546623edc6be8c0961007c304840d1e33cd3c3aaf5b20d7b31",
+          "drive": "2846bc88f3ccc3546623edc6be8c0961007c304840d1e33cd3c3aaf5b20d7b31"
+        }
+      },
+      "canonical": "input/MohabbatKiRaahon/Captions"
+    },
+    {
+      "folder": "MuhZubani_MohabbatKyaHai",
+      "title": "Muh Zubani Na Jatata Ki Mohabbat Kya Hai 🥀 Urdu Shayari Status",
+      "validation": {
+        "title_characters": 62,
+        "caption_characters": 291,
+        "description_characters": 503,
+        "studio_tag_characters": 274,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Muh Zubani",
+        "ig_keyword_position": 97
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "ebdcdc22555f5268f8272d71a0bec8bbf0dbea9824c86787fddef895c33571fc",
+          "source": "ebdcdc22555f5268f8272d71a0bec8bbf0dbea9824c86787fddef895c33571fc",
+          "drive": "ebdcdc22555f5268f8272d71a0bec8bbf0dbea9824c86787fddef895c33571fc"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "8ce1c9adc64ab10575678557aab0b4a657b165cd9c03faac509c388e7ab476b4",
+          "source": "8ce1c9adc64ab10575678557aab0b4a657b165cd9c03faac509c388e7ab476b4",
+          "drive": "8ce1c9adc64ab10575678557aab0b4a657b165cd9c03faac509c388e7ab476b4"
+        }
+      },
+      "canonical": "input/MuhZubani_Da5z8/Captions"
+    },
+    {
+      "folder": "MulaqaatHoNaHo_NightMemories",
+      "title": "Lag Ja Gale Lyrics 🌙 Shayad Phir Is Janam Mein Mulaqaat Ho Na Ho | Old Song",
+      "validation": {
+        "title_characters": 75,
+        "caption_characters": 410,
+        "description_characters": 605,
+        "studio_tag_characters": 292,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Lag Ja Gale",
+        "ig_keyword_position": 78
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "fb8b731c3e4da36081190d030f4d1e5df6c23fc288e00cbda4ef0ad0b6bf866e",
+          "source": "fb8b731c3e4da36081190d030f4d1e5df6c23fc288e00cbda4ef0ad0b6bf866e",
+          "drive": "fb8b731c3e4da36081190d030f4d1e5df6c23fc288e00cbda4ef0ad0b6bf866e"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "d2d5afb379b71b824570da52fecbd04f1b1dbabf84922e0042308ed2c8879193",
+          "source": "d2d5afb379b71b824570da52fecbd04f1b1dbabf84922e0042308ed2c8879193",
+          "drive": "d2d5afb379b71b824570da52fecbd04f1b1dbabf84922e0042308ed2c8879193"
+        }
+      },
+      "canonical": "input/MulaqaatHoNaHo_DfMNd/Captions"
+    },
+    {
+      "folder": "NaKhudSamajhSake_Unsaid",
+      "title": "Na Khud Samajh Sake Na Tujhe Samjha Sake 🌆 Unsaid Feelings | Poetry Status",
+      "validation": {
+        "title_characters": 74,
+        "caption_characters": 281,
+        "description_characters": 478,
+        "studio_tag_characters": 244,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Na Khud Samajh Sake",
+        "ig_keyword_position": 77
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "c1c5e1de837acac331a248820f2a236aecf9086a5ddf78788900ee7494149449",
+          "source": "c1c5e1de837acac331a248820f2a236aecf9086a5ddf78788900ee7494149449",
+          "drive": "c1c5e1de837acac331a248820f2a236aecf9086a5ddf78788900ee7494149449"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "83ff76fac21243b99ea43ea97e62a16e706a131f2e0a9e69ad49292bafc6e484",
+          "source": "83ff76fac21243b99ea43ea97e62a16e706a131f2e0a9e69ad49292bafc6e484",
+          "drive": "83ff76fac21243b99ea43ea97e62a16e706a131f2e0a9e69ad49292bafc6e484"
+        }
+      },
+      "canonical": "input/NaKhudSamajh_Da18X/Captions"
+    },
+    {
+      "folder": "PhirSe_RainToNight",
+      "title": "Lagta Hai Phir Se Woh Jaane Wala Hai 🥀 Phir Se Aansu Aankh Mein Aaye | Sad Status",
+      "validation": {
+        "title_characters": 81,
+        "caption_characters": 314,
+        "description_characters": 549,
+        "studio_tag_characters": 333,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Lagta Hai Phir Se Woh Jaane Wala Hai",
+        "ig_keyword_position": 93
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "c31def27289c066366600a8b1e09d77f5fb5d16a673d36fbffadb0ed327c65d1",
+          "source": "c31def27289c066366600a8b1e09d77f5fb5d16a673d36fbffadb0ed327c65d1",
+          "drive": "c31def27289c066366600a8b1e09d77f5fb5d16a673d36fbffadb0ed327c65d1"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "1933f2cb916b153418af0816f81f887f4f27e4705d4b62538b905aa0608d09fc",
+          "source": "1933f2cb916b153418af0816f81f887f4f27e4705d4b62538b905aa0608d09fc",
+          "drive": "1933f2cb916b153418af0816f81f887f4f27e4705d4b62538b905aa0608d09fc"
+        }
+      },
+      "canonical": "input/PhirSeJaaneWala/Captions"
+    },
+    {
+      "folder": "Saiyaara_YaadonKeTaare",
+      "title": "Saiyaara Lyrics ☕ Yaadon Ke Taare Tootenge Kaise | Saiyaara Song Status",
+      "validation": {
+        "title_characters": 71,
+        "caption_characters": 445,
+        "description_characters": 630,
+        "studio_tag_characters": 307,
+        "ig_hashtags": 5,
+        "yt_hashtags": 12,
+        "primary_keyword": "Saiyaara",
+        "ig_keyword_position": 78
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "de991a263fc61fac3a302016b89df31d35017a0884ea241ce53892dffda23270",
+          "source": "de991a263fc61fac3a302016b89df31d35017a0884ea241ce53892dffda23270",
+          "drive": "de991a263fc61fac3a302016b89df31d35017a0884ea241ce53892dffda23270"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "684c37ff7b92c1f3a89de0c8c72186b1774daf673b61d7f66b36de20ce46344e",
+          "source": "684c37ff7b92c1f3a89de0c8c72186b1774daf673b61d7f66b36de20ce46344e",
+          "drive": "684c37ff7b92c1f3a89de0c8c72186b1774daf673b61d7f66b36de20ce46344e"
+        }
+      },
+      "canonical": "input/NewSong_Everyday_DfTX4/Captions"
+    },
+    {
+      "folder": "SunaHai_RomanticNights",
+      "title": "Suna Hai Log Use Aankh Bhar Ke Dekhte Hain ✨ Ahmad Faraz Poetry | Shayari",
+      "validation": {
+        "title_characters": 73,
+        "caption_characters": 308,
+        "description_characters": 501,
+        "studio_tag_characters": 296,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Suna Hai Log Use Aankh Bhar Ke Dekhte Hain",
+        "ig_keyword_position": 82
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "6d34d3ed7a003090215264f02f88e9778d7eef7640f9bfe1a629cd1145ef549b",
+          "source": "6d34d3ed7a003090215264f02f88e9778d7eef7640f9bfe1a629cd1145ef549b",
+          "drive": "6d34d3ed7a003090215264f02f88e9778d7eef7640f9bfe1a629cd1145ef549b"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "12081bcf5c36e045c26de42ab6ed27fe0971dbe6e1a725e70bc8d4f35a8c1cae",
+          "source": "12081bcf5c36e045c26de42ab6ed27fe0971dbe6e1a725e70bc8d4f35a8c1cae",
+          "drive": "12081bcf5c36e045c26de42ab6ed27fe0971dbe6e1a725e70bc8d4f35a8c1cae"
+        }
+      },
+      "canonical": "input/QuietFeelings_Demqr/Captions"
+    },
+    {
+      "folder": "TeraMeraRishta_PhoneViews",
+      "title": "Tera Mera Rishta Lyrics 🥺 Tu Kyun Mujhe Aaj Yaad Aa Gaya | Sad Song Status",
+      "validation": {
+        "title_characters": 74,
+        "caption_characters": 309,
+        "description_characters": 498,
+        "studio_tag_characters": 319,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Tera Mera Rishta",
+        "ig_keyword_position": 72
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "7e0469671574ed5a0300a5237c0a4cea45655325e41f63f945e4581bd990ae80",
+          "source": "7e0469671574ed5a0300a5237c0a4cea45655325e41f63f945e4581bd990ae80",
+          "drive": "7e0469671574ed5a0300a5237c0a4cea45655325e41f63f945e4581bd990ae80"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "2b897885bddbc7f2da4ef01658b5918001088fd53a506298364fc6e41adf7c99",
+          "source": "2b897885bddbc7f2da4ef01658b5918001088fd53a506298364fc6e41adf7c99",
+          "drive": "2b897885bddbc7f2da4ef01658b5918001088fd53a506298364fc6e41adf7c99"
+        }
+      },
+      "canonical": "input/NewSong_Clouds_Dgfqt/Captions"
+    },
+    {
+      "folder": "TereBadle_RainAndWarmth",
+      "title": "Tere Badle Mein Ro Leta Lyrics 🤍 Mere Badle Tu Hans Leti | Old Song Status",
+      "validation": {
+        "title_characters": 74,
+        "caption_characters": 490,
+        "description_characters": 721,
+        "studio_tag_characters": 342,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Tere Badle Mein Ro Leta",
+        "ig_keyword_position": 92
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "8e5b00855354f4c379c3e60c0e2ee3c1d040e4b30b8579213982e6c543cf91d9",
+          "source": "8e5b00855354f4c379c3e60c0e2ee3c1d040e4b30b8579213982e6c543cf91d9",
+          "drive": "8e5b00855354f4c379c3e60c0e2ee3c1d040e4b30b8579213982e6c543cf91d9"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "d2344708640a12a5fd3c9921fd13aec5e45f55d18996a27832e46c9bfec44431",
+          "source": "d2344708640a12a5fd3c9921fd13aec5e45f55d18996a27832e46c9bfec44431",
+          "drive": "d2344708640a12a5fd3c9921fd13aec5e45f55d18996a27832e46c9bfec44431"
+        }
+      },
+      "canonical": "input/TereBadleMainRoLeta/Captions"
+    },
+    {
+      "folder": "TereLayiGulab_RosesToStars",
+      "title": "Alfaaz Lyrics 🌹 Tere Layi Gulab Ve | Punjabi Love Song Status",
+      "validation": {
+        "title_characters": 61,
+        "caption_characters": 325,
+        "description_characters": 515,
+        "studio_tag_characters": 310,
+        "ig_hashtags": 5,
+        "yt_hashtags": 12,
+        "primary_keyword": "Alfaaz",
+        "ig_keyword_position": 95
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "3f348f1288a051545fa715a4de3739b636212d098683494bd2d1549e259b5047",
+          "source": "3f348f1288a051545fa715a4de3739b636212d098683494bd2d1549e259b5047",
+          "drive": "3f348f1288a051545fa715a4de3739b636212d098683494bd2d1549e259b5047"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "e04558d0e3d225d454d8865f08f024d0d9d2da4fc296399a72a804205caf8de5",
+          "source": "e04558d0e3d225d454d8865f08f024d0d9d2da4fc296399a72a804205caf8de5",
+          "drive": "e04558d0e3d225d454d8865f08f024d0d9d2da4fc296399a72a804205caf8de5"
+        }
+      },
+      "canonical": "input/TereLayiGulab/Captions"
+    },
+    {
+      "folder": "TuBhiTadpe_NightLights",
+      "title": "Tu Bhi Tadpe Lyrics 💔 Jive Main Tadpan, Tera Dil Na Lage | Sad Punjabi Status",
+      "validation": {
+        "title_characters": 77,
+        "caption_characters": 360,
+        "description_characters": 541,
+        "studio_tag_characters": 302,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Tu Bhi Tadpe",
+        "ig_keyword_position": 27
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "dd89dd33a1fa6037215b44de3faadbd1a369a73d89fd9b722418c927cb00d983",
+          "source": "dd89dd33a1fa6037215b44de3faadbd1a369a73d89fd9b722418c927cb00d983",
+          "drive": "dd89dd33a1fa6037215b44de3faadbd1a369a73d89fd9b722418c927cb00d983"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "79eec82087ac3f39da1dce1249b2571575c87f5d9cfa92d07c21f460cbef7cd1",
+          "source": "79eec82087ac3f39da1dce1249b2571575c87f5d9cfa92d07c21f460cbef7cd1",
+          "drive": "79eec82087ac3f39da1dce1249b2571575c87f5d9cfa92d07c21f460cbef7cd1"
+        }
+      },
+      "canonical": "input/TuBhiTadpe/Captions"
+    },
+    {
+      "folder": "TujheSochen_SleeplessNights",
+      "title": "Tujhe Sochen Toh Phir Sote Kahan Hain 🌙 Urdu Shayari | Sleepless Night Status",
+      "validation": {
+        "title_characters": 77,
+        "caption_characters": 258,
+        "description_characters": 483,
+        "studio_tag_characters": 260,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Tujhe Sochen Toh Phir Sote Kahan Hain",
+        "ig_keyword_position": 71
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "e96f1e1ba3981eed756c463a14ef2663e2bd83b8e8037333b4d99eb49ec56b77",
+          "source": "e96f1e1ba3981eed756c463a14ef2663e2bd83b8e8037333b4d99eb49ec56b77",
+          "drive": "e96f1e1ba3981eed756c463a14ef2663e2bd83b8e8037333b4d99eb49ec56b77"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "b5e10d82b51cc4dec64a2abefcdf58ff051fe9981b0393dd20f8cf553ec0d731",
+          "source": "b5e10d82b51cc4dec64a2abefcdf58ff051fe9981b0393dd20f8cf553ec0d731",
+          "drive": "b5e10d82b51cc4dec64a2abefcdf58ff051fe9981b0393dd20f8cf553ec0d731"
+        }
+      },
+      "canonical": "input/TujheSochen_DgIvB/Captions"
+    },
+    {
+      "folder": "WoBhiApne_OneLastQawwali",
+      "title": "Wo Bhi Apne Na Hue Dil Bhi Gaya Hathon Se 💔 One Last Qawwali | Qawwali Status",
+      "validation": {
+        "title_characters": 77,
+        "caption_characters": 311,
+        "description_characters": 529,
+        "studio_tag_characters": 228,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Wo Bhi Apne Na Hue",
+        "ig_keyword_position": 82
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "d7dfb43431d01f718cf77e91e85969af81bcd9d4aba7655df532b6490a8540d8",
+          "source": "d7dfb43431d01f718cf77e91e85969af81bcd9d4aba7655df532b6490a8540d8",
+          "drive": "d7dfb43431d01f718cf77e91e85969af81bcd9d4aba7655df532b6490a8540d8"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "95cd9015e73e2c15089bc73180b18ddfc867a6804681dd6f2e71f77665f75554",
+          "source": "95cd9015e73e2c15089bc73180b18ddfc867a6804681dd6f2e71f77665f75554",
+          "drive": "95cd9015e73e2c15089bc73180b18ddfc867a6804681dd6f2e71f77665f75554"
+        }
+      },
+      "canonical": "input/WoBhiApne_Reference_20261212/Captions"
+    },
+    {
+      "folder": "WohBaharein_NightsWeShared",
+      "title": "Woh Baharein Woh Chandni Raatein Lyrics 🌙 Tum Mujhe Yun Bhula Na Paoge",
+      "validation": {
+        "title_characters": 70,
+        "caption_characters": 434,
+        "description_characters": 661,
+        "studio_tag_characters": 329,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Woh Baharein Woh Chandni Raatein",
+        "ig_keyword_position": 77
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "e86781155c4632b651e4fbd05a8f41c215795838e0c57ba582324b645a9cf0f5",
+          "source": "e86781155c4632b651e4fbd05a8f41c215795838e0c57ba582324b645a9cf0f5",
+          "drive": "e86781155c4632b651e4fbd05a8f41c215795838e0c57ba582324b645a9cf0f5"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "8b0e1f1f411bb1d2cf6ce98b09020db310638f56c39dd5bb59c82f097593ebfc",
+          "source": "8b0e1f1f411bb1d2cf6ce98b09020db310638f56c39dd5bb59c82f097593ebfc",
+          "drive": "8b0e1f1f411bb1d2cf6ce98b09020db310638f56c39dd5bb59c82f097593ebfc"
+        }
+      },
+      "canonical": "input/WohBaharein/Captions"
+    },
+    {
+      "folder": "YaadeinPagal_LonelyNights",
+      "title": "Yaadein Pagal Kar Deti Hain 🌧️ Noon Meem Danish Shayari | Lonely Night Status",
+      "validation": {
+        "title_characters": 77,
+        "caption_characters": 310,
+        "description_characters": 534,
+        "studio_tag_characters": 284,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Yaadein Pagal Kar Deti Hain",
+        "ig_keyword_position": 93
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "1b43575929a9006597ddede873376e16ac4770d76605af13f7ed80799e072bbc",
+          "source": "1b43575929a9006597ddede873376e16ac4770d76605af13f7ed80799e072bbc",
+          "drive": "1b43575929a9006597ddede873376e16ac4770d76605af13f7ed80799e072bbc"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "c556ecdb0d46da732dd7bf01ad3a129ec4ddc71e36775ea4d4d1fb5c6bc7377e",
+          "source": "c556ecdb0d46da732dd7bf01ad3a129ec4ddc71e36775ea4d4d1fb5c6bc7377e",
+          "drive": "c556ecdb0d46da732dd7bf01ad3a129ec4ddc71e36775ea4d4d1fb5c6bc7377e"
+        }
+      },
+      "canonical": "input/PinterestFour_DgAwVy/Captions"
+    },
+    {
+      "folder": "YourPath_StopStressing",
+      "title": "Your Path Is Already Planned, Stop Stressing 🤍 Overthinking Reminder",
+      "validation": {
+        "title_characters": 68,
+        "caption_characters": 339,
+        "description_characters": 555,
+        "studio_tag_characters": 255,
+        "ig_hashtags": 5,
+        "yt_hashtags": 11,
+        "primary_keyword": "Your Path Is Already Planned",
+        "ig_keyword_position": 90
+      },
+      "written_to": [
+        "desktop",
+        "drive",
+        "source"
+      ],
+      "files": {
+        "Instagram_Reels.txt": {
+          "desktop": "d5d67c13e92ba1863f47ff4303c0ec53f33085f5287e7a407476608b2b5b5466",
+          "source": "d5d67c13e92ba1863f47ff4303c0ec53f33085f5287e7a407476608b2b5b5466",
+          "drive": "d5d67c13e92ba1863f47ff4303c0ec53f33085f5287e7a407476608b2b5b5466"
+        },
+        "YouTube_Shorts.txt": {
+          "desktop": "48bf1e3f295deda425e7b91703bc74c5f8c8c2c85b39f53c7434c6b8b49771ea",
+          "source": "48bf1e3f295deda425e7b91703bc74c5f8c8c2c85b39f53c7434c6b8b49771ea",
+          "drive": "48bf1e3f295deda425e7b91703bc74c5f8c8c2c85b39f53c7434c6b8b49771ea"
+        }
+      },
+      "canonical": "input/YourPath_AlreadyPlanned_LampReview/Captions"
+    }
+  ]
+}

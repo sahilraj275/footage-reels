@@ -1,0 +1,51 @@
+{
+  "evidence_id": "90a690b8ea380247f5bc0e8e5bb4a9f32bf9b73078693c95a6c3a43b3145fe0d",
+  "clip_sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+  "shot_fingerprint": "f0ee13648ef4859c81178358103caf799d79a84879591a010adb7760f3e01a3f",
+  "reviewer": "Codex actual5context+5crop+18orderedmotion per source and48composedphoneframes plus nativeintervaledgeaudits",
+  "method": "vision_agent_frames",
+  "inspected_frames": [
+    "00_context",
+    "00_crop",
+    "01_context",
+    "01_crop",
+    "02_context",
+    "02_crop",
+    "03_context",
+    "03_crop",
+    "04_context",
+    "04_crop"
+  ],
+  "motion_inspected": true,
+  "confidence": "medium",
+  "authenticity": "real_world",
+  "violations": [],
+  "checks": {
+    "natural_lighting": true,
+    "plausible_objects_scale": true,
+    "no_synthetic_signs": true,
+    "no_space_fantasy": true,
+    "no_drone_timelapse": true,
+    "no_polished_commercial_look": true,
+    "no_embedded_text_logos": true,
+    "gentle_motion": true,
+    "scene_emotion_relevant": true,
+    "crop_preserves_subject": true,
+    "lyric_space_usable": true
+  },
+  "scores": {
+    "authenticity": 32,
+    "reference_similarity": 23,
+    "emotional_relevance": 14,
+    "composition": 13,
+    "framing_motion": 7
+  },
+  "observations": {
+    "authenticity": "Irregular pale flowers, tree leaves and house roof remain coherent through gentle camera breathing and wind; no synthetic changes in sampledinterval.",
+    "reference_similarity": "Ordinary upward house/courtyard view with practical-lit foliage and broad night sky.",
+    "emotional_relevance": "Pale flowers and quiet open sky support admiration and hopeful conversation in closing lines.",
+    "composition": "Fullportrait preserves pale flowers and house context. Upperrightsky lyricband.20 clears the foliage. Existinggamma.5 exposurefit preserves natural night colours without the severe block artifacts seen in rejected rainlift. Nativeintervaledges inspectedclean; openingactual31composedframesPASS.",
+    "framing_motion": "Immediate genuine coherent camera/leaf motion across ordered samples. Selected source0-3.98s, speed1. Exact720approved; strongest eligible clean opener of approvedsources."
+  },
+  "notes": "Sampled actualvisioninspection, not uninterruptedplayback or directaudiolistening. User Yes build with these three shots explicitly approves shown exactthree720sources/upscale. Unknowncountry/creator/licence/pin/device retained; no globalqualityexception."
+}

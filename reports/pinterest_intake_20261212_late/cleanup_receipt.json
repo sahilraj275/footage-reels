@@ -1,0 +1,132 @@
+{
+    "method":  "SendToRecycleBin",
+    "files":  [
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\1bdb8326b1f54699144376f7358aa4a5.mp4",
+                      "sha256":  "44f57cc9bc686c7a00a9ef2237d8ee9228cad80f1faa844eff6589cddc74bf5e",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\fireworks_above_a_roof_at_blue_hour_44f57cc9bc.mp4",
+                      "bytes":  1825256
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\309a224036bbb8846d45c6757624236e_720w.mp4",
+                      "sha256":  "5f796d926740e3d680a13433df6630cfec3c7529311685966a8bbeb9026cd221",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\quiet_sunset_sky_beside_a_tree_silhouette_5f796d9267.mp4",
+                      "bytes":  622990
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\3262f4eb6a8a30bfa76a4180fcca4e02.mp4",
+                      "sha256":  "aef8647ae146b8b76ae5fc6210e54856a76303194c71cdddaf7bda01c6ff8e76",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\fire_beside_moonlit_water_aef8647ae1.mp4",
+                      "bytes":  1425462
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\3654484c8d69ba5c7b7c7b2498212be0_720w.mp4",
+                      "sha256":  "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\warm_lights_over_flowering_vines_and_a_bicycle_9650d7fa05.mp4",
+                      "bytes":  794457
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\5698627a914df5d4ccf9bbe5cf9ecb36_720w.mp4",
+                      "sha256":  "c06c614219422917e2d06af6fe9e9e908cd4e48cf8010b270096e6de096e4685",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\round_garden_lamp_beneath_tree_branches_c06c614219.mp4",
+                      "bytes":  3093230
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\62b7e0a6526f1c1c5d9ddd862d33cbec.mp4",
+                      "sha256":  "77cfcd11cff0a8160f79ffb99d5b94c86fd4380825f8c06a6f1044fc1614d421",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\pink_flowering_tree_above_parked_cars_at_night_77cfcd11cf.mp4",
+                      "bytes":  1377626
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\68b2be4faf9a9be7ed7b7a0e7f2dbaef.mp4",
+                      "sha256":  "0e012494004d0667c4ccadec5ce9ed23624d9e05161fd020d5922b7e379358a2",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\pale_flowers_beneath_a_dark_balcony_roof_0e01249400.mp4",
+                      "bytes":  1104055
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\6dd191444499c1a655533489feaaa496_720w.mp4",
+                      "sha256":  "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\empty_bench_beneath_a_warm_street_lamp_537e8e7e24.mp4",
+                      "bytes":  2308573
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\8ea9e125a483b470342d1e580d9a7fd5_720w.mp4",
+                      "sha256":  "34f28becbd1b037e60cebdad6c45b90ccf1c08ad21577a5f838326a69194b3d5",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\rain_beside_a_hanging_flower_basket_and_warm_lamps_34f28becbd.mp4",
+                      "bytes":  1850182
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\8f4bbafe6a0de6c5bffc11bcfe3448e0.mp4",
+                      "sha256":  "7dcd0b39960b3d6276de4b599615e1eb0dc6ded4ea4bfd355e52ece19e3ec1de",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\moon_through_dark_tree_branches_7dcd0b3996.mp4",
+                      "bytes":  234211
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\8f89293991551b70ca02011840091e63_720w.mp4",
+                      "sha256":  "7edc037efcfd9c2fa6182ff956129c17b5fe9d9fce11d0c183d9febbfa200075",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\dusk_sky_framed_by_palms_and_leafy_branches_7edc037efc.mp4",
+                      "bytes":  2542077
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\a64f834b8f2f51c4334c6f4b88563c3f_720w.mp4",
+                      "sha256":  "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\night_rain_seen_beneath_a_balcony_roof_da620cac0b.mp4",
+                      "bytes":  2332431
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\b718ecd96ff3a1f3e68242053cb80cac.mp4",
+                      "sha256":  "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\crescent_above_clouds_and_a_fading_sunset_b28d1e4cdb.mp4",
+                      "bytes":  1274209
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\c588b8421b878f557abf4a38dea6e82b_720w.mp4",
+                      "sha256":  "30fd320ebf1d8e98f02d0386b30b9a0a732a278798801342d8ccc18636ea29b2",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\sunlit_cloud_above_open_grassland_and_distant_hills_30fd320ebf.mp4",
+                      "bytes":  2445101
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\c71c07fa3c32ede269c270b788fbabe2_720w.mp4",
+                      "sha256":  "53ef187719a2c2ca7a6a58c3e351e7d4a79e6a42f57088c9ecd3c01ecffa412b",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\bird_above_tree_silhouettes_in_a_pale_evening_sky_53ef187719.mp4",
+                      "bytes":  2995625
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\d4afa39d5af5db504f7c939eaa61ce54_720w.mp4",
+                      "sha256":  "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\small_bonfire_overlooking_distant_city_lights_82a9dccfdd.mp4",
+                      "bytes":  3083002
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\d62aa68058c6a0f205d31bc7f84c1bae_720w.mp4",
+                      "sha256":  "dabd135da46f367c113a960c7649632acfec46e79204d389305bf51921459f6f",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\sweeping_dusk_clouds_above_trees_and_wires_dabd135da4.mp4",
+                      "bytes":  4041514
+                  },
+                  {
+                      "recycled":  true,
+                      "path":  "C:\\Users\\shahi\\Downloads\\dba2f598544bf26c38a81922ee3b32a6.mp4",
+                      "sha256":  "95dc134dd575c93e59831a3db6c95f4d2fbb215f3d552efb9e58d8b092071b05",
+                      "archive":  "C:\\footage-reels\\library\\pinterest\\clips\\twin_warm_lamps_against_a_deep_blue_night_sky_95dc134dd5.mp4",
+                      "bytes":  2527332
+                  }
+              ],
+    "bin_emptied":  false
+}

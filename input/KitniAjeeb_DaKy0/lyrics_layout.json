@@ -1,0 +1,428 @@
+[
+  [
+    0,
+    2.85,
+    [
+      {
+        "kind": "en",
+        "text": "KISI",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 0,
+        "end": 0.72
+      },
+      {
+        "kind": "en",
+        "text": "KO",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 0.72,
+        "end": 0.96
+      },
+      {
+        "kind": "en",
+        "text": "NAFRAT",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 0.96,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Kisi ko",
+        "cx": 0.29,
+        "cy": 0.297,
+        "size": 72,
+        "on": 0.96,
+        "end": null,
+        "context_already_spoken": true
+      },
+      {
+        "kind": "script",
+        "text": "hai mujh se",
+        "cx": 0.75,
+        "cy": 0.344,
+        "size": 72,
+        "on": 1.42,
+        "end": null,
+        "reveal_words": [
+          {
+            "text": "hai",
+            "on": 1.42
+          },
+          {
+            "text": "mujh",
+            "on": 1.64
+          },
+          {
+            "text": "se",
+            "on": 1.86
+          }
+        ]
+      }
+    ]
+  ],
+  [
+    2.85,
+    5.66,
+    [
+      {
+        "kind": "en",
+        "text": "KOI",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 2.85,
+        "end": 3.1
+      },
+      {
+        "kind": "en",
+        "text": "PYAR",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 3.1,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Koi",
+        "cx": 0.29,
+        "cy": 0.297,
+        "size": 72,
+        "on": 3.1,
+        "end": null,
+        "context_already_spoken": true
+      },
+      {
+        "kind": "script",
+        "text": "kar baitha hai",
+        "cx": 0.75,
+        "cy": 0.344,
+        "size": 72,
+        "on": 3.54,
+        "end": null,
+        "reveal_words": [
+          {
+            "text": "kar",
+            "on": 3.54
+          },
+          {
+            "text": "baitha",
+            "on": 3.78
+          },
+          {
+            "text": "hai",
+            "on": 4.2
+          }
+        ]
+      }
+    ]
+  ],
+  [
+    5.66,
+    7.78,
+    [
+      {
+        "kind": "en",
+        "text": "KISI",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 5.66,
+        "end": 6.08
+      },
+      {
+        "kind": "en",
+        "text": "KO",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 6.08,
+        "end": 6.31
+      },
+      {
+        "kind": "en",
+        "text": "YAQEEN",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 6.31,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Kisi ko",
+        "cx": 0.29,
+        "cy": 0.297,
+        "size": 72,
+        "on": 6.31,
+        "end": null,
+        "context_already_spoken": true
+      },
+      {
+        "kind": "script",
+        "text": "nahin mujh pe",
+        "cx": 0.75,
+        "cy": 0.344,
+        "size": 72,
+        "on": 6.81,
+        "end": null,
+        "reveal_words": [
+          {
+            "text": "nahin",
+            "on": 6.81
+          },
+          {
+            "text": "mujh",
+            "on": 7.06
+          },
+          {
+            "text": "pe",
+            "on": 7.42
+          }
+        ]
+      }
+    ]
+  ],
+  [
+    7.78,
+    11.16,
+    [
+      {
+        "kind": "en",
+        "text": "KOI",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 7.78,
+        "end": 8.06
+      },
+      {
+        "kind": "en",
+        "text": "AITBAAR",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 8.06,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Koi",
+        "cx": 0.29,
+        "cy": 0.297,
+        "size": 72,
+        "on": 8.06,
+        "end": null,
+        "context_already_spoken": true
+      },
+      {
+        "kind": "script",
+        "text": "kar baitha hai",
+        "cx": 0.75,
+        "cy": 0.344,
+        "size": 72,
+        "on": 8.7,
+        "end": null,
+        "reveal_words": [
+          {
+            "text": "kar",
+            "on": 8.7
+          },
+          {
+            "text": "baitha",
+            "on": 8.92
+          },
+          {
+            "text": "hai",
+            "on": 9.38
+          }
+        ]
+      }
+    ]
+  ],
+  [
+    11.16,
+    14.4,
+    [
+      {
+        "kind": "en",
+        "text": "KITNI",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 11.16,
+        "end": 11.59
+      },
+      {
+        "kind": "en",
+        "text": "AJEEB",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 11.59,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Kitni",
+        "cx": 0.29,
+        "cy": 0.297,
+        "size": 72,
+        "on": 11.59,
+        "end": null,
+        "context_already_spoken": true
+      },
+      {
+        "kind": "script",
+        "text": "hai na yeh duniya",
+        "cx": 0.75,
+        "cy": 0.344,
+        "size": 72,
+        "on": 12.1,
+        "end": null,
+        "reveal_words": [
+          {
+            "text": "hai",
+            "on": 12.1
+          },
+          {
+            "text": "na",
+            "on": 12.36
+          },
+          {
+            "text": "yeh",
+            "on": 12.54
+          },
+          {
+            "text": "duniya",
+            "on": 12.64
+          }
+        ]
+      }
+    ]
+  ],
+  [
+    14.4,
+    17.04,
+    [
+      {
+        "kind": "en",
+        "text": "KOI",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 14.4,
+        "end": 14.79
+      },
+      {
+        "kind": "en",
+        "text": "MILNA",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 14.79,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Koi",
+        "cx": 0.29,
+        "cy": 0.297,
+        "size": 72,
+        "on": 14.79,
+        "end": null,
+        "context_already_spoken": true
+      },
+      {
+        "kind": "script",
+        "text": "nahin chahta",
+        "cx": 0.75,
+        "cy": 0.344,
+        "size": 72,
+        "on": 15.24,
+        "end": null,
+        "reveal_words": [
+          {
+            "text": "nahin",
+            "on": 15.24
+          },
+          {
+            "text": "chahta",
+            "on": 15.49
+          }
+        ]
+      }
+    ]
+  ],
+  [
+    17.04,
+    19.575828,
+    [
+      {
+        "kind": "en",
+        "text": "AUR",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 17.04,
+        "end": 17.24
+      },
+      {
+        "kind": "en",
+        "text": "KOI",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 17.24,
+        "end": 17.53
+      },
+      {
+        "kind": "en",
+        "text": "INTEZAAR",
+        "cx": 0.5,
+        "cy": 0.32,
+        "size": 78,
+        "on": 17.53,
+        "end": null
+      },
+      {
+        "kind": "script",
+        "text": "Aur koi",
+        "cx": 0.29,
+        "cy": 0.297,
+        "size": 72,
+        "on": 17.53,
+        "end": null,
+        "context_already_spoken": true
+      },
+      {
+        "kind": "script",
+        "text": "kar baitha hai",
+        "cx": 0.75,
+        "cy": 0.344,
+        "size": 72,
+        "on": 18.17,
+        "end": null,
+        "reveal_words": [
+          {
+            "text": "kar",
+            "on": 18.17
+          },
+          {
+            "text": "baitha",
+            "on": 18.36
+          },
+          {
+            "text": "hai",
+            "on": 18.75
+          }
+        ]
+      }
+    ]
+  ]
+]

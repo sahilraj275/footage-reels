@@ -1,0 +1,27 @@
+{
+  "video_frames": 458,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "song_start": 0,
+  "picture_cut": 2.933333333333333,
+  "overlap_samples": 0,
+  "reveal": {
+    "reason": "beat",
+    "nominal_frame": 85,
+    "frame": 88
+  },
+  "opening_fix": null,
+  "opening_checked_frames": 14,
+  "opening": {
+    "zero_lag_correlation": 0.999999,
+    "lag_samples": 0
+  },
+  "main": {
+    "zero_lag_correlation": 0.999999,
+    "lag_samples": 0
+  },
+  "title": "Achanak uske shehar kyun ja rahe ho? 🌸",
+  "accent": "shehar"
+}

@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "renderer_sha256": "5b0873789305aa250a652f31f394cc0c792f1fc3693e68633f35b4b83dbb934c",
+  "authorization_sha256": "444227e0243ad8d593220ef5749d0c637ba8104ee7bccaae8d38867bddfbda72",
+  "font_sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+  "base_video_sha256": "073a93e4dfd2db7eb4ee8a18af519725d78f084193f62576d233dcb56733bf25",
+  "configuration_snapshot": "d065ffef30786ced00abc75e940753021b9c90621e3541a3b6856227cdd510dd",
+  "adapter": "Retain original renderer/composition functions and strict export validator; fast main reuses hash-pinned actualchecked encodedcomposition. No grade/grain reapplied. Actualoutput compared againstoriginal outside title region/interval."
+}

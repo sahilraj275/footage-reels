@@ -1,0 +1,21 @@
+{
+  "authorization": "Standing2026-12-10scoped cleanup after final delivery and archive verification",
+  "method": "RecycleBin only; unmatched/unselected Downloads retained",
+  "files": [
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\some-feelings-grow-so-quietly-that-you-only-real-DemqrZFIe8X.mp3",
+      "sha256": "ac6f0636f5e65aa7b73d0b61895547e50be30879029689cb1409890ef6d3ae54",
+      "archive": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\song.mp3"
+    },
+    {
+      "path": "C:\\footage-reels\\output\\QuietFeelings_Demqr\\upload_2pass-0.log",
+      "sha256": "1e03c891fe7ac260eebecf2454f91a1b489ecfe02bd992e3d86a199cc27c2962",
+      "archive": null
+    },
+    {
+      "path": "C:\\footage-reels\\output\\QuietFeelings_Demqr\\upload_2pass-0.log.mbtree",
+      "sha256": "c49163067d47e1755520b53bc2df79c5e86b47432ae1a14d5866881661cd87cd",
+      "archive": null
+    }
+  ]
+}

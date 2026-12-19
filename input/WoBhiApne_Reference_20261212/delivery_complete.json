@@ -1,0 +1,22 @@
+{
+  "status": "DELIVERED_LIBRARY_PRESERVED_SCOPED_CLEANUP_COMPLETE",
+  "video_sha256": "c81d5fd61facad377572c3bf0997e420eedd8673c8551c5278bdfe7e3b7ed6c0",
+  "bytes": 16495388,
+  "frames": 425,
+  "audio": {
+    "source_samples_48k": 679811,
+    "output_samples_48k": 679811,
+    "delay_samples": 0,
+    "correlation": 0.9999310999821278,
+    "gain_db": -0.009445151805312935
+  },
+  "files_verified": 5,
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\WoBhiApne_OneLastQawwali",
+  "drive": "H:\\My Drive\\Footage Reels\\WoBhiApne_OneLastQawwali",
+  "cloud_upload_confirmed": false,
+  "library_entries": 295,
+  "old_paths_preserved": 295,
+  "pinterest_clips": 35,
+  "recycled_files": 2,
+  "reference_download_retained": true
+}

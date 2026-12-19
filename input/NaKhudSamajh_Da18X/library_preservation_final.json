@@ -1,0 +1,31 @@
+{
+  "old_catalog_paths_sizes_mtimes_md5_preserved": 286,
+  "catalog_entries": 286,
+  "selected_sources_md5_sha256_verified": [
+    {
+      "shot_id": "S01",
+      "library_path": "C:\\footage-reels\\library\\approved\\sunsets\\md5_193d6b1dbb5986beba1c34a82ba3d4aa_55affdb3a3.mp4",
+      "sha256": "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5",
+      "md5": "193d6b1dbb5986beba1c34a82ba3d4aa"
+    },
+    {
+      "shot_id": "S02",
+      "library_path": "C:\\footage-reels\\library\\approved\\rooftops\\md5_1524d0d690d1c7619e1fee971b32bd9a_7ad48a2307.mp4",
+      "sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+      "md5": "1524d0d690d1c7619e1fee971b32bd9a"
+    },
+    {
+      "shot_id": "S03",
+      "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\user_supplied_b6f35692242c091f8276_b6f3569224.mp4",
+      "sha256": "b6f35692242c091f82762dd8d60a405fbe726f60767a39f8f73075a4922cf3ed",
+      "md5": "7a2595c8f532a327edcf41aafd34e35e"
+    },
+    {
+      "shot_id": "S04",
+      "library_path": "C:\\footage-reels\\library\\approved\\quiet_streets\\user_supplied_84fcf4ba0c8a2703b8be_84fcf4ba0c.mp4",
+      "sha256": "84fcf4ba0c8a2703b8bed32439798103d32843a5249dba81e3f976442696c614",
+      "md5": "66b2618d2d2616f383caa8b4e80ef1d5"
+    }
+  ],
+  "delivery_files_verified": 5
+}

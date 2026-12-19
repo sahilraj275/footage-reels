@@ -1,0 +1,8 @@
+WoBhiApne_Reference_20261212_UPLOAD
+  frame0: brightness 0, contrast 6, colourfulness 1
+  motion: first 1 s 12.7%  |  first 3 s 6.4%  (pixels changing per frame)
+  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?
+  FAIL: frame 0 is black (15 dark frames) -> black cover/thumbnail + instant skips
+  FAIL: frame 0 is flat (contrast 6 < 30): reads as an empty screen
+  FAIL: frame 0 is dull (colourfulness 1 < 25)
+  sheet: C:\footage-reels\output\WoBhiApne_Reference_20261212\qa_upload\WoBhiApne_Reference_20261212_UPLOAD_hook.jpg

@@ -1,0 +1,11 @@
+{
+  "source": "C:/Users/shahi/Downloads/snowfall-kashmir-snowfall-winter-kashmir-destina-Dg-RfTIyoll.mp3",
+  "source_sha256": "018c5235ab16e56023d4c2523fa94ebd92d5559146218aa49a0852ac29f8b36e",
+  "song_mp3": "song.mp3 (byte copy, MP3 44.1 kHz stereo, 17.718231 s)",
+  "asr": "asr/transcript_hi.json, asr/transcript_ur.json (faster-whisper medium, dual language, prompt-free; both agree)",
+  "lyrics_status": "Transcribed, not checked against a published lyric. 'si' heard consistently; read as Punjabi/Pahari past tense 'si' = 'tha/thi'. Song title, singer and version UNVERIFIED.",
+  "direct_listening": false,
+  "filename_context": "Download name mentions 'snowfall Kashmir winter destination' (likely a travel video's audio); no snow footage in the Pinterest library.",
+  "vocal_line_onsets_s": [0.02, 3.05, 6.1, 9.1, 11.6, 14.94],
+  "line_breaks_note": "Measured with engine/snap_onsets.py level dips; 14.9 break has no clear dip, uses ASR time."
+}

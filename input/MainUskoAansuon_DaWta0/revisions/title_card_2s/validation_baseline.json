@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "scope": "Approved2sgraphicintro only; completeoriginal reel/audio follows. No globalstyle/threshold changes.",
+  "files": {
+    "input\\MainUskoAansuon_DaWta0\\revisions\\title_card_2s\\authorization.json": "a39d1832e6b6817f448f6dc19662ccd9e1b460cb287c56b1656d0512fa07162f",
+    "input\\MainUskoAansuon_DaWta0\\revisions\\title_card_2s\\build_revision.py": "92764482b5193ca26bffc5f0e51ee3624c6d4d60e3a02e84146789f292d07bd4",
+    "input\\MainUskoAansuon_DaWta0\\revisions\\title_card_2s\\qa_revision.py": "ba64b92ea5a55913aeb27bca12fb09a27d51d4931948566646ce987f4dd7a930",
+    "input\\MainUskoAansuon_DaWta0\\revisions\\title_card_2s\\title.png": "db65639be75d3c74c70bed45f7468a3547e16282a4c05d584de1a9e6e946ecf5"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "new_sha256": "5881011835f42cf7c7c74ec4ba5fd03277b5042343292fd1e3ac9045fc75087d",
+  "existing_sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+  "comparison": [
+    {
+      "path": "C:\\Users\\shahi\\Downloads\\00d10a397907404fb90e6ba8796f27f0_720w.mp4",
+      "frames": 450,
+      "decoded_frame_hash_sequence_sha256": "14de40390d2f5a4f28a585e6ba176cda2b9c37852e02df95797682f8dfdfd1f7"
+    },
+    {
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\bonfire_beside_a_lake_at_blue_hour_499a7d6886.mp4",
+      "frames": 450,
+      "decoded_frame_hash_sequence_sha256": "cfd38c9d053ae658708f053d0d9515f75a879e2decfa5715b11f38eae254c896"
+    }
+  ],
+  "all_decoded_frames_identical": false
+}

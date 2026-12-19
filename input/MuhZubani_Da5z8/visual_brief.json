@@ -1,0 +1,112 @@
+{
+  "title": "Muh Zabani Na Jatata",
+  "duration": 24.730658,
+  "previous_reel": "PinterestFour_DgAwVy",
+  "analysis": {
+    "meaning": "Love shown through actions, impossible closeness to someone who belongs to another, and regret.",
+    "lyrical_context": "Dual prompt-free Hindi/Urdu ASR agrees on five recited lines including the repeated third line. Credits unknown; direct listening unavailable.",
+    "emotional_progression": "Devotion, distance and wistful regret.",
+    "musical_intensity": "Short spoken recitation over a musical bed; entire original audio including ending retained.",
+    "nostalgia": "Rain outside and a warm distant home suggest a remembered private place.",
+    "romantic_melancholic_atmosphere": "Restrained longing through dark personally observed everyday scenes.",
+    "story": "Rain outside, a warm place out of reach, then an empty night road."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 8.95,
+      "lyrics": "Muh zabani na jatata ke mohabbat kya hai / Main tujhe kar ke dikhata ke mohabbat kya hai",
+      "emotional_intent": "Immediately visible rain and warm lamp above an everyday wet street; strongest opening movement and open dark lyric band.",
+      "scene": "Rainy street beneath trees and flowers with a practical lamp",
+      "lighting": "One practical warm lamp in deep natural night shadows",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Natural rain streaks and gentle camera drift",
+      "lyric_region": [
+        0.28,
+        0.3,
+        0.88,
+        0.44
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "rain street trees warm lamp",
+        "wet street flowers night",
+        "night rain street lamp"
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 8.95,
+      "end": 14.7,
+      "lyrics": "Kaise seene se lagaun ke kisi aur ke ho",
+      "emotional_intent": "A warm place glimpsed from outside supports the repeated line about someone belonging to another.",
+      "scene": "Warm lamp behind flowers above an ordinary archway",
+      "lighting": "One practical warm lamp in deep natural night shadows",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Gentle movement of framing and flowering branches",
+      "lyric_region": [
+        0.15,
+        0.22,
+        0.88,
+        0.36
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "lamp flowers archway night",
+        "warm lamp flowering tree",
+        "night home light leaves"
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 14.7,
+      "end": 18.9,
+      "lyrics": "Kaise seene se lagaun ke kisi aur ke ho",
+      "emotional_intent": "An empty waterside bench beneath one warm lamp gives the repeated kisi aur ke ho line a quiet sense of absence; placed before the final empty-road regret.",
+      "scene": "Empty waterside bench and hanging branches beneath a warm lamp",
+      "lighting": "One practical warm lamp in deep natural night shadows",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Gentle real camera drift across branches, bench and water",
+      "lyric_region": [
+        0.15,
+        0.43,
+        0.88,
+        0.55
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "bench warm lamp waterside",
+        "night bench hanging branches",
+        "wet path bench lamp"
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 18.9,
+      "end": 24.730658,
+      "lyrics": "Mere hote to batata ke mohabbat kya hai",
+      "emotional_intent": "An empty route and quiet darkness support the regret in Mere hote to batata, holding through the musical tail.",
+      "scene": "Empty curved road and roadside trees at night",
+      "lighting": "One practical warm lamp in deep natural night shadows",
+      "palette": "Green trees, dark sky and restrained warm highlights",
+      "perspective": "Ordinary ground-height personal view; source country/device unknown",
+      "movement": "Slow coherent camera drift over a quiet road",
+      "lyric_region": [
+        0.15,
+        0.2,
+        0.88,
+        0.34
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "empty road trees night",
+        "curved night road lamp",
+        "quiet road green trees"
+      ]
+    }
+  ]
+}

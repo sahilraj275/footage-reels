@@ -1,0 +1,38 @@
+{
+  "video": "C:\\footage-reels\\output\\PinterestFour_DgAwVy\\PinterestFour_DgAwVy_UPLOAD.mp4",
+  "sha256": "40223bc9260f328ff840f36cc6f71863b31beaede1895868df6cf3c02c108084",
+  "bytes": 21264564,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "no_black_cut_or_loop_samples": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 890600,
+    "output_samples_48k": 890600,
+    "delay_samples": 0,
+    "correlation": 0.9999912582734466,
+    "gain_db": -0.00545410839915825
+  },
+  "frame_count": 557,
+  "first_frame_mean_rgb_difference": 1.9958423353909465,
+  "ending_background_mean_rgb_difference": 2.458742504409171,
+  "loop_note": "Four approvedsources/cuts6.2/10.5/13.4; opening words return during final.20s, full source audio uninterrupted.",
+  "hook_exit_code": 0,
+  "hook_output": "PinterestFour_DgAwVy_UPLOAD\n  frame0: brightness 50, contrast 32, colourfulness 26\n  motion: first 1 s 5.1%  |  first 3 s 5.2%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  numbers OK\n  sheet: C:\\footage-reels\\output\\PinterestFour_DgAwVy\\qa_upload\\PinterestFour_DgAwVy_UPLOAD_hook.jpg\n",
+  "manual_status": "PASSED",
+  "manual_review_file": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\encoded_review.json"
+}

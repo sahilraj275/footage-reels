@@ -1,0 +1,42 @@
+{
+  "candidate": {
+    "candidate_id": "md5:f9ce5296bac7c08a27ce71b07b147252",
+    "source_id": "md5:f9ce5296bac7c08a27ce71b07b147252",
+    "provider": "library",
+    "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_04.mp4",
+    "md5": "f9ce5296bac7c08a27ce71b07b147252",
+    "width": 720,
+    "height": 1280,
+    "duration": 21.6,
+    "tags": "Pinterest; road; trees; night",
+    "description": "Empty curved road beneath trees at night",
+    "ai_flag": null,
+    "watermarked": null,
+    "source_url": "",
+    "author": "UNVERIFIED",
+    "licence": "UNVERIFIED",
+    "prior_reels": [],
+    "catalog_status": "candidate",
+    "legacy_search": "Empty curved road beneath trees at night",
+    "sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+    "source_provider": "Pinterest",
+    "country": "UNVERIFIED"
+  },
+  "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_f9ce5296bac7c08a27ce71b07b147252_dceb82c8be.mp4",
+  "sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+  "md5": "f9ce5296bac7c08a27ce71b07b147252",
+  "category": "quiet_streets",
+  "mood": "An empty route and quiet darkness support the regret in Mere hote to batata, holding through the musical tail.",
+  "tags": "Pinterest; road; trees; night",
+  "quality_score": 87,
+  "visual_verification_status": "verified_for_recorded_shot",
+  "approved_in": [
+    {
+      "project": "MuhZubani_Da5z8",
+      "shot_id": "S04",
+      "shot_fingerprint": "d7a3242dc6bf7772ff815baf985b904282f02720fd48432fde3a5549885cce61",
+      "score": 87
+    }
+  ],
+  "usage_history": []
+}

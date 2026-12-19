@@ -1,0 +1,23 @@
+{
+  "sequence_id": "3e97bf725d32f7cd8a6e0b0b4382daeade7339270e37c1910e827e160026c881",
+  "reviewer": "Codex actualsource and revisedcomposedphone sequenceinspection",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Four quiet personallyobserved night/dusk scenes supportremembrance.",
+    "colour_temperature": "Warmrain/lamplight, briefdusk, thenwarmfire; existingmoody_cinema unifies. Naturalrainlightning retained.",
+    "emotional_progression": "Rainmemories, emptyconversationplace, passingday, difficultnight andheldending.",
+    "scene_connections": "Approvedorder/sourcein0/0/1/0, speed1, hardcuts6.2/10.5/13.4 atspokenphrasecontext.",
+    "quality": "Source scores89/87/88/89, allcontext/crop/motionsamples inspected; exact720authorization only. Revisedfiretext avoidsthereflection.",
+    "repetition": "Fourdistinctsources withnorecordedpriorcollectiondeliveries, no immediatepreviousreelreuse; all4Pinterest explicitlyrequested.",
+    "lyric_framing": "ArchivoBlack78/Allison72 atper-shot darkspace; framezeroYA ADEIN, wordmasks/loopreset checked, fixedwatermarkclear.29composedphoneframes inspected."
+  },
+  "warning_resolutions": {}
+}

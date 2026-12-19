@@ -1,0 +1,25 @@
+{
+  "status": "ACTUALLY_INSPECTED_CURRENT_REORDERED_INTERVALS",
+  "scope": "Three selected intervals at start/middle/end fullnative top/bottom edges; 15context15crop54orderedmotionsamples plus candidatecomparison8x6",
+  "embedded_marks_observed": false,
+  "unselected_reject": "Wet road e6df813e2a has visible tiny lower-centre calligraphic creator mark; excluded",
+  "files": {
+    "native_interval_audit\\S01_0_full.jpg": "fc3c05f59b0dd1fc633fa2593ef80d42bcd0494aec4cc6c73bdc88d8439060b1",
+    "native_interval_audit\\S01_1_full.jpg": "c0475a575b781694ae6e38fa807da9033f7770ec916a85c6ab763198ef29f739",
+    "native_interval_audit\\S01_2_full.jpg": "05bbaf613131949b0f307ccae5bb1035068451d9a70a474975ffaec2beee1112",
+    "native_interval_audit\\S01_edges.jpg": "13b8fe44c9327c819f4a6c057d6ac733be803a527d2daa1417a902bec122131e",
+    "native_interval_audit\\S02_0_full.jpg": "2a4d4a1e1fa83d306d84370478279ab7d600bd24009387c4fb09f8a80eef9c42",
+    "native_interval_audit\\S02_1_full.jpg": "9c059e1f5b9caea9d43cb2d2013a7037f1259b8e1ff140d15a441f9ba67307f4",
+    "native_interval_audit\\S02_2_full.jpg": "bb7c8386b2912982aea2cd6523030a19ee26e3db9814d6ff616010c9c216ee12",
+    "native_interval_audit\\S02_edges.jpg": "ce4bf0bb6b954b0868d40b755bf372bded1845cd5c015dfae2d0428c82404665",
+    "native_interval_audit\\S03_0_full.jpg": "a5a8da48d067c48b90b6afb51964d2b8ba9b393b5aad5fcea7abbbb325fb55b9",
+    "native_interval_audit\\S03_1_full.jpg": "81ab15474f7f6353a9d991f42484b3138451106d66e782f26829bc516fa6152b",
+    "native_interval_audit\\S03_2_full.jpg": "6be77e666c10eb195b35051b913f13c7ee932fefe3cbb243b364eda7089c2754",
+    "native_interval_audit\\S03_edges.jpg": "ed9a42e70cb5a223094df4974add33b55c977fe056e238a026678f9daa5b5d43"
+  },
+  "source_order": [
+    "Pale flowers beside house",
+    "Warm vines+bicycle",
+    "Night rain"
+  ]
+}

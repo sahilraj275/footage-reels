@@ -1,0 +1,35 @@
+{
+  "version": "1.0.1",
+  "shots": [
+    [
+      0,
+      "library_01.mp4",
+      0,
+      1,
+      0.5,
+      0.25
+    ],
+    [
+      3.98,
+      "library_02.mp4",
+      0,
+      1,
+      0.5,
+      1
+    ],
+    [
+      7.94,
+      "library_03.mp4",
+      0,
+      1,
+      0.5,
+      1
+    ]
+  ],
+  "grade": "Existingmoody_cinema",
+  "typography": "EstablishedArchivoBlack78/Allison72",
+  "lyric_positions": "Darkband.44/.28/.20; third shot upper-right sky and loopword clear of leaves; watermark unchanged",
+  "export": "Sole1080x1920/30fps9Mbpsdirect2passUPLOAD",
+  "protected": "Existingpush.07/pop.12/loop.36,.20/watermark/fullaudio",
+  "exposure": "Existing per-shot gamma.25 opening before unchanged housegrade. Initial gamma1 contrast/colour failure retained in revisions/initial_preflight. Thresholds unchanged."
+}

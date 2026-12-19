@@ -1,0 +1,19 @@
+{
+  "old_paths_sizes_mtimes_md5_preserved": 295,
+  "catalog_entries": 295,
+  "selected_archives": [
+    {
+      "shot_id": "S01",
+      "library_path": "C:\\footage-reels\\library\\approved\\everyday_moments\\pixabay_385002_34a1e78db7.mp4",
+      "sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed",
+      "md5": "54e0ff4aae8399f0da2298d521630f91"
+    },
+    {
+      "shot_id": "S02",
+      "library_path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_1d10da686ff79469b0ce5fe694349e1b_10e7c72f48.mp4",
+      "sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+      "md5": "1d10da686ff79469b0ce5fe694349e1b"
+    }
+  ],
+  "delivery_files_verified": 5
+}

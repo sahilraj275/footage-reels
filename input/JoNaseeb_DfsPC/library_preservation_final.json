@@ -1,0 +1,25 @@
+{
+  "old_catalog_paths_sizes_mtimes_md5_preserved": 332,
+  "catalog_entries": 332,
+  "selected_sources_md5_sha256_verified": [
+    {
+      "shot_id": "S01",
+      "library_path": "C:\\footage-reels\\library\\approved\\warm_lights\\md5_3aa6072587156ebe1e80c84ce2a540da_82a9dccfdd.mp4",
+      "sha256": "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96",
+      "md5": "3aa6072587156ebe1e80c84ce2a540da"
+    },
+    {
+      "shot_id": "S02",
+      "library_path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_a0ede37719851deb22fe755fa163ac0b_da620cac0b.mp4",
+      "sha256": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+      "md5": "a0ede37719851deb22fe755fa163ac0b"
+    },
+    {
+      "shot_id": "S03",
+      "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_e76ba1d8ad8807beac09125a4cadc3a6_6cd93e57bf.mp4",
+      "sha256": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+      "md5": "e76ba1d8ad8807beac09125a4cadc3a6"
+    }
+  ],
+  "delivery_files_verified": 5
+}

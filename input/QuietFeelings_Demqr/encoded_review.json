@@ -1,0 +1,32 @@
+{
+  "status": "PASSED",
+  "reviewer": "Codex actual encoded vision inspection",
+  "date": "2026-12-14",
+  "video_sha256": "62a59c910f8e8d5ee584156854c7084a2056e5bc4f27b794567d91e54a6a20de",
+  "encoded_phone_samples": 46,
+  "motion_samples": 18,
+  "opening_samples": 7,
+  "covers": 2,
+  "observations": [
+    "Actually inspected all8encodedphone sheets/46sampledframes,18orderedmotionsamples,7hookframes and bothfullsizecovers. Correct three-sourceorder palehouseflowers/vines+bicycle/darkrain and cutsfirstnewframes120/239, in0/speed1.",
+    "House/foliage/coherentnatural movement andsourceexposure changes remain plausible. Openingflowergamma.5 appearsclean/readable; rejectedrainlift is not used. Originaldarkrain retainsnatural streakmovement. No addedshake/timecompression.",
+    "Roman caps and maskedhandwrittencontext follow dualASR/vocalband timing; all11mask/onset/resetchecksPASS. Sampledtext andbothcuts clear; closingSUNA returnsatupperright forloop. No unintendedblack orfreezeobserved in inspectedframes.",
+    "No embeddedcreator mark observed in inspected selectednative/encodedevidence/covers; unselectedmarkedwetroad excluded. Fixedpagewatermark remainsprescribed, apparentcontrastvariesoverleaves.",
+    "Bothcovers match encoded approved sources and style. PoetAhmadFaraz verifiedseparately; recordingidentity/music/version andfootagecountry/creator/licence/deviceunknown. No uninterruptedplayback or directaudio-listeningclaim."
+  ],
+  "files": {
+    "output\\QuietFeelings_Demqr\\qa_upload\\encoded_phone_sheet_1.jpg": "2daf6e8ff31a8a23caf11647b12030c90cf7b94319c066f1615dc2eb286644f9",
+    "output\\QuietFeelings_Demqr\\qa_upload\\encoded_phone_sheet_2.jpg": "64af39658bf7db3c80bb907bf8b3377d9c7b13819ed6a1eae61031377178a76d",
+    "output\\QuietFeelings_Demqr\\qa_upload\\encoded_phone_sheet_3.jpg": "1ba096043c57965727bd69452fe5f6f50c869e2fa6b7caf111f55d025219b8db",
+    "output\\QuietFeelings_Demqr\\qa_upload\\encoded_phone_sheet_4.jpg": "d6d4e3c13610bee2a31ab2a07f9a246381cc88b99ffcea89a04688c043378277",
+    "output\\QuietFeelings_Demqr\\qa_upload\\encoded_phone_sheet_5.jpg": "aa0450a44640cb1ab0da7ecfc213819e774b793cff192c7ecf983b51f9dd2dbb",
+    "output\\QuietFeelings_Demqr\\qa_upload\\encoded_phone_sheet_6.jpg": "7bd0de7ae4614b8d21d7b14fd9bd3d6d25b711ab848c3f0b367b4591d7df8739",
+    "output\\QuietFeelings_Demqr\\qa_upload\\encoded_phone_sheet_7.jpg": "8c460042f9b4792edb3421fb49657cc09fc17bc982fe5a7844e43fdd0747054b",
+    "output\\QuietFeelings_Demqr\\qa_upload\\encoded_phone_sheet_8.jpg": "0a07e9b21fd1ea8abf71d844b6ba2f31cf15ebba9f714710af734c476bd10547",
+    "output\\QuietFeelings_Demqr\\qa_upload\\encoded_motion_sheet.jpg": "ebba8be1b5591506cd6728cdec9c442b27fb0f4fe18ce11828c1de83407134aa",
+    "output\\QuietFeelings_Demqr\\qa_upload\\QuietFeelings_Demqr_UPLOAD_hook.jpg": "0955ad3d165c5636ddf8c295a86966fb2321122eda1a6c9bac383203b9f4ca5e",
+    "output\\QuietFeelings_Demqr\\SunaHai_cover1_flowers.jpg": "8ca1afaf7bb53817ae5a511fe90f061947b246318ae54ad44925e63259442109",
+    "output\\QuietFeelings_Demqr\\SunaHai_cover2_rain.jpg": "68b4a1ed425cd05708d57bfc77c8800e71c447f3f6bd6251c9f7d877ae6adb12"
+  },
+  "limits": "Actual sampled encoded vision; no uninterrupted playback or direct audio-listening claim. Source country, creator, licence and recording reciter/version remain unknown; poet verified separately as Ahmad Faraz."
+}

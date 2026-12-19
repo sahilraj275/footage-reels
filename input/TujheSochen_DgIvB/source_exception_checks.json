@@ -1,0 +1,30 @@
+{
+  "status": "PASSED",
+  "checks": [
+    {
+      "shot": "S01",
+      "native720_exception_exact_hash": true,
+      "other_visual_checks_enforced": true,
+      "original_reasons": [
+        "insufficient_native_9:16_resolution"
+      ]
+    },
+    {
+      "shot": "S02",
+      "native720_exception_exact_hash": true,
+      "other_visual_checks_enforced": true,
+      "original_reasons": [
+        "insufficient_native_9:16_resolution"
+      ]
+    },
+    {
+      "shot": "S03",
+      "native720_exception_exact_hash": true,
+      "other_visual_checks_enforced": true,
+      "original_reasons": [
+        "insufficient_native_9:16_resolution"
+      ]
+    }
+  ],
+  "global_profile_sha256": "61a842f73be9c060b77bc5045d7a8cfb81457ab27e91a153c632dc02b41b4157"
+}

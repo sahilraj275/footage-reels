@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\picks\\library_03.mp4",
+  "clip_sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+  "shot_id": "S03",
+  "shot_fingerprint": "b1784455d79c9d0f682a8a2782b1832c6043bb632485e6be200ded62977b3db2",
+  "source_info": {
+    "width": 720,
+    "height": 1280,
+    "duration": 10.933008,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 7.316916,
+  "native_crop_width": 720.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\00_context.jpg",
+      "sha256": "16e4bcb6c7fb715a2648b9fa7793fe0114b1d8c97081db5ada1ed5d00062c4e6",
+      "time": 0.04
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\00_crop.jpg",
+      "sha256": "16e4bcb6c7fb715a2648b9fa7793fe0114b1d8c97081db5ada1ed5d00062c4e6",
+      "time": 0.04
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\01_context.jpg",
+      "sha256": "35775124abc2827688d9b1dc9f36dc8ab256e271dbe66f58a2dcdd2a9485f4aa",
+      "time": 1.846729
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\01_crop.jpg",
+      "sha256": "35775124abc2827688d9b1dc9f36dc8ab256e271dbe66f58a2dcdd2a9485f4aa",
+      "time": 1.846729
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\02_context.jpg",
+      "sha256": "a54cb11cb6fb781a54e745212d45ce873daea138df81e11abca68b06c30b6a02",
+      "time": 3.653458
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\02_crop.jpg",
+      "sha256": "a54cb11cb6fb781a54e745212d45ce873daea138df81e11abca68b06c30b6a02",
+      "time": 3.653458
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\03_context.jpg",
+      "sha256": "4dc6f0d059d39b84c07b2f2a1b1dcf059e26c35ee4c6a61c289d925b86fdf339",
+      "time": 5.460187
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\03_crop.jpg",
+      "sha256": "4dc6f0d059d39b84c07b2f2a1b1dcf059e26c35ee4c6a61c289d925b86fdf339",
+      "time": 5.460187
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\04_context.jpg",
+      "sha256": "4d9f4347938d33361b7eac93e2c4bf78f187f4799978a937307ea1ad8f5f7ccd",
+      "time": 7.266916
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\04_crop.jpg",
+      "sha256": "4d9f4347938d33361b7eac93e2c4bf78f187f4799978a937307ea1ad8f5f7ccd",
+      "time": 7.266916
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\motion.jpg",
+    "sha256": "7877f33259d79fd79868c240545ede67d58bd473d2cd3f27e7039436f9b35d67",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\footage\\reviews\\S03\\frames.jpg",
+    "sha256": "ea1186b0e39baa236bf136b207ca32c53629062fe0b5b336d623c2cd0e359f2a"
+  },
+  "statistics": {
+    "luminance": 0.086,
+    "temperature": -0.0014,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.0989,
+    "lyric_edge_density": 0.1195,
+    "sampled_motion_difference": 0.023
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "fd5a076f2c0c42dec1c4eef3008af7941f03f99af596a8397c1e3706706ebb4f"
+}

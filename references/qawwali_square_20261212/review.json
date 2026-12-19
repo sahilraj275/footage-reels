@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "status": "REFERENCE_INSPECTED_FOR_ONE_NEW_REEL",
+  "user_request": "i have downloaded a new reference video check it we have to make it like this a video",
+  "audio_choice": "Use the reference’s audio",
+  "reference": "reference.mp4",
+  "metadata": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "video_duration_seconds": 14.1666666667,
+    "audio_container_duration_seconds": 14.277414966
+  },
+  "inspection": [
+    "Video Understanding: 10 distributed720px frames across0-14.2774s; all3pages inspected",
+    "18 local actual frames in overview_01/02/03.jpg",
+    "Every decoded frame at180x320 used only for change candidates; frame_change_candidates.json"
+  ],
+  "visible_format": {
+    "footage_window": "720x720 square panel at x0,y280 within720x1280; black bars280pixels top and bottom",
+    "intro": "Black card with small centered white serif text: One last qawwali before bed, preceded by speaking-head emoji. Short red/orange/yellow film-burn flashes occur during the intro, including near0.3-0.9 and2.43-2.9s. Initialframe black.",
+    "first_scene": "Close view of moving orange flames and dark logs, approximately3.2-8.4s. No source provenance inferred from repost.",
+    "second_scene": "At8.4s hard cut to rain on a moving car windshield, with dashboard/steering wheel, wiper sweeps, road and trees visible. Holds through video end.",
+    "text": "Small regular white serif Roman line near horizontal/vertical centre; approximate24px at720width. Exactfontunidentified. Mending-heart emoji above. Text accumulates by spoken words, then resets to next phrase; no large bold ArchivoBlack or handwritten corner pairing.",
+    "visible_lyric_phrases": [
+      "Wo bhi apne na hue",
+      "Dil bhi gaya",
+      "Haathon se"
+    ],
+    "overall": "Minimal square-footage lyric edit inside black portrait canvas, two long moving scenes, restrained centered type and word reveal. Film-burn transition is reference-specific, not a global default.",
+    "reveal_geometry": "AtpartialWo bhi andDil frames the starting edge matches the completed centered phrase; preserve fixed whole-phrase box while revealing words."
+  },
+  "audio_evidence": "Audio track exists and full AAC was stream-copied to input/WoBhiApne_Reference_20261212/song.m4a with payload identity verified. Dual Hindi/Urdu ASR saved. Active model cannot perceive audio tool blocks; no direct-listening claim. Exact singer/performer/recording version unverified.",
+  "scope": "User explicitly asks one video like this reference and selects its audio. Store per-project style/layout/text/intro exception; no global profile/typography/grade/export threshold changes. Reference is never production footage. No final build authorized from an unresolved draft alone.",
+  "source_gap": "Pinterest bonfire and alternate are the scene used in immediately previousTujheSochen; no fresh equivalent may be claimed. Unused Pinterest car-window rain exists. Proposed general-library Pixabay385002 firepit has been shown honestly as non-Pinterest. User choice between that shown firepit or supplying a newPinterest fire clip is pending.",
+  "limits": [
+    "Sampled visual review is not continuous playback or provenance proof.",
+    "Exact original font and all word onset frames still require production calibration.",
+    "Proposed source stills are not full source/sequence approvals; native sizes disclosed.",
+    "Reference starts black; match readable titlecard at framezero or record a deliberately authorized per-project intro QA exception before production. Never silently lower shared hook thresholds."
+  ]
+}

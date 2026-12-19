@@ -1,0 +1,58 @@
+{
+  "version": "1.1.0",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "title": "Pale flowers beside a house against the night sky",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\pale_flowers_beside_a_house_against_the_night_sky_a29988efcb.mp4",
+      "sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+      "md5": "39d48cf17f1267b737e94808a44a4f88",
+      "native_size": "720x1280",
+      "orientation": "native portrait 9:16",
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "start": 0,
+      "end": 3.98,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "Strongest eligible clean opening: actual coherent leaf/camera movement, open right sky and phone-readable text; gamma.5 exposure fit passes actual composed first-second gates."
+    },
+    {
+      "shot_id": "S02",
+      "title": "Warm lights over flowering vines and a bicycle",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\warm_lights_over_flowering_vines_and_a_bicycle_9650d7fa05.mp4",
+      "sha256": "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5",
+      "md5": "7d0a0f92823366726f97e257542d65c3",
+      "native_size": "720x1280",
+      "orientation": "native portrait 9:16",
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "start": 3.98,
+      "end": 7.94,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "Warm lived-in courtyard and bicycle support lingering in the beloved city."
+    },
+    {
+      "shot_id": "S03",
+      "title": "Night rain beside illuminated green leaves",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\user_selected_pinterest_819a7c1e_pending_scene_review_84d3e248f2.mp4",
+      "sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+      "md5": "951355ed55e5fd25851a9b79cfce08c4",
+      "native_size": "720x1280",
+      "orientation": "native portrait 9:16",
+      "country": "UNVERIFIED",
+      "creator": "UNVERIFIED",
+      "licence": "UNVERIFIED",
+      "start": 7.94,
+      "end": 15.256916,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "Original dark rain atmosphere supports lingering romantic words without damaging exposure lift."
+    }
+  ],
+  "stage": "APPROVED_THREE_SOURCES_ORDER_REFINED_BEFORE_PRODUCTION_APPROVAL",
+  "opening_comparison": "Rain gamma1 failed contrast/colour; gamma.25 rejected visually for block artifacts. Courtyard gamma1 failed contrast/motion; .5 nearlypassedmotion but exposedskyblocks, rejected. Palehouseflowers gamma.5 clean/readable with genuine movement and numericpass. Same three user-approved exactsourcebytes, no re-selection/no settings relaxation."
+}

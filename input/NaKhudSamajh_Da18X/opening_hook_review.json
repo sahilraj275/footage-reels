@@ -1,0 +1,21 @@
+{
+  "selected": "Birds and crimson sunset over water",
+  "source_interval": [
+    0.1,
+    3.5
+  ],
+  "compared": [
+    "candidate_1.jpg",
+    "candidate_2.jpg",
+    "candidate_3.jpg",
+    "candidate_4.jpg",
+    "candidate_5.jpg"
+  ],
+  "observations": [
+    "Crimson sky/water has broad clear lyric area and flock visibly crossing frame immediately; richest moving opening.",
+    "Roof pigeons have charming ordinary context but smaller movement and a flatter gold sky; selected second.",
+    "Lanterns and balcony are composed personal night views but less immediate movement, better as later scenes.",
+    "Ferris wheel is mostly black with changing light and less intimate atmosphere; not selected."
+  ],
+  "limits": "Actual5context and5first-second samples per candidate; exact intervals and encoded hook still require QA."
+}

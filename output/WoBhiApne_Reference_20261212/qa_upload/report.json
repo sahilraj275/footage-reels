@@ -1,0 +1,59 @@
+{
+  "video": "C:\\footage-reels\\output\\WoBhiApne_Reference_20261212\\WoBhiApne_Reference_20261212_UPLOAD.mp4",
+  "sha256": "c81d5fd61facad377572c3bf0997e420eedd8673c8551c5278bdfe7e3b7ed6c0",
+  "bytes": 16495388,
+  "checks": {
+    "native_1080x1920": true,
+    "fps30": true,
+    "ceil_frames": true,
+    "bt709": true,
+    "tv_range": true,
+    "aac48k": true,
+    "complete_decode": true,
+    "full_audio_not_truncated": true,
+    "zero_delay": true,
+    "audio_correlation": true,
+    "audio_gain_unchanged": true,
+    "matches_checked_first_frame": true,
+    "ending_matches_checked_scene": true,
+    "approved_title_card_legible": true,
+    "no_unexpected_black_footage_panel": true,
+    "faststart": true
+  },
+  "technical_status": "PASSED",
+  "audio": {
+    "source_samples_48k": 679811,
+    "output_samples_48k": 679811,
+    "delay_samples": 0,
+    "correlation": 0.9999310999821278,
+    "gain_db": -0.009445151805312935
+  },
+  "frame_count": 425,
+  "first_frame_mean_rgb_difference": 0.015422775205761317,
+  "ending_background_mean_rgb_difference": 2.645591563786008,
+  "hook_exit_code": 1,
+  "hook_output": "WoBhiApne_Reference_20261212_UPLOAD\n  frame0: brightness 0, contrast 6, colourfulness 1\n  motion: first 1 s 12.7%  |  first 3 s 6.4%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: frame 0 is black (15 dark frames) -> black cover/thumbnail + instant skips\n  FAIL: frame 0 is flat (contrast 6 < 30): reads as an empty screen\n  FAIL: frame 0 is dull (colourfulness 1 < 25)\n  sheet: C:\\footage-reels\\output\\WoBhiApne_Reference_20261212\\qa_upload\\WoBhiApne_Reference_20261212_UPLOAD_hook.jpg\n",
+  "reference_layout_qa": {
+    "status": "PASSED",
+    "checks": {
+      "approved_square_geometry": true,
+      "title_visible_frame_zero": true,
+      "first_footage_brightness": true,
+      "first_footage_contrast": true,
+      "first_footage_colourfulness": true,
+      "first_footage_motion": true,
+      "adapter_tests_passed": true,
+      "authorization_matches": true
+    },
+    "first_footage_panel_metrics": {
+      "brightness": 27.042602799211245,
+      "contrast": 38.08635008113793,
+      "colourfulness": 32.47587077453867,
+      "motion_percent": 12.0752154063786
+    },
+    "authorization_sha256": "92f3fa2e091cfae9be4661507234111f36d7a53925b6125ad4dfdd0aa02f4b35",
+    "scope": "Approved graphic black title-card and square black-bar layout; raw whole-frame hook failures retained. Unchanged thresholds18/30/25/3 applied to first actual footage panel. Title/panel/geometry/onset tests required; no global threshold change."
+  },
+  "manual_status": "PASSED",
+  "manual_review": "C:\\footage-reels\\output\\WoBhiApne_Reference_20261212\\qa_upload\\visual_qa.json"
+}

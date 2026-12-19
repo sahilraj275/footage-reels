@@ -3096,12 +3096,22 @@
           "shot_id": "S01",
           "shot_fingerprint": "60284719125907636e64f82283d114edc9a050b00f21c82fc7e2a735e2bb6e63",
           "score": 89
+        },
+        {
+          "project": "NaKhudSamajh_Da18X",
+          "shot_id": "S03",
+          "shot_fingerprint": "61a19a095f19009fcffe3b28b6506e138be88110b884c7cbd41c59790acf2bad",
+          "score": 89
         }
       ],
       "usage_history": [
         {
           "project": "NewSong_ThreeClips_DfHl9",
           "publication_id": "delivery:DilIbaadat_MujheDhoonde:2026-12-11"
+        },
+        {
+          "project": "NaKhudSamajh_Da18X",
+          "publication_id": "delivery:NaKhudSamajhSake_Unsaid:2026-12-11"
         }
       ],
       "source_collection": "pinterest"
@@ -3280,12 +3290,22 @@
           "shot_id": "S01",
           "shot_fingerprint": "0d3c67ff03fd870de85117463eb3bad5f36538cb218f28f2d931f361f610087d",
           "score": 91
+        },
+        {
+          "project": "NaKhudSamajh_Da18X",
+          "shot_id": "S04",
+          "shot_fingerprint": "a5da25a8223044f7d94e052f835e41db0fad624279d641a55d3ec651425890a8",
+          "score": 91
         }
       ],
       "usage_history": [
         {
           "project": "MulaqaatHoNaHo_DfMNd",
           "publication_id": "delivery:MulaqaatHoNaHo_NightMemories:2026-12-11"
+        },
+        {
+          "project": "NaKhudSamajh_Da18X",
+          "publication_id": "delivery:NaKhudSamajhSake_Unsaid:2026-12-11"
         }
       ],
       "source_collection": "pinterest"
@@ -3405,6 +3425,1499 @@
         }
       ],
       "source_collection": "pinterest"
+    },
+    "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f": {
+      "candidate": {
+        "candidate_id": "md5:141948ce92966e6bb3116544634ad0ff",
+        "source_id": "md5:141948ce92966e6bb3116544634ad0ff",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_01.mp4",
+        "md5": "141948ce92966e6bb3116544634ad0ff",
+        "width": 720,
+        "height": 1280,
+        "duration": 6.0,
+        "tags": "Pinterest; birds; clouds; sunset; hills; open sky; peaceful",
+        "description": "Birds over gold clouds and a hillside",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Birds over gold clouds and a hillside",
+        "sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_141948ce92966e6bb3116544634ad0ff_516a31a633.mp4",
+      "sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+      "md5": "141948ce92966e6bb3116544634ad0ff",
+      "category": "moon_sky",
+      "mood": "Remembered companionship and quiet grief",
+      "tags": "Pinterest; birds; clouds; sunset; hills; open sky; peaceful",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "shot_id": "S01",
+          "shot_fingerprint": "291b51efdb72b13b90e05a38ee15bd00a73ab1c10156c08d8963430a200b816b",
+          "score": 88
+        },
+        {
+          "project": "KitniAjeeb_DaKy0",
+          "shot_id": "S01",
+          "shot_fingerprint": "f4c1118e0a25e7d66ccded3a4730031ec20b5a5ef95dff719d41aae0373fe8dc",
+          "score": 90
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "publication_id": "delivery:JabChaliSardHawa_HumkoGham:2026-12-11"
+        },
+        {
+          "project": "KitniAjeeb_DaKy0",
+          "publication_id": "delivery:KitniAjeebHai_DifferentHearts:2026-12-11"
+        }
+      ]
+    },
+    "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9": {
+      "candidate": {
+        "candidate_id": "md5:8266c17221c42e598285ae8be279b144",
+        "source_id": "md5:8266c17221c42e598285ae8be279b144",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_02.mp4",
+        "md5": "8266c17221c42e598285ae8be279b144",
+        "width": 720,
+        "height": 1280,
+        "duration": 13.6,
+        "tags": "Pinterest; birds; palms; clouds; wires; overcast; nature",
+        "description": "Birds and palms in an overcast sky",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Birds and palms in an overcast sky",
+        "sha256": "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_8266c17221c42e598285ae8be279b144_d8607f032f.mp4",
+      "sha256": "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9",
+      "md5": "8266c17221c42e598285ae8be279b144",
+      "category": "moon_sky",
+      "mood": "Remembered companionship and quiet grief",
+      "tags": "Pinterest; birds; palms; clouds; wires; overcast; nature",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "shot_id": "S02",
+          "shot_fingerprint": "e2a49ba9a4e1cb22e042ba7eb3390dcc9e3fb9f6b270f98dddb01bc208b4c765",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "publication_id": "delivery:JabChaliSardHawa_HumkoGham:2026-12-11"
+        }
+      ]
+    },
+    "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222": {
+      "candidate": {
+        "candidate_id": "md5:a91f97c518ec001d5eff8d7090260363",
+        "source_id": "md5:a91f97c518ec001d5eff8d7090260363",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_03.mp4",
+        "md5": "a91f97c518ec001d5eff8d7090260363",
+        "width": 720,
+        "height": 1280,
+        "duration": 7.8,
+        "tags": "Pinterest; rain; street; storm clouds; reflections; cars; warm lights; melancholic",
+        "description": "Rainy street under dark storm clouds",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Rainy street under dark storm clouds",
+        "sha256": "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_a91f97c518ec001d5eff8d7090260363_34a8ad9170.mp4",
+      "sha256": "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222",
+      "md5": "a91f97c518ec001d5eff8d7090260363",
+      "category": "moon_sky",
+      "mood": "Remembered companionship and quiet grief",
+      "tags": "Pinterest; rain; street; storm clouds; reflections; cars; warm lights; melancholic",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "shot_id": "S03",
+          "shot_fingerprint": "8766bafe3b7519b2c93865929aa6f59dcfb987a158796d72ca39f3e6bd44f50a",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "publication_id": "delivery:JabChaliSardHawa_HumkoGham:2026-12-11"
+        }
+      ]
+    },
+    "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce": {
+      "candidate": {
+        "candidate_id": "md5:00d10a397907404fb90e6ba8796f27f0",
+        "source_id": "md5:00d10a397907404fb90e6ba8796f27f0",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_04.mp4",
+        "md5": "00d10a397907404fb90e6ba8796f27f0",
+        "width": 720,
+        "height": 1280,
+        "duration": 15.0,
+        "tags": "Pinterest; bonfire; lake; chairs; mountains; blue hour; warm light; quiet",
+        "description": "Bonfire beside a lake at blue hour",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Bonfire beside a lake at blue hour",
+        "sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rooftops\\md5_00d10a397907404fb90e6ba8796f27f0_499a7d6886.mp4",
+      "sha256": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+      "md5": "00d10a397907404fb90e6ba8796f27f0",
+      "category": "rooftops",
+      "mood": "Remembered companionship and quiet grief",
+      "tags": "Pinterest; bonfire; lake; chairs; mountains; blue hour; warm light; quiet",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "shot_id": "S04",
+          "shot_fingerprint": "3615f1d45a954d014641c434956310dcb43a89eaf00f7ebbe69631be8f22a391",
+          "score": 88
+        },
+        {
+          "project": "TujheSochen_DgIvB",
+          "shot_id": "S01",
+          "shot_fingerprint": "87a1489b13657d8b863b9743b6d4848ee9990e53e31788c09b6ce17b1d967e37",
+          "score": 91
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "publication_id": "delivery:JabChaliSardHawa_HumkoGham:2026-12-11"
+        },
+        {
+          "project": "TujheSochen_DgIvB",
+          "publication_id": "delivery:TujheSochen_SleeplessNights:2026-12-12"
+        }
+      ]
+    },
+    "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065": {
+      "candidate": {
+        "candidate_id": "md5:a2dae3538211004f448a4af71b52e02d",
+        "source_id": "md5:a2dae3538211004f448a4af71b52e02d",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_05.mp4",
+        "md5": "a2dae3538211004f448a4af71b52e02d",
+        "width": 720,
+        "height": 1280,
+        "duration": 10.0,
+        "tags": "Pinterest; street lamps; string lights; night; bunting; trees; warm light",
+        "description": "Warm street lamps and string lights at night",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Warm street lamps and string lights at night",
+        "sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_a2dae3538211004f448a4af71b52e02d_4e6c8e0d72.mp4",
+      "sha256": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+      "md5": "a2dae3538211004f448a4af71b52e02d",
+      "category": "quiet_streets",
+      "mood": "Remembered companionship and quiet grief",
+      "tags": "Pinterest; street lamps; string lights; night; bunting; trees; warm light",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "shot_id": "S05",
+          "shot_fingerprint": "d175c80aaeacf2c5cd14fe16c4cb0a70898680ee27b471fc052ad25796aa9ead",
+          "score": 88
+        },
+        {
+          "project": "KitniAjeeb_DaKy0",
+          "shot_id": "S03",
+          "shot_fingerprint": "7f2afb1e1b503432c859854f1cfe3a035a0cc3b07a80e69244d2788af216e802",
+          "score": 91
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "publication_id": "delivery:JabChaliSardHawa_HumkoGham:2026-12-11"
+        },
+        {
+          "project": "KitniAjeeb_DaKy0",
+          "publication_id": "delivery:KitniAjeebHai_DifferentHearts:2026-12-11"
+        }
+      ]
+    },
+    "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871": {
+      "candidate": {
+        "candidate_id": "md5:80f675d95c323c5dde8b43643d1a1a02",
+        "source_id": "md5:80f675d95c323c5dde8b43643d1a1a02",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_06.mp4",
+        "md5": "80f675d95c323c5dde8b43643d1a1a02",
+        "width": 720,
+        "height": 1280,
+        "duration": 7.0,
+        "tags": "Pinterest; crescent; palms; dusk; amber horizon; night; romantic",
+        "description": "Crescent above palms and an amber horizon",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Crescent above palms and an amber horizon",
+        "sha256": "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rooftops\\md5_80f675d95c323c5dde8b43643d1a1a02_b8badd4c4e.mp4",
+      "sha256": "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871",
+      "md5": "80f675d95c323c5dde8b43643d1a1a02",
+      "category": "rooftops",
+      "mood": "Remembered companionship and quiet grief",
+      "tags": "Pinterest; crescent; palms; dusk; amber horizon; night; romantic",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "shot_id": "S06",
+          "shot_fingerprint": "955c49dc680a65a8e5f3dd864b7aeec240e12265d1060fb1576f66e6b85ba3b4",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "publication_id": "delivery:JabChaliSardHawa_HumkoGham:2026-12-11"
+        }
+      ]
+    },
+    "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8": {
+      "candidate": {
+        "candidate_id": "md5:f1c825cc85e4bd3a2c18b00539212f5d",
+        "source_id": "md5:f1c825cc85e4bd3a2c18b00539212f5d",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_07.mp4",
+        "md5": "f1c825cc85e4bd3a2c18b00539212f5d",
+        "width": 720,
+        "height": 1280,
+        "duration": 8.4,
+        "tags": "Pinterest; moon; birds; rooftops; street lights; clouds; dusk; phone feel",
+        "description": "Moon above rooftops and street lights",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Moon above rooftops and street lights",
+        "sha256": "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_f1c825cc85e4bd3a2c18b00539212f5d_4a69821aea.mp4",
+      "sha256": "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8",
+      "md5": "f1c825cc85e4bd3a2c18b00539212f5d",
+      "category": "moon_sky",
+      "mood": "Remembered companionship and quiet grief",
+      "tags": "Pinterest; moon; birds; rooftops; street lights; clouds; dusk; phone feel",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "shot_id": "S07",
+          "shot_fingerprint": "bf2c2517eace6e7f427b3e2c774f2045a1c82a5c973d9e1512ae3fea17974e14",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "publication_id": "delivery:JabChaliSardHawa_HumkoGham:2026-12-11"
+        }
+      ]
+    },
+    "6600fabb61ed0bf52eb05853a60a93d617aefaf8450c034541358a81f0f8838d": {
+      "candidate": {
+        "candidate_id": "md5:f3a04cfc4336533e455ad390c6503f51",
+        "source_id": "md5:f3a04cfc4336533e455ad390c6503f51",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NewGhazal_DgxdL\\picks\\library_08.mp4",
+        "md5": "f3a04cfc4336533e455ad390c6503f51",
+        "width": 720,
+        "height": 1280,
+        "duration": 12.9,
+        "tags": "Pinterest; moon; birds; courtyard; trees; building; cafe lights; dusk",
+        "description": "Moon and birds above a cafe courtyard",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Moon and birds above a cafe courtyard",
+        "sha256": "6600fabb61ed0bf52eb05853a60a93d617aefaf8450c034541358a81f0f8838d",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_f3a04cfc4336533e455ad390c6503f51_6600fabb61.mp4",
+      "sha256": "6600fabb61ed0bf52eb05853a60a93d617aefaf8450c034541358a81f0f8838d",
+      "md5": "f3a04cfc4336533e455ad390c6503f51",
+      "category": "moon_sky",
+      "mood": "Remembered companionship and quiet grief",
+      "tags": "Pinterest; moon; birds; courtyard; trees; building; cafe lights; dusk",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "shot_id": "S08",
+          "shot_fingerprint": "57067f8afdbfa025523977ae1b9deb264ac41edab6c3adaaa04c89df047c1fb0",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NewGhazal_DgxdL",
+          "publication_id": "delivery:JabChaliSardHawa_HumkoGham:2026-12-11"
+        }
+      ]
+    },
+    "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5": {
+      "candidate": {
+        "candidate_id": "md5:193d6b1dbb5986beba1c34a82ba3d4aa",
+        "source_id": "md5:193d6b1dbb5986beba1c34a82ba3d4aa",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\picks\\library_01.mp4",
+        "md5": "193d6b1dbb5986beba1c34a82ba3d4aa",
+        "width": 720,
+        "height": 1280,
+        "duration": 23.1,
+        "tags": "Pinterest; birds; sunset; red clouds; water; romantic; open sky",
+        "description": "Birds and crimson sunset over water",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Birds and crimson sunset over water",
+        "sha256": "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\sunsets\\md5_193d6b1dbb5986beba1c34a82ba3d4aa_55affdb3a3.mp4",
+      "sha256": "55affdb3a393e43dd79d2675b3d2bec5ff155634e7f2d07a8d583248f8f74dd5",
+      "md5": "193d6b1dbb5986beba1c34a82ba3d4aa",
+      "category": "sunsets",
+      "mood": "Quiet longing and unspoken feeling",
+      "tags": "Pinterest; birds; sunset; red clouds; water; romantic; open sky",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NaKhudSamajh_Da18X",
+          "shot_id": "S01",
+          "shot_fingerprint": "26473cf2422b204423ddb6d674547f50c934d1e714d48605036b16244fcb5124",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NaKhudSamajh_Da18X",
+          "publication_id": "delivery:NaKhudSamajhSake_Unsaid:2026-12-11"
+        }
+      ]
+    },
+    "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158": {
+      "candidate": {
+        "candidate_id": "md5:1524d0d690d1c7619e1fee971b32bd9a",
+        "source_id": "md5:1524d0d690d1c7619e1fee971b32bd9a",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\NaKhudSamajh_Da18X\\picks\\library_02.mp4",
+        "md5": "1524d0d690d1c7619e1fee971b32bd9a",
+        "width": 720,
+        "height": 1280,
+        "duration": 8.4,
+        "tags": "Pinterest; rooftop; birds; hills; golden hour; warm; nostalgic",
+        "description": "Birds on a roof beneath hazy hills",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Birds on a roof beneath hazy hills",
+        "sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rooftops\\md5_1524d0d690d1c7619e1fee971b32bd9a_7ad48a2307.mp4",
+      "sha256": "7ad48a2307e0bc41636678cf0f8d56efadc4ead03e79bed15932c6a578715158",
+      "md5": "1524d0d690d1c7619e1fee971b32bd9a",
+      "category": "rooftops",
+      "mood": "Quiet longing and unspoken feeling",
+      "tags": "Pinterest; rooftop; birds; hills; golden hour; warm; nostalgic",
+      "quality_score": 90,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "NaKhudSamajh_Da18X",
+          "shot_id": "S02",
+          "shot_fingerprint": "b49c76b3cc6f24f0e0a8ef0e9f72dd32c84d8aa8c67253261e96be8b4ff0f198",
+          "score": 90
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "NaKhudSamajh_Da18X",
+          "publication_id": "delivery:NaKhudSamajhSake_Unsaid:2026-12-11"
+        }
+      ]
+    },
+    "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211": {
+      "candidate": {
+        "candidate_id": "md5:31337b1ed3587c3bdc0530fe6f194a2b",
+        "source_id": "md5:31337b1ed3587c3bdc0530fe6f194a2b",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_02.mp4",
+        "md5": "31337b1ed3587c3bdc0530fe6f194a2b",
+        "width": 720,
+        "height": 1280,
+        "duration": 13.8,
+        "tags": "Pinterest; street lamps; birds; trees; blue hour; warm light; personal viewpoint",
+        "description": "Warm street lamps and evening birds",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Warm street lamps and evening birds",
+        "sha256": "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_31337b1ed3587c3bdc0530fe6f194a2b_42623bf595.mp4",
+      "sha256": "42623bf595ffb36ccd76e5545bb172ad0009ea540515009c720bc97988be3211",
+      "md5": "31337b1ed3587c3bdc0530fe6f194a2b",
+      "category": "quiet_streets",
+      "mood": "Quiet longing and unspoken feeling",
+      "tags": "Pinterest; street lamps; birds; trees; blue hour; warm light; personal viewpoint",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "KitniAjeeb_DaKy0",
+          "shot_id": "S02",
+          "shot_fingerprint": "55651a9ecc1d89c892418bfff961b5f24e4dc2bd10e6ad436975f46491a64488",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "KitniAjeeb_DaKy0",
+          "publication_id": "delivery:KitniAjeebHai_DifferentHearts:2026-12-11"
+        }
+      ]
+    },
+    "66cee142001baba3ab3ed1477f44d395f2a278a62cfe91b423fd1f4577aa632d": {
+      "candidate": {
+        "candidate_id": "md5:e83eb7af4a5412588717ddc6f7ef7b28",
+        "source_id": "md5:e83eb7af4a5412588717ddc6f7ef7b28",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_04.mp4",
+        "md5": "e83eb7af4a5412588717ddc6f7ef7b28",
+        "width": 720,
+        "height": 1280,
+        "duration": 5.8,
+        "tags": "Pinterest; crescent; rooftop; wires; plants; dusk; warm horizon",
+        "description": "Crescent over rooftop wires and plants",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Crescent over rooftop wires and plants",
+        "sha256": "66cee142001baba3ab3ed1477f44d395f2a278a62cfe91b423fd1f4577aa632d",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rooftops\\md5_e83eb7af4a5412588717ddc6f7ef7b28_66cee14200.mp4",
+      "sha256": "66cee142001baba3ab3ed1477f44d395f2a278a62cfe91b423fd1f4577aa632d",
+      "md5": "e83eb7af4a5412588717ddc6f7ef7b28",
+      "category": "rooftops",
+      "mood": "Quiet longing and unspoken feeling",
+      "tags": "Pinterest; crescent; rooftop; wires; plants; dusk; warm horizon",
+      "quality_score": 93,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "KitniAjeeb_DaKy0",
+          "shot_id": "S04",
+          "shot_fingerprint": "36f206afbabc30029b674b4fd1fc58d69ed08844224eab176988777e2a638380",
+          "score": 93
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "KitniAjeeb_DaKy0",
+          "publication_id": "delivery:KitniAjeebHai_DifferentHearts:2026-12-11"
+        }
+      ]
+    },
+    "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7": {
+      "candidate": {
+        "candidate_id": "md5:fb5033ebc6a87e6e63c32cab5855e737",
+        "source_id": "md5:fb5033ebc6a87e6e63c32cab5855e737",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\picks\\library_02.mp4",
+        "md5": "fb5033ebc6a87e6e63c32cab5855e737",
+        "width": 720,
+        "height": 1280,
+        "duration": 8.6,
+        "tags": "Pinterest; birds; balcony; night; warm railing; dark water; personal viewpoint",
+        "description": "Night birds above a warm-lit balcony",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Night birds above a warm-lit balcony",
+        "sha256": "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rooftops\\md5_fb5033ebc6a87e6e63c32cab5855e737_c8cd97a8ee.mp4",
+      "sha256": "c8cd97a8ee940ff050fb11c8f51dc6531a50aa98589ba70223cb741924c97bb7",
+      "md5": "fb5033ebc6a87e6e63c32cab5855e737",
+      "category": "rooftops",
+      "mood": "Quiet sleepless longing",
+      "tags": "Pinterest; birds; balcony; night; warm railing; dark water; personal viewpoint",
+      "quality_score": 86,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "TujheSochen_DgIvB",
+          "shot_id": "S02",
+          "shot_fingerprint": "880f4314582a74de78ea484ac01e5488588bce9ec7fe575335d57e7f9d99030b",
+          "score": 86
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "TujheSochen_DgIvB",
+          "publication_id": "delivery:TujheSochen_SleeplessNights:2026-12-12"
+        }
+      ]
+    },
+    "99014f95c5e4058593dce9e3a20e912e2d96d45a6cabd5c6fba83594a2209af9": {
+      "candidate": {
+        "candidate_id": "md5:54f8667f7f04d4a246a0f859ccb44ece",
+        "source_id": "md5:54f8667f7f04d4a246a0f859ccb44ece",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\picks\\library_03.mp4",
+        "md5": "54f8667f7f04d4a246a0f859ccb44ece",
+        "width": 720,
+        "height": 1280,
+        "duration": 10.5,
+        "tags": "Pinterest; moon; garden wall; flowers; night; wires; warm moon",
+        "description": "Orange moon above a garden wall",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Orange moon above a garden wall",
+        "sha256": "99014f95c5e4058593dce9e3a20e912e2d96d45a6cabd5c6fba83594a2209af9",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_54f8667f7f04d4a246a0f859ccb44ece_99014f95c5.mp4",
+      "sha256": "99014f95c5e4058593dce9e3a20e912e2d96d45a6cabd5c6fba83594a2209af9",
+      "md5": "54f8667f7f04d4a246a0f859ccb44ece",
+      "category": "moon_sky",
+      "mood": "Quiet sleepless longing",
+      "tags": "Pinterest; moon; garden wall; flowers; night; wires; warm moon",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "TujheSochen_DgIvB",
+          "shot_id": "S03",
+          "shot_fingerprint": "b098c4556caa522b3c686e9982d1423a0da6fafc528a50010a7b35f0a6b584ac",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "TujheSochen_DgIvB",
+          "publication_id": "delivery:TujheSochen_SleeplessNights:2026-12-12"
+        }
+      ]
+    },
+    "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed": {
+      "candidate": {
+        "candidate_id": "pixabay:385002",
+        "source_id": "pixabay:385002",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\picks\\library_01.mp4",
+        "md5": "54e0ff4aae8399f0da2298d521630f91",
+        "width": 1080,
+        "height": 1920,
+        "duration": 22.0,
+        "tags": "",
+        "description": "firepit-embers-night",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "https://pixabay.com/videos/id-385002/",
+        "author": "asifsharif",
+        "licence": "Pixabay Content License",
+        "prior_reels": [
+          "MohabbatKiRaahon"
+        ],
+        "catalog_status": "USED",
+        "legacy_search": "firepit flames over glowing embers at night",
+        "sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\everyday_moments\\pixabay_385002_34a1e78db7.mp4",
+      "sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed",
+      "md5": "54e0ff4aae8399f0da2298d521630f91",
+      "category": "everyday_moments",
+      "mood": "Quiet longing and loss",
+      "tags": "",
+      "quality_score": 92,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "WoBhiApne_Reference_20261212",
+          "shot_id": "S01",
+          "shot_fingerprint": "5f7a5c206a5fa3491c0b416aff1fa22f79c9d30b2848b3119c829417fd1ddd84",
+          "score": 92
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "WoBhiApne_Reference_20261212",
+          "publication_id": "delivery:WoBhiApne_OneLastQawwali:2026-12-12"
+        }
+      ]
+    },
+    "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716": {
+      "candidate": {
+        "candidate_id": "md5:1d10da686ff79469b0ce5fe694349e1b",
+        "source_id": "md5:1d10da686ff79469b0ce5fe694349e1b",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\picks\\library_02.mp4",
+        "md5": "1d10da686ff79469b0ce5fe694349e1b",
+        "width": 720,
+        "height": 1280,
+        "duration": 7.4,
+        "tags": "Pinterest; rain; car window; roadside trees; passenger view; overcast; melancholic",
+        "description": "Rain on a car window by roadside trees",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Rain on a car window by roadside trees",
+        "sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_1d10da686ff79469b0ce5fe694349e1b_10e7c72f48.mp4",
+      "sha256": "10e7c72f48bb94b5aa24a82a9ef2379f9294eecb001c8e5ecab4705c5af3d716",
+      "md5": "1d10da686ff79469b0ce5fe694349e1b",
+      "category": "rain_windows",
+      "mood": "Quiet longing and loss",
+      "tags": "Pinterest; rain; car window; roadside trees; passenger view; overcast; melancholic",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "WoBhiApne_Reference_20261212",
+          "shot_id": "S02",
+          "shot_fingerprint": "a6c2b199f208b4acc917bedcd3f91d5b72b442c3dd417421f88ea8dbb9c17906",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "WoBhiApne_Reference_20261212",
+          "publication_id": "delivery:WoBhiApne_OneLastQawwali:2026-12-12"
+        }
+      ]
+    },
+    "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76": {
+      "candidate": {
+        "candidate_id": "md5:56bdfe2898f0a8b9ef875ea924c112a2",
+        "source_id": "md5:56bdfe2898f0a8b9ef875ea924c112a2",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\MainUskoAansuon_DaWta0\\picks\\library_01.mp4",
+        "md5": "56bdfe2898f0a8b9ef875ea924c112a2",
+        "width": 720,
+        "height": 1280,
+        "duration": 10.0,
+        "tags": "Pinterest; rain; tree; warm light; night; wires",
+        "description": "Rain falling beside a warmly lit tree at night",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Rain falling beside a warmly lit tree at night",
+        "sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_56bdfe2898f0a8b9ef875ea924c112a2_67acccec47.mp4",
+      "sha256": "67acccec479711eaf6ac57b032e5f292910c53b808fb777590ed4d29ab0eac76",
+      "md5": "56bdfe2898f0a8b9ef875ea924c112a2",
+      "category": "rain_windows",
+      "mood": "Intimate tearful remembrance",
+      "tags": "Pinterest; rain; tree; warm light; night; wires",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "MainUskoAansuon_DaWta0",
+          "shot_id": "S01",
+          "shot_fingerprint": "2e6330e093f22b75229afc557ef12d8de00111d68157b12849c2c5846daf58d1",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "MainUskoAansuon_DaWta0",
+          "publication_id": "delivery:MainUskoAansuon_RainMemories:2026-12-12"
+        }
+      ]
+    },
+    "34f28becbd1b037e60cebdad6c45b90ccf1c08ad21577a5f838326a69194b3d5": {
+      "candidate": {
+        "candidate_id": "md5:808850421423e41bf9d632db316cb2f6",
+        "source_id": "md5:808850421423e41bf9d632db316cb2f6",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\picks\\library_01.mp4",
+        "md5": "808850421423e41bf9d632db316cb2f6",
+        "width": 720,
+        "height": 1280,
+        "duration": 10.8,
+        "tags": "Pinterest; rain; flowers; warm lamps; night",
+        "description": "Rain beside a hanging flower basket and warm lamps",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Rain beside a hanging flower basket and warm lamps",
+        "sha256": "34f28becbd1b037e60cebdad6c45b90ccf1c08ad21577a5f838326a69194b3d5",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_808850421423e41bf9d632db316cb2f6_34f28becbd.mp4",
+      "sha256": "34f28becbd1b037e60cebdad6c45b90ccf1c08ad21577a5f838326a69194b3d5",
+      "md5": "808850421423e41bf9d632db316cb2f6",
+      "category": "rain_windows",
+      "mood": "Memories: visible rain, warm glow and clear dark space.",
+      "tags": "Pinterest; rain; flowers; warm lamps; night",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "PinterestFour_DgAwVy",
+          "shot_id": "S01",
+          "shot_fingerprint": "9ab1c890a53668e759b036cb761d459091faf801f0438c7b9e143df8f8e94a18",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "PinterestFour_DgAwVy",
+          "publication_id": "delivery:YaadeinPagal_LonelyNights:2026-12-13"
+        }
+      ]
+    },
+    "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b": {
+      "candidate": {
+        "candidate_id": "md5:f4bd9c378ff8ee0be93e1e840facc12b",
+        "source_id": "md5:f4bd9c378ff8ee0be93e1e840facc12b",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\picks\\library_02.mp4",
+        "md5": "f4bd9c378ff8ee0be93e1e840facc12b",
+        "width": 720,
+        "height": 1280,
+        "duration": 12.6,
+        "tags": "Pinterest; bench; street lamp; tree; night",
+        "description": "Empty bench beneath a warm street lamp",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Empty bench beneath a warm street lamp",
+        "sha256": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_f4bd9c378ff8ee0be93e1e840facc12b_537e8e7e24.mp4",
+      "sha256": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+      "md5": "f4bd9c378ff8ee0be93e1e840facc12b",
+      "category": "quiet_streets",
+      "mood": "Conversations remembered in an empty personal place; genuine upward camera drift.",
+      "tags": "Pinterest; bench; street lamp; tree; night",
+      "quality_score": 87,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "PinterestFour_DgAwVy",
+          "shot_id": "S02",
+          "shot_fingerprint": "f1efb2b0ad1d612e0be89296c75250fd2732e283e8b2bdb827fac45fbe873017",
+          "score": 87
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "PinterestFour_DgAwVy",
+          "publication_id": "delivery:YaadeinPagal_LonelyNights:2026-12-13"
+        }
+      ]
+    },
+    "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb": {
+      "candidate": {
+        "candidate_id": "md5:2e1d6c614cde9447b08049a865864b0c",
+        "source_id": "md5:2e1d6c614cde9447b08049a865864b0c",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\picks\\library_03.mp4",
+        "md5": "2e1d6c614cde9447b08049a865864b0c",
+        "width": 720,
+        "height": 1280,
+        "duration": 28.9,
+        "tags": "Pinterest; crescent; clouds; sunset",
+        "description": "Crescent above clouds and a fading sunset",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Crescent above clouds and a fading sunset",
+        "sha256": "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_2e1d6c614cde9447b08049a865864b0c_b28d1e4cdb.mp4",
+      "sha256": "b28d1e4cdb35561b16dfb865679049ce968d81df3f2ff2b1c094e9f6877588fb",
+      "md5": "2e1d6c614cde9447b08049a865864b0c",
+      "category": "moon_sky",
+      "mood": "A brief day-passing transition with everyday roofs and quiet clouds.",
+      "tags": "Pinterest; crescent; clouds; sunset",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "PinterestFour_DgAwVy",
+          "shot_id": "S03",
+          "shot_fingerprint": "4afc0191b74ea8aaf240c7965b83be02a570f98f7420235037b4a8a08eb78332",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "PinterestFour_DgAwVy",
+          "publication_id": "delivery:YaadeinPagal_LonelyNights:2026-12-13"
+        }
+      ]
+    },
+    "aef8647ae146b8b76ae5fc6210e54856a76303194c71cdddaf7bda01c6ff8e76": {
+      "candidate": {
+        "candidate_id": "md5:7ac8f938f831b451a04c2cb9612c0938",
+        "source_id": "md5:7ac8f938f831b451a04c2cb9612c0938",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\picks\\library_04.mp4",
+        "md5": "7ac8f938f831b451a04c2cb9612c0938",
+        "width": 720,
+        "height": 1280,
+        "duration": 19.7,
+        "tags": "Pinterest; fire; moon; water; night",
+        "description": "Fire beside moonlit water",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Fire beside moonlit water",
+        "sha256": "aef8647ae146b8b76ae5fc6210e54856a76303194c71cdddaf7bda01c6ff8e76",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_7ac8f938f831b451a04c2cb9612c0938_aef8647ae1.mp4",
+      "sha256": "aef8647ae146b8b76ae5fc6210e54856a76303194c71cdddaf7bda01c6ff8e76",
+      "md5": "7ac8f938f831b451a04c2cb9612c0938",
+      "category": "moon_sky",
+      "mood": "Lonely nights: moving embers and a moon reflection, with dark lyric space.",
+      "tags": "Pinterest; fire; moon; water; night",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "PinterestFour_DgAwVy",
+          "shot_id": "S04",
+          "shot_fingerprint": "e32e183a54381f11c10bb9ae39013dd6f1eba6fcd967e109c3a15e17419ded13",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "PinterestFour_DgAwVy",
+          "publication_id": "delivery:YaadeinPagal_LonelyNights:2026-12-13"
+        }
+      ]
+    },
+    "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc": {
+      "candidate": {
+        "candidate_id": "md5:8c6d234d3471bddb133eb30c5b3120e8",
+        "source_id": "md5:8c6d234d3471bddb133eb30c5b3120e8",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_01.mp4",
+        "md5": "8c6d234d3471bddb133eb30c5b3120e8",
+        "width": 720,
+        "height": 1280,
+        "duration": 18.9,
+        "tags": "Pinterest; rain; street; flowers; trees; night",
+        "description": "Rainy street beneath green and pink flowering trees",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Rainy street beneath green and pink flowering trees",
+        "sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_8c6d234d3471bddb133eb30c5b3120e8_97e6791b03.mp4",
+      "sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+      "md5": "8c6d234d3471bddb133eb30c5b3120e8",
+      "category": "rain_windows",
+      "mood": "Immediately visible rain and warm lamp above an everyday wet street; strongest opening movement and open dark lyric band.",
+      "tags": "Pinterest; rain; street; flowers; trees; night",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "MuhZubani_Da5z8",
+          "shot_id": "S01",
+          "shot_fingerprint": "20ebf56b88e361720fdc5492f708dd5a4c424bc5cd70c00db6e9b70fb40db5d1",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "MuhZubani_Da5z8",
+          "publication_id": "delivery:MuhZubani_MohabbatKyaHai:2026-12-13"
+        }
+      ]
+    },
+    "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70": {
+      "candidate": {
+        "candidate_id": "md5:2ea5f0513a8efcc2c34deacedd55d1c1",
+        "source_id": "md5:2ea5f0513a8efcc2c34deacedd55d1c1",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_02.mp4",
+        "md5": "2ea5f0513a8efcc2c34deacedd55d1c1",
+        "width": 720,
+        "height": 1280,
+        "duration": 13.0,
+        "tags": "Pinterest; warm lamp; flowers; archway; night",
+        "description": "Warm lamp behind pink flowers above an archway",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Warm lamp behind pink flowers above an archway",
+        "sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\warm_lights\\md5_2ea5f0513a8efcc2c34deacedd55d1c1_f4db50f231.mp4",
+      "sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+      "md5": "2ea5f0513a8efcc2c34deacedd55d1c1",
+      "category": "warm_lights",
+      "mood": "A warm place glimpsed from outside supports the repeated line about someone belonging to another.",
+      "tags": "Pinterest; warm lamp; flowers; archway; night",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "MuhZubani_Da5z8",
+          "shot_id": "S02",
+          "shot_fingerprint": "f5f9d4fe15524e580ce1d6653f96b6773347af7a33c3da6dc05dc158df067be0",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "MuhZubani_Da5z8",
+          "publication_id": "delivery:MuhZubani_MohabbatKyaHai:2026-12-13"
+        }
+      ]
+    },
+    "71f76aab4c6396c33ee843f9552b81e40b66c7f2484ee582c994a9b8d4a3422e": {
+      "candidate": {
+        "candidate_id": "md5:6641b8cb7855d87bbb15914f5b9c885e",
+        "source_id": "md5:6641b8cb7855d87bbb15914f5b9c885e",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_03.mp4",
+        "md5": "6641b8cb7855d87bbb15914f5b9c885e",
+        "width": 720,
+        "height": 1280,
+        "duration": 11.6,
+        "tags": "Pinterest; bench; water; warm lamp; night",
+        "description": "Waterside bench beneath a warm lamp and hanging branches",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Waterside bench beneath a warm lamp and hanging branches",
+        "sha256": "71f76aab4c6396c33ee843f9552b81e40b66c7f2484ee582c994a9b8d4a3422e",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\warm_lights\\md5_6641b8cb7855d87bbb15914f5b9c885e_71f76aab4c.mp4",
+      "sha256": "71f76aab4c6396c33ee843f9552b81e40b66c7f2484ee582c994a9b8d4a3422e",
+      "md5": "6641b8cb7855d87bbb15914f5b9c885e",
+      "category": "warm_lights",
+      "mood": "An empty waterside bench beneath one warm lamp gives the repeated kisi aur ke ho line a quiet sense of absence; placed before the final empty-road regret.",
+      "tags": "Pinterest; bench; water; warm lamp; night",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "MuhZubani_Da5z8",
+          "shot_id": "S03",
+          "shot_fingerprint": "56214c6136cce57bde331973ef238a48160d5166e43e58bbb99da95b960e3b61",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "MuhZubani_Da5z8",
+          "publication_id": "delivery:MuhZubani_MohabbatKyaHai:2026-12-13"
+        }
+      ]
+    },
+    "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90": {
+      "candidate": {
+        "candidate_id": "md5:f9ce5296bac7c08a27ce71b07b147252",
+        "source_id": "md5:f9ce5296bac7c08a27ce71b07b147252",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\picks\\library_04.mp4",
+        "md5": "f9ce5296bac7c08a27ce71b07b147252",
+        "width": 720,
+        "height": 1280,
+        "duration": 21.6,
+        "tags": "Pinterest; road; trees; night; visible creator watermark",
+        "description": "Empty curved road beneath trees at night",
+        "ai_flag": null,
+        "watermarked": true,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Empty curved road beneath trees at night",
+        "sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\quiet_streets\\md5_f9ce5296bac7c08a27ce71b07b147252_dceb82c8be.mp4",
+      "sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+      "md5": "f9ce5296bac7c08a27ce71b07b147252",
+      "category": "quiet_streets",
+      "mood": "An empty route and quiet darkness support the regret in Mere hote to batata, holding through the musical tail.",
+      "tags": "Pinterest; road; trees; night; visible creator watermark",
+      "quality_score": 87,
+      "visual_verification_status": "rejected_embedded_watermark",
+      "approved_in": [
+        {
+          "project": "MuhZubani_Da5z8",
+          "shot_id": "S04",
+          "shot_fingerprint": "d7a3242dc6bf7772ff815baf985b904282f02720fd48432fde3a5549885cce61",
+          "score": 87
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "MuhZubani_Da5z8",
+          "publication_id": "delivery:MuhZubani_MohabbatKyaHai:2026-12-13"
+        }
+      ],
+      "review_corrections": [
+        {
+          "project": "MuhZubani_Da5z8",
+          "shot_id": "S04",
+          "reason": "Full-size source/encoded cover revealed fixed white calligraphic creator mark; original smaller-preview approval was incorrect. No delivery. Needs clean replacement or explicit project-only user exception.",
+          "evidence": "C:\\footage-reels\\input\\MuhZubani_Da5z8\\revisions\\closing_source_mark\\source_mark_detail.jpg"
+        }
+      ]
+    },
+    "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96": {
+      "candidate": {
+        "candidate_id": "md5:3aa6072587156ebe1e80c84ce2a540da",
+        "source_id": "md5:3aa6072587156ebe1e80c84ce2a540da",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\picks\\library_01.mp4",
+        "md5": "3aa6072587156ebe1e80c84ce2a540da",
+        "width": 720,
+        "height": 1280,
+        "duration": 21.0,
+        "tags": "Pinterest; bonfire; city lights; night",
+        "description": "Small bonfire overlooking distant city lights",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Small bonfire overlooking distant city lights",
+        "sha256": "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\warm_lights\\md5_3aa6072587156ebe1e80c84ce2a540da_82a9dccfdd.mp4",
+      "sha256": "82a9dccfddce6b665175649b33d33542a8344390ed6aa0714dcf09a30fb58a96",
+      "md5": "3aa6072587156ebe1e80c84ce2a540da",
+      "category": "warm_lights",
+      "mood": "Strongest immediate genuine motion: warm flickering fire with ordinary distant city lights; loss of shared conversations.",
+      "tags": "Pinterest; bonfire; city lights; night",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "JoNaseeb_DfsPC",
+          "shot_id": "S01",
+          "shot_fingerprint": "4c526c630878a31319514f478abc1cf659dbede1a4afd74ce6d27f9e50a1c4e0",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "JoNaseeb_DfsPC",
+          "publication_id": "delivery:JoNaseeb_ChangedFate:2026-12-13"
+        }
+      ]
+    },
+    "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64": {
+      "candidate": {
+        "candidate_id": "md5:a0ede37719851deb22fe755fa163ac0b",
+        "source_id": "md5:a0ede37719851deb22fe755fa163ac0b",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\picks\\library_02.mp4",
+        "md5": "a0ede37719851deb22fe755fa163ac0b",
+        "width": 720,
+        "height": 1280,
+        "duration": 13.3,
+        "tags": "Pinterest; rain; balcony; trees; night",
+        "description": "Night rain seen beneath a balcony roof",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Night rain seen beneath a balcony roof",
+        "sha256": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_a0ede37719851deb22fe755fa163ac0b_da620cac0b.mp4",
+      "sha256": "da620cac0b44d8107e0b39eae62437119410d79416526cf39d640591b6471a64",
+      "md5": "a0ede37719851deb22fe755fa163ac0b",
+      "category": "rain_windows",
+      "mood": "Personal sheltered viewpoint for lonely evenings and a hand slipping away. Source-in1 excludes the initial lightning flash near.3s.",
+      "tags": "Pinterest; rain; balcony; trees; night",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "JoNaseeb_DfsPC",
+          "shot_id": "S02",
+          "shot_fingerprint": "c3993131573cd6d1e35adc717d9c671bdaa25f80843af2bbfce5f6f88efcfb93",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "JoNaseeb_DfsPC",
+          "publication_id": "delivery:JoNaseeb_ChangedFate:2026-12-13"
+        }
+      ]
+    },
+    "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3": {
+      "candidate": {
+        "candidate_id": "md5:e76ba1d8ad8807beac09125a4cadc3a6",
+        "source_id": "md5:e76ba1d8ad8807beac09125a4cadc3a6",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\JoNaseeb_DfsPC\\picks\\library_03.mp4",
+        "md5": "e76ba1d8ad8807beac09125a4cadc3a6",
+        "width": 720,
+        "height": 1280,
+        "duration": 10.2,
+        "tags": "Pinterest; palms; leaves; night sky",
+        "description": "Dark night sky framed by palms and green leaves",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Dark night sky framed by palms and green leaves",
+        "sha256": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_e76ba1d8ad8807beac09125a4cadc3a6_6cd93e57bf.mp4",
+      "sha256": "6cd93e57bf557972f4541aa6692a23fee237fd57768b7da6388333bf0a5d44a3",
+      "md5": "e76ba1d8ad8807beac09125a4cadc3a6",
+      "category": "moon_sky",
+      "mood": "A still dark sky and gentle real leaf/camera movement let the final changed-fate lines settle in clear lyric space.",
+      "tags": "Pinterest; palms; leaves; night sky",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "JoNaseeb_DfsPC",
+          "shot_id": "S03",
+          "shot_fingerprint": "da3dda1306e9d141ac2f20724dcb4c28ccb1c98993121ee7004d7feef385aa01",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "JoNaseeb_DfsPC",
+          "publication_id": "delivery:JoNaseeb_ChangedFate:2026-12-13"
+        }
+      ]
+    },
+    "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b": {
+      "candidate": {
+        "candidate_id": "md5:39d48cf17f1267b737e94808a44a4f88",
+        "source_id": "md5:39d48cf17f1267b737e94808a44a4f88",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\picks\\library_03.mp4",
+        "md5": "39d48cf17f1267b737e94808a44a4f88",
+        "width": 720,
+        "height": 1280,
+        "duration": 10.9,
+        "tags": "Pinterest; flowers; house; night",
+        "description": "Pale flowers beside a house against the night sky",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Pale flowers beside a house against the night sky",
+        "sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_39d48cf17f1267b737e94808a44a4f88_a29988efcb.mp4",
+      "sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+      "md5": "39d48cf17f1267b737e94808a44a4f88",
+      "category": "moon_sky",
+      "mood": "Strongest eligible clean opening: actual coherent leaf/camera movement, open right sky and phone-readable text; gamma.5 exposure fit passes actual composed first-second gates.",
+      "tags": "Pinterest; flowers; house; night",
+      "quality_score": 89,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "QuietFeelings_Demqr",
+          "shot_id": "S01",
+          "shot_fingerprint": "f0ee13648ef4859c81178358103caf799d79a84879591a010adb7760f3e01a3f",
+          "score": 89
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "QuietFeelings_Demqr",
+          "publication_id": "delivery:SunaHai_RomanticNights:2026-12-14"
+        }
+      ]
+    },
+    "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5": {
+      "candidate": {
+        "candidate_id": "md5:7d0a0f92823366726f97e257542d65c3",
+        "source_id": "md5:7d0a0f92823366726f97e257542d65c3",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\picks\\library_02.mp4",
+        "md5": "7d0a0f92823366726f97e257542d65c3",
+        "width": 720,
+        "height": 1280,
+        "duration": 11.6,
+        "tags": "Pinterest; flowers; warm lights; bicycle; night",
+        "description": "Warm lights over flowering vines and a bicycle",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "Warm lights over flowering vines and a bicycle",
+        "sha256": "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\everyday_moments\\md5_7d0a0f92823366726f97e257542d65c3_9650d7fa05.mp4",
+      "sha256": "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5",
+      "md5": "7d0a0f92823366726f97e257542d65c3",
+      "category": "everyday_moments",
+      "mood": "Warm lived-in courtyard and bicycle support lingering in the beloved city.",
+      "tags": "Pinterest; flowers; warm lights; bicycle; night",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "QuietFeelings_Demqr",
+          "shot_id": "S02",
+          "shot_fingerprint": "a61ec5c16f7bbd540418832e4697ac8b4bbfd4282f7205e84f3db211916437d4",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "QuietFeelings_Demqr",
+          "publication_id": "delivery:SunaHai_RomanticNights:2026-12-14"
+        }
+      ]
+    },
+    "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c": {
+      "candidate": {
+        "candidate_id": "md5:951355ed55e5fd25851a9b79cfce08c4",
+        "source_id": "md5:951355ed55e5fd25851a9b79cfce08c4",
+        "provider": "library",
+        "path": "C:\\footage-reels\\input\\QuietFeelings_Demqr\\picks\\library_01.mp4",
+        "md5": "951355ed55e5fd25851a9b79cfce08c4",
+        "width": 720,
+        "height": 1280,
+        "duration": 9.5,
+        "tags": "Pinterest; user-selected; pending-scene-review; night; rain; green leaves; practical light; dark lyric space",
+        "description": "User selected Pinterest 819a7c1e - pending scene review",
+        "ai_flag": null,
+        "watermarked": null,
+        "source_url": "",
+        "author": "UNVERIFIED",
+        "licence": "UNVERIFIED",
+        "prior_reels": [],
+        "catalog_status": "candidate",
+        "legacy_search": "User selected Pinterest 819a7c1e - pending scene review",
+        "sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+        "source_provider": "Pinterest",
+        "country": "UNVERIFIED"
+      },
+      "path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_951355ed55e5fd25851a9b79cfce08c4_84d3e248f2.mp4",
+      "sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+      "md5": "951355ed55e5fd25851a9b79cfce08c4",
+      "category": "rain_windows",
+      "mood": "Original dark rain atmosphere supports lingering romantic words without damaging exposure lift.",
+      "tags": "Pinterest; user-selected; pending-scene-review; night; rain; green leaves; practical light; dark lyric space",
+      "quality_score": 88,
+      "visual_verification_status": "verified_for_recorded_shot",
+      "approved_in": [
+        {
+          "project": "QuietFeelings_Demqr",
+          "shot_id": "S03",
+          "shot_fingerprint": "52756c787e1019fe522427c4ae6286e80845e85d9d00d185620fdcc5516e0a38",
+          "score": 88
+        }
+      ],
+      "usage_history": [
+        {
+          "project": "QuietFeelings_Demqr",
+          "publication_id": "delivery:SunaHai_RomanticNights:2026-12-14"
+        }
+      ]
     }
   }
 }

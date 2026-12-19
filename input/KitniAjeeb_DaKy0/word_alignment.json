@@ -1,0 +1,234 @@
+{
+  "count": 38,
+  "words": [
+    {
+      "word": "KISI",
+      "onset": 0,
+      "style": "caps",
+      "first_frame": 0
+    },
+    {
+      "word": "KO",
+      "onset": 0.72,
+      "style": "caps",
+      "first_frame": 22
+    },
+    {
+      "word": "NAFRAT",
+      "onset": 0.96,
+      "style": "caps",
+      "first_frame": 29
+    },
+    {
+      "word": "hai",
+      "onset": 1.42,
+      "style": "fine white handwriting",
+      "first_frame": 43
+    },
+    {
+      "word": "mujh",
+      "onset": 1.64,
+      "style": "fine white handwriting",
+      "first_frame": 50
+    },
+    {
+      "word": "se",
+      "onset": 1.86,
+      "style": "fine white handwriting",
+      "first_frame": 56
+    },
+    {
+      "word": "KOI",
+      "onset": 2.85,
+      "style": "caps",
+      "first_frame": 86
+    },
+    {
+      "word": "PYAR",
+      "onset": 3.1,
+      "style": "caps",
+      "first_frame": 93
+    },
+    {
+      "word": "kar",
+      "onset": 3.54,
+      "style": "fine white handwriting",
+      "first_frame": 107
+    },
+    {
+      "word": "baitha",
+      "onset": 3.78,
+      "style": "fine white handwriting",
+      "first_frame": 114
+    },
+    {
+      "word": "hai",
+      "onset": 4.2,
+      "style": "fine white handwriting",
+      "first_frame": 126
+    },
+    {
+      "word": "KISI",
+      "onset": 5.66,
+      "style": "caps",
+      "first_frame": 170
+    },
+    {
+      "word": "KO",
+      "onset": 6.08,
+      "style": "caps",
+      "first_frame": 183
+    },
+    {
+      "word": "YAQEEN",
+      "onset": 6.31,
+      "style": "caps",
+      "first_frame": 190
+    },
+    {
+      "word": "nahin",
+      "onset": 6.81,
+      "style": "fine white handwriting",
+      "first_frame": 205
+    },
+    {
+      "word": "mujh",
+      "onset": 7.06,
+      "style": "fine white handwriting",
+      "first_frame": 212
+    },
+    {
+      "word": "pe",
+      "onset": 7.42,
+      "style": "fine white handwriting",
+      "first_frame": 223
+    },
+    {
+      "word": "KOI",
+      "onset": 7.78,
+      "style": "caps",
+      "first_frame": 234
+    },
+    {
+      "word": "AITBAAR",
+      "onset": 8.06,
+      "style": "caps",
+      "first_frame": 242
+    },
+    {
+      "word": "kar",
+      "onset": 8.7,
+      "style": "fine white handwriting",
+      "first_frame": 261
+    },
+    {
+      "word": "baitha",
+      "onset": 8.92,
+      "style": "fine white handwriting",
+      "first_frame": 268
+    },
+    {
+      "word": "hai",
+      "onset": 9.38,
+      "style": "fine white handwriting",
+      "first_frame": 282
+    },
+    {
+      "word": "KITNI",
+      "onset": 11.16,
+      "style": "caps",
+      "first_frame": 335
+    },
+    {
+      "word": "AJEEB",
+      "onset": 11.59,
+      "style": "caps",
+      "first_frame": 348
+    },
+    {
+      "word": "hai",
+      "onset": 12.1,
+      "style": "fine white handwriting",
+      "first_frame": 363
+    },
+    {
+      "word": "na",
+      "onset": 12.36,
+      "style": "fine white handwriting",
+      "first_frame": 371
+    },
+    {
+      "word": "yeh",
+      "onset": 12.54,
+      "style": "fine white handwriting",
+      "first_frame": 377
+    },
+    {
+      "word": "duniya",
+      "onset": 12.64,
+      "style": "fine white handwriting",
+      "first_frame": 380
+    },
+    {
+      "word": "KOI",
+      "onset": 14.4,
+      "style": "caps",
+      "first_frame": 432
+    },
+    {
+      "word": "MILNA",
+      "onset": 14.79,
+      "style": "caps",
+      "first_frame": 444
+    },
+    {
+      "word": "nahin",
+      "onset": 15.24,
+      "style": "fine white handwriting",
+      "first_frame": 458
+    },
+    {
+      "word": "chahta",
+      "onset": 15.49,
+      "style": "fine white handwriting",
+      "first_frame": 465
+    },
+    {
+      "word": "AUR",
+      "onset": 17.04,
+      "style": "caps",
+      "first_frame": 512
+    },
+    {
+      "word": "KOI",
+      "onset": 17.24,
+      "style": "caps",
+      "first_frame": 518
+    },
+    {
+      "word": "INTEZAAR",
+      "onset": 17.53,
+      "style": "caps",
+      "first_frame": 526
+    },
+    {
+      "word": "kar",
+      "onset": 18.17,
+      "style": "fine white handwriting",
+      "first_frame": 546
+    },
+    {
+      "word": "baitha",
+      "onset": 18.36,
+      "style": "fine white handwriting",
+      "first_frame": 551
+    },
+    {
+      "word": "hai",
+      "onset": 18.75,
+      "style": "fine white handwriting",
+      "first_frame": 563
+    }
+  ],
+  "evidence": "Prompt-free Hindi/Urdu word timestamps plus vocal-band level rises; frame-quantized at30fps. Left context repeats only already-spoken words after the main keyword, so it is excluded from first-appearance counting."
+}

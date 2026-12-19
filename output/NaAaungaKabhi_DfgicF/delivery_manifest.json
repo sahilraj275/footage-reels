@@ -1,0 +1,36 @@
+{
+  "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+  "date": "2026-12-19",
+  "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\NaAaungaKabhi_NeverComingBack",
+  "files": [
+    {
+      "file": "Captions/Instagram_Reels.txt",
+      "bytes": 2057,
+      "sha256": "a9d239919ec45b2c10ada4b6d9e8260df098a7de06c62d93ca757c75fbdae8ff"
+    },
+    {
+      "file": "Captions/YouTube_Shorts.txt",
+      "bytes": 1613,
+      "sha256": "04104f0f217e5c7f98689a4802fbd93bc59f8689e4dec7f975b4922a87f1fd71"
+    },
+    {
+      "file": "NaAaungaKabhi_cover1_dusk_road_tu_na_mila.jpg",
+      "bytes": 132083,
+      "sha256": "41037121d8607a2a337b3cc27a0845e03c527a49e90338156879c2b6c4273785"
+    },
+    {
+      "file": "NaAaungaKabhi_cover2_boat_laut_kar.jpg",
+      "bytes": 173806,
+      "sha256": "0468db819625e5bd9ca4edda0e83c7b774d2cd8083a3b54cfefd3d0f3c95a388"
+    },
+    {
+      "file": "NaAaungaKabhi_NeverComingBack_UPLOAD.mp4",
+      "bytes": 31689954,
+      "sha256": "7880a000a295849add6fe109b523937a264adf2a570e77da10eb9da3b37fcdea"
+    }
+  ],
+  "cloud_upload_confirmed": false,
+  "drive": "H:\\My Drive\\Footage Reels\\NaAaungaKabhi_NeverComingBack",
+  "robocopy_exit_code": 1,
+  "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed."
+}

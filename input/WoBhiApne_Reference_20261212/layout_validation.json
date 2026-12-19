@@ -1,0 +1,22 @@
+{
+  "status": "PASSED",
+  "generic_custom_crop_rejected": true,
+  "reviewed_adapter_checks": [
+    {
+      "shot": "S01",
+      "exact_square_crop_matches_renderer": true,
+      "other_quality_gates_enforced": true
+    },
+    {
+      "shot": "S02",
+      "exact_square_crop_matches_renderer": true,
+      "other_quality_gates_enforced": true
+    }
+  ],
+  "word_onsets_checked": 10,
+  "no_future_words": true,
+  "title_visible_frame_zero": true,
+  "pass_reset_identical": true,
+  "baseline_hashes_verified": true,
+  "global_settings_unchanged": true
+}

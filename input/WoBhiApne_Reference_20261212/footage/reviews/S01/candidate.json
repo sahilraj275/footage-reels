@@ -1,0 +1,23 @@
+{
+  "candidate_id": "pixabay:385002",
+  "source_id": "pixabay:385002",
+  "provider": "library",
+  "path": "C:\\footage-reels\\input\\WoBhiApne_Reference_20261212\\picks\\library_01.mp4",
+  "md5": "54e0ff4aae8399f0da2298d521630f91",
+  "width": 1080,
+  "height": 1920,
+  "duration": 22.0,
+  "tags": "",
+  "description": "firepit-embers-night",
+  "ai_flag": null,
+  "watermarked": null,
+  "source_url": "https://pixabay.com/videos/id-385002/",
+  "author": "asifsharif",
+  "licence": "Pixabay Content License",
+  "prior_reels": [
+    "MohabbatKiRaahon"
+  ],
+  "catalog_status": "USED",
+  "legacy_search": "firepit flames over glowing embers at night",
+  "sha256": "34a1e78db71b16ec5abe305718d648521613da89e73c4e66faa372a092eafbed"
+}

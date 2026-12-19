@@ -1,0 +1,31 @@
+{
+  "candidate_id": "md5:141948ce92966e6bb3116544634ad0ff",
+  "source_id": "md5:141948ce92966e6bb3116544634ad0ff",
+  "provider": "library",
+  "path": "C:\\footage-reels\\input\\KitniAjeeb_DaKy0\\picks\\library_01.mp4",
+  "md5": "141948ce92966e6bb3116544634ad0ff",
+  "width": 720,
+  "height": 1280,
+  "duration": 6.0,
+  "tags": "Pinterest; birds; clouds; sunset; hills; open sky; peaceful",
+  "description": "Birds over gold clouds and a hillside",
+  "ai_flag": null,
+  "watermarked": null,
+  "source_url": "",
+  "author": "UNVERIFIED",
+  "licence": "UNVERIFIED",
+  "prior_reels": [
+    "NewGhazal_DgxdL"
+  ],
+  "catalog_status": "candidate",
+  "legacy_search": "Birds over gold clouds and a hillside",
+  "sha256": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+  "source_provider": "Pinterest",
+  "country": "UNVERIFIED",
+  "approved_library": true,
+  "quality_score": null,
+  "prior_quality_score": 88,
+  "visual_verification_status": "unverified_for_current_shot",
+  "acceptance_reason": null,
+  "published_use_count": 1
+}

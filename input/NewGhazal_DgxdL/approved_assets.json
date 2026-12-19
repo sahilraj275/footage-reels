@@ -1,0 +1,17 @@
+{
+  "files": {
+    "song.mp3": "435ccef976768de86dd12dabf0d768e7ed4e345c2fc1faee695f932c915e8034",
+    "lyrics_layout.json": "ec4ae504124e91b89e7bf4a2f70fdbcd393834e060a18a360a8ec53934ea7876",
+    "typography_override.json": "f629186f5b95cba82cf3c397d2fb594ca3ef62aa1ffc352a7689868f3fe17ccb",
+    "picks\\library_01.mp4": "516a31a633338dc47881c3da2ed3bea2cacca4c16fc0db93a9acc2603458d78f",
+    "picks\\library_02.mp4": "d8607f032f7ba720fa37ba6ba3cfa76bc8ae3a8c98d68782f82a6ce3a3a7bbc9",
+    "picks\\library_03.mp4": "34a8ad917067f4cd866421335012d8c537378ede3c658181f494d148330eb222",
+    "picks\\library_04.mp4": "499a7d6886cccff987c56aac66fed1f768a5d95ee392f99516a57d66b85d50ce",
+    "picks\\library_05.mp4": "4e6c8e0d7220c826739df3f978170a235b0070d6c5839730ca665d6a1e911065",
+    "picks\\library_06.mp4": "b8badd4c4ed27e80cd2626c68cb9aeaf65901223b2416216194ddc7eb0000871",
+    "picks\\library_07.mp4": "4a69821aea857eab4a026598042a2e645d85b69cfcfe943c16e0fd10ade2b0e8",
+    "picks\\library_08.mp4": "6600fabb61ed0bf52eb05853a60a93d617aefaf8450c034541358a81f0f8838d",
+    "fonts\\Allison-Regular.ttf": "990750bc970472808cef2fceaed3424c922e781aee99e57907a68a9932d3a066",
+    "fonts\\ArchivoBlack-Regular.ttf": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180"
+  }
+}

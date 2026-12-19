@@ -1,0 +1,112 @@
+{
+  "title": "Yaadein Pagal Kar Deti Hain",
+  "duration": 18.55415,
+  "previous_reel": "MainUskoAansuon_DaWta0",
+  "analysis": {
+    "meaning": "Memories and conversations return painfully; days pass but nights intensify longing.",
+    "lyrical_context": "Dual Hindi/Urdu ASR crosschecked with Rekhta Noon Meem Danish ghazal. Recording reciter/version unknown; no direct listening claim.",
+    "emotional_progression": "Rain remembrance, an empty shared place, the passing day, then a lonely warm night.",
+    "musical_intensity": "Supplied short recitation with musical bed; timing inferred from ASR and vocal-band levels, entire recording retained.",
+    "nostalgia": "Rain, lamplight, an empty bench and ordinary roofs evoke a personally observed evening.",
+    "romantic_melancholic_atmosphere": "Restrained longing and solitude rather than dramatic spectacle.",
+    "story": "The day fades, but a remembered conversation stays through the night."
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 6.2,
+      "lyrics": "Yaadein pagal kar deti hain",
+      "emotional_intent": "Memories: visible rain, warm glow and clear dark space.",
+      "scene": "Warm light catches rain beside a hanging flower basket",
+      "lighting": "Warm practical lamp in dark rain",
+      "palette": "Deep natural night shadows with restrained warm highlights",
+      "perspective": "Ordinary ground or balcony-height personal view; country/device unknown",
+      "movement": "Changing rain streaks with gentle handheld drift",
+      "lyric_region": [
+        0.37,
+        0.49,
+        0.95,
+        0.63
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "rain warm lamp night",
+        "hanging flowers rain lamp",
+        "rain balcony street lamp"
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 6.2,
+      "end": 10.5,
+      "lyrics": "Baatein pagal kar deti hain",
+      "emotional_intent": "Conversations remembered in an empty personal place; genuine upward camera drift.",
+      "scene": "Empty bench and a tree beneath warm street lamps",
+      "lighting": "Warm street lamps under leafy trees",
+      "palette": "Deep natural night shadows with restrained warm highlights",
+      "perspective": "Ordinary ground or balcony-height personal view; country/device unknown",
+      "movement": "Slow genuine upward camera drift",
+      "lyric_region": [
+        0.2,
+        0.36,
+        0.9,
+        0.5
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "bench tree night lamp",
+        "park bench street light",
+        "empty bench night trees"
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 10.5,
+      "end": 13.4,
+      "lyrics": "Din to khair guzar jata hai",
+      "emotional_intent": "A brief day-passing transition with everyday roofs and quiet clouds.",
+      "scene": "Crescent above sunset clouds and everyday roofs",
+      "lighting": "Fading natural blue and amber sky",
+      "palette": "Deep natural night shadows with restrained warm highlights",
+      "perspective": "Ordinary ground or balcony-height personal view; country/device unknown",
+      "movement": "Gentle cloud and camera movement",
+      "lyric_region": [
+        0.15,
+        0.3,
+        0.9,
+        0.44
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "sunset clouds roof crescent",
+        "dusk sky trees wires",
+        "crescent evening rooftops"
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 13.4,
+      "end": 18.55415,
+      "lyrics": "Raatein pagal kar deti hain",
+      "emotional_intent": "Lonely nights: moving embers and a moon reflection, with dark lyric space.",
+      "scene": "Small fire beside moonlit water and a dark far shore",
+      "lighting": "Warm fire and pale moon reflection",
+      "palette": "Deep natural night shadows with restrained warm highlights",
+      "perspective": "Ordinary ground or balcony-height personal view; country/device unknown",
+      "movement": "Flickering embers and moving water reflection",
+      "lyric_region": [
+        0.2,
+        0.39,
+        0.9,
+        0.53
+      ],
+      "source_preference": "library",
+      "search_queries": [
+        "fire moon water shore",
+        "moon reflection small fire",
+        "night shore warm fire"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "DELIVERED_DESKTOP_DRIVE_FOLDER_SHA256_VERIFIED",
+  "files": [
+    {
+      "source": "C:\\footage-reels\\output\\TujheSochen_DgIvB\\TujheSochen_DgIvB_UPLOAD.mp4",
+      "delivery_name": "TujheSochen_SleeplessNights_UPLOAD.mp4",
+      "bytes": 23968875,
+      "sha256": "6d0592ef4f964db8edfd17cd79f307527f884bb877bb6907f91f94e88236f1ed"
+    },
+    {
+      "source": "C:\\footage-reels\\output\\TujheSochen_DgIvB\\TujheSochen_cover1_bonfire.jpg",
+      "delivery_name": "TujheSochen_cover1_bonfire.jpg",
+      "bytes": 224487,
+      "sha256": "54d0035ecac83d52c6b6b738120248c8b5efe3c1c6cadf8fabee5bdf4fcf3f4d"
+    },
+    {
+      "source": "C:\\footage-reels\\output\\TujheSochen_DgIvB\\TujheSochen_cover2_moon.jpg",
+      "delivery_name": "TujheSochen_cover2_moon.jpg",
+      "bytes": 143500,
+      "sha256": "1300d4d4b0480ddcb724b16e0329e885111bb5f245c34b57871576aeb79e166f"
+    },
+    {
+      "source": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\Captions\\Instagram_Reels.txt",
+      "delivery_name": "Captions/Instagram_Reels.txt",
+      "bytes": 1117,
+      "sha256": "f8ba3756f5624ab1b110f2c911b75264faa29e2e0740bf04a18fddad3b3967de"
+    },
+    {
+      "source": "C:\\footage-reels\\input\\TujheSochen_DgIvB\\Captions\\YouTube_Shorts.txt",
+      "delivery_name": "Captions/YouTube_Shorts.txt",
+      "bytes": 1026,
+      "sha256": "cc5d75e12538072b0aa3eee06cda757dad34438a94aa441c1a35bd21c7f3478c"
+    }
+  ],
+  "external_copies": false,
+  "technical_status": "PASSED",
+  "manual_status": "PASSED",
+  "covers_review": "PASSED",
+  "hook_output": "TujheSochen_DgIvB_UPLOAD\n  frame0: brightness 82, contrast 31, colourfulness 35\n  motion: first 1 s 1.1%  |  first 3 s 1.2%  (pixels changing per frame)\n  MANUAL (look at the sheet): is a BIG lyric line readable by 1 s? is the best image of the video visible by 1 s? is a face/eye contact or an action already happening?\n  FAIL: almost nothing moves in the first second (1.1% of pixels/frame)\n  sheet: C:\\footage-reels\\output\\TujheSochen_DgIvB\\qa_upload\\TujheSochen_DgIvB_UPLOAD_hook.jpg\n",
+  "opening_motion_acceptance": "Currentuser sync after exactwarning disclosure; rawmotion1.1<3 retained."
+}

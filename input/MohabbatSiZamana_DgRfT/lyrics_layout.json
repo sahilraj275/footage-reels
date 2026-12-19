@@ -1,0 +1,368 @@
+[
+  [
+    0.0,
+    3.05,
+    [
+      {
+        "kind": "urp",
+        "text": "محبت سی زمانہ سی",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 64,
+        "on": 0.0,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MOHABBAT",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 0.0,
+        "end": 1.04,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 1.04,
+        "end": 1.36,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "ZAMANA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 1.36,
+        "end": 2.54,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 2.54,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    3.05,
+    6.067,
+    [
+      {
+        "kind": "urp",
+        "text": "یہ دل تیرا دیوانہ سی",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 64,
+        "on": 3.05,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "YE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 3.05,
+        "end": 3.26,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DIL",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 3.26,
+        "end": 3.66,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TERA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 3.66,
+        "end": 4.56,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DEEWANA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 4.56,
+        "end": 5.55,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 5.55,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    6.067,
+    9.1,
+    [
+      {
+        "kind": "urp",
+        "text": "میرا یہ حال ہونا سی",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 64,
+        "on": 6.067,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MERA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 6.1,
+        "end": 6.7,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "YE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 6.7,
+        "end": 6.98,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HAAL",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 6.98,
+        "end": 7.82,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "HONA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 7.82,
+        "end": 8.52,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 8.52,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    9.1,
+    11.6,
+    [
+      {
+        "kind": "urp",
+        "text": "تیرا ملنا بہانہ سی",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 64,
+        "on": 9.1,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "TERA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 9.1,
+        "end": 9.66,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "MILNA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 9.66,
+        "end": 10.58,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "BAHANA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 10.58,
+        "end": 11.1,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 11.1,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    11.6,
+    14.9,
+    [
+      {
+        "kind": "urp",
+        "text": "محبت سی زمانہ سی",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 64,
+        "on": 11.6,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "MOHABBAT",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 11.62,
+        "end": 12.9,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 12.9,
+        "end": 13.34,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "ZAMANA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 13.34,
+        "end": 14.58,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 14.58,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ],
+  [
+    14.9,
+    null,
+    [
+      {
+        "kind": "urp",
+        "text": "یہ دل تیرا دیوانہ سی",
+        "cx": 0.5,
+        "cy": 0.46,
+        "size": 64,
+        "on": 14.9,
+        "end": null,
+        "force": "white"
+      },
+      {
+        "kind": "en",
+        "text": "YE",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 14.94,
+        "end": 15.3,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DIL",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 15.3,
+        "end": 15.66,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "TERA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 15.66,
+        "end": 16.58,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "DEEWANA",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 16.58,
+        "end": 17.52,
+        "force": "red"
+      },
+      {
+        "kind": "en",
+        "text": "SI",
+        "cx": 0.5,
+        "cy": 0.485,
+        "size": 210,
+        "on": 17.52,
+        "end": null,
+        "force": "red"
+      }
+    ]
+  ]
+]

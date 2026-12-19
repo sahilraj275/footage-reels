@@ -167,7 +167,8 @@ def main():
         prior = previous_by_md5.get(h)
         theme = prior["theme"] if prior else theme_of(c)
         fn = os.path.basename(prior["file"]) if prior else f'{theme}_{slug(c["what"])}_{c["sid"]}.mp4'
-        dst = os.path.join(LIB, theme, fn)             # keep an existing library path stable
+        relative = prior['file'] if prior else f'{theme}/{fn}'
+        dst = os.path.join(LIB, relative)             # preserve the complete path, including nested archives
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         if not os.path.exists(dst):
             try:
@@ -175,7 +176,7 @@ def main():
             except OSError:
                 import shutil; shutil.copy2(c["path"], dst)
         w, hgt, d = probe(dst)
-        row = dict(theme=theme, file=f"{theme}/{fn}", what=c["what"], status=c["status"], used_in="; ".join(c["used"]),
+        row = dict(theme=theme, file=relative, what=c["what"], status=c["status"], used_in="; ".join(c["used"]),
                    size=f"{w}x{hgt}", seconds=round(d, 1), source=c["source"], author=c["author"], licence=c["licence"],
                    search=c["query"], tags=c["tags"], from_song=", ".join(sorted(c["songs"])), md5=h)
         rows.append(row)

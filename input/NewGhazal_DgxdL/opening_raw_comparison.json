@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Birds over gold clouds and a hillside",
+    "source_in": 0.1,
+    "brightness": 125.50188136815198,
+    "contrast": 31.173327699168137,
+    "colour": 31.44252168285309,
+    "motion": 14.958096727912809
+  },
+  {
+    "title": "Birds over gold clouds and a hillside",
+    "source_in": 1.2,
+    "brightness": 116.94101249517746,
+    "contrast": 30.0880916921986,
+    "colour": 37.313384938809875,
+    "motion": 11.618305724344136
+  },
+  {
+    "title": "Moon above rooftops and street lights",
+    "source_in": 0.1,
+    "brightness": 79.83098239052853,
+    "contrast": 26.521011876698182,
+    "colour": 34.42668137568596,
+    "motion": 3.2159875940393516
+  },
+  {
+    "title": "Moon above rooftops and street lights",
+    "source_in": 1.2,
+    "brightness": 76.14107817804785,
+    "contrast": 24.096241212401967,
+    "colour": 30.61191255173867,
+    "motion": 2.5676586009837963
+  },
+  {
+    "title": "Birds and palms in an overcast sky",
+    "source_in": 0.1,
+    "brightness": 114.01842372202931,
+    "contrast": 58.54182056020683,
+    "colour": 6.03858448700862,
+    "motion": 1.6247407889660492
+  },
+  {
+    "title": "Birds and palms in an overcast sky",
+    "source_in": 1.2,
+    "brightness": 115.02382948495371,
+    "contrast": 58.37044354708034,
+    "colour": 6.103111592882774,
+    "motion": 2.140035747010031
+  },
+  {
+    "title": "Windy palms beneath storm clouds",
+    "source_in": 0.1,
+    "brightness": 66.24025296585648,
+    "contrast": 46.310102756197765,
+    "colour": 5.638793976574682,
+    "motion": 3.1587953920717595
+  },
+  {
+    "title": "Windy palms beneath storm clouds",
+    "source_in": 1.2,
+    "brightness": 65.8206274064429,
+    "contrast": 46.13758884715469,
+    "colour": 5.664743801823967,
+    "motion": 4.150239920910494
+  },
+  {
+    "title": "Rainy street under dark storm clouds",
+    "source_in": 0.1,
+    "brightness": 48.07032385223765,
+    "contrast": 34.60234116346113,
+    "colour": 14.173759612211366,
+    "motion": 2.074856228298611
+  },
+  {
+    "title": "Rainy street under dark storm clouds",
+    "source_in": 1.2,
+    "brightness": 46.29008760609568,
+    "contrast": 34.77013813661457,
+    "colour": 13.412174525827451,
+    "motion": 2.7460545669367282
+  }
+]

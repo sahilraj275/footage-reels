@@ -1,0 +1,10 @@
+{
+  "instagram_caption_under2200": true,
+  "instagram_five_hashtags": true,
+  "youtube_title_under100": true,
+  "youtube_description_under5000": true,
+  "youtube_three_hashtags": true,
+  "studio_tags_under400": true,
+  "identity": true,
+  "unknown_credits_disclosed": true
+}

@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "approved": true,
+  "user_answer": "sync it",
+  "context": "Direct reply to explicit choice between clean replacement and syncing current rendered video with its disclosed tiny creator mark visible. User selects current video; no new footage or render.",
+  "source_sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+  "video": "C:\\footage-reels\\output\\MuhZubani_Da5z8\\MuhZubani_Da5z8_UPLOAD.mp4",
+  "video_sha256": "4b99a902d9e25015a987af44f2924935dd30ab1c8c153f687c1178d1eb516733",
+  "renderer_sha256": "42a4be78336fa0f2ebc5dcf1697dec18d8313d475f99ba417c05f47c2888b8b8",
+  "composition_sha256": "c077f5d830ffcc1f202e948932ae7a621868247d6434e9a91c156eb529c60503",
+  "scope": "Only visible lower-center calligraphic creator mark in current S04 and exact existing video. No removal/cropping, future source acceptance or shared gate change.",
+  "original_failed_manual_qa": "revisions/closing_source_mark/before_sync_approval_report.json"
+}

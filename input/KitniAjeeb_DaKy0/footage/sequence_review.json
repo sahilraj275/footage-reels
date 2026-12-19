@@ -1,0 +1,23 @@
+{
+  "sequence_id": "98efb3b5f947e5989d9c4866e3e4270ade6c70ba8c8a574fb4de4deb2028655c",
+  "reviewer": "Codex actual four-source and25composed word-timing phone samples plus final contrast/middle revisions",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Personal evening skies and practical street lights suit differing feelings, trust and waiting.",
+    "colour_temperature": "Gold moving sky, cool blue lamps, warm night string lights, then a quiet amber rooftop horizon. Same protected grade.",
+    "emotional_progression": "Open moving world, affection/doubt, remembered warmth/trust, then a quieter waiting scene.",
+    "scene_connections": "Exactly four sources; cuts0/2.85/7.78/14.4 align actual phrase/vocal rises, full19.575828s audio preserved.",
+    "quality": "All native720 portraits under current exact-byte upscale scope. Scores90/92/91/93. No quality thresholds altered.",
+    "repetition": "Four unique bytes, none in immediately preceding NaKhudSamajh_Da18X. Two older library sources and two newest Pinterest candidates; four-library allocation explicitly authorized.",
+    "lyric_framing": "Same ArchivoBlack/Allison fonts, sizes, colours, pop/loop/watermark; spoken initial words become caps then keyword/context, right handwriting masks future words until actual onsets. Actual25phone stills and contrast/middle corrections inspected. All21right-script words tested for zero future pixels and correct first-visible frame; pass restart tested."
+  },
+  "warning_resolutions": {}
+}

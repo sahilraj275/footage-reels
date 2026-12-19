@@ -1,0 +1,72 @@
+{
+  "shots": [
+    {
+      "shot_id": "S01",
+      "title": "Rainy street beneath green and pink flowering trees",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\rainy_street_beneath_green_and_pink_flowering_trees_97e6791b03.mp4",
+      "sha256": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+      "md5": "8c6d234d3471bddb133eb30c5b3120e8",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 18.866667,
+      "start": 0,
+      "end": 8.95,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "Immediately visible rain and warm lamp above an everyday wet street; strongest opening movement and open dark lyric band.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "EDITORIAL_SELECTION_ONLY"
+    },
+    {
+      "shot_id": "S02",
+      "title": "Warm lamp behind pink flowers above an archway",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\warm_lamp_behind_pink_flowers_above_an_archway_f4db50f231.mp4",
+      "sha256": "f4db50f231bc29bde0d7bb7f76d7babb5f3550ce42afc9f660fb5bc44afe0a70",
+      "md5": "2ea5f0513a8efcc2c34deacedd55d1c1",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 13.0,
+      "start": 8.95,
+      "end": 18.9,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "A warm place glimpsed from outside supports the repeated line about someone belonging to another.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "EDITORIAL_SELECTION_ONLY"
+    },
+    {
+      "shot_id": "S03",
+      "title": "Empty curved road beneath trees at night",
+      "path": "C:\\footage-reels\\library\\pinterest\\clips\\empty_curved_road_beneath_trees_at_night_dceb82c8be.mp4",
+      "sha256": "dceb82c8be2d45afd246a636fc7f4eec6bc80133ec6af68a6ace744106968c90",
+      "md5": "f9ce5296bac7c08a27ce71b07b147252",
+      "native_size": "720x1280",
+      "orientation": "portrait",
+      "source_duration": 21.566667,
+      "start": 18.9,
+      "end": 24.730658,
+      "source_in": 0,
+      "speed": 1,
+      "reason": "An empty route and quiet darkness support the regret in Mere hote to batata, holding through the musical tail.",
+      "recorded_deliveries": 0,
+      "country": "UNVERIFIED",
+      "pin_url": null,
+      "production_status": "EDITORIAL_SELECTION_ONLY"
+    }
+  ],
+  "opening_comparison": {
+    "inspected": "All72 collection stills; 8 candidates x6 actual ordered source samples at0/.3/.8/1.5/3/5 seconds",
+    "winner": "97e6791b032efacd965405e56cf09df3483a8cc00fe8885bf897b348a6ac61fc",
+    "source_interval": [
+      0,
+      8.95
+    ],
+    "reason": "Immediately visible rain and warm lamp above an everyday wet street; strongest opening movement and open dark lyric band.",
+    "alternatives": "Wetnightroad has less prominent first-second motion; bench is quieter and has brighter midframe lamp; flowers better as intimate middle; curvedroad strongest solitude closer; fire too detached for this story."
+  },
+  "resolution_status": "Exact selected720sources require project-local user authorization before final under existing1080minimum; no global relaxation."
+}

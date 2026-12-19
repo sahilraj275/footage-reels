@@ -1,0 +1,56 @@
+{
+  "project": "QuietFeelings_Demqr",
+  "current_stage": "COMPLETE_DELIVERED_FOLDER_VERIFIED",
+  "source_authorization": "User: Yes, build with these three shots",
+  "exact_selection": "shot_selection.json",
+  "audio": "intake.json",
+  "next": "No pendingwork. Future resync copies completedpackage unchanged; no rerender/reselection/repeatedcleanup.",
+  "protected": "Exactsourcebytes/order/in0speed1, fullaudio, latest typography/grade/push/pop/loop/watermark/export retained. Opening exposure.25, thirdlyrics clear upperrightsky. No global exception.",
+  "source_order": [
+    "Pale flowers beside house",
+    "Warm vines+bicycle",
+    "Illuminated night rain"
+  ],
+  "source_parameters": "in0/0/0 speed1, cuts3.98/7.94, gamma.5/1/1",
+  "opening": "Actual31composedframes: brightness68.6547 contrast30.5690 colour42.9710 motion7.3932% PASS",
+  "preflight": "48phoneframes actualvision +15context15crop54orderedmotion +nativeintervaledges,11wordmasktests; source/sequencePASS",
+  "video": "C:\\footage-reels\\output\\QuietFeelings_Demqr\\QuietFeelings_Demqr_UPLOAD.mp4",
+  "video_sha256": "62a59c910f8e8d5ee584156854c7084a2056e5bc4f27b794567d91e54a6a20de",
+  "delivery": {
+    "status": "DESKTOP_AND_DRIVE_FOLDER_SHA256_VERIFIED",
+    "date": "2026-12-14",
+    "desktop": "C:\\Users\\shahi\\OneDrive\\Desktop\\Footage Reels\\SunaHai_RomanticNights",
+    "drive": "H:\\My Drive\\Footage Reels\\SunaHai_RomanticNights",
+    "files": [
+      {
+        "file": "SunaHai_RomanticNights_UPLOAD.mp4",
+        "bytes": 17538927,
+        "sha256": "62a59c910f8e8d5ee584156854c7084a2056e5bc4f27b794567d91e54a6a20de"
+      },
+      {
+        "file": "SunaHai_cover1_flowers.jpg",
+        "bytes": 310501,
+        "sha256": "8ca1afaf7bb53817ae5a511fe90f061947b246318ae54ad44925e63259442109"
+      },
+      {
+        "file": "SunaHai_cover2_rain.jpg",
+        "bytes": 137585,
+        "sha256": "68b4a1ed425cd05708d57bfc77c8800e71c447f3f6bd6251c9f7d877ae6adb12"
+      },
+      {
+        "file": "Captions/Instagram_Reels.txt",
+        "bytes": 909,
+        "sha256": "5470e6eb2ef3022c45a3a340356d3cb43abc1668fddd7953b16fed9a9b7868db"
+      },
+      {
+        "file": "Captions/YouTube_Shorts.txt",
+        "bytes": 950,
+        "sha256": "e5379cf73ab837165261d2233202b19c20d7f58b7dcc47ce5bb47f88880eacc4"
+      }
+    ],
+    "robocopy_exit_code": 1,
+    "cloud_upload_confirmed": false,
+    "cloud_note": "Mounted Drive folder copies SHA256 verified; independent cloud completion not confirmed.",
+    "video_policy": "one directly rendered UPLOAD; exact delivery copies, no second encode"
+  }
+}

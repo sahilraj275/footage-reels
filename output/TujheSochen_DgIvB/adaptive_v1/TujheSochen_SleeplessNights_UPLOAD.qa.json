@@ -1,0 +1,27 @@
+{
+  "video_frames": 627,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "song_start": 0,
+  "picture_cut": 3.066666666666667,
+  "overlap_samples": 0,
+  "reveal": {
+    "reason": "beat",
+    "nominal_frame": 85,
+    "frame": 92
+  },
+  "opening_fix": null,
+  "opening_checked_frames": 14,
+  "opening": {
+    "zero_lag_correlation": 0.999965,
+    "lag_samples": 0
+  },
+  "main": {
+    "zero_lag_correlation": 0.99998,
+    "lag_samples": 0
+  },
+  "title": "Raat bhar neend kyun nahi aati? 🥺",
+  "accent": "neend"
+}

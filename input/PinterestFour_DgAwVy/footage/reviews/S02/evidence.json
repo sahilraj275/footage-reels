@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "clip_path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\picks\\library_02.mp4",
+  "clip_sha256": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b",
+  "shot_id": "S02",
+  "shot_fingerprint": "f1efb2b0ad1d612e0be89296c75250fd2732e283e8b2bdb827fac45fbe873017",
+  "source_info": {
+    "width": 720,
+    "height": 1280,
+    "duration": 12.566667,
+    "codec": "h264",
+    "stream_index": 0
+  },
+  "in_point": 0,
+  "speed": 1.0,
+  "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "required_duration": 4.3,
+  "native_crop_width": 720.0,
+  "frames": [
+    {
+      "id": "00_context",
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\00_context.jpg",
+      "sha256": "13563277eae205a92cf8351dc855aa127ca71b02202ae945d5892d4eeb1c0683",
+      "time": 0.04
+    },
+    {
+      "id": "00_crop",
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\00_crop.jpg",
+      "sha256": "13563277eae205a92cf8351dc855aa127ca71b02202ae945d5892d4eeb1c0683",
+      "time": 0.04
+    },
+    {
+      "id": "01_context",
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\01_context.jpg",
+      "sha256": "45a5aa52f8a22da6b13d4f827f47a7c3f9a51e990da91e956d297c5e206eb48a",
+      "time": 1.0925
+    },
+    {
+      "id": "01_crop",
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\01_crop.jpg",
+      "sha256": "45a5aa52f8a22da6b13d4f827f47a7c3f9a51e990da91e956d297c5e206eb48a",
+      "time": 1.0925
+    },
+    {
+      "id": "02_context",
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\02_context.jpg",
+      "sha256": "aa1290991010344b3baa25d44c8682f0e944fd88d87df44cc4a796330a86437a",
+      "time": 2.145
+    },
+    {
+      "id": "02_crop",
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\02_crop.jpg",
+      "sha256": "aa1290991010344b3baa25d44c8682f0e944fd88d87df44cc4a796330a86437a",
+      "time": 2.145
+    },
+    {
+      "id": "03_context",
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\03_context.jpg",
+      "sha256": "910d26131a88e9322cb40b2cfd60eb242d9c4cb4042d1db8b11741037cd52b2b",
+      "time": 3.1975
+    },
+    {
+      "id": "03_crop",
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\03_crop.jpg",
+      "sha256": "910d26131a88e9322cb40b2cfd60eb242d9c4cb4042d1db8b11741037cd52b2b",
+      "time": 3.1975
+    },
+    {
+      "id": "04_context",
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\04_context.jpg",
+      "sha256": "1ce8eafd73a211d6ba1c394f3e9a1031796f875af559349c9b5e864f403538c4",
+      "time": 4.25
+    },
+    {
+      "id": "04_crop",
+      "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\04_crop.jpg",
+      "sha256": "1ce8eafd73a211d6ba1c394f3e9a1031796f875af559349c9b5e864f403538c4",
+      "time": 4.25
+    }
+  ],
+  "motion_sheet": {
+    "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\motion.jpg",
+    "sha256": "8d806b7ea2c2f82bf24ce0cc25b8bdbcb754547f166c52331b7a554604404b96",
+    "sampling": "3 bursts x 6 ordered frames; not full video playback"
+  },
+  "frame_sheet": {
+    "path": "C:\\footage-reels\\input\\PinterestFour_DgAwVy\\footage\\reviews\\S02\\frames.jpg",
+    "sha256": "a2fbcb26c2e51869676063c85cbce9d8f00e774d5a3cc832dbaae2c5502f8f0f"
+  },
+  "statistics": {
+    "luminance": 0.0622,
+    "temperature": 0.0363,
+    "clipped_white_fraction": 0.0,
+    "lyric_region_contrast": 0.0892,
+    "lyric_edge_density": 0.0904,
+    "sampled_motion_difference": 0.0454
+  },
+  "warnings": [],
+  "status": "unverified",
+  "limitation": "Sparse frames cannot prove provenance or detect all AI, logos, cuts or brief camera shake.",
+  "evidence_id": "e115e55acd8164a3a5928fe331aaa01e56dd8e217947ffed3efb7572bd9095e1"
+}

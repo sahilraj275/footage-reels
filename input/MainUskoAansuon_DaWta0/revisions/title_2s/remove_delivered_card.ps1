@@ -1,0 +1,4 @@
+$ErrorActionPreference='Stop'
+Add-Type -AssemblyName Microsoft.VisualBasic
+$plan=Get-Content -LiteralPath 'C:\footage-reels\input\MainUskoAansuon_DaWta0\revisions\title_2s\remove_delivered_card_plan.json' -Raw | ConvertFrom-Json
+foreach($item in $plan.files){$target=[IO.Path]::GetFullPath($item.path);$parent=[IO.Path]::GetFullPath($item.parent);if([IO.Path]::GetDirectoryName($target) -ne $parent){throw 'Outside scoped delivery folder'};if((Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash.ToLowerInvariant() -ne $item.sha256){throw 'Hash mismatch'};[Microsoft.VisualBasic.FileIO.FileSystem]::DeleteFile($target,[Microsoft.VisualBasic.FileIO.UIOption]::OnlyErrorDialogs,[Microsoft.VisualBasic.FileIO.RecycleOption]::SendToRecycleBin);if(Test-Path -LiteralPath $target){throw 'Recycle failed'}}

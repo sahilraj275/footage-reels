@@ -1,0 +1,23 @@
+{
+  "status": "MD5_SHA256_VERIFIED",
+  "files": [
+    {
+      "shot_id": "S01",
+      "library_path": "C:\\footage-reels\\library\\approved\\moon_sky\\md5_39d48cf17f1267b737e94808a44a4f88_a29988efcb.mp4",
+      "sha256": "a29988efcb97cfd01a2eb0cf08d2461be09d441d52b9c450e63f5a07a6fe0a8b",
+      "md5": "39d48cf17f1267b737e94808a44a4f88"
+    },
+    {
+      "shot_id": "S02",
+      "library_path": "C:\\footage-reels\\library\\approved\\everyday_moments\\md5_7d0a0f92823366726f97e257542d65c3_9650d7fa05.mp4",
+      "sha256": "9650d7fa0562c4ff118a388bcf16f031f85b77f157aca61a4627de67a8ad50d5",
+      "md5": "7d0a0f92823366726f97e257542d65c3"
+    },
+    {
+      "shot_id": "S03",
+      "library_path": "C:\\footage-reels\\library\\approved\\rain_windows\\md5_951355ed55e5fd25851a9b79cfce08c4_84d3e248f2.mp4",
+      "sha256": "84d3e248f2bc3feefdf784a62911b5915dee7bbc135827207229a787793e200c",
+      "md5": "951355ed55e5fd25851a9b79cfce08c4"
+    }
+  ]
+}

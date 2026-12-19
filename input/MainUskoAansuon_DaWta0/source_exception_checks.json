@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "checks": {
+    "unmodified_shared_profile_rejects_native720": true,
+    "only_exact_approved_source_eligible": true,
+    "changed_shot_not_authorized": true,
+    "other_visual_gate_still_rejects": true
+  },
+  "adapter_sha256": "517a6bfe8f3028cc50e4f6088447cd535bb3b9b9b9fa1ddb3e56347f27f16231",
+  "scope": "No shared config/threshold mutation; exactnative720resolution permission only"
+}

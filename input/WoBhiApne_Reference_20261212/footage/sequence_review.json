@@ -1,0 +1,23 @@
+{
+  "sequence_id": "d5027998b03755a0420873391c96dc99a12fdf71b7dda9220c8e978996324861",
+  "reviewer": "Codex actual two-source sequence and23composedphone review",
+  "checks": {
+    "atmosphere": true,
+    "colour_temperature": true,
+    "emotional_progression": true,
+    "scene_connections": true,
+    "quality": true,
+    "repetition": true,
+    "lyric_framing": true
+  },
+  "notes": {
+    "atmosphere": "Approved minimal bedtime qawwali reference: black titlecard, fire and quiet car-window rain.",
+    "colour_temperature": "Intentional warm fire to cool muted rain, joined by blackbars/white serif typography and unchanged housegrade.",
+    "emotional_progression": "Bedtime premise, remembrance in fire, then resignation in rain.",
+    "scene_connections": "Reference-calibrated intro3.3 and maincut8.4; entire actual679811audio samples retained. Originalcontainer14.277metadata inflated; decoded fullaudio14.162721 and original425video frames verified.",
+    "quality": "Actualsource/crop/motion and23composedphone samples passed; scores92/88. Reviewed squareadapter, exactsource scope and actualnative720disclosure apply only here.",
+    "repetition": "Two distinct sources, neither in immediatelypreviousTujheSochen. Fire lastused earlierMohabbat; rain has no earlier collectiondelivery beforethisreel. No source substitutions.",
+    "lyric_framing": "SmallTimesNewRoman white serif and mendingheart match approvedlayout. Fixed finalphrasebox revealswords with.12fade; title fullfromframezero; lastHaathonse held asreference. Fixedwatermark/export retained."
+  },
+  "warning_resolutions": {}
+}

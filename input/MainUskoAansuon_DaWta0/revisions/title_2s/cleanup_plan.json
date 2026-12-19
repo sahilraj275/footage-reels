@@ -1,0 +1,13 @@
+{
+  "files": [
+    {
+      "path": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_2s\\upload_2pass-0.log",
+      "sha256": "172bb9853cb5e62ae2ef0b3afc3e6186a9d42a0f1f5d4b7e0bc7da1e96439a5b"
+    },
+    {
+      "path": "C:\\footage-reels\\output\\MainUskoAansuon_DaWta0\\title_2s\\upload_2pass-0.log.mbtree",
+      "sha256": "a016bf8f8aec0bc3b2dcff622aeb31a2fd9b924072ce42ca85aa03cfaf4782d0"
+    }
+  ],
+  "scope": "Onlycompletedtitle-revisionpassstats after5filedeliveryverification"
+}

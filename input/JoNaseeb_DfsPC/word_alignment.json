@@ -1,0 +1,582 @@
+{
+  "groups": [
+    [
+      0,
+      2.0,
+      [
+        {
+          "kind": "en",
+          "text": "HUI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 0,
+          "end": 0.4
+        },
+        {
+          "kind": "en",
+          "text": "KHATM",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 0.4,
+          "end": 0.7
+        },
+        {
+          "kind": "en",
+          "text": "JAB",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 0.7,
+          "end": 1.02
+        },
+        {
+          "kind": "en",
+          "text": "SE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 1.02,
+          "end": 1.14
+        },
+        {
+          "kind": "en",
+          "text": "WOH",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 1.14,
+          "end": 1.32
+        },
+        {
+          "kind": "en",
+          "text": "SOHBATEIN",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 1.32,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Hui khatm",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 1.32,
+          "end": null,
+          "context_already_spoken": true
+        }
+      ]
+    ],
+    [
+      2.0,
+      4.9,
+      [
+        {
+          "kind": "en",
+          "text": "MERE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 2.0,
+          "end": 2.26
+        },
+        {
+          "kind": "en",
+          "text": "MASHGHALE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 2.26,
+          "end": 2.8
+        },
+        {
+          "kind": "en",
+          "text": "BHI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 2.8,
+          "end": 2.98
+        },
+        {
+          "kind": "en",
+          "text": "BADAL",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 2.98,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Mere mashghale",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 2.98,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "gaye",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 3.36,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "gaye",
+              "on": 3.36
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      4.9,
+      6.84,
+      [
+        {
+          "kind": "en",
+          "text": "KABHI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 4.9,
+          "end": 5.36
+        },
+        {
+          "kind": "en",
+          "text": "ROYE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 5.36,
+          "end": 5.72
+        },
+        {
+          "kind": "en",
+          "text": "SHAAM",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 5.72,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Kabhi roye",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 5.72,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ko baith kar",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 6.1,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ko",
+              "on": 6.1
+            },
+            {
+              "text": "baith",
+              "on": 6.28
+            },
+            {
+              "text": "kar",
+              "on": 6.66
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      6.84,
+      9.56,
+      [
+        {
+          "kind": "en",
+          "text": "KABHI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 6.84,
+          "end": 7.18
+        },
+        {
+          "kind": "en",
+          "text": "MAIKADE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 7.18,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Kabhi",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 7.18,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "ko tahal gaye",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 7.78,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "ko",
+              "on": 7.78
+            },
+            {
+              "text": "tahal",
+              "on": 7.92
+            },
+            {
+              "text": "gaye",
+              "on": 8.32
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      9.56,
+      11.4,
+      [
+        {
+          "kind": "en",
+          "text": "TERA",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 9.56,
+          "end": 10.0
+        },
+        {
+          "kind": "en",
+          "text": "HAATH",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 10.0,
+          "end": 10.32
+        },
+        {
+          "kind": "en",
+          "text": "HAATH",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 10.32,
+          "end": 10.64
+        },
+        {
+          "kind": "en",
+          "text": "SE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 10.64,
+          "end": 10.76
+        },
+        {
+          "kind": "en",
+          "text": "CHHUT",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 10.76,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Tera haath",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 10.76,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "gaya",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 11.06,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "gaya",
+              "on": 11.06
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      11.4,
+      14.04,
+      [
+        {
+          "kind": "en",
+          "text": "TO",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 11.4,
+          "end": 11.56
+        },
+        {
+          "kind": "en",
+          "text": "LAKEEREN",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 11.56,
+          "end": 12.16
+        },
+        {
+          "kind": "en",
+          "text": "HAATH",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 12.16,
+          "end": 12.44
+        },
+        {
+          "kind": "en",
+          "text": "KI",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 12.44,
+          "end": 12.56
+        },
+        {
+          "kind": "en",
+          "text": "MIT",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 12.56,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Lakeeren haath ki",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 12.56,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "gayi",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 12.82,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "gayi",
+              "on": 12.82
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      14.04,
+      15.96,
+      [
+        {
+          "kind": "en",
+          "text": "JO",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 14.04,
+          "end": 14.34
+        },
+        {
+          "kind": "en",
+          "text": "LIKHA",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 14.34,
+          "end": 14.8
+        },
+        {
+          "kind": "en",
+          "text": "HUA",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 14.8,
+          "end": 15.04
+        },
+        {
+          "kind": "en",
+          "text": "THA",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 15.04,
+          "end": 15.32
+        },
+        {
+          "kind": "en",
+          "text": "WOH",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 15.32,
+          "end": 15.42
+        },
+        {
+          "kind": "en",
+          "text": "MIT",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 15.42,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Jo likha hua",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 15.42,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "gaya",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 15.66,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "gaya",
+              "on": 15.66
+            }
+          ]
+        }
+      ]
+    ],
+    [
+      15.96,
+      20.086667,
+      [
+        {
+          "kind": "en",
+          "text": "JO",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 15.96,
+          "end": 16.16
+        },
+        {
+          "kind": "en",
+          "text": "NASEEB",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 16.16,
+          "end": 16.72
+        },
+        {
+          "kind": "en",
+          "text": "THE",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 16.72,
+          "end": 16.92
+        },
+        {
+          "kind": "en",
+          "text": "WOH",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 16.92,
+          "end": 17.04
+        },
+        {
+          "kind": "en",
+          "text": "BADAL",
+          "cx": 0.5,
+          "cy": 0.5,
+          "size": 78,
+          "on": 17.04,
+          "end": null
+        },
+        {
+          "kind": "script",
+          "text": "Jo naseeb the",
+          "cx": 0.22,
+          "cy": 0.477,
+          "size": 72,
+          "on": 17.04,
+          "end": null,
+          "context_already_spoken": true
+        },
+        {
+          "kind": "script",
+          "text": "gaye",
+          "cx": 0.7,
+          "cy": 0.524,
+          "size": 72,
+          "on": 17.52,
+          "end": null,
+          "reveal_words": [
+            {
+              "text": "gaye",
+              "on": 17.52
+            }
+          ]
+        }
+      ]
+    ]
+  ],
+  "evidence": [
+    "asr/transcript_hi.json",
+    "asr/transcript_ur.json"
+  ],
+  "limits": "DualASR timing, some plural forms and audienceinterjection uncertain; no direct listening claim. First word visibleframe0; entire audio retained."
+}
