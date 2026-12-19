@@ -83,6 +83,8 @@ Exclude repeats and near-duplicates, copied lyrics and hooks that fail the layou
 9. Never depend on instructions, approvals or facts stored only in a prior AI conversation. Persist the necessary evidence and state in this workspace.
 10. Leave either agent able to resume without another explanation: record the active project, paths, state, open questions, next action and any blocker in shared documentation and the project files.
 
+Lyric styles (user,2026-12-19): active on-screen lyric/caption styles are L2, L3, L5, L5a and L8 in docs/VIDEO_GENERATION.md "On-screen lyric style catalog" (L1, L4 and L6 retired 2026-12-19; keep them only for rebuilding delivered reels). Pick one per reel to fit the song and shots and show it in the combined review. L8 Cascade word-by-word (bilingual white/yellow staircase, word-synced) is production-proven and user-praised; follow its production recipe there.
+
 Quote shots (user,2026-12-07): aesthetic composition plus easily readable quote; reserve clear dark space away from bright lamps/busy texture and inspect the composed phone preview. See docs/VISUAL_STYLE.md.
 
 Caption delivery (user,2026-12-08): each reel's caption pack belongs in a `Captions` folder inside its existing Desktop/Drive video folder, with `Instagram_Reels.txt` and `YouTube_Shorts.txt`. Keep footage metadata under @scenebysahil, preserve verified original-song vs unverified recording credits, and follow docs/CAPTIONS_SEO.md. Copy/verify only the caption files when that is the requested update.
@@ -123,7 +125,7 @@ This is a shot preference; protected style/settings and India evidence still app
 
 Song-mood choice (user,2026-12-10): sometimes use calm night/dusk shots for sad or heartbreak songs and ghazals. Choose the shot atmosphere after listening to the recording and reading the lyrics; relaxed sunset footage remains an option when it fits. Night scenes should retain the personal phone feel, gentle natural movement, clean exposure and readable lyric space. Use the existing warm-light night examples in VISUAL_STYLE.
 
-Storage cleanup (user,2026-12-10): after new downloads/builds, keep space tidy for both agents. Once sources are archived and MD5/SHA256 verified in library and the final delivery is verified, recycle redundant project Downloads media and genuinely unused temporary render/pass files. Preserve library footage, source manifests/configuration/receipts, unrelated or unmatched Downloads, and the final upload/covers/Captions. Do not permanently delete or empty the Recycle Bin. A file still needed by active work is not unnecessary.
+Storage cleanup (user,2026-12-10): after new downloads/builds, keep space tidy for both agents. Once sources are archived and MD5/SHA256 verified in library and the final delivery is verified, recycle redundant project Downloads media and genuinely unused temporary render/pass files. Preserve library footage, source manifests/configuration/receipts, unrelated or unmatched Downloads, and the final upload/covers/Captions. Do not permanently delete or empty the Recycle Bin. A file still needed by active work is not unnecessary. Reconfirmed (user,2026-12-19: "always do it each time automatically"): run this cleanup automatically after every verified delivery, without asking: superseded/faulty builds, untagged pre-retag renders, main-edit intermediates, review previews/stills/montages and the SHA256-matched Downloads song/reference. Keep the final UPLOAD and its render/QA receipts and write input/<Song>/cleanup_receipt.json.
 
 ## Read and execute from these sources
 
@@ -159,7 +161,7 @@ reference before planning/evaluating footage. A reference is not production sour
 - Only after the user approves the combined preview and all shot and sequence
   checks pass may background rendering begin. Technical APPROVED status alone
   never authorizes a full render. Missing footage blocks the final build.
-- Delivery after a new final build is authorized by the standing automatic Drive rule above. Ask before cleanup. Never
+- Delivery after a new final build is authorized by the standing automatic Drive rule above, followed automatically by the standing storage cleanup above (no question). Never
   delete library footage or unrelated Downloads. Preserve source candidates until the
   library updater has archived them (MD5-check each Downloads clip is in library/ first: build_library.py skips
   input/<Song>/downloads/, so file such clips under input/<Song>/pexels/ and rerun it); use the recycle-bin procedure in VIDEO_GENERATION.

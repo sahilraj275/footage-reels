@@ -1,0 +1,6 @@
+Tu na mila, tu na mila, toh sab se keh kar alvida
+Na aaunga kabhi phir laut kar
+Zaaya sapne, zaaya apne, zaaya meri zindagi hai
+
+Source: dual faster-whisper medium (hi + ur, prompt-free, word timestamps) in asr/. Both agree.
+Not checked against a published lyric. Song title, singer and version UNVERIFIED (download filename only).

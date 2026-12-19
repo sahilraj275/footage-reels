@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "id": "cascade_lyrics_20261218",
+  "date": "2026-12-18",
+  "source": "User-provided newest Downloads reference (SnapReels download), 720x1280, 30 fps, 27.40 s",
+  "user_instruction": "Take only the on-screen captions (how the lyric text shows and syncs) and add it to our lyric style list for future videos; nothing else.",
+  "approved_scope": "On-screen lyric typography, layout and word-sync behaviour only. Shots, locations, grade, audio, song and cut choices are NOT approved or reused.",
+  "inspection": {
+    "method": "Four-frame sheets at 2 fps, timestamped 5 fps crops of the text region (timeline_1..3.jpg), full-resolution crops, per-frame yellow-pixel onset measurement and connected-component bounding boxes on completed frames.",
+    "measured_at": "720x1280; values at 1080x1920 are x1.5 conversions",
+    "audio_listened": false,
+    "font_identity": "Unverified. Roman is a classic book serif (appearance close to Times New Roman); Urdu is Naskh-style Arabic script, not Nastaliq."
+  },
+  "style": {
+    "name": "Cascade word-by-word (bilingual staircase)",
+    "layout": "Each word sits on its own line in a diagonal staircase stepping down and to the right. Each new word starts around the right half of the previous word. Small text in open sky/mist, roughly 27-55% of frame height, left-centre start.",
+    "line_step_px": {
+      "at_720": 55,
+      "at_1080": 82
+    },
+    "x_step_px": {
+      "at_720": "45-80",
+      "at_1080": "70-120"
+    },
+    "first_word_position": {
+      "at_720": "x 140-260, y 350-520",
+      "at_1080": "x 210-390, y 525-780 (higher start for longer lines)"
+    },
+    "text_height_px": {
+      "roman_ascender_to_baseline_at_720": 33,
+      "approx_font_size_at_1080": "68-76",
+      "urdu_matches_roman_visual_size": true
+    },
+    "scripts": "Mixed per word: each word appears in exactly one script, roughly alternating Roman and Urdu (e.g. Tu / Na / [mila in Urdu]; keh / [kar in Urdu] / alwida). No word is duplicated in both scripts.",
+    "colour_rule": "Words 1-2 of each line are white; words 3 onward (the payoff half) are yellow. Applies to Roman and Urdu alike.",
+    "colours_rgb": {
+      "white": [
+        251,
+        253,
+        254
+      ],
+      "yellow": [
+        242,
+        209,
+        22
+      ]
+    },
+    "effects": "No visible outline, box, band, glow or shadow; flat fill, regular weight.",
+    "case": "Lowercase Roman except a capitalised first word at the song opening (Tu, Na, Toh)."
+  },
+  "sync": {
+    "unit": "One sung line per shot. The cut lands on the line's first sung word and that word appears on the cut frame.",
+    "word_onset": "Each following word appears on its own sung onset with a hard on: 0 to full opacity in one frame (measured at 16.000 s: 0 then 862 yellow px). No fade, pop, scale, slide or jitter.",
+    "accumulation": "Words accumulate and stay still until the next cut, then the whole stack clears with the cut.",
+    "long_line": "When a line repeats into the next shot it is rebuilt word by word; continuation words start a second staircase to the right of the first (Toh / sub / [Urdu]).",
+    "opening": "Text is on screen from frame 0."
+  },
+  "measured_timeline": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 6.6,
+      "words": [
+        [
+          "Tu",
+          0.0,
+          "white",
+          "roman"
+        ],
+        [
+          "Na",
+          0.4,
+          "white",
+          "roman"
+        ],
+        [
+          "mila (Urdu)",
+          0.9,
+          "yellow",
+          "urdu"
+        ]
+      ]
+    },
+    {
+      "shot": 2,
+      "start": 6.6,
+      "end": 9.4,
+      "words": [
+        [
+          "Tu",
+          6.6,
+          "white",
+          "roman"
+        ],
+        [
+          "Na",
+          7.2,
+          "white",
+          "roman"
+        ],
+        [
+          "mila (Urdu)",
+          7.5,
+          "yellow",
+          "urdu"
+        ],
+        [
+          "Toh",
+          8.2,
+          "yellow",
+          "roman"
+        ],
+        [
+          "sub",
+          8.733,
+          "yellow",
+          "roman"
+        ],
+        [
+          "(Urdu word)",
+          9.167,
+          "yellow",
+          "urdu"
+        ]
+      ]
+    },
+    {
+      "shot": 3,
+      "start": 9.4,
+      "end": 13.4,
+      "words": [
+        [
+          "keh",
+          9.4,
+          "white",
+          "roman"
+        ],
+        [
+          "kar (Urdu)",
+          10.0,
+          "white",
+          "urdu"
+        ],
+        [
+          "alwida",
+          10.467,
+          "yellow",
+          "roman"
+        ]
+      ]
+    },
+    {
+      "shot": 4,
+      "start": 13.4,
+      "end": 20.833,
+      "words": [
+        [
+          "na",
+          13.4,
+          "white",
+          "roman"
+        ],
+        [
+          "aaunga (Urdu)",
+          14.0,
+          "white",
+          "urdu"
+        ],
+        [
+          "kabhi",
+          16.0,
+          "yellow",
+          "roman"
+        ],
+        [
+          "phir (Urdu)",
+          16.633,
+          "yellow",
+          "urdu"
+        ],
+        [
+          "laut",
+          17.1,
+          "yellow",
+          "roman"
+        ],
+        [
+          "kar (Urdu)",
+          17.733,
+          "yellow",
+          "urdu"
+        ]
+      ]
+    },
+    {
+      "shot": 5,
+      "start": 20.833,
+      "end": 24.067,
+      "words": [
+        [
+          "zaya (Urdu)",
+          20.833,
+          "white",
+          "urdu"
+        ],
+        [
+          "sapne",
+          21.4,
+          "white",
+          "roman"
+        ],
+        [
+          "zayaa",
+          22.4,
+          "yellow",
+          "roman"
+        ],
+        [
+          "apne (Urdu)",
+          22.8,
+          "yellow",
+          "urdu"
+        ]
+      ]
+    },
+    {
+      "shot": 6,
+      "start": 24.067,
+      "end": 27.397,
+      "words": [
+        [
+          "zayaa",
+          24.067,
+          "white",
+          "roman"
+        ],
+        [
+          "meri (Urdu)",
+          24.6,
+          "white",
+          "urdu"
+        ],
+        [
+          "zindagi",
+          25.333,
+          "yellow",
+          "roman"
+        ],
+        [
+          "hain",
+          26.633,
+          "yellow",
+          "roman"
+        ]
+      ]
+    }
+  ],
+  "timeline_precision": "Cuts and yellow onsets frame-accurate from measurement; white onsets read from 5 fps crops (+/-0.2 s).",
+  "limits": [
+    "Lyric words are read from the screen; the song, singer and audio were not identified or reused.",
+    "Exact fonts are not identified; a production version needs an approved local serif and a shaped Naskh Urdu font (Edge shaping per VIDEO_GENERATION).",
+    "Implemented and delivered 2026-12-19 (input/NaAaungaKabhi_DfgicF); production recipe in docs/VIDEO_GENERATION.md \"L8 production recipe\". Each new reel still needs its own approved preview."
+  ],
+  "production_source": false,
+  "status": "PRODUCTION_PROVEN_2026-12-19"
+}

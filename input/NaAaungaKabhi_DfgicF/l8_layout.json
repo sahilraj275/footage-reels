@@ -1,0 +1,267 @@
+{
+ "style": "L8 Cascade word-by-word (docs/VIDEO_GENERATION.md; reference references/cascade_lyrics_20261218)",
+ "font": "C:/Windows/Fonts/times.ttf (Roman and Naskh-style Urdu; exact reference font unidentified)",
+ "size_px": 72,
+ "line_step_px": 82,
+ "colors": {
+  "white": [
+   251,
+   253,
+   254
+  ],
+  "yellow": [
+   242,
+   209,
+   22
+  ]
+ },
+ "reveal_frame": 79,
+ "song_seconds": 27.284853,
+ "onset_source": "engine/snap_onsets.py where it agrees with ASR words; ASR word start where snap jumped to the previous word",
+ "shots": [
+  {
+   "id": "S1",
+   "start_frame": 79,
+   "end_frame": 203,
+   "lyric": "Tu na mila (sung 0.10-1.16 under the title; shown complete at reveal)",
+   "stacks": [
+    {
+     "x": 250,
+     "y": 640,
+     "words": [
+      {
+       "text": "Tu",
+       "on": 0.1,
+       "color": "white",
+       "script": "roman"
+      },
+      {
+       "text": "نہ",
+       "on": 0.5,
+       "color": "white",
+       "script": "urdu"
+      },
+      {
+       "text": "mila",
+       "on": 1.02,
+       "color": "yellow",
+       "script": "roman"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "start_frame": 203,
+   "end_frame": 391,
+   "lyric": "Tu na mila toh sab se / keh kar alvida",
+   "note": "Text resets inside this shot at 9.55 s (no cut) to keep 5 shots; alternative is a 6th shot cut at 9.55.",
+   "stacks": [
+    {
+     "x": 200,
+     "y": 600,
+     "until": 9.55,
+     "words": [
+      {
+       "text": "Tu",
+       "on": 6.766667,
+       "color": "white",
+       "script": "roman"
+      },
+      {
+       "text": "نہ",
+       "on": 7.18,
+       "color": "white",
+       "script": "urdu"
+      },
+      {
+       "text": "mila",
+       "on": 7.58,
+       "color": "yellow",
+       "script": "roman"
+      }
+     ]
+    },
+    {
+     "x": 560,
+     "y": 600,
+     "until": 9.55,
+     "words": [
+      {
+       "text": "toh",
+       "on": 8.43,
+       "color": "yellow",
+       "script": "roman"
+      },
+      {
+       "text": "سب",
+       "on": 8.85,
+       "color": "yellow",
+       "script": "urdu"
+      },
+      {
+       "text": "se",
+       "on": 9.22,
+       "color": "yellow",
+       "script": "roman"
+      }
+     ]
+    },
+    {
+     "x": 240,
+     "y": 640,
+     "from": 9.55,
+     "words": [
+      {
+       "text": "keh",
+       "on": 9.55,
+       "color": "white",
+       "script": "roman"
+      },
+      {
+       "text": "کر",
+       "on": 9.94,
+       "color": "white",
+       "script": "urdu"
+      },
+      {
+       "text": "alvida",
+       "on": 10.55,
+       "color": "yellow",
+       "script": "roman"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "start_frame": 391,
+   "end_frame": 628,
+   "lyric": "Na aaunga kabhi phir laut kar",
+   "stacks": [
+    {
+     "x": 170,
+     "y": 470,
+     "x_frac": 0.5,
+     "words": [
+      {
+       "text": "na",
+       "on": 13.033333,
+       "color": "white",
+       "script": "roman"
+      },
+      {
+       "text": "آؤں گا",
+       "on": 13.86,
+       "color": "white",
+       "script": "urdu"
+      },
+      {
+       "text": "kabhi",
+       "on": 16.15,
+       "color": "yellow",
+       "script": "roman"
+      },
+      {
+       "text": "پھر",
+       "on": 16.81,
+       "color": "yellow",
+       "script": "urdu"
+      },
+      {
+       "text": "laut",
+       "on": 17.15,
+       "color": "yellow",
+       "script": "roman"
+      },
+      {
+       "text": "کر",
+       "on": 17.65,
+       "color": "yellow",
+       "script": "urdu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "start_frame": 628,
+   "end_frame": 728,
+   "lyric": "Zaaya sapne, zaaya apne",
+   "stacks": [
+    {
+     "x": 220,
+     "y": 620,
+     "words": [
+      {
+       "text": "ضائع",
+       "on": 20.933333,
+       "color": "white",
+       "script": "urdu"
+      },
+      {
+       "text": "sapne",
+       "on": 21.36,
+       "color": "white",
+       "script": "roman"
+      },
+      {
+       "text": "zaaya",
+       "on": 22.61,
+       "color": "yellow",
+       "script": "roman"
+      },
+      {
+       "text": "اپنے",
+       "on": 23.25,
+       "color": "yellow",
+       "script": "urdu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "start_frame": 728,
+   "end_frame": 819,
+   "lyric": "Zaaya meri zindagi hai",
+   "stacks": [
+    {
+     "x": 150,
+     "y": 600,
+     "words": [
+      {
+       "text": "zaaya",
+       "on": 24.266667,
+       "color": "white",
+       "script": "roman"
+      },
+      {
+       "text": "میری",
+       "on": 24.72,
+       "color": "white",
+       "script": "urdu"
+      },
+      {
+       "text": "zindagi",
+       "on": 25.51,
+       "color": "yellow",
+       "script": "roman"
+      },
+      {
+       "text": "ہے",
+       "on": 26.77,
+       "color": "yellow",
+       "script": "urdu"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "first_word_on_cut": "First word of each shot pinned to its cut frame (review v1 preview showed it one frame late at 3 cuts)."
+}

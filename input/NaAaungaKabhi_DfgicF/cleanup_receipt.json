@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-19",
+ "method": "Microsoft.VisualBasic FileSystem SendToRecycleBin (Recycle Bin not emptied)",
+ "authorization": "User 2026-12-19: 'yes recycle the leftover files alway do it each time automatically'",
+ "preconditions": "Delivery verified on Desktop + Drive folder (SHA256); Downloads mp3 SHA256-identical to input song.mp3; library clips untouched.",
+ "recycled": [
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\NaAaungaKabhi_UPLOAD_untagged.mp4",
+   "bytes": 31689935
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\NaAaungaKabhi_UPLOAD_untagged.render.json",
+   "bytes": 6617
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\NaAaungaKabhi_main.mp4",
+   "bytes": 131779599
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\review_v1_l8_preview.mp4",
+   "bytes": 44645552
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\review_v1_transition_hd.mp4",
+   "bytes": 20911216
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\review_v1_shots.jpg",
+   "bytes": 264148
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\review_v1_transition_frames.jpg",
+   "bytes": 108905
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\review_v1_l8_shot1.png",
+   "bytes": 2136056
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\review_v1_l8_shot2.png",
+   "bytes": 2191988
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\review_v1_l8_shot3.png",
+   "bytes": 2469819
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\review_v1_l8_shot4.png",
+   "bytes": 2150970
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\review_v1_l8_shot5.png",
+   "bytes": 2310122
+  },
+  {
+   "path": "C:\\Users\\shahi\\Downloads\\na-awunga-kabhi-phir-laut-ke-at-sahil-visuals13--DfgicF4xgH-.mp3",
+   "bytes": 832743
+  },
+  {
+   "path": "C:\\footage-reels\\output\\NaAaungaKabhi_DfgicF\\superseded_build1",
+   "bytes": 71198166
+  }
+ ],
+ "kept": [
+  "output/NaAaungaKabhi_DfgicF/NaAaungaKabhi_UPLOAD.mp4 + .render.json + .qa.json",
+  "qa_upload/",
+  "delivery_manifest.json",
+  "review_v1_transition_hd.render.json",
+  "logs",
+  "input/NaAaungaKabhi_DfgicF (song.mp3, asr, configs, scripts, Captions)"
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.0.1",
+  "version": "1.0.3",
   "primary": "real_world_cinematic",
   "references": [
     {
@@ -54,6 +54,51 @@
           "path": "references/relaxed_phone_20261210/review.json",
           "sha256": "beceb7ba87364249c8490fb60cda7b5a008c06f8c008466f52ae7579e19dd58c",
           "role": "inspection_scope_and_limits"
+        }
+      ]
+    },
+    {
+      "id": "cascade_lyrics_20261218",
+      "path": "references/cascade_lyrics_20261218/reference.mp4",
+      "sha256": "18769239802679cf5c43ef86fdadb66f4bf0a20deb9c0f8aed52ddc570e6b1f0",
+      "approved_scope": "On-screen lyric typography and word-sync reference only (style L8 Cascade word-by-word in docs/VIDEO_GENERATION.md). Its shots, grade, audio, song and cuts are not approved or reused.",
+      "source": "User-provided newest Downloads reference, reviewed 2026-12-18",
+      "production_source": false,
+      "supporting_assets": [
+        {
+          "path": "references/cascade_lyrics_20261218/overview_1.jpg",
+          "sha256": "6396c56c31dbfb828544fc35f4ea744af4e2eb6e0d9b9d327208a2e5406da7b4",
+          "role": "sampled_reference_overview"
+        },
+        {
+          "path": "references/cascade_lyrics_20261218/overview_2.jpg",
+          "sha256": "01f643be6f668b84fba4c59c1fa3f02f281b179d29ea5fa461fa5959ba6c03a5",
+          "role": "sampled_reference_overview"
+        },
+        {
+          "path": "references/cascade_lyrics_20261218/timeline_1.jpg",
+          "sha256": "35fba5ece0c00f2415b402ac02b9b3ec37111ea39686b0f09bf1e3f59e6c24cc",
+          "role": "timestamped_text_sync_samples"
+        },
+        {
+          "path": "references/cascade_lyrics_20261218/timeline_2.jpg",
+          "sha256": "d70b54f9b8e22cf1b2a4f87763ecb165dca5069f04dc2361e9b39dc838c2e751",
+          "role": "timestamped_text_sync_samples"
+        },
+        {
+          "path": "references/cascade_lyrics_20261218/timeline_3.jpg",
+          "sha256": "4908e88471a19d4e961b9a9896695ef154e0ba441aa6f18151e8bbca7113ca0f",
+          "role": "timestamped_text_sync_samples"
+        },
+        {
+          "path": "references/cascade_lyrics_20261218/review.json",
+          "sha256": "47d7b8487cefa18a5b1babaa3b64859e15971f1812066372bf9393fe4f20ea94",
+          "role": "measured_style_spec_and_limits"
+        },
+        {
+          "path": "references/cascade_lyrics_20261218/probe.json",
+          "sha256": "e1cf00c0a639bb5c717a7ee691650ad182783b500f5209b36784becf6eb03448",
+          "role": "technical_probe"
         }
       ]
     }

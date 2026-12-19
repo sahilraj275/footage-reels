@@ -1,0 +1,136 @@
+{
+  "template": "intezaar-song",
+  "main_reel": "output/NaAaungaKabhi_DfgicF/NaAaungaKabhi_main.mp4",
+  "intro": {
+    "duration": 2.633333
+  },
+  "signature": {
+    "reel_id": "NaAaungaKabhi_DfgicF",
+    "source": "input/NaAaungaKabhi_DfgicF/verified_lyrics.txt",
+    "passage": "Tu na mila, tu na mila, toh sab se keh kar alvida / Na aaunga kabhi phir laut kar / Zaaya sapne, zaaya apne, zaaya meri zindagi hai",
+    "reply": "Tu na mila",
+    "meaning": "A farewell after losing the one person who mattered: because I did not get you, I said goodbye to everyone and will never come back; dreams, loved ones and life itself feel wasted. The hook asks what the long journey away gave him; the first sung words answer 'Tu na mila' (I did not get you), turning 'kya mila' into 'tu na mila'.",
+    "candidates": [
+      {
+        "style": "lyric_reply",
+        "text": "Itni door aakar kya mila tumhe? 🥀",
+        "accent": "mila",
+        "score": 94,
+        "breakdown": {
+          "lyrics": 34,
+          "relatability": 22,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "conversation",
+        "text": "Sabse rishta kyun tod diya tumne? 💔",
+        "accent": "rishta",
+        "score": 91,
+        "breakdown": {
+          "lyrics": 32,
+          "relatability": 22,
+          "curiosity": 18,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "confession",
+        "text": "Main bas use paane aaya tha. 🖤",
+        "accent": "paane",
+        "score": 87,
+        "breakdown": {
+          "lyrics": 30,
+          "relatability": 21,
+          "curiosity": 16,
+          "language": 10,
+          "readability": 10
+        }
+      },
+      {
+        "style": "audience",
+        "text": "Kisi ke liye sab chhoda hai kabhi? 🥀",
+        "accent": "chhoda",
+        "score": 86,
+        "breakdown": {
+          "lyrics": 28,
+          "relatability": 23,
+          "curiosity": 16,
+          "language": 10,
+          "readability": 9
+        }
+      },
+      {
+        "style": "dedication",
+        "text": "Uske naam, jo kabhi mera hua hi nahi. 🖤",
+        "accent": "mera",
+        "score": 81,
+        "breakdown": {
+          "lyrics": 27,
+          "relatability": 22,
+          "curiosity": 14,
+          "language": 9,
+          "readability": 9
+        }
+      }
+    ]
+  },
+  "review": {
+    "version": "v1",
+    "status": "APPROVED",
+    "prepared": "2026-12-18",
+    "recommended_hook": 1,
+    "lyric_style": "L8 Cascade word-by-word",
+    "measured_reveal_frame": 79,
+    "reveal_reason": "beat (2.633 s, during held \"mila\")",
+    "previews": {
+      "transition_hd": "output/NaAaungaKabhi_DfgicF/review_v1_transition_hd.mp4",
+      "transition_frames": "output/NaAaungaKabhi_DfgicF/review_v1_transition_frames.jpg",
+      "l8_full_preview": "output/NaAaungaKabhi_DfgicF/review_v1_l8_preview.mp4",
+      "l8_stills": [
+        "output/NaAaungaKabhi_DfgicF/review_v1_l8_shot1.png",
+        "output/NaAaungaKabhi_DfgicF/review_v1_l8_shot2.png",
+        "output/NaAaungaKabhi_DfgicF/review_v1_l8_shot3.png",
+        "output/NaAaungaKabhi_DfgicF/review_v1_l8_shot4.png",
+        "output/NaAaungaKabhi_DfgicF/review_v1_l8_shot5.png"
+      ],
+      "shots_sheet": "output/NaAaungaKabhi_DfgicF/review_v1_shots.jpg"
+    },
+    "shots": "input/NaAaungaKabhi_DfgicF/shot_selection.json",
+    "lyric_layout": "input/NaAaungaKabhi_DfgicF/l8_layout.json",
+    "song_cuts_s": [
+      2.633,
+      6.767,
+      13.033,
+      20.933,
+      24.267
+    ],
+    "needs_user": [
+      "approve hook/intro/5 ordered shots/L8 lyric look together",
+      "in-shot text reset at 9.55 s vs a 6th shot",
+      "authorize 720->1080 upscale"
+    ],
+    "build_plan_after_approval": [
+      "implement L8 in a project renderer (clone of the preview path: graded shots + L8 words + watermark) for the main edit at 1080x1920",
+      "signature job with main_reel, reveal locked to approved frame 79",
+      "sole UPLOAD 1080x1920 30fps 9Mbps two-pass per VIDEO_GENERATION; QA; deliver Desktop + Drive; captions pack"
+    ],
+    "approved": "2026-12-19",
+    "user_text": "approved, build the final reel and sync it",
+    "scope": "review v1: hook #1 \"Itni door aakar kya mila tumhe? 🥀\", intro reveal frame 79, five ordered shots/trims, L8 cascade lyrics with in-shot reset at 9.55 s, 720->1080 upscale, final build and Drive sync"
+  },
+  "watermark": true,
+  "export": {
+    "type": "UPLOAD direct two-pass x264 9Mbps 1080x1920 30fps",
+    "reveal_locked_frame": 79,
+    "reason": "identical to approved review v1 measured reveal (beat, 2.633 s)"
+  },
+  "main_edit": {
+    "renderer": "input/NaAaungaKabhi_DfgicF/render_main.py",
+    "layout": "input/NaAaungaKabhi_DfgicF/l8_layout.json",
+    "style": "L8 Cascade word-by-word"
+  }
+}

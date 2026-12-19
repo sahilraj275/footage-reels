@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "configuration_version": "2026-12-10.3",
+  "configuration_version": "2026-12-19.3",
   "canonical_instructions": "AGENTS.md",
   "claude_import": "@AGENTS.md",
   "documents": {
@@ -25,7 +25,7 @@
     },
     "references": {
       "path": "references/manifest.json",
-      "version": "1.0.1"
+      "version": "1.0.3"
     }
   },
   "selection": {
@@ -172,6 +172,16 @@
       "manifests, configuration, QA and delivery receipts",
       "unrelated or unmatched Downloads"
     ],
-    "existing_frozen_snapshots": "retain"
+    "existing_frozen_snapshots": "retain",
+    "automatic_after_delivery": true,
+    "reconfirmed": "2026-12-19",
+    "automatic_items": [
+      "superseded or faulty builds",
+      "untagged pre-retag renders",
+      "main-edit intermediates",
+      "review previews, stills and montages",
+      "SHA256-matched Downloads song/reference"
+    ],
+    "receipt": "input/<Song>/cleanup_receipt.json"
   }
 }

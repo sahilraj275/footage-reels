@@ -1,5 +1,7 @@
 # Existing video generation contract
 
+Project-local approved exception, 2026-12-12: `input/WoBhiApne_Reference_20261212` follows the user's new reference and subsequent approval to make the final and sync. Its `composition.json`1.0.0, `layout_authorization.json`, reviewed `layout_adapter.py` and `validation_baseline.json`1.0.1 bind the central1080x1080 panel at y420, black bars/title card, Times New Roman36/40px, mending-heart, fixed-box word reveals, restrained warm film burns and held closing phrase. The title is readable from framezero. Raw standard hook results remain recorded; the deliberately approved graphic intro is checked by strict title/layout tests and the unchanged18brightness/30contrast/25colour/3percent-motion thresholds on the first actual footage panel. Other visual gates remain active. This is not a shared threshold change or permission for future projects. Existing grade, fixed watermark, source mix and upload settings remain unchanged. Exact approved general-library fire1080 and Pinterest rain720 sources are recorded; no immediately previous-reel reuse. Original reference PCM and extracted audio match byte-for-byte; full679811samples/14.162721s retained. Inflated source-container14.277415s metadata does not indicate missing samples.
+
 Executable settings: [VIDEO_GENERATION.json](../config/VIDEO_GENERATION.json).
 Protected implementations/fonts/export hashes: [generation_baseline.json](../config/generation_baseline.json).
 This consolidates the working workflow without redesigning it. Changing established
@@ -33,6 +35,10 @@ Hash/probe sources; never match by sorted filename order. Pexels can have two st
 read/map the first video stream, regardless of filename or a larger second stream.
 
 ## Typography, transitions and animation
+
+Retired for new reels (user,2026-12-19): this house ghost-caps typography is catalog
+style L1 and is no longer offered. The rules below stay only so existing house renderers
+and delivered reels reproduce exactly. New reels pick a style from the catalog below.
 
 - First half: word pairs. Big grey semi-transparent Bebas Neue Roman caps, about
   40–66% width per sung word, each with its own large Urdu Nastaliq word overlapping
@@ -150,7 +156,7 @@ Standing user authorization (2026-12-08: "always sync to drive after build"):
 after every new final build passes source, encoded visual and technical QA, prepare
 the upload package and sync it automatically for both agents. Do not ask again.
 This supersedes the earlier per-reel delivery request requirement; it does not
-authorize cleanup or publication. If the Drive mount is unavailable, retain the
+authorize publication; cleanup follows the standing cleanup rule below. If the Drive mount is unavailable, retain the
 local package and report the sync blocker honestly. Adapt the existing deliverer,
 preserving full audio. For upload-only projects package the already-checked UPLOAD
 file without conversion or a second video copy. Existing frozen projects are not
@@ -168,8 +174,8 @@ requested. Use scoped robocopy and SHA256 checks, then report verified copies.
 Only claim cloud upload completion when reliable background evidence confirms it;
 otherwise distinguish copied-to-Drive from cloud completion without taking over
 the screen. This supersedes earlier routine interactive upload verification.
-Retain masters,
-receipts and accepted-revision backups until cleanup is authorized.
+Retain receipts and accepted-revision backups;
+intermediates follow the standing cleanup rule below.
 
 After delivery run build_library.py: it preserves old paths/catalog entries and scans
 both old source folders and footage/pixabay, footage/coverr, footage/manual, including
@@ -181,6 +187,10 @@ keep space tidy by recycling redundant project Downloads media and unused tempor
 render/pass files after source preservation and verified delivery. Preserve final
 UPLOAD/covers/Captions, library footage and reproducibility/QA receipts; never delete
 unmatched/personal Downloads or active inputs. Do not empty the Recycle Bin.
+Automatic each time (user,2026-12-19): right after a verified Desktop/Drive delivery, without asking,
+recycle superseded/faulty builds, untagged pre-retag renders, main-edit intermediates, review
+previews/stills/montages and SHA256-matched Downloads song/reference files; keep the final UPLOAD,
+its render/QA receipts and delivery manifest; write input/<Song>/cleanup_receipt.json.
 For cleanup outside this scope, ask first. After successful library preservation, recycle only requested
 output and MD5-matched Downloads sources; never unrelated Downloads or permanent rm.
 Use the existing PowerShell Microsoft.VisualBasic.FileIO.FileSystem.DeleteFile with
@@ -213,3 +223,105 @@ audio, watermark and upload settings remain protected. The user separately appro
 the three exact lower-resolution source files after disclosure; the hash-bound
 `source_resolution_exception.json` governs their upscaling, not a shared relaxation.
 User-supplied source provenance remains unverified rather than assigned stock URLs.
+
+## Kitni Ajeeb word synchronization (2026-12-11)
+
+For `input/KitniAjeeb_DaKy0`, the user requested the same typography with text
+appearing as the lyrics go. Preserve the accepted Archivo Black caps and fine
+white Allison; each phrase begins with its currently spoken initial word in caps,
+then displays its keyword on that word's onset. Small right-hand context words
+remain masked until their individual onsets; left context repeats only words
+already spoken. The existing opacity pop and closing loop remain. This is a
+project-specific timing instruction, not a retrofit of completed reels.
+`synchronization_override.json`, `lyrics_layout.json`, `word_alignment.json`,
+the pinned renderer and `validation_baseline.json` own the implementation.
+Prompt-free Hindi/Urdu timestamps and saved vocal-band rises support the timing;
+mask/onset and pass-reset tests complement actual composed and encoded review.
+
+## On-screen lyric style catalog (2026-12-18, updated 2026-12-19)
+
+Active styles for new reels: **L2, L3, L5, L5a and L8**. Choose one per reel to fit the song and shots,
+show it in the combined review preview, and record the choice in the project. Adding
+a style here does not change the shared default, completed reels or saved snapshots.
+The `© @scenebysahil` watermark and Intezaar intro title stay the same with every style.
+
+| ID | Style | Look and sync | Owner / first use |
+| --- | --- | --- | --- |
+| L2 | Dark caps + fine Urdu phrase | Large dark Bebas (about 230 px) behind one small thin white Urdu phrase (58 px) through its middle. | `input/NewSong_Clouds_Dgfqt/typography_reference.json` |
+| L3 | Red caps + small white Urdu | Bebas RGB 180/8/8 at 0.90 with 58 px thinned warm-white Urdu across the middle. | Saiyaara, `input/NewSong_Everyday_DfTX4` |
+| L5 | Heavy caps + white handwriting | Archivo Black caps 34/27/25 at 0.90 (night: 168/158/144 at 0.76) with small white Allison phrases at opposite corners. No Urdu. | Dil Ibaadat, `input/NewSong_ThreeClips_DfHl9`, sections above |
+| L5a | L5 word-synced | L5 with each keyword and context word revealed on its own sung onset. | Kitni Ajeeb, section above |
+| L8 | Cascade word-by-word (bilingual staircase) | Small serif Roman + Naskh Urdu words stepping down-right, white then yellow, each word hard-on at its sung onset; see below. **Production-proven, user-praised.** | Na Aaunga Kabhi, `input/NaAaungaKabhi_DfgicF` (delivered 2026-12-19); reference `references/cascade_lyrics_20261218` |
+
+(L7 is the Intezaar intro title, which is not a lyric style; see SIGNATURE_INTRO.)
+
+Retired 2026-12-19 (user: "remove L1, L4 and L6, we dont need them anymore"). These are not offered
+for new reels. Their delivered reels, project overrides, renderers and history stay unchanged for
+exact rebuilds, and the IDs are not reused.
+
+| ID | Retired style | Last owners |
+| --- | --- | --- |
+| L1 | House ghost caps + Nastaliq Urdu word pairs (house default typography in `config/VIDEO_GENERATION.json`) | Early house reels |
+| L4 | Red Bebas caps + larger white Urdu | Tu Bhi Tadpe, Jab Chali Sard Hawa, Mohabbat Ki Raahon, Tum Se Hi, Kya Yeh Mumkin Hai, Mohabbat Si Zamana |
+| L6 | Gold handwritten quote (quote reels) | Your Path, Give It Your All |
+
+### L8 Cascade word-by-word (reference 2026-12-18)
+
+User: take only how the reference reel's on-screen lyrics look and sync, nothing
+else, and add it to the list for future videos. Measured spec, timeline and limits:
+`references/cascade_lyrics_20261218/review.json`. Shots, grade, audio and cuts in
+that reel are not approved for reuse.
+
+- Layout: one small word per line in a diagonal staircase stepping down and right
+  (about 82 px down and 70–120 px right per word at 1080x1920). Each new word starts
+  around the right half of the previous word. The stack starts left of centre at about
+  27–40% frame height in open sky or mist.
+- Size and type: regular-weight classic book serif, about 68–76 px at 1080 (ascender
+  to baseline about 50 px). Urdu is Naskh-style at matching visual size, not Nastaliq.
+  Flat fill; no outline, band, glow or shadow.
+- Scripts: each word appears once, in either Roman or Urdu, roughly alternating
+  (keh / کر / alwida). Never the same word in both scripts.
+- Colour: words 1–2 of each line white (251/253/254); word 3 onward yellow
+  (242/209/22) for the payoff half of the line.
+- Sync: one sung line per shot. The cut and the first word land together on the
+  line's first sung onset. Every later word switches on fully in one frame at its own
+  onset: no fade, pop, scale, slide or jitter. Words accumulate, stay still and clear
+  together at the next cut. A line that continues into the next shot is rebuilt word
+  by word; its continuation starts a second staircase to the right.
+- Production: exact reference fonts are unidentified; the approved build uses Times
+  New Roman for both scripts (see below). Show the preview for approval on each new
+  reel. Do not use the retired L1 opacity pop with L8.
+
+### L8 production recipe (proven on Na Aaunga Kabhi, 2026-12-19)
+
+User approved the review and the delivered reel ("it was great work"); L8 is a
+ready-to-use catalog style for both agents. It is chosen per reel, not a silent
+default. Working implementation to copy for the next L8 reel:
+`input/NaAaungaKabhi_DfgicF/make_l8_preview.py` (review preview),
+`render_main.py` (main edit), `l8_layout.json` (all words, scripts, colours, onsets,
+stack positions) and `final.json` (signature main_reel).
+
+- Exact values: `C:/Windows/Fonts/times.ttf` 72 px for Roman and Urdu, rendered as
+  Edge-shaped sprites through engine/html_text.py; white 251/253/254, yellow
+  242/209/22; line step 82 px; next word starts at 0.55 of the previous word's sprite
+  width (0.5 for 6-word lines), clamped 60 px from the right edge.
+- Placement: choose each stack's top-left (`x`, `y`) per shot in open sky or dark
+  space above the subject, roughly x 150–250 and y 470–640 at 1080x1920. Keep it
+  clear of the sun, lamps and the watermark.
+- Words and colours: Urdu spellings from the ur ASR, corrected where needed (e.g.
+  ضائع for zaaya). Alternate the scripts per word. Words 1–2 of each line are white
+  and the rest yellow.
+- Timing: take word starts from the dual hi/ur ASR, snap them with
+  engine/snap_onsets.py, and keep the ASR time where the snap jumps back to the previous
+  word. Cuts go on line onsets. Pin each shot's first word to its cut frame at full
+  precision (`round(frame/30, 6)`); 4-decimal rounding showed the word one frame late.
+- Title: with the Intezaar title, words sung before the reveal appear complete on
+  the reveal frame. The main edit starts at frame 0 with shot 1 held on its approved
+  first source frame under the title, so the visible trim is unchanged.
+- Long lines: when a line runs longer than its shot plan, a second staircase may sit
+  to the right. A text-only reset inside a shot is allowed only with explicit approval
+  (approved once at 9.55 s in this reel).
+- Pipeline: house moody_cinema (seed 7) and the fixed watermark, CRF15 BT.709 main
+  intermediate, `engine/render_intro.py` main_reel UPLOAD with the reveal locked,
+  lossless h264_metadata BT.709 retag (decoded MD5 identical), encoded QA that checks
+  every cut frame, delivery, then automatic cleanup.

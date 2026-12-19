@@ -1,0 +1,15 @@
+{
+ "approved": "2026-12-19",
+ "review_version": "v1",
+ "files": {
+  "song.mp3": "3e7b5589fee8851cf231fc99375f14608c54f665bbe10f25aacaa038fdfc5fd9",
+  "l8_layout.json": "8bf4f3b9c7dd5cf412052873ec0452d66009907c20a4b83ecf6c8cf3cee9a10e",
+  "C:/Windows/Fonts/times.ttf": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+  "C:/footage-reels/library/pinterest/clips/pinterest_afternoon_clip_001b54bd_1ec04fb053.mp4": "1ec04fb05361a6660d90a8a18d34b9722e439d346614072cf836e08276673a18",
+  "C:/footage-reels/library/pinterest/clips/pinterest_afternoon_clip_b747c21b_22a6e53bec.mp4": "22a6e53bec36025cf7761f1093f4172801e13f1ffda195aac37bda3162d7935c",
+  "C:/footage-reels/library/pinterest/clips/fishing_boat_crossing_hazy_sunset_water_ef5483ccc8.mp4": "ef5483ccc8d2eebf5a4b1250a87e946c6891bb1f543f78151f82c70f244934a7",
+  "C:/footage-reels/library/pinterest/clips/night_city_lights_below_tree_silhouette_into_dusk_glow_8628afc482.mp4": "8628afc4821458cc234910294e3ce6e0bc3cd4d9bd6c6be27f7411a07ec2b26c",
+  "C:/footage-reels/library/pinterest/clips/empty_bench_beneath_a_warm_street_lamp_537e8e7e24.mp4": "537e8e7e24fbdbd8104f1d2956ae4373f9721547b0d6e38ecafce0974e57d32b"
+ },
+ "layout_note": "2026-12-19: first word of each shot pinned to its exact cut frame (6 dp), the fix disclosed with review v1; no other layout change."
+}

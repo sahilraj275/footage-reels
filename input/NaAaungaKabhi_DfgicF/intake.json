@@ -1,0 +1,21 @@
+{
+  "source": "C:/Users/shahi/Downloads/na-awunga-kabhi-phir-laut-ke-at-sahil-visuals13--DfgicF4xgH-.mp3",
+  "source_sha256": "3e7b5589fee8851cf231fc99375f14608c54f665bbe10f25aacaa038fdfc5fd9",
+  "song_mp3": "song.mp3 (byte copy, MP3 44.1 kHz stereo, 27.284853 s)",
+  "asr": "asr/transcript_hi.json, asr/transcript_ur.json (faster-whisper medium, dual language, prompt-free, word timestamps; both agree)",
+  "lyrics_status": "Transcribed, not checked against a published lyric. Title, singer and version UNVERIFIED.",
+  "direct_listening": false,
+  "same_audio_as_style_reference": "The L8 style reference (references/cascade_lyrics_20261218) uses this song; only its text style is reused, not its shots, cuts or hook.",
+  "vocal_line_onsets_s": {
+    "Tu na mila": 0.1,
+    "Tu na mila toh sab se": 6.78,
+    "keh kar alvida": 9.55,
+    "na aaunga": 13.02,
+    "kabhi phir laut kar": 16.15,
+    "zaaya sapne, zaaya apne": 20.93,
+    "zaaya meri zindagi hai": 24.28
+  },
+  "line_breaks_note": "engine/snap_onsets.py level dips: clear rises at 13.02 (15.9 dB) and 16.15 (23 dB); 9.55 dip/rise; 20.93 from level dip (ASR said 20.54 with low confidence); 6.78 and 24.28 ASR+snap agree.",
+  "mood": "Heartbroken farewell: because I did not get you I said goodbye to everyone; I will never come back; my dreams, my people, my whole life wasted. Calm dusk-to-night departure imagery per song-mood rule.",
+  "lyric_style": "L8 Cascade word-by-word (user 2026-12-18: 'we will go with this new style lyric sync')"
+}
